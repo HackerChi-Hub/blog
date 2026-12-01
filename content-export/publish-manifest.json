@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "private-obsidian-vault",
-  "content_sha256": "5a7f7a81f445d46313e70ac4b6a9ab197144b5033f62d2de076a962bcfb2efae",
-  "published_post_count": 285,
+  "content_sha256": "b81af773ce4ea086267cd232104987aa5b16bbe0bac1447b0c6c19d2d75b1b70",
+  "published_post_count": 286,
   "posts": [
     {
       "file": "posts/2026-10-07-official-b31ed069464a-en.md",
@@ -1220,6 +1220,13 @@
       "legacy_paths": [],
       "lang": "zh-CN",
       "sha256": "45ded98e5b97657562371b941e1b99f3f053395e2f49198d3ef5b774f60d1a6f"
+    },
+    {
+      "file": "posts/gemini-neon-antigravity-editing-guide.md",
+      "slug": "gemini-neon-antigravity-editing-guide",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "45453f0939aac72be02c5b6d41bad468b6c78e74ab772bfe61045cf0d157c3d0"
     },
     {
       "file": "posts/google-io-2026-gemini-agentic-era-en.md",
