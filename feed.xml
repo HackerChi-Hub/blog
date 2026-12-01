@@ -5,11 +5,21 @@
     <link>https://hyphentech.top</link>
     <description>让AI成为你的超能力。黑粉科技记录本地部署、免费白嫖与自制软件的真实实测。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 28 Nov 2026 11:34:17 GMT</lastBuildDate>
-    <pubDate>Sat, 28 Nov 2026 11:34:17 GMT</pubDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:25:10 GMT</lastBuildDate>
+    <pubDate>Tue, 01 Dec 2026 03:25:10 GMT</pubDate>
     <ttl>60</ttl>
     <atom:link href="https://hyphentech.top/feed.xml" rel="self" type="application/rss+xml" />
     <generator>Next.js RSS Generator</generator>
+    <item>
+      <title>Gemini 4 Neon 自动剪辑教程：Editroom、HyperFrames、网感口播三条路</title>
+      <link>https://hyphentech.top/gemini-neon-antigravity-editing-guide/</link>
+      <guid isPermaLink="true">https://hyphentech.top/gemini-neon-antigravity-editing-guide/</guid>
+      <description>把 Gemini 4 Neon 与 Antigravity 接入剪辑：Editroom 操作时间轴，HyperFrames 做代码动效，逐字时间轴加对标视频完成网感口播。附提示词、排障与权限边界。</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <category>学习思考</category>
+    <category>AI</category>
+    <category>热点速递</category>
+    </item>
     <item>
       <title>免费API大洗牌！时隔 2 个月重测主流大模型接口：11 月底红黑榜与本地使用条件全清单</title>
       <link>https://hyphentech.top/free-ai-api-radar-2026-11-27/</link>
@@ -214,19 +224,6 @@
     <category>技术分享</category>
     <category>AI</category>
     <category>热点速递</category>
-    </item>
-    <item>
-      <title>AI入侵的108种方式：拆解八层攻防母栈与三道硬防线</title>
-      <link>https://hyphentech.top/ai-intrusion-108-ep01-overview/</link>
-      <guid isPermaLink="true">https://hyphentech.top/ai-intrusion-108-ep01-overview/</guid>
-      <description>当防火墙全绿、员工没点任何钓鱼链接，只让编程助手看一眼公开仓库工单，几秒后私库核心配置为何被它主动发往外网？本文作为《拆解AI入侵》系列开篇，将近年曝光的 108 种大模型与智能体攻击手法压成一座 L1–L8 八层攻防母栈，并给出不归大模型管的三道确定性硬防线。</description>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-    <category>技术分享</category>
-    <category>大模型安全</category>
-    <category>AI入侵108种方式</category>
-    <category>智能体安全</category>
-    <category>MCP</category>
-    <category>方寸智匣</category>
     </item>
   </channel>
 </rss>
