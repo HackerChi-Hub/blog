@@ -5,11 +5,21 @@
     <link>https://hyphentech.top</link>
     <description>让AI成为你的超能力。黑粉科技记录本地部署、免费白嫖与自制软件的真实实测。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:25:10 GMT</lastBuildDate>
-    <pubDate>Tue, 01 Dec 2026 03:25:10 GMT</pubDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:26:17 GMT</lastBuildDate>
+    <pubDate>Wed, 02 Dec 2026 08:26:17 GMT</pubDate>
     <ttl>60</ttl>
     <atom:link href="https://hyphentech.top/feed.xml" rel="self" type="application/rss+xml" />
     <generator>Next.js RSS Generator</generator>
+    <item>
+      <title>升级前先看：Qwen Code 两个版本号别混用</title>
+      <link>https://hyphentech.top/2026-12-02-official-76542526a40d/</link>
+      <guid isPermaLink="true">https://hyphentech.top/2026-12-02-official-76542526a40d/</guid>
+      <description>Qwen Code 的开发工具包与命令行工具版本不同，升级前先确认实际依赖。</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    <category>技术分享</category>
+    <category>AI</category>
+    <category>新锐模型</category>
+    </item>
     <item>
       <title>Gemini 4 Neon 自动剪辑教程：Editroom、HyperFrames、网感口播三条路</title>
       <link>https://hyphentech.top/gemini-neon-antigravity-editing-guide/</link>
@@ -214,16 +224,6 @@
     <category>AI视频工作流</category>
     <category>智能体自动化</category>
     <category>方寸智匣</category>
-    </item>
-    <item>
-      <title>Qwen4-Max对决混元Hy4 flash：百万上下文省钱、3.17GB本地网页智能体与草稿加速真相</title>
-      <link>https://hyphentech.top/qwen4-max-hy4-flash-kormo-4b/</link>
-      <guid isPermaLink="true">https://hyphentech.top/qwen4-max-hy4-flash-kormo-4b/</guid>
-      <description>拆开阿里与混元官方海报底下的评分与小字，再算清 3.17GB 网页代理与 504MB 草稿模型的本机边界。</description>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-    <category>技术分享</category>
-    <category>AI</category>
-    <category>热点速递</category>
     </item>
   </channel>
 </rss>
