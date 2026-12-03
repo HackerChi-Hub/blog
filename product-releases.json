@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-03T14:07:06.804Z",
-  "contentHash": "e7d21e772233ec23f4822a6eb5275028eb897e84a4359600f62f59744b3ec12f",
+  "checkedAt": "2026-12-03T14:46:38.139Z",
+  "contentHash": "80a9ccc1629ac586d635370f14e3044dbf090d9cc007fc9fff5b08531b0190be",
   "products": [
     {
       "slug": "hyphenbox-free-api-radar",
@@ -97,7 +97,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-03T14:07:06.804Z",
+      "checkedAt": "2026-12-03T14:46:38.139Z",
       "prerelease": false,
       "releaseNotesHash": "17bca84156c11e6eedd2be9e9c19295b6265d2a4464e27951e5891133a40bb97",
       "revision": "9a1abc2d97317567628c835130cb2aa179e5f7b2eaabb3fc91ea550fb72cc650"
@@ -116,11 +116,11 @@
       "fallbackDescription": "本地 AI 工具箱：转写、配音、生图、视频和 MCP 工具集中管理；具体功能以对应平台版本为准。",
       "action": "查看产品与下载",
       "description": "本地 AI 工具箱：转写、配音、生图、视频和 MCP 工具集中管理；具体功能以对应平台版本为准。",
-      "updateSummary": "接入第一梯队与第二梯队共 5 款新模型并同步升级 Prism、Sushi 与 Strata 引擎：；- Bonsai 2.5 27B · 三值 MTP（含视觉）（prism-ml/Ternary-Bonsai-2.5-27B-GGUF）：升级独立 PrismML 运行时至 prism-b12232-f702476（保留旧版基线散列兼容…",
+      "updateSummary": "外部导入的单文件 Inkling GGUF 缺少 DSpark 草稿时可直接启动。受管模型包仍检查必要文件，未完成的草稿也会提示补齐。",
       "updated": "2026-12-03",
-      "activityAt": "2026-12-03T13:26:19Z",
-      "version": "2.5.3",
-      "releaseUrl": "https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.3",
+      "activityAt": "2026-12-03T14:41:18Z",
+      "version": "2.5.3-win-linux",
+      "releaseUrl": "https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.3-win-linux",
       "source": "release",
       "platforms": [
         {
@@ -141,49 +141,49 @@
         },
         {
           "platform": "Windows",
-          "version": "2.5.2-win-linux",
+          "version": "2.5.3-win-linux",
           "prerelease": false,
-          "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.2-win-linux",
+          "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.3-win-linux",
           "assets": [
             {
-              "name": "LocalBrain_2.5.2_x64-setup.exe",
-              "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.2-win-linux/LocalBrain_2.5.2_x64-setup.exe",
-              "id": 802902546,
-              "size": 43922895,
-              "updatedAt": "2026-11-28T02:30:43Z",
-              "digest": "sha256:dc078d118f7d6322224572124e484d8c30ad8bc50bace7cc8914bc4d90f81e15"
+              "name": "LocalBrain_2.5.3_x64-setup.exe",
+              "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/LocalBrain_2.5.3_x64-setup.exe",
+              "id": 827593743,
+              "size": 43930155,
+              "updatedAt": "2026-12-03T14:39:06Z",
+              "digest": "sha256:fe7a10dfb5535c50fed8568c730e94d78b90316f3a093f1ca01d63def0ad6f9b"
             }
           ]
         },
         {
           "platform": "Linux",
-          "version": "2.5.2-win-linux",
+          "version": "2.5.3-win-linux",
           "prerelease": false,
-          "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.2-win-linux",
+          "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.3-win-linux",
           "assets": [
             {
-              "name": "LocalBrain_2.5.2_amd64.AppImage",
-              "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.2-win-linux/LocalBrain_2.5.2_amd64.AppImage",
-              "id": 802902500,
-              "size": 195570168,
-              "updatedAt": "2026-11-28T02:31:24Z",
-              "digest": "sha256:70fa5014371000052815045d1db29ca1d4db3832f1ccb85f9434f580b08610ec"
+              "name": "LocalBrain_2.5.3_amd64.AppImage",
+              "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/LocalBrain_2.5.3_amd64.AppImage",
+              "id": 827593670,
+              "size": 195561976,
+              "updatedAt": "2026-12-03T14:39:49Z",
+              "digest": "sha256:b7713d1cd0e5a3cd1425c5b1e108d6eeddd1fade700d7b05a884f477faf0e5ac"
             },
             {
-              "name": "LocalBrain_2.5.2_amd64.deb",
-              "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.2-win-linux/LocalBrain_2.5.2_amd64.deb",
-              "id": 802902528,
-              "size": 122301674,
-              "updatedAt": "2026-11-28T02:31:10Z",
-              "digest": "sha256:71dd81aa5f40546da33bc25093fefa8ee2f09916b3ed24c60c585caf7341199f"
+              "name": "LocalBrain_2.5.3_amd64.deb",
+              "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/LocalBrain_2.5.3_amd64.deb",
+              "id": 827593669,
+              "size": 122318120,
+              "updatedAt": "2026-12-03T14:39:34Z",
+              "digest": "sha256:bd562aaac902b0707885b49ff7fb28296166b9b51bcffa53b7f7eb6d98d15bbe"
             }
           ]
         }
       ],
-      "checkedAt": "2026-12-03T14:07:06.804Z",
+      "checkedAt": "2026-12-03T14:46:38.139Z",
       "prerelease": false,
-      "releaseNotesHash": "91e7b68a314e4d15847fe9650b5dc98a33d54d4746a930e7ed5f2610197d81b1",
-      "revision": "b5f6be555068d2de3e99100345034c9aaf78d3ec180c40552c85acf779a87735"
+      "releaseNotesHash": "62b1a453796f2e99e078eaa199f0c650175ed2c3f7c8ca9309e8f43ea495db23",
+      "revision": "9228efa387c041cd5296ecee7786e2b3f1f763042ae5e1c9f5aa52ee8c2ecc2b"
     }
   ]
 }
