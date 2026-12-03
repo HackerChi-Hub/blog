@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "private-obsidian-vault",
-  "content_sha256": "d55966e9a33c84fb194a966fa0b6cd94bea0e3e4b8f51fe286e0a914e7ef197f",
-  "published_post_count": 289,
+  "content_sha256": "e5e8b34b87d1be4c63610666de43c4cd4f4e56b8ff6ce0a12f1a9e96427857bb",
+  "published_post_count": 293,
   "posts": [
     {
       "file": "posts/2026-10-07-official-b31ed069464a-en.md",
@@ -501,6 +501,15 @@
       "sha256": "65e41e98de1f9f5995b42666970a2da889437791c92af9a6958d63c0884f2947"
     },
     {
+      "file": "posts/2026-12-02-official-76542526a40d-en.md",
+      "slug": "2026-12-02-official-76542526a40d-en",
+      "article_type": "model",
+      "legacy_paths": [],
+      "translation_of": "2026-12-02-official-76542526a40d",
+      "lang": "en",
+      "sha256": "25488a1a5dbe199756603620fca5569cd373f3e0f2b99812b2df7f354578236e"
+    },
+    {
       "file": "posts/2026-12-02-official-76542526a40d.md",
       "slug": "2026-12-02-official-76542526a40d",
       "article_type": "model",
@@ -508,11 +517,29 @@
       "sha256": "14313c2e2088ca82f76b539b2b3048abf5f0a8e219f79cc64d2739cd90d54c11"
     },
     {
+      "file": "posts/2026-12-03-official-30734c1cc39d-en.md",
+      "slug": "2026-12-03-official-30734c1cc39d-en",
+      "article_type": "model",
+      "legacy_paths": [],
+      "translation_of": "2026-12-03-official-30734c1cc39d",
+      "lang": "en",
+      "sha256": "f2572952028d5d077a95f97fa4b93a07523097309baeb4b7cd57868dd7cb90cb"
+    },
+    {
       "file": "posts/2026-12-03-official-30734c1cc39d.md",
       "slug": "2026-12-03-official-30734c1cc39d",
       "article_type": "model",
       "legacy_paths": [],
       "sha256": "a82a58490fbfeb90c83913a3bcfb9535e785797f12fe34fae8590f006a27e9e0"
+    },
+    {
+      "file": "posts/2026-12-03-official-bcf88fdd42d5-en.md",
+      "slug": "2026-12-03-official-bcf88fdd42d5-en",
+      "article_type": "model",
+      "legacy_paths": [],
+      "translation_of": "2026-12-03-official-bcf88fdd42d5",
+      "lang": "en",
+      "sha256": "437ec9222ea9e134a9a0394ac35bc296ad47212cf873dd6fec359be02da85682"
     },
     {
       "file": "posts/2026-12-03-official-bcf88fdd42d5.md",
@@ -976,7 +1003,7 @@
       "legacy_paths": [],
       "translation_of": "free-ai-api-radar-2026-11-27",
       "lang": "en",
-      "sha256": "fa30f4522ad3e09547c1ccfdf51979d2b2d254a67b2904e0cdf85458ba93934e"
+      "sha256": "929e2a2c397047db471aeee637e6679caface38173ab8f33ac26f445171453d4"
     },
     {
       "file": "posts/free-ai-api-radar-2026-11-27.md",
@@ -1104,7 +1131,7 @@
       "legacy_paths": [],
       "translation_of": "free-api-radar",
       "lang": "en",
-      "sha256": "1ba50a7abb30920074e261cced8950a5739178fd55e037351712f5b635716270"
+      "sha256": "6bcfba6f161218c46f32d75c66b23ff02fd597cf5b71717e5ce960c819ad97a8"
     },
     {
       "file": "posts/free-api-radar.md",
@@ -1241,6 +1268,15 @@
       "legacy_paths": [],
       "lang": "zh-CN",
       "sha256": "45ded98e5b97657562371b941e1b99f3f053395e2f49198d3ef5b774f60d1a6f"
+    },
+    {
+      "file": "posts/gemini-neon-antigravity-editing-guide-en.md",
+      "slug": "gemini-neon-antigravity-editing-guide-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "gemini-neon-antigravity-editing-guide",
+      "lang": "en",
+      "sha256": "c65e9ab1f21282278f7238c6c346a87d8a7224c3f903d89263adc9e5e0a08aac"
     },
     {
       "file": "posts/gemini-neon-antigravity-editing-guide.md",
@@ -1593,7 +1629,7 @@
       "legacy_paths": [],
       "translation_of": "localbrain-local-ai-box",
       "lang": "en",
-      "sha256": "0eaa586de09f0c930fbb6dd44bc8aa9d917121f3527df8a694615c8b6e0f088f"
+      "sha256": "9834e970c1ef16dff9b8228f9e7e9470f9ada4714858256f7ef94f982a2150ab"
     },
     {
       "file": "posts/localbrain-local-ai-box-zh-tw.md",
@@ -1602,14 +1638,14 @@
       "legacy_paths": [],
       "translation_of": "localbrain-local-ai-box",
       "lang": "zh-TW",
-      "sha256": "31c4b7667bb0817ead5e3aabea79d59a6c4a0ee70aa074f086acbcbb1a23ea7d"
+      "sha256": "467a505ff82c57a0a0c12492d6c8d0fbebfa44f772d698021f3a699a8b82d510"
     },
     {
       "file": "posts/localbrain-local-ai-box.md",
       "slug": "localbrain-local-ai-box",
       "article_type": "article",
       "legacy_paths": [],
-      "sha256": "61c72702ae1170920929e1f7cebbe99995586b9280870b331c89b0ebcbb22e70"
+      "sha256": "458d10334762dfe93a6bc6a6049988091addbd13e0d2257f02975a238e47ca0b"
     },
     {
       "file": "posts/localbrain-longtask-splash-en.md",

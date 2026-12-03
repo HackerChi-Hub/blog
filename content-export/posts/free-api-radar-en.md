@@ -5,9 +5,9 @@ status: published
 lang: en
 translation_of: free-api-radar
 translation_source: machine
-source_sha256: 78cc4507fb79905d
+source_sha256: bfc43c54fd3f53eb
 date: 2026-08-23
-updated: 2026-11-28
+updated: 2026-12-03
 summary: "Full retesting at the end of November 2026: a list of free large model APIs that can be directly called, a full list of local network and real-name registration/card binding conditions"
 categories:
   - Resources

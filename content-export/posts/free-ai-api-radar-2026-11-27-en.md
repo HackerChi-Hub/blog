@@ -4,7 +4,6 @@ slug: free-ai-api-radar-2026-11-27-en
 status: published
 lang: en
 translation_of: free-ai-api-radar-2026-11-27
-article_type: "article"
 translation_source: machine
 source_sha256: cdbf510cd85a5559
 date: 2026-11-27
@@ -18,6 +17,7 @@ tags:
 cover: "/obsidian-assets/free-ai-api-radar-2026-11-27/cover-416a2484a1.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
+article_type: "article"
 ---
 
 > [!info] Machine translation

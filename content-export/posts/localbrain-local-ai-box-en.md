@@ -5,8 +5,8 @@ status: published
 lang: en
 translation_of: localbrain-local-ai-box
 date: 2026-09-28
-updated: 2026-11-28
-summary: "LocalBrain 2.5.1 unifies long-term memory directly into Skill Cards across Mac, Windows, and Linux (pinned Personal Long-Term Memory core card + on-demand per-card memories), adding zero-VRAM hybrid CJK/ASCII BM25 search, /remember chat shortcuts, web prompt-injection quarantine, and read-only cross-Agent sync with Codex, Claude Code, Antigravity, Cursor (.mdc), and MCP memory.jsonl."
+updated: 2026-12-03
+summary: "LocalBrain Mac 2.5.3 adds Bonsai 2.5 27B (ternary built-in MTP, PTQ1_0 fitting 8GB GPUs), Inkling Unbound v3.1, Inkling GSQ-RCO Riemannian quantization, DeepSeek V4.1 Flash (Sushi 1.8.1 STQ 1.75-bit + 203GB SSD Engram), and Hunyuan Hy4-Flash (Strata 4-tier offloading + vision), upgrades Prism b12232 & Sushi 1.8.1, and fixes external single-file/community Inkling GGUFs failing to launch without a DSpark draft; Windows / Linux installers are at 2.5.2."
 categories:
   - Resources
 tags:
@@ -15,6 +15,20 @@ tags:
 cover: https://hyphentech.top/obsidian-assets/localbrain-local-ai-box/cover-7a52f6d721.jpg
 legacy_paths: []
 ---
+
+## Mac 2.5.3 · Five New Curated Models (Bonsai 2.5 MTP / Unbound v3.1 / GSQ-RCO / DeepSeek V4.1 Sushi STQ / Hunyuan Hy4-Flash Strata), Runtime Upgrades & External Inkling Launch Fix
+
+- **Five Tier-1 & Tier-2 curated models paired with Prism, Sushi & Strata upgrades**:
+  - **Bonsai 2.5 27B · Ternary MTP (Vision)** ([Model weights & usage: prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF)): Upgrades standalone PrismML to `prism-b12232-f702476` (keeping legacy baseline compatibility), supporting `PTQ1_0-mtp` (`5.93 GiB` main weights fitting 8GB discrete GPUs with 1.5–1.8x faster NVIDIA decode) and `PQ2_0-mtp` (Apple Metal primary); reads GGUF `*.nextn_predict_layers` to inject verified `--spec-type draft-mtp` flags on single-slot serving and switches official sampling profiles between thinking and direct modes.
+  - **Inkling 2 Mini Unbound v3.1 · GGUF (De-refusal + Vision)** ([Model weights & usage: nokeepai/Inkling-2-Mini-Unbound-GGUF](https://huggingface.co/nokeepai/Inkling-2-Mini-Unbound-GGUF)): Upgrades to `v3.1`, combining OAS de-refusal with Prime v1.1 anti-loop tuning while keeping previously downloaded `v2.1` packs recognized locally.
+  - **Inkling 2 Mini · GSQ-RCO Riemannian (Vision)** ([Model weights & usage: ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF)): Allocates per-tensor bitwidths by Hessian curvature so `IQ2_S` runs 30B Inkling in ~`8.05 GB` GPU memory and `IQ3_S` recovers `99.2%` of base accuracy, bundling `DSpark Q8_0` and `mmproj BF16` in one repo.
+  - **DeepSeek V4.1 Flash · Sushi STQ 1.75-bit** ([Model weights & usage: beamster/DeepSeek-V4.1-Flash-1017-Sushi-STQ-1.75bpw](https://huggingface.co/beamster/DeepSeek-V4.1-Flash-1017-Sushi-STQ-1.75bpw)): Upgrades standalone Sushi to `1.8.1`, adding `STQ` format and nested `loop/` adapter recognition, excluding `203 GB` SSD-only `engram-*.safetensors` from unified-memory residency accounting, and omitting `--kv-quant` on KV-free `deepseek_v41` (full 332 GB download & inference validation depends on high-memory hardware runs).
+  - **Tencent Hunyuan Hy4-Flash · Strata Native (Vision)** ([Model weights & usage: strata-engine/Hy4-Flash-Strata](https://huggingface.co/strata-engine/Hy4-Flash-Strata)): Adds `SQ-64 / SQ-96 / SQ-128` 4-tier offloading packs (paired with `67.59 GB` `Engram-Q8` and `Vision.strata`), enforcing `strata-hy4` readiness and `Engram-Q8` shard completeness.
+- **External Inkling GGUF missing-`DSpark` launch fix + fused `-mtp.gguf` recognition**: Managed curated packages and incomplete `dspark-*.part/.partial/.aria2` downloads continue to fail closed, while externally mounted single-file or community fine-tuned Inkling GGUFs without a draft weight (e.g., `Inkling-2-Mini-3D-Coder`, `Prime`) now launch cleanly on the main weight alone without phantom VRAM deductions; also fixes fused `*-mtp.gguf` main weights being misclassified as auxiliary files.
+
+Installer (`LocalBrain_2.5.3_aarch64.dmg`): `80,471,862` bytes (ad-hoc signed, not Apple-notarized), SHA-256: `c8ace51b0643066d9fe89fc4acd9fb4eaa45a3cf2f7d23c2d32aeeab667c57d0`. Windows and Linux installers remain at `2.5.2` (see section below).
+
+[Download Installer: LocalBrain Mac 2.5.3 (Apple Silicon DMG)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3/LocalBrain_2.5.3_aarch64.dmg) · [Release v2.5.3](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.3) · [Downloads & updates: LocalBrain Releases](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest)
 
 ## Windows / Linux 2.5.2 · On-demand local skills and memory
 

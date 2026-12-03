@@ -5,8 +5,8 @@ status: published
 lang: zh-TW
 translation_of: localbrain-local-ai-box
 date: 2026-09-28
-updated: 2026-11-28
-summary: "LocalBrain 2.5.1 全平台將長期記憶直接併入「技能卡」（內建置頂「個人長期記憶」核心卡 + 任務技能卡隨卡按需載入），搭載零顯存中英混合 BM25 本機檢索、對話 /remember 快捷指令與網頁讀取防注入待確認隔離佇列，並唯讀相容同步 Codex、Claude Code、Antigravity、Cursor (.mdc) 與 MCP memory.jsonl；Mac、Windows、Linux 2.5.1 三端安裝包已同步上線。"
+updated: 2026-12-03
+summary: "LocalBrain Mac 2.5.3 接入 Bonsai 2.5 27B（三值內嵌 MTP，8GB 獨顯可跑 PTQ1_0）、Inkling Unbound v3.1、Inkling GSQ-RCO 黎曼校準量化、DeepSeek V4.1 Flash（Sushi 1.8.1 STQ 1.75 位 + 203GB SSD Engram）與混元 Hy4-Flash（Strata 四層卸載含視覺），升級 Prism b12232 與 Sushi 1.8.1，並修復外部掛載單檔案/社群微調 Inkling GGUF 缺 DSpark 草稿無法啟動的問題；Windows / Linux 正式版為 2.5.2。"
 categories:
   - 資源分享
 tags:
@@ -15,6 +15,20 @@ tags:
 cover: https://hyphentech.top/obsidian-assets/localbrain-local-ai-box/cover-7a52f6d721.jpg
 legacy_paths: []
 ---
+
+## Mac 2.5.3 · 五款新模型接入（Bonsai 2.5 MTP / Unbound v3.1 / GSQ-RCO / DeepSeek V4.1 Sushi STQ / 混元 Hy4-Flash Strata）、三大引擎升級與外部 Inkling 啟動修復
+
+- **第一、第二梯隊共 5 款精選模型與底層引擎同步升級**：
+  - **Bonsai 2.5 27B · 三值 MTP（含視覺）**（[查看模型權重與用法：prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF)）：獨立 PrismML 執行環境升級至 `prism-b12232-f702476`（相容已安裝舊基線），支援 `PTQ1_0-mtp`（5.93 GiB 主權重，8GB 獨顯即可整卡跑 27B，NVIDIA 解碼提速 1.5–1.8 倍）與 `PQ2_0-mtp`（Apple Silicon Metal 首選）；自動解析 GGUF 內嵌 `*.nextn_predict_layers` 並於單並發下注入官方驗證 `--spec-type draft-mtp` 參數，同步依思考/直答檔位自動切換官方推薦取樣參數。
+  - **Inkling 2 Mini Unbound v3.1 · GGUF（去拒答含視覺）**（[查看模型權重與用法：nokeepai/Inkling-2-Mini-Unbound-GGUF](https://huggingface.co/nokeepai/Inkling-2-Mini-Unbound-GGUF)）：升級至 `v3.1`，融合 OAS 正交去過度拒答與 Prime v1.1 防思維死循環微調；本機已下載的舊版 `v2.1` 繼續相容識別與啟動。
+  - **Inkling 2 Mini · GSQ-RCO 黎曼校準（含視覺）**（[查看模型權重與用法：ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF)）：依海森曲率非均勻分配位寬，`IQ2_S` 僅約 `8.05 GB` 顯存即可執行 30B Inkling，`IQ3_S` 在 11.4 GB 主權重下恢復 99.2% 基準精度，單倉整合 `DSpark Q8_0` 與 `mmproj BF16`。
+  - **DeepSeek V4.1 Flash · Sushi STQ 1.75 位**（[查看模型權重與用法：beamster/DeepSeek-V4.1-Flash-1017-Sushi-STQ-1.75bpw](https://huggingface.co/beamster/DeepSeek-V4.1-Flash-1017-Sushi-STQ-1.75bpw)）：Sushi 獨立引擎升級至 `1.8.1`，支援 `STQ` 格式與 `loop/` 循環層子目錄適配器，排除 `203 GB` 純 SSD 直讀 `engram-*.safetensors` 不計入統一記憶體常駐佔用，並針對無標準 KV 快取的 `deepseek_v41` 自動跳過 `--kv-quant` 參數（大記憶體整模下載與推論驗收以對應實機紀錄為準）。
+  - **騰訊混元 Hy4-Flash · Strata 原生量化（含視覺）**（[查看模型權重與用法：strata-engine/Hy4-Flash-Strata](https://huggingface.co/strata-engine/Hy4-Flash-Strata)）：接入 `SQ-64 / SQ-96 / SQ-128` 四層卸載包（含 `67.59 GB` `Engram-Q8` 與 `Vision.strata`），補齊 `strata-hy4` 組件就緒與 `Engram-Q8` 必需分片完整性守衛。
+- **修復外部掛載 Inkling GGUF 缺 `DSpark` 草稿無法啟動的 Bug**：受管精選包或存在未完成 `dspark-*.part/.partial/.aria2` 分片時繼續嚴格報錯阻斷（杜絕靜默丟加速）；外部模型庫或單檔案引用掛載的社群微調版（如 `Inkling-2-Mini-3D-Coder`、`Prime`）未附帶草稿權重時自動依單主模型乾淨啟動且不再虛扣顯存，同時修復內嵌草稿頭主權重（`*-mtp.gguf`）被誤判為附屬檔案的問題。
+
+安裝包（`LocalBrain_2.5.3_aarch64.dmg`）為 `80,471,862` 位元組（本機簽章，未經 Apple 公證），SHA-256：`c8ace51b0643066d9fe89fc4acd9fb4eaa45a3cf2f7d23c2d32aeeab667c57d0`。Windows 與 Linux 正式安裝包保持 `2.5.2`（見下方小節）。
+
+[下載安裝包：方寸智匣 LocalBrain Mac 2.5.3（Apple Silicon DMG）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3/LocalBrain_2.5.3_aarch64.dmg) · [查看 v2.5.3 發行頁](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.3) · [下載與更新：方寸智匣 LocalBrain 發行頁](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest)
 
 ## Windows / Linux 2.5.2 · 本機技能與記憶按需讀取
 
