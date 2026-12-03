@@ -5,11 +5,21 @@
     <link>https://hyphentech.top</link>
     <description>让AI成为你的超能力。黑粉科技记录本地部署、免费白嫖与自制软件的真实实测。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 03 Dec 2026 07:31:14 GMT</lastBuildDate>
-    <pubDate>Thu, 03 Dec 2026 07:31:14 GMT</pubDate>
+    <lastBuildDate>Thu, 03 Dec 2026 07:56:27 GMT</lastBuildDate>
+    <pubDate>Thu, 03 Dec 2026 07:56:27 GMT</pubDate>
     <ttl>60</ttl>
     <atom:link href="https://hyphentech.top/feed.xml" rel="self" type="application/rss+xml" />
     <generator>Next.js RSS Generator</generator>
+    <item>
+      <title>机器人模型能直接用吗？腾讯混元双臂权重的接入门槛</title>
+      <link>https://hyphentech.top/2026-12-03-official-bcf88fdd42d5/</link>
+      <guid isPermaLink="true">https://hyphentech.top/2026-12-03-official-bcf88fdd42d5/</guid>
+      <description>机器人模型能直接用吗？腾讯混元双臂权重的接入门槛</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <category>技术分享</category>
+    <category>AI</category>
+    <category>新锐模型</category>
+    </item>
     <item>
       <title>机器人权重能下载，为什么还不能直接干活？腾讯混元新模型拆解</title>
       <link>https://hyphentech.top/2026-12-03-official-30734c1cc39d/</link>
@@ -210,16 +220,6 @@
     <category>技术分享</category>
     <category>AI</category>
     <category>新锐模型</category>
-    </item>
-    <item>
-      <title>DeepSeek V4.1狂揽185万亿词元：省钱编程、本地内存墙与省Token陷阱</title>
-      <link>https://hyphentech.top/deepseek-v41-opencode-llamacpp-v1/</link>
-      <guid isPermaLink="true">https://hyphentech.top/deepseek-v41-opencode-llamacpp-v1/</guid>
-      <description>OpenCode 七天 185T 用量拆解、本地 500.7GB 硬件边界与 12 万星省词插件的真实回本线。</description>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-    <category>学习思考</category>
-    <category>AI</category>
-    <category>热点速递</category>
     </item>
   </channel>
 </rss>
