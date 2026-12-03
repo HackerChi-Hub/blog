@@ -5,11 +5,21 @@
     <link>https://hyphentech.top</link>
     <description>让AI成为你的超能力。黑粉科技记录本地部署、免费白嫖与自制软件的真实实测。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 02 Dec 2026 08:26:17 GMT</lastBuildDate>
-    <pubDate>Wed, 02 Dec 2026 08:26:17 GMT</pubDate>
+    <lastBuildDate>Thu, 03 Dec 2026 07:31:14 GMT</lastBuildDate>
+    <pubDate>Thu, 03 Dec 2026 07:31:14 GMT</pubDate>
     <ttl>60</ttl>
     <atom:link href="https://hyphentech.top/feed.xml" rel="self" type="application/rss+xml" />
     <generator>Next.js RSS Generator</generator>
+    <item>
+      <title>机器人权重能下载，为什么还不能直接干活？腾讯混元新模型拆解</title>
+      <link>https://hyphentech.top/2026-12-03-official-30734c1cc39d/</link>
+      <guid isPermaLink="true">https://hyphentech.top/2026-12-03-official-30734c1cc39d/</guid>
+      <description>机器人权重能下载，为什么还不能直接干活？腾讯混元新模型拆解</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <category>技术分享</category>
+    <category>AI</category>
+    <category>新锐模型</category>
+    </item>
     <item>
       <title>升级前先看：Qwen Code 两个版本号别混用</title>
       <link>https://hyphentech.top/2026-12-02-official-76542526a40d/</link>
@@ -210,20 +220,6 @@
     <category>学习思考</category>
     <category>AI</category>
     <category>热点速递</category>
-    </item>
-    <item>
-      <title>Gemini 4 + Antigravity：从 0 到 1 跑通全自动出片闭环（附三通道指令）</title>
-      <link>https://hyphentech.top/gemini-4-antigravity-auto-video-pipeline/</link>
-      <guid isPermaLink="true">https://hyphentech.top/gemini-4-antigravity-auto-video-pipeline/</guid>
-      <description>把 Google Antigravity 与 Gemini 4 从「看片反推提示词」接通到「自动调模型出片、静音切段、配回原声、6帧并排抽帧验收」的完整闭环。详解 Google AI 会员自带的两份隐藏出片额度（Gemini API 赠金与 Google Flow 点数）及外部视频 CLI 尾帧续接法，附四段可直接复制的智能体指令与 Pro 会员真实扣费实录。</description>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-    <category>技术分享</category>
-    <category>Gemini 4</category>
-    <category>Antigravity</category>
-    <category>Google Flow</category>
-    <category>AI视频工作流</category>
-    <category>智能体自动化</category>
-    <category>方寸智匣</category>
     </item>
   </channel>
 </rss>
