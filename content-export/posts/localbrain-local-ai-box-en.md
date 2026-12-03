@@ -6,7 +6,7 @@ lang: en
 translation_of: localbrain-local-ai-box
 date: 2026-09-28
 updated: 2026-12-03
-summary: "LocalBrain Mac 2.5.3 adds Bonsai 2.5 27B (ternary built-in MTP, PTQ1_0 fitting 8GB GPUs), Inkling Unbound v3.1, Inkling GSQ-RCO Riemannian quantization, DeepSeek V4.1 Flash (Sushi 1.8.1 STQ 1.75-bit + 203GB SSD Engram), and Hunyuan Hy4-Flash (Strata 4-tier offloading + vision), upgrades Prism b12232 & Sushi 1.8.1, and fixes external single-file/community Inkling GGUFs failing to launch without a DSpark draft; Windows / Linux installers are at 2.5.2."
+summary: "LocalBrain Mac 2.5.3 adds Bonsai 2.5 27B (ternary built-in MTP, PTQ1_0 fitting 8GB GPUs), Inkling Unbound v3.1, Inkling GSQ-RCO Riemannian quantization, DeepSeek V4.1 Flash (Sushi 1.8.1 STQ 1.75-bit + 203GB SSD Engram), and Hunyuan Hy4-Flash (Strata 4-tier offloading + vision), upgrades Prism b12232 & Sushi 1.8.1, and fixes external single-file/community Inkling GGUFs failing to launch without a DSpark draft; Windows and Linux 2.5.3 are now available."
 categories:
   - Resources
 tags:
@@ -26,15 +26,15 @@ legacy_paths: []
   - **Tencent Hunyuan Hy4-Flash · Strata Native (Vision)** ([Model weights & usage: strata-engine/Hy4-Flash-Strata](https://huggingface.co/strata-engine/Hy4-Flash-Strata)): Adds `SQ-64 / SQ-96 / SQ-128` 4-tier offloading packs (paired with `67.59 GB` `Engram-Q8` and `Vision.strata`), enforcing `strata-hy4` readiness and `Engram-Q8` shard completeness.
 - **External Inkling GGUF missing-`DSpark` launch fix + fused `-mtp.gguf` recognition**: Managed curated packages and incomplete `dspark-*.part/.partial/.aria2` downloads continue to fail closed, while externally mounted single-file or community fine-tuned Inkling GGUFs without a draft weight (e.g., `Inkling-2-Mini-3D-Coder`, `Prime`) now launch cleanly on the main weight alone without phantom VRAM deductions; also fixes fused `*-mtp.gguf` main weights being misclassified as auxiliary files.
 
-Installer (`LocalBrain_2.5.3_aarch64.dmg`): `80,471,862` bytes (ad-hoc signed, not Apple-notarized), SHA-256: `c8ace51b0643066d9fe89fc4acd9fb4eaa45a3cf2f7d23c2d32aeeab667c57d0`. Windows and Linux installers remain at `2.5.2` (see section below).
+Installer (`LocalBrain_2.5.3_aarch64.dmg`): `80,471,862` bytes (ad-hoc signed, not Apple-notarized), SHA-256: `c8ace51b0643066d9fe89fc4acd9fb4eaa45a3cf2f7d23c2d32aeeab667c57d0`. Windows and Linux 2.5.3 are now available.
 
 [Download Installer: LocalBrain Mac 2.5.3 (Apple Silicon DMG)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3/LocalBrain_2.5.3_aarch64.dmg) · [Release v2.5.3](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.3) · [Downloads & updates: LocalBrain Releases](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest)
 
-## Windows / Linux 2.5.2 · On-demand local skills and memory
+## Windows / Linux 2.5.3 · External Inkling GGUF launch fix
 
-Skills and Memory discovers existing local agent skills and memory sources. Their read controls are independent. External sources mount read-only and load into conversations on demand. Windows passed installation, read-control and Inkling GGUF Q2 tool round-trip checks. Debian and AppImage passed package, startup and embedded-host checks on WSL2 Ubuntu 22.04. Linux model inference remains untested. Mac 2.5.2 has its own release package. GitHub source CI could not start due to account billing limits.
+An external single-file Inkling GGUF can now start without DSpark draft weights. Managed packages and incomplete drafts still undergo integrity checks. Windows passed an Inkling Q2 tool round trip and a launch and prompt check with a standalone model file. Both Linux packages passed startup on WSL2 Ubuntu 22.04. Linux bare-metal GPU and new-model inference remain untested.
 
-[Windows x64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.2-win-linux/LocalBrain_2.5.2_x64-setup.exe) · [Debian amd64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.2-win-linux/LocalBrain_2.5.2_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.2-win-linux/LocalBrain_2.5.2_amd64.AppImage)
+[Windows x64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/LocalBrain_2.5.3_x64-setup.exe) · [Debian amd64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/LocalBrain_2.5.3_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/LocalBrain_2.5.3_amd64.AppImage) · [SHA-256 checksums](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/SHA256SUMS-2.5.3-WIN-LINUX.txt)
 
 ## Windows / Linux 2.5.1: Unified Skill Card Memories, Zero-VRAM Hybrid CJK/BM25 Search & Cross-Agent Compatibility
 
@@ -903,6 +903,13 @@ If it has helped you, the “Sponsor” button under “Follow HyphenTech” in 
 
 I maintain all of these tools myself. Preview builds are clearly labeled; the release pages are the source of truth for downloads, updates and known limits.
 
+> [!info] HyphenAssistant
+> **Status:** Official releases
+>
+> Continue your computer's DeepSeek Harness session from a phone browser. Personal pairing and an online computer and service are required; model costs follow your existing setup
+>
+> [Downloads & updates：HyphenAssistant](https://github.com/HackerChi-Hub/hyphen-assistant-releases/releases)
+
 > [!info] HyphenBox
 > **Status:** Official releases
 >
@@ -916,6 +923,20 @@ I maintain all of these tools myself. Preview builds are clearly labeled; the re
 > A multimodal MCP toolbox for local models: TTS, Whisper and video generation in one place
 >
 > [Downloads & updates：LocalBrain](https://github.com/HackerChi-Hub/localbrain-releases/releases)
+
+> [!info] ScreenLex
+> **Status:** Official releases
+>
+> Learn new words while you watch shows. Free, for Mac and Windows
+>
+> [Downloads & updates：ScreenLex](https://github.com/HackerChi-Hub/screenlex-download/releases)
+
+> [!info] HyphenScreen
+> **Status:** Official releases
+>
+> Screen recording and smart editing in one: a DaVinci-style timeline, automatic redaction and a check of the finished video before export. Free
+>
+> [Downloads & updates：HyphenScreen](https://github.com/HackerChi-Hub/HyphenScreen-Releases/releases)
 
 ---
 

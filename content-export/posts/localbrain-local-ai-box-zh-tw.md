@@ -6,7 +6,7 @@ lang: zh-TW
 translation_of: localbrain-local-ai-box
 date: 2026-09-28
 updated: 2026-12-03
-summary: "LocalBrain Mac 2.5.3 接入 Bonsai 2.5 27B（三值內嵌 MTP，8GB 獨顯可跑 PTQ1_0）、Inkling Unbound v3.1、Inkling GSQ-RCO 黎曼校準量化、DeepSeek V4.1 Flash（Sushi 1.8.1 STQ 1.75 位 + 203GB SSD Engram）與混元 Hy4-Flash（Strata 四層卸載含視覺），升級 Prism b12232 與 Sushi 1.8.1，並修復外部掛載單檔案/社群微調 Inkling GGUF 缺 DSpark 草稿無法啟動的問題；Windows / Linux 正式版為 2.5.2。"
+summary: "LocalBrain Mac 2.5.3 接入 Bonsai 2.5 27B（三值內嵌 MTP，8GB 獨顯可跑 PTQ1_0）、Inkling Unbound v3.1、Inkling GSQ-RCO 黎曼校準量化、DeepSeek V4.1 Flash（Sushi 1.8.1 STQ 1.75 位 + 203GB SSD Engram）與混元 Hy4-Flash（Strata 四層卸載含視覺），升級 Prism b12232 與 Sushi 1.8.1，並修復外部掛載單檔案/社群微調 Inkling GGUF 缺 DSpark 草稿無法啟動的問題；Windows 與 Linux 同步發行 2.5.3。"
 categories:
   - 資源分享
 tags:
@@ -26,15 +26,15 @@ legacy_paths: []
   - **騰訊混元 Hy4-Flash · Strata 原生量化（含視覺）**（[查看模型權重與用法：strata-engine/Hy4-Flash-Strata](https://huggingface.co/strata-engine/Hy4-Flash-Strata)）：接入 `SQ-64 / SQ-96 / SQ-128` 四層卸載包（含 `67.59 GB` `Engram-Q8` 與 `Vision.strata`），補齊 `strata-hy4` 組件就緒與 `Engram-Q8` 必需分片完整性守衛。
 - **修復外部掛載 Inkling GGUF 缺 `DSpark` 草稿無法啟動的 Bug**：受管精選包或存在未完成 `dspark-*.part/.partial/.aria2` 分片時繼續嚴格報錯阻斷（杜絕靜默丟加速）；外部模型庫或單檔案引用掛載的社群微調版（如 `Inkling-2-Mini-3D-Coder`、`Prime`）未附帶草稿權重時自動依單主模型乾淨啟動且不再虛扣顯存，同時修復內嵌草稿頭主權重（`*-mtp.gguf`）被誤判為附屬檔案的問題。
 
-安裝包（`LocalBrain_2.5.3_aarch64.dmg`）為 `80,471,862` 位元組（本機簽章，未經 Apple 公證），SHA-256：`c8ace51b0643066d9fe89fc4acd9fb4eaa45a3cf2f7d23c2d32aeeab667c57d0`。Windows 與 Linux 正式安裝包保持 `2.5.2`（見下方小節）。
+安裝包（`LocalBrain_2.5.3_aarch64.dmg`）為 `80,471,862` 位元組（本機簽章，未經 Apple 公證），SHA-256：`c8ace51b0643066d9fe89fc4acd9fb4eaa45a3cf2f7d23c2d32aeeab667c57d0`。Windows 與 Linux 同步發行 2.5.3。
 
 [下載安裝包：方寸智匣 LocalBrain Mac 2.5.3（Apple Silicon DMG）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3/LocalBrain_2.5.3_aarch64.dmg) · [查看 v2.5.3 發行頁](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.3) · [下載與更新：方寸智匣 LocalBrain 發行頁](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest)
 
-## Windows / Linux 2.5.2 · 本機技能與記憶按需讀取
+## Windows / Linux 2.5.3 · 外部 Inkling GGUF 啟動修復
 
-「技能與記憶」自動探索本機既有 Agent 技能和記憶來源，可獨立設定技能讀取與記憶讀取。外部來源以唯讀方式掛載，按需載入對話。Windows 已通過安裝、讀取開關及 Inkling GGUF Q2 工具往返驗證。Linux Debian 和 AppImage 已通過 WSL2 Ubuntu 22.04 安裝、啟動與包內宿主檢查。Linux 模型推論未實測。Mac 2.5.2 使用獨立發行套件。 原始碼 CI 因 GitHub 帳單限制未執行。
+外部匯入的單檔 Inkling GGUF 缺少 DSpark 草稿時，可以直接啟動。受管模型套件和未完成草稿仍執行完整性檢查。Windows 實測受管 Inkling Q2 工具往返，以及外部單檔啟動和問答。Linux Debian 和 AppImage 在 WSL2 Ubuntu 22.04 啟動通過，Linux 裸機 GPU 和新模型推論待實測。
 
-[Windows x64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.2-win-linux/LocalBrain_2.5.2_x64-setup.exe) · [Debian amd64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.2-win-linux/LocalBrain_2.5.2_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.2-win-linux/LocalBrain_2.5.2_amd64.AppImage)
+[Windows x64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/LocalBrain_2.5.3_x64-setup.exe) · [Debian amd64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/LocalBrain_2.5.3_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/LocalBrain_2.5.3_amd64.AppImage) · [SHA-256 校驗](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/SHA256SUMS-2.5.3-WIN-LINUX.txt)
 
 ## Windows / Linux 2.5.1：長期記憶併入「技能卡」、零顯存中英混合檢索與跨 Agent 相容
 
@@ -903,6 +903,13 @@ xattr -dr com.apple.quarantine /Applications/LocalBrain.app
 
 這些工具都由我持續維護。預覽版會明確標註，下載、更新和已知邊界以發行頁為準。
 
+> [!info] 黑粉助手 HyphenAssistant
+> **狀態：** 正式迭代
+>
+> 手機瀏覽器接續電腦上的 DeepSeek Harness 對話；需本人配對、電腦與原服務在線，模型費用沿用原設定
+>
+> [下載與更新：黑粉助手 HyphenAssistant](https://github.com/HackerChi-Hub/hyphen-assistant-releases/releases)
+
 > [!info] 黑粉盒子 HyphenBox
 > **狀態：** 正式迭代
 >
@@ -916,6 +923,20 @@ xattr -dr com.apple.quarantine /Applications/LocalBrain.app
 > 本機模型的多模態 MCP 工具箱：TTS / Whisper / 影片生成一站接入
 >
 > [下載與更新：方寸智匣 LocalBrain](https://github.com/HackerChi-Hub/localbrain-releases/releases)
+
+> [!info] ScreenLex 光影詞庫
+> **狀態：** 正式迭代
+>
+> 看美劇順手把生詞背了，Mac/Windows 雙平台，免費
+>
+> [下載與更新：ScreenLex 光影詞庫](https://github.com/HackerChi-Hub/screenlex-download/releases)
+
+> [!info] 黑粉錄屏 HyphenScreen
+> **狀態：** 正式迭代
+>
+> 錄屏 + 智慧剪輯一體：達文西式時間軸、自動打碼、匯出前成片體檢，免費
+>
+> [下載與更新：黑粉錄屏 HyphenScreen](https://github.com/HackerChi-Hub/HyphenScreen-Releases/releases)
 
 ---
 
