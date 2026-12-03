@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-03T07:53:46.224Z",
-  "contentHash": "1cba9774f444fbc7f9f3620ccbe30b2783f954279a03095973a7d4ce41744078",
+  "checkedAt": "2026-12-03T14:07:06.804Z",
+  "contentHash": "e7d21e772233ec23f4822a6eb5275028eb897e84a4359600f62f59744b3ec12f",
   "products": [
     {
       "slug": "hyphenbox-free-api-radar",
@@ -97,7 +97,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-03T07:53:46.224Z",
+      "checkedAt": "2026-12-03T14:07:06.804Z",
       "prerelease": false,
       "releaseNotesHash": "17bca84156c11e6eedd2be9e9c19295b6265d2a4464e27951e5891133a40bb97",
       "revision": "9a1abc2d97317567628c835130cb2aa179e5f7b2eaabb3fc91ea550fb72cc650"
@@ -116,26 +116,26 @@
       "fallbackDescription": "本地 AI 工具箱：转写、配音、生图、视频和 MCP 工具集中管理；具体功能以对应平台版本为准。",
       "action": "查看产品与下载",
       "description": "本地 AI 工具箱：转写、配音、生图、视频和 MCP 工具集中管理；具体功能以对应平台版本为准。",
-      "updateSummary": "「技能与记忆」自动发现本机 Agent 技能和记忆。外部来源只读挂载，技能和记忆可分别关闭或设为手动读取，内容按需加载。",
-      "updated": "2026-11-28",
-      "activityAt": "2026-11-28T02:40:01Z",
-      "version": "2.5.2-win-linux",
-      "releaseUrl": "https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.2-win-linux",
+      "updateSummary": "接入第一梯队与第二梯队共 5 款新模型并同步升级 Prism、Sushi 与 Strata 引擎：；- Bonsai 2.5 27B · 三值 MTP（含视觉）（prism-ml/Ternary-Bonsai-2.5-27B-GGUF）：升级独立 PrismML 运行时至 prism-b12232-f702476（保留旧版基线散列兼容…",
+      "updated": "2026-12-03",
+      "activityAt": "2026-12-03T13:26:19Z",
+      "version": "2.5.3",
+      "releaseUrl": "https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.3",
       "source": "release",
       "platforms": [
         {
           "platform": "macOS",
-          "version": "2.5.2",
+          "version": "2.5.3",
           "prerelease": false,
-          "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.2",
+          "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.3",
           "assets": [
             {
-              "name": "LocalBrain_2.5.2_aarch64.dmg",
-              "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.2/LocalBrain_2.5.2_aarch64.dmg",
-              "id": 802844630,
-              "size": 80467610,
-              "updatedAt": "2026-11-28T02:07:42Z",
-              "digest": "sha256:ddca07343034d492a821c9088ab7801c7d91517545c23b14fe02ca0ad3a576cd"
+              "name": "LocalBrain_2.5.3_aarch64.dmg",
+              "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3/LocalBrain_2.5.3_aarch64.dmg",
+              "id": 827307127,
+              "size": 80471862,
+              "updatedAt": "2026-12-03T13:26:17Z",
+              "digest": "sha256:c8ace51b0643066d9fe89fc4acd9fb4eaa45a3cf2f7d23c2d32aeeab667c57d0"
             }
           ]
         },
@@ -180,10 +180,10 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-03T07:53:46.224Z",
+      "checkedAt": "2026-12-03T14:07:06.804Z",
       "prerelease": false,
-      "releaseNotesHash": "88038585823321d2ef46250be0a81a3ccb736682476151d238edd5239b81f7d2",
-      "revision": "14f3bea1e4c1d2be40b1bab10c93a9bb22daf120384af31cf30460d335d67de4"
+      "releaseNotesHash": "91e7b68a314e4d15847fe9650b5dc98a33d54d4746a930e7ed5f2610197d81b1",
+      "revision": "b5f6be555068d2de3e99100345034c9aaf78d3ec180c40552c85acf779a87735"
     }
   ]
 }
