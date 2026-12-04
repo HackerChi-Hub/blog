@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "private-obsidian-vault",
-  "content_sha256": "4f8f9bcf930f1e562746a873575fbccfadd481d72c9137e14fe0a183cab510d9",
+  "content_sha256": "6b3e11ffe267f9cbefb6a9b5dfd421f4b9b6f2862223eacdd7cff28bb8831cbf",
   "published_post_count": 293,
   "posts": [
     {
@@ -507,7 +507,7 @@
       "legacy_paths": [],
       "translation_of": "2026-12-02-official-76542526a40d",
       "lang": "en",
-      "sha256": "25488a1a5dbe199756603620fca5569cd373f3e0f2b99812b2df7f354578236e"
+      "sha256": "5bd78afc0b976836e9fbf809216d5e08c8694781c95cfa8878b7a7c1073f09ea"
     },
     {
       "file": "posts/2026-12-02-official-76542526a40d.md",
@@ -523,7 +523,7 @@
       "legacy_paths": [],
       "translation_of": "2026-12-03-official-30734c1cc39d",
       "lang": "en",
-      "sha256": "f2572952028d5d077a95f97fa4b93a07523097309baeb4b7cd57868dd7cb90cb"
+      "sha256": "874dbb495c6288431251f45e21d7d58f895b7fe23790a041c8e7c20735d4bfd5"
     },
     {
       "file": "posts/2026-12-03-official-30734c1cc39d.md",
@@ -539,7 +539,7 @@
       "legacy_paths": [],
       "translation_of": "2026-12-03-official-bcf88fdd42d5",
       "lang": "en",
-      "sha256": "437ec9222ea9e134a9a0394ac35bc296ad47212cf873dd6fec359be02da85682"
+      "sha256": "f64a47835bff8433f95bdd502d53ad4fb46c870002b8f38e4c3c479b1e919223"
     },
     {
       "file": "posts/2026-12-03-official-bcf88fdd42d5.md",
@@ -1131,7 +1131,7 @@
       "legacy_paths": [],
       "translation_of": "free-api-radar",
       "lang": "en",
-      "sha256": "6bcfba6f161218c46f32d75c66b23ff02fd597cf5b71717e5ce960c819ad97a8"
+      "sha256": "7872e420ed2ffb3b4f7f9e6fa564cc6e0b8c81701046e2f0e32e3ff01c83f5ef"
     },
     {
       "file": "posts/free-api-radar.md",
@@ -1276,7 +1276,7 @@
       "legacy_paths": [],
       "translation_of": "gemini-neon-antigravity-editing-guide",
       "lang": "en",
-      "sha256": "c65e9ab1f21282278f7238c6c346a87d8a7224c3f903d89263adc9e5e0a08aac"
+      "sha256": "6dbf721e3e92d6d33e8f2394f03c0a2b095ffb0e4bf761eac3c8af9a841f6104"
     },
     {
       "file": "posts/gemini-neon-antigravity-editing-guide.md",
@@ -1629,7 +1629,7 @@
       "legacy_paths": [],
       "translation_of": "localbrain-local-ai-box",
       "lang": "en",
-      "sha256": "b6eb2eced32dd5695ef68549c0d31adac263b53f1c0d35ea60cf0270be73d260"
+      "sha256": "1f238b2e2318a1d34a48ee7fb2f6f2143456c0bd351321bfee5d82d5fe54924b"
     },
     {
       "file": "posts/localbrain-local-ai-box-zh-tw.md",
@@ -1638,14 +1638,14 @@
       "legacy_paths": [],
       "translation_of": "localbrain-local-ai-box",
       "lang": "zh-TW",
-      "sha256": "ea531c48b7e2d4c73ded27b57b857e26fc4f531ec7235cf764a84efb6923c95d"
+      "sha256": "b542912e709454235273a9f3394f9dfedc6cd4e404c5f04ad75a54cbfad64196"
     },
     {
       "file": "posts/localbrain-local-ai-box.md",
       "slug": "localbrain-local-ai-box",
       "article_type": "article",
       "legacy_paths": [],
-      "sha256": "4006647a6484c53094aa51f1e81160083c26e42d3c176e13a16dddab46c01ff9"
+      "sha256": "fcfb3c60ffd6fc8520c342ac8db479bc65fb91710fc229fbeb20c56e540157ba"
     },
     {
       "file": "posts/localbrain-longtask-splash-en.md",

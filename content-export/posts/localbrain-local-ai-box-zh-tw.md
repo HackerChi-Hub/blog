@@ -5,8 +5,8 @@ status: published
 lang: zh-TW
 translation_of: localbrain-local-ai-box
 date: 2026-09-28
-updated: 2026-12-03
-summary: "LocalBrain Mac 2.5.3 接入 Bonsai 2.5 27B（三值內嵌 MTP，8GB 獨顯可跑 PTQ1_0）、Inkling Unbound v3.1、Inkling GSQ-RCO 黎曼校準量化、DeepSeek V4.1 Flash（Sushi 1.8.1 STQ 1.75 位 + 203GB SSD Engram）與混元 Hy4-Flash（Strata 四層卸載含視覺），升級 Prism b12232 與 Sushi 1.8.1，並修復外部掛載單檔案/社群微調 Inkling GGUF 缺 DSpark 草稿無法啟動的問題；Windows 與 Linux 同步發行 2.5.3。"
+updated: 2026-12-04
+summary: "LocalBrain 2.5.5（Mac / Windows / Linux 三平台同步發行）全面升級 DocFactory 深度文章排版引擎（新增 article / editorial 現代預設並設為預設、左描邊分色提示框、跨頁重複表頭與斑馬紋內距表格、反提綱化文章寫作規約），修復多子代理唯讀檢索白名單失配 Bug，為內建 WebMiner 新增 Bing News + Google News 雙 RSS 國際/國內即時新聞通道；同時包含 2.5.4 接入 Qwen4-35B-A3B（MLX oQ4e-mtp + Unsloth 動態 GGUF + 官方 GGUF）及 mlx-serve 26.12.1 與 llama.cpp b12977 升級。"
 categories:
   - 資源分享
 tags:
@@ -15,6 +15,28 @@ tags:
 cover: https://hyphentech.top/obsidian-assets/localbrain-local-ai-box/cover-7a52f6d721.jpg
 legacy_paths: []
 ---
+
+## 2.5.5（Mac / Windows / Linux 三平台同步）· DocFactory 深度文章排版引擎升級、多子代理並行聯網修復與雙 RSS 國際新聞檢索
+
+- **DocFactory 深度文章/專欄排版引擎與成文質感全面升級（`DocFactory b55861e`）**：
+  - **新增 `article` / `editorial` 現代文章排版預設並設為預設文件版式**：跨平台自動適配系統原生高解析中文字體（macOS `PingFang SC` / Windows `Microsoft YaHei` / Linux `Noto Sans CJK SC`），採用 `11.5pt` 內文、`1.68` 行距、置中主標題底部鈷藍分隔線、頁碼自動注入、跨頁自動重複表頭（`w:tblHeader`）與淺灰斑馬紋儲存格內距表格；提示框（`[!IMPORTANT]` / `[!TIP]` / `[!WARNING]` / `[!CAUTION]` / `[!NOTE]`）重構為左描邊分色段落框，不再污染 Word 文件真實表格計數；同時修復 `table_enhancements.set_table_borders` 在新版 `lxml` 下的參數崩潰問題，並將自訂版式預設同步貫通至 PDF 與 HTML 匯出。
+  - **內建文章主筆與調研寫作規約升級**：於 `office-documents` 技能卡與文件代理系統提示中引入深度文章成文紀律——開篇強制破題導語或核心結論框、二級標題直寫實質判斷、內文以有因果推演與實證數據的連貫自然段展開（告別乾癟提綱式碎列表），多維對比統一走 Markdown 表格，自動剔除「賦能/抓手/閉環/綜上所述」等高頻機器套話。
+- **修復多子代理（Subagents）唯讀工具白名單失配 Bug，打通多路並行聯網搜尋與檔案審閱**：修正 `dsh-engine/subagents.mjs` 預設唯讀白名單與執行期真實扁平化工具名（`mcp_webminer_web_search` / `mcp_webminer_web_fetch` / `mcp_webminer_web_read_batch` / `mcp_docfactory_document_read` / `mcp_system_read_file`）的對應不一致問題，讓多路子代理真正並行執行中英聯網檢索、批次網頁精讀與本機文件校對，並補齊端到端回歸測試。
+- **內建 `WebMiner` 新增國際/國內雙 RSS 新聞時效通道（`bing_news` + `google_news`）與反跑偏過濾**：新增免 JS、免 API Key 的 Bing News RSS（自動解包直達原報導連結並保留發佈時間與媒體來源）與 Google News RSS（覆蓋中英雙語全球快訊），支援 `topic="news"` 或新聞意圖自動路由，同時攔截境外節點下中文查詢偶發退化為 Microsoft 官網導覽頁的無效結果。
+
+三平台正式安裝包與校驗值（Windows 與 Linux 安裝包完成 CI 靜默安裝與 `/health` 啟動冒煙測試，並使用 Tauri 更新器私鑰統一簽章）：
+
+- **Apple Silicon Mac（`LocalBrain_2.5.5_aarch64.dmg`）**：`80,517,774` 位元組（本機簽章，未經 Apple 公證），SHA-256：`2dad01bccbb7e0986e7d2ba7465b9c1ab01dc23d2a067848219283c16334d414`
+- **Windows x64（`LocalBrain_2.5.5_x64-setup.exe`）**：`43,540,129` 位元組，SHA-256：`bf1e3024befce9a325324d13094b8eb3b6bd411e3de526902c7645e786f85922`
+- **Linux Debian amd64（`LocalBrain_2.5.5_amd64.deb`）**：`81,791,544` 位元組，SHA-256：`c09b0a05dd4fab64a5f6b2d968db5fdb316fb0903d36d12b56ff7256b951a7ea`
+- **Linux AppImage amd64（`LocalBrain_2.5.5_amd64.AppImage`）**：`159,562,232` 位元組，SHA-256：`7148db9651278eb451272c0fd0a9be346b41e12335db52e40d1d5fbebc19203e`
+
+[下載安裝包：方寸智匣 LocalBrain Mac 2.5.5（Apple Silicon DMG）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_aarch64.dmg) · [下載安裝包：方寸智匣 LocalBrain Windows x64 2.5.5（NSIS 安裝程式）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_x64-setup.exe) · [下載安裝包：方寸智匣 LocalBrain Linux Debian amd64 2.5.5（.deb）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_amd64.deb) · [下載安裝包：方寸智匣 LocalBrain Linux AppImage amd64 2.5.5](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_amd64.AppImage) · [查看 SHA-256 校驗檔案](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/SHA256SUMS-2.5.5.txt) · [下載與更新：方寸智匣 LocalBrain 發行頁](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest)
+
+## 2.5.4 · 接入阿里開源 Qwen4-35B-A3B 全套精選模型（MLX oQ4e-mtp + 雙路 GGUF）與雙引擎升級
+
+- **Apple Silicon 原生 MLX + MTP + SSD N-gram 極速通道**：新增受管獨立單執行檔執行環境 `mlx-serve 26.12.1`（零 Python / Xcode 依賴，無需 `trust_remote_code`），上線 **Qwen4-35B-A3B · MLX oQ4e-mtp（原生視覺）**（[查看模型權重與用法：mlx-community/Qwen4-35B-A3B-oQ4e-mtp](https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ4e-mtp)，磁碟佔用 `32.80 GiB`），透過 NVMe SSD `mmap` 自動按需卸載 `11.92 GiB` 第 2 層 `20B` N-gram 詞表並預設開啟原生 `Depth=6` MTP 投機解碼。M5 Pro 64GB 實機冷啟 `11.19s`，空載實體記憶體僅 `21.00 GiB`（RSS `19.53 GiB`，較磁碟體積直省 `11.8 GiB`），17.8K 長程式碼生成與 6 圖原生看圖全程峰值 `27.00 GiB`；2D 物理模擬 `82.0 tok/s`、3D 逆運動學 `77.9 tok/s`、6 題原生看圖取證 `71/71` 滿分零幻覺（`89.8–100.7 tok/s`）。
+- **跨平台 GGUF 雙通道與 `llama.cpp b12977` 升級**：主線 `llama.cpp` 升級至 `b12977`（macOS arm64 + Windows CUDA 12.4 + Windows CPU），同步上線 **Qwen4-35B-A3B · Unsloth 動態 GGUF（含視覺）**（[查看模型權重與用法：unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)，`UD-Q4_K_XL` / `UD-Q5_K_XL` / `UD-Q8_K_XL` + `mmproj`）與 **Qwen4-35B-A3B · 官方 GGUF（含視覺）**（[查看模型權重與用法：Qwen/Qwen4-35B-A3B-GGUF](https://huggingface.co/Qwen/Qwen4-35B-A3B-GGUF)），配齊官方推薦思考/直答雙檔取樣參數，上述能力已全量隨 `2.5.5` 三平台正式包提供。
 
 ## Mac 2.5.3 · 五款新模型接入（Bonsai 2.5 MTP / Unbound v3.1 / GSQ-RCO / DeepSeek V4.1 Sushi STQ / 混元 Hy4-Flash Strata）、三大引擎升級與外部 Inkling 啟動修復
 
@@ -903,13 +925,6 @@ xattr -dr com.apple.quarantine /Applications/LocalBrain.app
 
 這些工具都由我持續維護。預覽版會明確標註，下載、更新和已知邊界以發行頁為準。
 
-> [!info] 黑粉助手 HyphenAssistant
-> **狀態：** 正式迭代
->
-> 手機瀏覽器接續電腦上的 DeepSeek Harness 對話；需本人配對、電腦與原服務在線，模型費用沿用原設定
->
-> [下載與更新：黑粉助手 HyphenAssistant](https://github.com/HackerChi-Hub/hyphen-assistant-releases/releases)
-
 > [!info] 黑粉盒子 HyphenBox
 > **狀態：** 正式迭代
 >
@@ -923,20 +938,6 @@ xattr -dr com.apple.quarantine /Applications/LocalBrain.app
 > 本機模型的多模態 MCP 工具箱：TTS / Whisper / 影片生成一站接入
 >
 > [下載與更新：方寸智匣 LocalBrain](https://github.com/HackerChi-Hub/localbrain-releases/releases)
-
-> [!info] ScreenLex 光影詞庫
-> **狀態：** 正式迭代
->
-> 看美劇順手把生詞背了，Mac/Windows 雙平台，免費
->
-> [下載與更新：ScreenLex 光影詞庫](https://github.com/HackerChi-Hub/screenlex-download/releases)
-
-> [!info] 黑粉錄屏 HyphenScreen
-> **狀態：** 正式迭代
->
-> 錄屏 + 智慧剪輯一體：達文西式時間軸、自動打碼、匯出前成片體檢，免費
->
-> [下載與更新：黑粉錄屏 HyphenScreen](https://github.com/HackerChi-Hub/HyphenScreen-Releases/releases)
 
 ---
 

@@ -5,8 +5,8 @@ status: published
 lang: en
 translation_of: localbrain-local-ai-box
 date: 2026-09-28
-updated: 2026-12-03
-summary: "LocalBrain Mac 2.5.3 adds Bonsai 2.5 27B (ternary built-in MTP, PTQ1_0 fitting 8GB GPUs), Inkling Unbound v3.1, Inkling GSQ-RCO Riemannian quantization, DeepSeek V4.1 Flash (Sushi 1.8.1 STQ 1.75-bit + 203GB SSD Engram), and Hunyuan Hy4-Flash (Strata 4-tier offloading + vision), upgrades Prism b12232 & Sushi 1.8.1, and fixes external single-file/community Inkling GGUFs failing to launch without a DSpark draft; Windows and Linux 2.5.3 are now available."
+updated: 2026-12-04
+summary: "LocalBrain 2.5.5 (unified Mac / Windows / Linux release) upgrades the DocFactory editorial typography engine (new default article / editorial presets, left-accented variant callouts, repeating padded zebra tables, and anti-listicle prose rules), fixes parallel subagent read-only tool allowlist mismatches, and adds dual Bing News + Google News RSS real-time search in WebMiner, alongside 2.5.4's Qwen4-35B-A3B catalog (MLX oQ4e-mtp + Unsloth Dynamic GGUF + Official GGUF) with mlx-serve 26.12.1 and llama.cpp b12977."
 categories:
   - Resources
 tags:
@@ -15,6 +15,28 @@ tags:
 cover: https://hyphentech.top/obsidian-assets/localbrain-local-ai-box/cover-7a52f6d721.jpg
 legacy_paths: []
 ---
+
+## 2.5.5 (Mac / Windows / Linux Unified Release) · DocFactory Editorial Typography Engine, Parallel Subagent Search Fix & Dual-RSS Global News Search
+
+- **DocFactory Editorial Typography & Prose Quality Overhaul (`DocFactory b55861e`)**:
+  - **New `article` & `editorial` layout presets (default `article` style)**: Cross-platform native CJK typography (`PingFang SC` on macOS, `Microsoft YaHei` on Windows, `Noto Sans CJK SC` on Linux) with `11.5pt` body text, `1.68` line spacing, cobalt bottom-accented document titles, automatic page numbering, repeating table headers (`w:tblHeader`) with padded zebra-striped cells, and semantic 5-variant left-accented `<w:p>` callout blocks (`[!IMPORTANT]` / `[!TIP]` / `[!WARNING]` / `[!CAUTION]` / `[!NOTE]`) that no longer pollute `document.tables` counts; fixes `table_enhancements.set_table_borders` on newer `lxml` and propagates custom style presets across DOCX, PDF, and HTML exports.
+  - **Editorial writing & research discipline**: Upgrades `office-documents` and the Document Agent system prompt with an anti-listicle contract—mandatory opening lead takeaway or summary box, thesis-driven `##` headings, cohesive causal prose paragraphs backed by concrete evidence instead of shallow bullet outlines, Markdown tables for multi-dimensional comparisons, and strict filtering of AI clichés.
+- **Parallel subagent read-only tool allowlist fix**: Aligns `dsh-engine/subagents.mjs` `DEFAULT_READONLY_SUBAGENT_TOOLS` with runtime flattened MCP names (`mcp_webminer_web_search`, `mcp_webminer_web_fetch`, `mcp_webminer_web_read_batch`, `mcp_docfactory_document_read`, `mcp_system_read_file`), restoring real multi-worker parallel web search, batch page reading, and document cross-checking with end-to-end regression coverage.
+- **Built-in `WebMiner` dual-RSS breaking news channels (`bing_news` + `google_news`) & decoy filtering**: Adds API-key-free, zero-JS Bing News RSS (automatically unwrapping `apiclick.aspx` redirects to direct publisher URLs with timestamps and source names) and Google News RSS (bilingual global & domestic feeds), supports `topic="news"` and automatic news-intent routing, and filters out degraded Microsoft homepage decoy links on proxied Chinese queries.
+
+Unified desktop installers & SHA-256 checksums (Windows and Linux packages passed CI silent-install and `/health` startup smoke tests, signed with the Tauri updater key):
+
+- **Apple Silicon Mac (`LocalBrain_2.5.5_aarch64.dmg`)**: `80,517,774` bytes (ad-hoc signed, not Apple-notarized), SHA-256: `2dad01bccbb7e0986e7d2ba7465b9c1ab01dc23d2a067848219283c16334d414`
+- **Windows x64 (`LocalBrain_2.5.5_x64-setup.exe`)**: `43,540,129` bytes, SHA-256: `bf1e3024befce9a325324d13094b8eb3b6bd411e3de526902c7645e786f85922`
+- **Linux Debian amd64 (`LocalBrain_2.5.5_amd64.deb`)**: `81,791,544` bytes, SHA-256: `c09b0a05dd4fab64a5f6b2d968db5fdb316fb0903d36d12b56ff7256b951a7ea`
+- **Linux AppImage amd64 (`LocalBrain_2.5.5_amd64.AppImage`)**: `159,562,232` bytes, SHA-256: `7148db9651278eb451272c0fd0a9be346b41e12335db52e40d1d5fbebc19203e`
+
+[Download Installer: LocalBrain Mac 2.5.5 (Apple Silicon DMG)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_aarch64.dmg) · [Download Installer: LocalBrain Windows x64 2.5.5 (NSIS Setup)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_x64-setup.exe) · [Download Installer: LocalBrain Linux Debian amd64 2.5.5 (.deb)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_amd64.deb) · [Download Installer: LocalBrain Linux AppImage amd64 2.5.5](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_amd64.AppImage) · [SHA-256 Checksums](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/SHA256SUMS-2.5.5.txt) · [Downloads & updates: LocalBrain Releases](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest)
+
+## 2.5.4 · Qwen4-35B-A3B Curated Catalog (MLX oQ4e-mtp + Dual GGUF Channels) & Dual Runtime Upgrades
+
+- **Apple Silicon Native MLX + MTP + SSD N-gram Channel**: Adds standalone single-binary runtime `mlx-serve 26.12.1` (zero Python/Xcode dependency, no `trust_remote_code`) and **Qwen4-35B-A3B · MLX oQ4e-mtp (Native Vision)** ([Model weights & usage: mlx-community/Qwen4-35B-A3B-oQ4e-mtp](https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ4e-mtp), `32.80 GiB` on disk), memory-mapping `11.92 GiB` of Layer-2 `20B` N-gram embeddings directly from NVMe SSD with native `Depth=6` MTP speculative decoding. On an Apple M5 Pro 64GB Mac, cold start takes `11.19s` at `21.00 GiB` idle footprint (`19.53 GiB` RSS, saving `11.8 GiB` vs. disk size) and `27.00 GiB` peak across `17.8K` long-code generation and 6-image vision tests, hitting `82.0 tok/s` on 2D physics, `77.9 tok/s` on 3D inverse kinematics, and `71/71` zero-hallucination accuracy (`89.8–100.7 tok/s`) on native vision forensics.
+- **Cross-platform GGUF channels & `llama.cpp b12977`**: Upgrades mainline `llama.cpp` to `b12977` (macOS arm64 + Windows CUDA 12.4 + Windows CPU), adding **Qwen4-35B-A3B · Unsloth Dynamic GGUF (Vision)** ([Model weights & usage: unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF), `UD-Q4_K_XL` / `UD-Q5_K_XL` / `UD-Q8_K_XL` + `mmproj`) and **Qwen4-35B-A3B · Official GGUF (Vision)** ([Model weights & usage: Qwen/Qwen4-35B-A3B-GGUF](https://huggingface.co/Qwen/Qwen4-35B-A3B-GGUF)) with official thinking and direct sampling profiles—now shipped across all three platforms in `2.5.5`.
 
 ## Mac 2.5.3 · Five New Curated Models (Bonsai 2.5 MTP / Unbound v3.1 / GSQ-RCO / DeepSeek V4.1 Sushi STQ / Hunyuan Hy4-Flash Strata), Runtime Upgrades & External Inkling Launch Fix
 
@@ -903,13 +925,6 @@ If it has helped you, the “Sponsor” button under “Follow HyphenTech” in 
 
 I maintain all of these tools myself. Preview builds are clearly labeled; the release pages are the source of truth for downloads, updates and known limits.
 
-> [!info] HyphenAssistant
-> **Status:** Official releases
->
-> Continue your computer's DeepSeek Harness session from a phone browser. Personal pairing and an online computer and service are required; model costs follow your existing setup
->
-> [Downloads & updates：HyphenAssistant](https://github.com/HackerChi-Hub/hyphen-assistant-releases/releases)
-
 > [!info] HyphenBox
 > **Status:** Official releases
 >
@@ -923,20 +938,6 @@ I maintain all of these tools myself. Preview builds are clearly labeled; the re
 > A multimodal MCP toolbox for local models: TTS, Whisper and video generation in one place
 >
 > [Downloads & updates：LocalBrain](https://github.com/HackerChi-Hub/localbrain-releases/releases)
-
-> [!info] ScreenLex
-> **Status:** Official releases
->
-> Learn new words while you watch shows. Free, for Mac and Windows
->
-> [Downloads & updates：ScreenLex](https://github.com/HackerChi-Hub/screenlex-download/releases)
-
-> [!info] HyphenScreen
-> **Status:** Official releases
->
-> Screen recording and smart editing in one: a DaVinci-style timeline, automatic redaction and a check of the finished video before export. Free
->
-> [Downloads & updates：HyphenScreen](https://github.com/HackerChi-Hub/HyphenScreen-Releases/releases)
 
 ---
 
