@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-03T14:46:38.139Z",
-  "contentHash": "80a9ccc1629ac586d635370f14e3044dbf090d9cc007fc9fff5b08531b0190be",
+  "checkedAt": "2026-12-04T15:41:59.951Z",
+  "contentHash": "f42f4e7865a6113970276221fb1555c233a221cb9a2a48aad78db6eaa9895039",
   "products": [
     {
       "slug": "hyphenbox-free-api-radar",
@@ -97,7 +97,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-03T14:46:38.139Z",
+      "checkedAt": "2026-12-04T15:41:59.951Z",
       "prerelease": false,
       "releaseNotesHash": "17bca84156c11e6eedd2be9e9c19295b6265d2a4464e27951e5891133a40bb97",
       "revision": "9a1abc2d97317567628c835130cb2aa179e5f7b2eaabb3fc91ea550fb72cc650"
@@ -116,74 +116,74 @@
       "fallbackDescription": "本地 AI 工具箱：转写、配音、生图、视频和 MCP 工具集中管理；具体功能以对应平台版本为准。",
       "action": "查看产品与下载",
       "description": "本地 AI 工具箱：转写、配音、生图、视频和 MCP 工具集中管理；具体功能以对应平台版本为准。",
-      "updateSummary": "外部导入的单文件 Inkling GGUF 缺少 DSpark 草稿时可直接启动。受管模型包仍检查必要文件，未完成的草稿也会提示补齐。",
-      "updated": "2026-12-03",
-      "activityAt": "2026-12-03T14:41:18Z",
-      "version": "2.5.3-win-linux",
-      "releaseUrl": "https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.3-win-linux",
+      "updateSummary": "DocFactory 深度文章/专栏排版引擎与成文质感全面升级（DocFactory b55861e）：；- 新增 article / editorial 现代文章排版预设并设为文档默认版式：跨平台自动适配原生高清中文字体（macOS PingFang SC / Windows Microsoft YaHei / Linux Noto…",
+      "updated": "2026-12-04",
+      "activityAt": "2026-12-04T15:29:46Z",
+      "version": "2.5.5",
+      "releaseUrl": "https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.5",
       "source": "release",
       "platforms": [
         {
           "platform": "macOS",
-          "version": "2.5.3",
+          "version": "2.5.5",
           "prerelease": false,
-          "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.3",
+          "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.5",
           "assets": [
             {
-              "name": "LocalBrain_2.5.3_aarch64.dmg",
-              "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3/LocalBrain_2.5.3_aarch64.dmg",
-              "id": 827307127,
-              "size": 80471862,
-              "updatedAt": "2026-12-03T13:26:17Z",
-              "digest": "sha256:c8ace51b0643066d9fe89fc4acd9fb4eaa45a3cf2f7d23c2d32aeeab667c57d0"
+              "name": "LocalBrain_2.5.5_aarch64.dmg",
+              "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_aarch64.dmg",
+              "id": 832733673,
+              "size": 80517774,
+              "updatedAt": "2026-12-04T15:29:43Z",
+              "digest": "sha256:2dad01bccbb7e0986e7d2ba7465b9c1ab01dc23d2a067848219283c16334d414"
             }
           ]
         },
         {
           "platform": "Windows",
-          "version": "2.5.3-win-linux",
+          "version": "2.5.5",
           "prerelease": false,
-          "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.3-win-linux",
+          "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.5",
           "assets": [
             {
-              "name": "LocalBrain_2.5.3_x64-setup.exe",
-              "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/LocalBrain_2.5.3_x64-setup.exe",
-              "id": 827593743,
-              "size": 43930155,
-              "updatedAt": "2026-12-03T14:39:06Z",
-              "digest": "sha256:fe7a10dfb5535c50fed8568c730e94d78b90316f3a093f1ca01d63def0ad6f9b"
+              "name": "LocalBrain_2.5.5_x64-setup.exe",
+              "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_x64-setup.exe",
+              "id": 832733616,
+              "size": 43540129,
+              "updatedAt": "2026-12-04T15:28:02Z",
+              "digest": "sha256:bf1e3024befce9a325324d13094b8eb3b6bd411e3de526902c7645e786f85922"
             }
           ]
         },
         {
           "platform": "Linux",
-          "version": "2.5.3-win-linux",
+          "version": "2.5.5",
           "prerelease": false,
-          "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.3-win-linux",
+          "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.5",
           "assets": [
             {
-              "name": "LocalBrain_2.5.3_amd64.AppImage",
-              "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/LocalBrain_2.5.3_amd64.AppImage",
-              "id": 827593670,
-              "size": 195561976,
-              "updatedAt": "2026-12-03T14:39:49Z",
-              "digest": "sha256:b7713d1cd0e5a3cd1425c5b1e108d6eeddd1fade700d7b05a884f477faf0e5ac"
+              "name": "LocalBrain_2.5.5_amd64.AppImage",
+              "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_amd64.AppImage",
+              "id": 832733825,
+              "size": 159562232,
+              "updatedAt": "2026-12-04T15:29:28Z",
+              "digest": "sha256:7148db9651278eb451272c0fd0a9be346b41e12335db52e40d1d5fbebc19203e"
             },
             {
-              "name": "LocalBrain_2.5.3_amd64.deb",
-              "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/LocalBrain_2.5.3_amd64.deb",
-              "id": 827593669,
-              "size": 122318120,
-              "updatedAt": "2026-12-03T14:39:34Z",
-              "digest": "sha256:bd562aaac902b0707885b49ff7fb28296166b9b51bcffa53b7f7eb6d98d15bbe"
+              "name": "LocalBrain_2.5.5_amd64.deb",
+              "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_amd64.deb",
+              "id": 832733749,
+              "size": 81791544,
+              "updatedAt": "2026-12-04T15:27:35Z",
+              "digest": "sha256:c09b0a05dd4fab64a5f6b2d968db5fdb316fb0903d36d12b56ff7256b951a7ea"
             }
           ]
         }
       ],
-      "checkedAt": "2026-12-03T14:46:38.139Z",
+      "checkedAt": "2026-12-04T15:41:59.951Z",
       "prerelease": false,
-      "releaseNotesHash": "62b1a453796f2e99e078eaa199f0c650175ed2c3f7c8ca9309e8f43ea495db23",
-      "revision": "9228efa387c041cd5296ecee7786e2b3f1f763042ae5e1c9f5aa52ee8c2ecc2b"
+      "releaseNotesHash": "ba79a58ce3b599f101160a08d305849ccd087ac31756e7728f0c4974f1e157a0",
+      "revision": "6c58fbf0599cda303a9da81054f915ac591d3fdef366e4ad41ffd5b82ce29d07"
     }
   ]
 }
