@@ -5,8 +5,8 @@ status: published
 lang: en
 translation_of: localbrain-local-ai-box
 date: 2026-09-28
-updated: 2026-12-04
-summary: "LocalBrain 2.5.5 (unified Mac / Windows / Linux release) upgrades the DocFactory editorial typography engine (new default article / editorial presets, left-accented variant callouts, repeating padded zebra tables, and anti-listicle prose rules), fixes parallel subagent read-only tool allowlist mismatches, and adds dual Bing News + Google News RSS real-time search in WebMiner, alongside 2.5.4's Qwen4-35B-A3B catalog (MLX oQ4e-mtp + Unsloth Dynamic GGUF + Official GGUF) with mlx-serve 26.12.1 and llama.cpp b12977."
+updated: 2026-12-05
+summary: "LocalBrain 2.5.6 (unified Mac / Windows / Linux release) ships dual best-in-class uncensored Qwen4-35B-A3B packs: native Apple Silicon MLX oQ4e-mtp (dsif2012/Qwen4-35B-A3B-Uncensored-oQ4e-mtp, zero Python remote-code execution, ~20.9 GiB resident RAM via SSD N-gram mmap, BF16 vision + built-in MTP) and cross-platform Unsloth Dynamic 2-shard GGUF (SC117/Qwen4-35B-A3B-abliterated-UD-GGUF across 5 tiers, bilingual dual-mode orthogonal ablation with zero PPL regression, embedded cross-platform MTP, and zero-VRAM SSD N-gram offloading), alongside 2.5.5's DocFactory editorial upgrade, parallel subagent fix, and dual-RSS news search."
 categories:
   - Resources
 tags:
@@ -15,6 +15,20 @@ tags:
 cover: https://hyphentech.top/obsidian-assets/localbrain-local-ai-box/cover-7a52f6d721.jpg
 legacy_paths: []
 ---
+
+## 2.5.6 (Mac / Windows / Linux Unified Release) · Dual Best-in-Class Uncensored Qwen4-35B-A3B Packs (Native Apple MLX oQ4e-mtp + Dynamic 2-Shard GGUF)
+
+- **Native Apple Silicon MLX Uncensored Pack**: Adds **Qwen4 35B A3B Uncensored · Native Apple MLX · MTP** ([Model weights & usage: dsif2012/Qwen4-35B-A3B-Uncensored-oQ4e-mtp](https://huggingface.co/dsif2012/Qwen4-35B-A3B-Uncensored-oQ4e-mtp), `32.80 GiB` on disk). Converted from `OpenUncensored`'s rank-2 dual-mode orthogonal refusal ablation (zero MMLU or SQuAD abstention degradation) using oMLX `oQ4e` imatrix mixed-precision quantization and least-squares refitting; loaded directly by standalone native `mlx-serve 26.12.1` (executing zero repository Python files, zero `trust_remote_code` risk), memory-mapping the `11.92 GiB` 20B N-gram table from SSD for ~**`20.9 GiB`** resident unified RAM with full BF16 native vision and built-in MTP draft head.
+- **Cross-Platform Uncensored Dynamic GGUF for Windows, Linux & Mac**: Adds **Qwen4 35B A3B Uncensored · Dynamic GGUF · MTP** ([Model weights & usage: SC117/Qwen4-35B-A3B-abliterated-UD-GGUF](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF)). Exact tensor-transplanted uncensored counterpart of `unsloth/Qwen4-35B-A3B-GGUF` (`UD-Q2_K_XL` / `UD-Q3_K_XL` / `UD-Q4_K_M` / `UD-Q5_K_XL` / `UD-Q8_K_XL` + stock `mmproj-BF16` vision encoder, `±0 B` identical file layout), calibrated on 512 bilingual (EN/ZH) × dual-mode (thinking/direct) orthogonal ablation pairs (5-domain macro KLD `0.03695`, zero Chinese, code, or agent PPL regression); Shard 1 embeds the MTP draft head (auto-enabling `draft-mtp` across Windows CUDA, Linux Vulkan, and Mac Metal), while Shard 2's 20B N-gram table stays on SSD/host RAM via `mmap` off discrete GPU VRAM.
+
+Unified `2.5.6` desktop installers & SHA-256 checksums (Windows and Linux packages passed CI silent-install and `/health` startup smoke tests, signed with the Tauri updater key):
+
+- **Apple Silicon Mac (`LocalBrain_2.5.6_aarch64.dmg`)**: `80,517,160` bytes (ad-hoc signed, not Apple-notarized), SHA-256: `b2046ed3551a650f323b041758474629fa3be78ff697385a4572d70d4916ca46`
+- **Windows x64 (`LocalBrain_2.5.6_x64-setup.exe`)**: `43,550,854` bytes, SHA-256: `d32d6855c6493bb28db51876ffed0298011c66c9020715c932ffb5effa175e73`
+- **Linux Debian amd64 (`LocalBrain_2.5.6_amd64.deb`)**: `81,789,084` bytes, SHA-256: `157443b0656175127cceb4f791f1f17a715471cc27796cd8439a3b262f29569e`
+- **Linux AppImage amd64 (`LocalBrain_2.5.6_amd64.AppImage`)**: `159,566,328` bytes, SHA-256: `22476df96ed2fd2defd8e032cea3382305272ffa29fe4a4345954e476f3dbdc5`
+
+[Download Installer: LocalBrain Mac 2.5.6 (Apple Silicon DMG)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.6/LocalBrain_2.5.6_aarch64.dmg) · [Download Installer: LocalBrain Windows x64 2.5.6 (NSIS Setup)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.6/LocalBrain_2.5.6_x64-setup.exe) · [Download Installer: LocalBrain Linux Debian amd64 2.5.6 (.deb)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.6/LocalBrain_2.5.6_amd64.deb) · [Download Installer: LocalBrain Linux AppImage amd64 2.5.6](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.6/LocalBrain_2.5.6_amd64.AppImage) · [SHA-256 Checksums](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.6/SHA256SUMS-2.5.6.txt) · [Downloads & updates: LocalBrain Releases](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest)
 
 ## 2.5.5 (Mac / Windows / Linux Unified Release) · DocFactory Editorial Typography Engine, Parallel Subagent Search Fix & Dual-RSS Global News Search
 

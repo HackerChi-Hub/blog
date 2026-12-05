@@ -5,8 +5,8 @@ status: published
 lang: zh-TW
 translation_of: localbrain-local-ai-box
 date: 2026-09-28
-updated: 2026-12-04
-summary: "LocalBrain 2.5.5（Mac / Windows / Linux 三平台同步發行）全面升級 DocFactory 深度文章排版引擎（新增 article / editorial 現代預設並設為預設、左描邊分色提示框、跨頁重複表頭與斑馬紋內距表格、反提綱化文章寫作規約），修復多子代理唯讀檢索白名單失配 Bug，為內建 WebMiner 新增 Bing News + Google News 雙 RSS 國際/國內即時新聞通道；同時包含 2.5.4 接入 Qwen4-35B-A3B（MLX oQ4e-mtp + Unsloth 動態 GGUF + 官方 GGUF）及 mlx-serve 26.12.1 與 llama.cpp b12977 升級。"
+updated: 2026-12-05
+summary: "LocalBrain 2.5.6（Mac / Windows / Linux 三平台同步發行）上線 Qwen4-35B-A3B 優選去審查（Uncensored）雙通道整包：Apple Silicon 原生 MLX oQ4e-mtp（dsif2012/Qwen4-35B-A3B-Uncensored-oQ4e-mtp，免 Python 遠端程式碼風險、SSD 卸載後常駐約 20.9 GiB、完整保留 BF16 原生視覺與內建 MTP 投機頭）與跨平台 Unsloth Dynamic 同構雙分片 GGUF（SC117/Qwen4-35B-A3B-abliterated-UD-GGUF 全 5 檔，中英雙模正交消融零降智、內嵌跨平台 MTP 且 20B N-gram 免佔獨顯顯存）；同時包含 2.5.5 DocFactory 深度文章排版升級、並行子代理修復與雙 RSS 新聞檢索。"
 categories:
   - 資源分享
 tags:
@@ -15,6 +15,20 @@ tags:
 cover: https://hyphentech.top/obsidian-assets/localbrain-local-ai-box/cover-7a52f6d721.jpg
 legacy_paths: []
 ---
+
+## 2.5.6（Mac / Windows / Linux 三平台同步）· 上線 Qwen4-35B-A3B 優選去審查雙通道整包（Apple 原生 MLX oQ4e-mtp + 動態量化雙分片 GGUF）
+
+- **Apple Silicon 原生 MLX 去審查整包**：上線 **Qwen4 35B A3B 去審查 · Apple 原生 MLX · MTP**（[查看模型權重與用法：dsif2012/Qwen4-35B-A3B-Uncensored-oQ4e-mtp](https://huggingface.co/dsif2012/Qwen4-35B-A3B-Uncensored-oQ4e-mtp)，磁碟 `32.80 GiB`）。基於 `OpenUncensored` 秩-2 雙模式正交去拒答母本（MMLU 知識基準與 SQuAD 防瞎編率零退化）經 oMLX `oQ4e` 重要性矩陣混合量化與最小二乘重擬合生成；由獨立原生執行檔 `mlx-serve 26.12.1` 直接承載（不執行倉內任何 Python 腳本，零 `trust_remote_code` 風險），`11.92 GiB` 的 20B N-gram 詞表預設按 `mmap` 留駐 SSD 按需讀取，常駐統一記憶體僅約 **`20.9 GiB`**，完整保留 BF16 原生看圖與內建 MTP 草稿頭。
+- **Windows / Linux / Mac 跨平台動態量化去審查 GGUF**：上線 **Qwen4 35B A3B 去審查 · 動態量化 GGUF · MTP**（[查看模型權重與用法：SC117/Qwen4-35B-A3B-abliterated-UD-GGUF](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF)）。面向 `unsloth/Qwen4-35B-A3B-GGUF` 的原位張量直譯去審查版（`UD-Q2_K_XL` / `UD-Q3_K_XL` / `UD-Q4_K_M` / `UD-Q5_K_XL` / `UD-Q8_K_XL` 全 5 檔 + 官方 `mmproj-BF16` 視覺編碼器，逐檔檔案體積 `±0 B` 完全同構），經 512 組中英雙語×思考/直答雙模正交消融（五域宏 KLD `0.03695`，中文、程式碼與 Agent PPL 零退化）；第 1 分片內嵌 MTP 草稿頭（Windows CUDA / Linux Vulkan / Mac Metal 單槽自動開啟 `draft-mtp` 加速），第 2 分片 20B N-gram 詞表自動透過 `mmap` 留駐 SSD/系統記憶體免佔獨顯顯存。
+
+三平台 `2.5.6` 正式安裝包與校驗值（Windows 與 Linux 安裝包完成 CI 靜默安裝與 `/health` 啟動冒煙測試，並使用 Tauri 更新器私鑰統一簽章）：
+
+- **Apple Silicon Mac（`LocalBrain_2.5.6_aarch64.dmg`）**：`80,517,160` 位元組（本機簽章，未經 Apple 公證），SHA-256：`b2046ed3551a650f323b041758474629fa3be78ff697385a4572d70d4916ca46`
+- **Windows x64（`LocalBrain_2.5.6_x64-setup.exe`）**：`43,550,854` 位元組，SHA-256：`d32d6855c6493bb28db51876ffed0298011c66c9020715c932ffb5effa175e73`
+- **Linux Debian amd64（`LocalBrain_2.5.6_amd64.deb`）**：`81,789,084` 位元組，SHA-256：`157443b0656175127cceb4f791f1f17a715471cc27796cd8439a3b262f29569e`
+- **Linux AppImage amd64（`LocalBrain_2.5.6_amd64.AppImage`）**：`159,566,328` 位元組，SHA-256：`22476df96ed2fd2defd8e032cea3382305272ffa29fe4a4345954e476f3dbdc5`
+
+[下載安裝包：方寸智匣 LocalBrain Mac 2.5.6（Apple Silicon DMG）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.6/LocalBrain_2.5.6_aarch64.dmg) · [下載安裝包：方寸智匣 LocalBrain Windows x64 2.5.6（NSIS 安裝程式）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.6/LocalBrain_2.5.6_x64-setup.exe) · [下載安裝包：方寸智匣 LocalBrain Linux Debian amd64 2.5.6（.deb）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.6/LocalBrain_2.5.6_amd64.deb) · [下載安裝包：方寸智匣 LocalBrain Linux AppImage amd64 2.5.6](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.6/LocalBrain_2.5.6_amd64.AppImage) · [查看 SHA-256 校驗檔案](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.6/SHA256SUMS-2.5.6.txt) · [下載與更新：方寸智匣 LocalBrain 發行頁](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest)
 
 ## 2.5.5（Mac / Windows / Linux 三平台同步）· DocFactory 深度文章排版引擎升級、多子代理並行聯網修復與雙 RSS 國際新聞檢索
 
