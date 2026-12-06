@@ -5,11 +5,71 @@
     <link>https://hyphentech.top</link>
     <description>让AI成为你的超能力。黑粉科技记录本地部署、免费白嫖与自制软件的真实实测。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 03:16:58 GMT</lastBuildDate>
-    <pubDate>Sat, 05 Dec 2026 03:16:58 GMT</pubDate>
+    <lastBuildDate>Sun, 06 Dec 2026 04:28:10 GMT</lastBuildDate>
+    <pubDate>Sun, 06 Dec 2026 04:28:10 GMT</pubDate>
     <ttl>60</ttl>
     <atom:link href="https://hyphentech.top/feed.xml" rel="self" type="application/rss+xml" />
     <generator>Next.js RSS Generator</generator>
+    <item>
+      <title>只激活3B，推荐80GB显存：腾讯决策模型适合谁</title>
+      <link>https://hyphentech.top/2026-12-06-official-d316f264af0e/</link>
+      <guid isPermaLink="true">https://hyphentech.top/2026-12-06-official-d316f264af0e/</guid>
+      <description>只激活3B，推荐80GB显存：腾讯决策模型适合谁</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    <category>技术分享</category>
+    <category>AI</category>
+    <category>新锐模型</category>
+    </item>
+    <item>
+      <title>自动判断少绕弯：腾讯27B模型能接进工作流吗？</title>
+      <link>https://hyphentech.top/2026-12-06-official-93478e96bc31/</link>
+      <guid isPermaLink="true">https://hyphentech.top/2026-12-06-official-93478e96bc31/</guid>
+      <description>自动判断少绕弯：腾讯27B模型能接进工作流吗？</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    <category>技术分享</category>
+    <category>AI</category>
+    <category>新锐模型</category>
+    </item>
+    <item>
+      <title>机器人模型有权重就能用？腾讯混元 Apexio 还差哪些环节</title>
+      <link>https://hyphentech.top/2026-12-05-official-cf143b445a1c/</link>
+      <guid isPermaLink="true">https://hyphentech.top/2026-12-05-official-cf143b445a1c/</guid>
+      <description>机器人模型有权重就能用？腾讯混元 Apexio 还差哪些环节</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    <category>技术分享</category>
+    <category>AI</category>
+    <category>新锐模型</category>
+    </item>
+    <item>
+      <title>腾讯机器人模型开放权重，下载后就能干活吗？</title>
+      <link>https://hyphentech.top/2026-12-05-official-d3b8c8d1efcd/</link>
+      <guid isPermaLink="true">https://hyphentech.top/2026-12-05-official-d3b8c8d1efcd/</guid>
+      <description>腾讯机器人模型开放权重，下载后就能干活吗？</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    <category>技术分享</category>
+    <category>AI</category>
+    <category>新锐模型</category>
+    </item>
+    <item>
+      <title>混元具身模型权重上架，离机器人真能干活还差什么？</title>
+      <link>https://hyphentech.top/2026-12-04-official-e023846f6a72/</link>
+      <guid isPermaLink="true">https://hyphentech.top/2026-12-04-official-e023846f6a72/</guid>
+      <description>混元具身模型权重上架，离机器人真能干活还差什么？</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <category>技术分享</category>
+    <category>AI</category>
+    <category>新锐模型</category>
+    </item>
+    <item>
+      <title>机器人模型能直接用？混元 nano 的小参数与真门槛</title>
+      <link>https://hyphentech.top/2026-12-04-official-a9c6389a629a/</link>
+      <guid isPermaLink="true">https://hyphentech.top/2026-12-04-official-a9c6389a629a/</guid>
+      <description>混元 nano 已列出预训练权重，但机器人适配、视觉组件授权和后训练仍是使用门槛。</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <category>技术分享</category>
+    <category>AI</category>
+    <category>新锐模型</category>
+    </item>
     <item>
       <title>机器人模型能直接用吗？腾讯混元双臂权重的接入门槛</title>
       <link>https://hyphentech.top/2026-12-03-official-bcf88fdd42d5/</link>
@@ -151,72 +211,6 @@
       <guid isPermaLink="true">https://hyphentech.top/2026-11-21-official-6a1fa8a670ef/</guid>
       <description>腾讯WeMM-Video-4B能结合画面与原声理解视频，部署前要确认什么？</description>
       <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
-    <category>技术分享</category>
-    <category>AI</category>
-    <category>新锐模型</category>
-    </item>
-    <item>
-      <title>FLUX 3 Klein 本地免费生图实测：6.8GB 离线跑，给猫狗各画个框真能按坐标就位？</title>
-      <link>https://hyphentech.top/flux-3-klein-local-image-test/</link>
-      <guid isPermaLink="true">https://hyphentech.top/flux-3-klein-local-image-test/</guid>
-      <description>Mac 16GB 统一内存用方寸智匣离线连跑 14 道题（附全部可复制提示词）：异瞳倒影、中文杂志大字与 0-1000 坐标框落点很稳；二轮换景残影、三图串脸与锦鲤 3 变 4 的边界一次摊开。</description>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
-    <category>本地AI</category>
-    <category>FLUX3Klein</category>
-    <category>本地生图</category>
-    <category>图像编辑</category>
-    <category>方寸智匣</category>
-    </item>
-    <item>
-      <title>WeMM-Video-2B-NVFP4 能在本地看懂有声视频吗？</title>
-      <link>https://hyphentech.top/2026-11-21-official-53f2c8c25c06/</link>
-      <guid isPermaLink="true">https://hyphentech.top/2026-11-21-official-53f2c8c25c06/</guid>
-      <description>官方已列出权重与有声视频验证记录，但4.90 GiB不是显存门槛，部署还要匹配运行环境。</description>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
-    <category>技术分享</category>
-    <category>AI</category>
-    <category>新锐模型</category>
-    </item>
-    <item>
-      <title>腾讯 WeMM-Video-2B 开源上线：2B 音视频理解模型能做什么</title>
-      <link>https://hyphentech.top/2026-11-20-official-de3a66653cb4/</link>
-      <guid isPermaLink="true">https://hyphentech.top/2026-11-20-official-de3a66653cb4/</guid>
-      <description>腾讯 WeMM-Video-2B 开源上线：2B 音视频理解模型能做什么</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-    <category>技术分享</category>
-    <category>AI</category>
-    <category>新锐模型</category>
-    </item>
-    <item>
-      <title>腾讯混元 Hy4 权重开放：770B 稀疏 MoE，普通机器跑不动</title>
-      <link>https://hyphentech.top/2026-11-20-official-fe17ae5d9094/</link>
-      <guid isPermaLink="true">https://hyphentech.top/2026-11-20-official-fe17ae5d9094/</guid>
-      <description>腾讯混元 Hy4 权重开放：770B 稀疏 MoE，普通机器跑不动</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-    <category>技术分享</category>
-    <category>AI</category>
-    <category>新锐模型</category>
-    </item>
-    <item>
-      <title>Gemini 4 Neon 优缺点全拆解：61分冲全球第三，为何换工具差3倍、账单反贵过Astra？</title>
-      <link>https://hyphentech.top/gemini-4-neon-pros-cons-review/</link>
-      <guid isPermaLink="true">https://hyphentech.top/gemini-4-neon-pros-cons-review/</guid>
-      <description>Google 正式推出由旗舰 Carbon 改造而来的中坚主力模型 Gemini 4 Neon。本文不跑主观小样，直接摊开 DeepMind 10 页模型卡、6 页评测方法白皮书与 Artificial Analysis、Zapier、CursorBench 4.1 三家独立榜单原页：拆清它如何在 60 分档拿下双冠并省下一半开销，又为何在通用工具里跌掉三倍、开满 xhigh 狂吐 2.83 亿词元导致单任务反贵过 GPT-6.2 Astra。</description>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-    <category>技术分享</category>
-    <category>Gemini 4 Neon</category>
-    <category>模型评测</category>
-    <category>Google Antigravity</category>
-    <category>GPT-6.2 Astra</category>
-    <category>成本</category>
-    <category>黑粉录屏</category>
-    </item>
-    <item>
-      <title>腾讯混元开源 Hy4 flash：每 token 只激活 11.3B 参数，本地部署现在要什么门槛</title>
-      <link>https://hyphentech.top/2026-11-18-official-79bf4392ad36/</link>
-      <guid isPermaLink="true">https://hyphentech.top/2026-11-18-official-79bf4392ad36/</guid>
-      <description>腾讯混元开源 Hy4 flash：每 token 只激活 11.3B 参数，本地部署现在要什么门槛</description>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
     <category>技术分享</category>
     <category>AI</category>
     <category>新锐模型</category>
