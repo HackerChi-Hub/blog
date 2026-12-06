@@ -4,12 +4,6 @@ slug: 2026-12-05-official-d3b8c8d1efcd-en
 status: published
 lang: en
 translation_of: 2026-12-05-official-d3b8c8d1efcd
-article_type: "model"
-cover_status: "generated_user_authorized"
-model_name: "Hy-Embodied-Apexio-1.0-nano-umt5"
-model_category: "AI大模型"
-model_stage: "官方发布"
-model_url: "https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-nano-umt5"
 translation_source: machine
 source_sha256: 581273b86b72d438
 date: 2026-12-05
@@ -23,6 +17,12 @@ tags:
 cover: "/obsidian-assets/2026-12-05-official-d3b8c8d1efcd/wordmark-wide-d020c491f832.jpg"
 brand_slogan: 
 legacy_paths: []
+article_type: "model"
+cover_status: "generated_user_authorized"
+model_name: "Hy-Embodied-Apexio-1.0-nano-umt5"
+model_category: "AI大模型"
+model_stage: "官方发布"
+model_url: "https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-nano-umt5"
 ---
 
 > [!info] Machine translation

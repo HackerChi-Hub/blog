@@ -3,8 +3,8 @@ title: "LocalBrain：Mac、Windows、Linux 的本地 AI 工作台"
 slug: localbrain-local-ai-box
 status: published
 date: 2026-08-30
-updated: 2026-12-05
-summary: "LocalBrain 2.5.6（Mac / Windows / Linux 三平台同步发版）上线 Qwen4-35B-A3B 优选去审查（Uncensored）双通道整包：Apple Silicon 原生 MLX oQ4e-mtp（dsif2012/Qwen4-35B-A3B-Uncensored-oQ4e-mtp，免 Python 远程代码风险、SSD 卸载后常驻约 20.9 GiB、完整保留 BF16 原生视觉与内置 MTP 投机头）与跨平台 Unsloth Dynamic 同构双分片 GGUF（SC117/Qwen4-35B-A3B-abliterated-UD-GGUF 全 5 档，中英双模正交消融零降智、内嵌跨平台 MTP 且 20B N-gram 免占独显显存）；同时包含 2.5.5 DocFactory 深度文章排版升级、并发子代理修复与双 RSS 新闻检索。"
+updated: 2026-12-06
+summary: "LocalBrain 2.5.7（Mac / Windows / Linux 三平台同步发版）正式上线 MiniCPM5 端侧智能体家族（15B-A2.5B 官方 DSpark 加速版实测 117.4–122.8 tok/s 与去审查版、0.69 GB 极速 MiniCPM5-1B GGUF、1.43 GB Apple 原生 MiniCPM5-2B MLX）、Google MedGemma 2（26B-A4B MoE / E4B 医学多模态，非临床科研用）与 AtomicChat Qwen4-35B-A3B 单文件去审查 GGUF（24.0–44.6 GB），同步升级 mlx-serve 26.12.2 与 llama.cpp b13024，并修复后缀命名 *-DSpark.gguf 草稿权重识别。"
 categories:
   - 资源分享
 tags:
@@ -13,6 +13,25 @@ tags:
 cover: https://hyphentech.top/obsidian-assets/localbrain-local-ai-box/cover-7a52f6d721.jpg
 legacy_paths: []
 ---
+
+## 2.5.7（Mac / Windows / Linux 三平台同步）· 正式上线 MiniCPM5 家族（15B-A2.5B DSpark / 1B GGUF / 2B MLX）、MedGemma 2 与单文件 Qwen4 去审查包，升级 mlx-serve 26.12.2 + llama.cpp b13024
+
+- **全平台正式上线 `MiniCPM5` 端侧智能体矩阵 + 官方 DSpark 投机加速**：
+  - **MiniCPM5 15B A2.5B · 端侧 MoE · DSpark**（[查看模型权重与用法：openbmb/MiniCPM5-15B-A2.5B-GGUF](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-GGUF)）与 **MiniCPM5 15B A2.5B 去审查 · AD 量化 GGUF**（[查看模型权重与用法：AtomicChat/MiniCPM5-15B-A2.5B-Uncensored-GGUF](https://huggingface.co/AtomicChat/MiniCPM5-15B-A2.5B-Uncensored-GGUF)，`IQ3_XXS` `5.87 GB` 至 `Q8_0` `15.97 GB` 共 5 档）：28 层稀疏混合专家（每词元仅激活 2.5B），支持 524K 长上下文与并行工具调用；16GB+ 统一内存单槽自动挂载配套 `MiniCPM5-15B-A2.5B-DSpark.gguf`（`n_max=4`），M5 Pro 64GB 实测代码生成由 `94.0` 提速至 **`117.4 tok/s`（`+24.9%`）**、思考数学由 `95.1` 提速至 **`122.8 tok/s`（`+29.1%`）**，前端自动下发官方推荐 `min_p=0` 防复读，并修复 `inference.rs` 对后缀命名 `*-DSpark.gguf` 草稿权重的附属文件识别。
+  - **MiniCPM5 1B · 极速端侧智能体 GGUF**（[查看模型权重与用法：openbmb/MiniCPM5-1B-GGUF](https://huggingface.co/openbmb/MiniCPM5-1B-GGUF)）与 **MiniCPM5 2B · Apple 原生 MLX**（[查看模型权重与用法：openbmb/MiniCPM5-2B-MLX](https://huggingface.co/openbmb/MiniCPM5-2B-MLX)）：`1B` 版 `Q4_K_M` 仅 **`0.69 GB`**（4GB/8GB 全平台老电脑也能秒开常驻并支持 131K 上下文、混合思考与工具调用）；`2B MLX` 版仅 **`1.43 GB`**，标准 `LlamaForCausalLM` 结构免远程代码直跑 macOS 13+ 全系 Apple Silicon。
+- **新增 3 款高价值精选模型 + 双推理引擎基线升级**：
+  - **Google MedGemma 2 医学多模态双规格（非临床科研与学习专用）**：上线 **MedGemma 2 26B A4B · 医学多模态 MoE**（[查看模型权重与用法：unsloth/medgemma-2-26B-A4B-it-GGUF](https://huggingface.co/unsloth/medgemma-2-26B-A4B-it-GGUF)，26B 总参每词元仅激活 3.8B + BF16 视觉）与 **MedGemma 2 E4B · 轻量医学多模态**（[查看模型权重与用法：unsloth/medgemma-2-E4B-it-GGUF](https://huggingface.co/unsloth/medgemma-2-E4B-it-GGUF)，`6.12 GB` 默认档即可在 8GB/16GB 笔记本离线完成医学文献与图像分析）。
+  - **Qwen4 35B A3B 去审查 · 单文件 AD 量化 · MTP**（[查看模型权重与用法：AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)）：单文件直封主干、20B N-gram 词表与内嵌 MTP 草稿头（免多分片管理），随附 BF16 视觉编码器，覆盖 `24.04 GB`（`AD-IQ2_XXS`，16GB 显卡 / 24GB 内存紧凑档）至 `44.56 GB`（`AD-Q5_K_M`）共 6 档。
+  - **双引擎升级**：受管 `mlx-serve` 升级至 **`26.12.2`**（`Qwen4-35B-A3B` 预填快 `10%`、并发解码快 `27%`、128K+ 长窗口支持 8K MTP 滑窗，并修复外置/慢速盘加载 Metal 看门狗超时），跨平台 `llama.cpp` 升级至 **`b13024`**（新增 MoE 冷专家流水线直读 I/O 优化，同时兼容已安装 `26.12.1` / `b12977` 免重复下载）。
+
+三平台 `2.5.7` 正式安装包与校验值（Windows 与 Linux 安装包完成 CI 静默安装与 `/health` 启动冒烟测试，并使用 Tauri 更新器私钥统一签名）：
+
+- **Apple Silicon Mac（`LocalBrain_2.5.7_aarch64.dmg`）**：`80,507,335` 字节（本地签名，未 Apple 公证），SHA-256：`a8e4f71f4f2d829b7b3a3d871a948670d255e43cc5e23889e9ac3ddfe9357b78`
+- **Windows x64（`LocalBrain_2.5.7_x64-setup.exe`）**：`43,547,226` 字节，SHA-256：`9f656062a0156cf1574cba5791888c860ea2bccc70a25a17bf955c0a8bf2acb8`
+- **Linux Debian amd64（`LocalBrain_2.5.7_amd64.deb`）**：`81,804,094` 字节，SHA-256：`42c4a5654453474c6b24f1f29fb5d951d080de9229b7f4bcb0ace7b53bdf99ee`
+- **Linux AppImage amd64（`LocalBrain_2.5.7_amd64.AppImage`）**：`159,566,328` 字节，SHA-256：`7e9c5e8c9b185ad434b83e974dd90239604759bebe61ac9dbd487f5afbc82407`
+
+[下载安装包：方寸智匣 LocalBrain Mac 2.5.7（Apple Silicon DMG）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_aarch64.dmg) · [下载安装包：方寸智匣 LocalBrain Windows x64 2.5.7（NSIS 安装程序）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_x64-setup.exe) · [下载安装包：方寸智匣 LocalBrain Linux Debian amd64 2.5.7（.deb）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_amd64.deb) · [下载安装包：方寸智匣 LocalBrain Linux AppImage amd64 2.5.7](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_amd64.AppImage) · [查看 SHA-256 校验文件](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/SHA256SUMS-2.5.7.txt) · [下载与更新：方寸智匣 LocalBrain 发行页](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest)
 
 ## 2.5.6（Mac / Windows / Linux 三平台同步）· 上线 Qwen4-35B-A3B 优选去审查双通道整包（Apple 原生 MLX oQ4e-mtp + 动态量化双分片 GGUF）
 

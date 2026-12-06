@@ -5,8 +5,8 @@ status: published
 lang: en
 translation_of: localbrain-local-ai-box
 date: 2026-09-28
-updated: 2026-12-05
-summary: "LocalBrain 2.5.6 (unified Mac / Windows / Linux release) ships dual best-in-class uncensored Qwen4-35B-A3B packs: native Apple Silicon MLX oQ4e-mtp (dsif2012/Qwen4-35B-A3B-Uncensored-oQ4e-mtp, zero Python remote-code execution, ~20.9 GiB resident RAM via SSD N-gram mmap, BF16 vision + built-in MTP) and cross-platform Unsloth Dynamic 2-shard GGUF (SC117/Qwen4-35B-A3B-abliterated-UD-GGUF across 5 tiers, bilingual dual-mode orthogonal ablation with zero PPL regression, embedded cross-platform MTP, and zero-VRAM SSD N-gram offloading), alongside 2.5.5's DocFactory editorial upgrade, parallel subagent fix, and dual-RSS news search."
+updated: 2026-12-06
+summary: "LocalBrain 2.5.7 (unified Mac / Windows / Linux release) officially ships the MiniCPM5 edge agent suite (MiniCPM5-15B-A2.5B Official + DSpark reaching 117.4–122.8 tok/s on M5 Pro alongside Uncensored AD GGUF, 0.69 GB ultra-light MiniCPM5-1B GGUF, and 1.43 GB native Apple MiniCPM5-2B MLX), Google MedGemma 2 (26B-A4B MoE & E4B medical multimodal VLMs for non-clinical research), and single-file AtomicChat Qwen4-35B-A3B Uncensored GGUF (24.0–44.6 GB), while upgrading mlx-serve to 26.12.2, upgrading llama.cpp to b13024, and fixing suffixed *-DSpark.gguf draft classification."
 categories:
   - Resources
 tags:
@@ -15,6 +15,25 @@ tags:
 cover: https://hyphentech.top/obsidian-assets/localbrain-local-ai-box/cover-7a52f6d721.jpg
 legacy_paths: []
 ---
+
+## 2.5.7 (Mac / Windows / Linux Unified Release) · Official MiniCPM5 Suite (15B-A2.5B DSpark / 1B GGUF / 2B MLX), Google MedGemma 2 & Single-File Qwen4 Uncensored, plus mlx-serve 26.12.2 + llama.cpp b13024
+
+- **Full-Platform `MiniCPM5` Edge Agent Lineup + Official DSpark Speculative Decoding**:
+  - **MiniCPM5 15B A2.5B · On-Device MoE · DSpark** ([Model weights & usage: openbmb/MiniCPM5-15B-A2.5B-GGUF](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-GGUF)) & **MiniCPM5 15B A2.5B Uncensored · AD GGUF** ([Model weights & usage: AtomicChat/MiniCPM5-15B-A2.5B-Uncensored-GGUF](https://huggingface.co/AtomicChat/MiniCPM5-15B-A2.5B-Uncensored-GGUF), `5.87 GB` `IQ3_XXS` to `15.97 GB` `Q8_0` across 5 tiers): 28-layer sparse MoE activating only 2.5B per token with 524K context and parallel tool calling; single-slot 16GB+ unified memory automatically attaches `MiniCPM5-15B-A2.5B-DSpark.gguf` (`n_max=4`), boosting M5 Pro 64GB codegen from `94.0` to **`117.4 tok/s` (`+24.9%`)** and thinking math from `95.1` to **`122.8 tok/s` (`+29.1%`)**, paired with automatic `min_p=0` anti-loop sampling and fixed `*-DSpark.gguf` auxiliary draft classification in `inference.rs`.
+  - **MiniCPM5 1B · Ultra-Light Edge Agent GGUF** ([Model weights & usage: openbmb/MiniCPM5-1B-GGUF](https://huggingface.co/openbmb/MiniCPM5-1B-GGUF)) & **MiniCPM5 2B · Native Apple MLX** ([Model weights & usage: openbmb/MiniCPM5-2B-MLX](https://huggingface.co/openbmb/MiniCPM5-2B-MLX)): `1B` `Q4_K_M` takes only **`0.69 GB`** for instant resident use on 4GB/8GB computers across all OSes (131K context, toggleable thinking, and tool calling), while `2B MLX` (`1.43 GB` 4-bit) uses standard `LlamaForCausalLM` weights with zero remote code on macOS 13+ Apple Silicon.
+- **Three High-Value Curated Model Additions + Dual Runtime Upgrades**:
+  - **Google MedGemma 2 Medical Multimodal VLMs (Non-Clinical Research & Study Only)**: Adds **MedGemma 2 26B A4B · Medical Multimodal MoE** ([Model weights & usage: unsloth/medgemma-2-26B-A4B-it-GGUF](https://huggingface.co/unsloth/medgemma-2-26B-A4B-it-GGUF), 26B total / 3.8B active on unmodified `gemma4` + BF16 vision) and **MedGemma 2 E4B · Compact Medical Multimodal** ([Model weights & usage: unsloth/medgemma-2-E4B-it-GGUF](https://huggingface.co/unsloth/medgemma-2-E4B-it-GGUF), `6.12 GB` default tier for offline medical literature & image study on 8GB/16GB laptops).
+  - **Qwen4 35B A3B Uncensored · Single-File AD GGUF · MTP** ([Model weights & usage: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)): Packs backbone, 20B N-gram table, and embedded MTP draft head into a single shard-free file paired with a BF16 vision encoder, spanning `24.04 GB` (`AD-IQ2_XXS` compact tier for 16GB GPUs / 24GB RAM) to `44.56 GB` (`AD-Q5_K_M`) across 6 tiers.
+  - **Dual Runtime Upgrades**: Managed **`mlx-serve`** upgrades to **`26.12.2`** (`10%` faster Qwen4 prefill, `27%` faster concurrent decode, 8K MTP history window past 128K context, and a Metal watchdog fix for external/slow drives), while cross-platform **`llama.cpp`** upgrades to **`b13024`** (pipelined direct I/O expert reads, retaining compatibility with installed `26.12.1` / `b12977` without forced re-downloads).
+
+Unified `2.5.7` desktop installers & SHA-256 checksums (Windows and Linux packages passed CI silent-install and `/health` startup smoke tests, signed with the Tauri updater key):
+
+- **Apple Silicon Mac (`LocalBrain_2.5.7_aarch64.dmg`)**: `80,507,335` bytes (ad-hoc signed, not Apple-notarized), SHA-256: `a8e4f71f4f2d829b7b3a3d871a948670d255e43cc5e23889e9ac3ddfe9357b78`
+- **Windows x64 (`LocalBrain_2.5.7_x64-setup.exe`)**: `43,547,226` bytes, SHA-256: `9f656062a0156cf1574cba5791888c860ea2bccc70a25a17bf955c0a8bf2acb8`
+- **Linux Debian amd64 (`LocalBrain_2.5.7_amd64.deb`)**: `81,804,094` bytes, SHA-256: `42c4a5654453474c6b24f1f29fb5d951d080de9229b7f4bcb0ace7b53bdf99ee`
+- **Linux AppImage amd64 (`LocalBrain_2.5.7_amd64.AppImage`)**: `159,566,328` bytes, SHA-256: `7e9c5e8c9b185ad434b83e974dd90239604759bebe61ac9dbd487f5afbc82407`
+
+[Download Installer: LocalBrain Mac 2.5.7 (Apple Silicon DMG)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_aarch64.dmg) · [Download Installer: LocalBrain Windows x64 2.5.7 (NSIS Setup)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_x64-setup.exe) · [Download Installer: LocalBrain Linux Debian amd64 2.5.7 (.deb)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_amd64.deb) · [Download Installer: LocalBrain Linux AppImage amd64 2.5.7](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_amd64.AppImage) · [SHA-256 Checksums](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/SHA256SUMS-2.5.7.txt) · [Downloads & updates: LocalBrain Releases](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest)
 
 ## 2.5.6 (Mac / Windows / Linux Unified Release) · Dual Best-in-Class Uncensored Qwen4-35B-A3B Packs (Native Apple MLX oQ4e-mtp + Dynamic 2-Shard GGUF)
 
