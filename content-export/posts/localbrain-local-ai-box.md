@@ -3,8 +3,8 @@ title: "LocalBrain：Mac、Windows、Linux 的本地 AI 工作台"
 slug: localbrain-local-ai-box
 status: published
 date: 2026-08-30
-updated: 2026-12-06
-summary: "LocalBrain 2.5.7（Mac / Windows / Linux 三平台同步发版）正式上线 MiniCPM5 端侧智能体家族（15B-A2.5B 官方 DSpark 加速版实测 117.4–122.8 tok/s 与去审查版、0.69 GB 极速 MiniCPM5-1B GGUF、1.43 GB Apple 原生 MiniCPM5-2B MLX）、Google MedGemma 2（26B-A4B MoE / E4B 医学多模态，非临床科研用）与 AtomicChat Qwen4-35B-A3B 单文件去审查 GGUF（24.0–44.6 GB），同步升级 mlx-serve 26.12.2 与 llama.cpp b13024，并修复后缀命名 *-DSpark.gguf 草稿权重识别。"
+updated: 2026-12-13
+summary: "LocalBrain 2.5.8（Mac / Windows / Linux 三平台同步发版）全面升级智能体内核至 DeepSeek Harness 0.3.0-rc.1（捆绑 Node.js 24.24.0 LTS，支持前缀缓存无损提醒注入与旧版会话零重放恢复）及五大受管推理引擎（llama.cpp b13171、mlx-serve 26.12.3、Sushi 1.9.3 解锁 qwen4_moe 并排除 38.15 GiB SSD N-gram 虚占内存、Splash 1.8.1、Prism b12368 与 Trivy 0.77.0），正式上线 Cohere Transcribe 2 极速零幻觉语音识别、Nanbeige4.3-3B 端侧全能推理、Swift-Qwen4-35B-A3B 低思考开销双版、Qwen4 Unbound v1.4、Qwen4 Sushi STQ 4bpw/3bpw 与 ACE-Music-V1-Flash 本地音乐生成。"
 categories:
   - 资源分享
 tags:
@@ -13,6 +13,28 @@ tags:
 cover: https://hyphentech.top/obsidian-assets/localbrain-local-ai-box/cover-7a52f6d721.jpg
 legacy_paths: []
 ---
+
+## 2.5.8（Mac / Windows / Linux 三平台同步）· DSH 0.3.0-rc.1 + Node 24.24.0 核心与五大推理引擎全面升级，正式上线 Cohere Transcribe 2、Nanbeige4.3-3B、Swift / Unbound / Sushi Qwen4 与 ACE-Music-V1-Flash
+
+- **嵌入式智能体内核 + 五大受管推理引擎与安全扫描器基线全量升级（向下兼容已装旧版）**：
+  - **DeepSeek Harness `0.3.0-rc.1`（`cordis 4.2.0`）+ `Node.js 24.24.0 LTS`**：内置智能体内核由 `0.2.2-rc.3` 升级至 **`0.3.0-rc.1`**，切换至独立拆分的 `dsh-session-store` / `dsh-session-data-persisted` 与 `dsh-tool-registry-native` 原生工具注册表；对话中途动态规则变更改为前缀缓存无损的 `<system-reminder>` 增量注入并在压缩/恢复后重折入 `system` 头，同时完整兼容 `0.1.5-rc.3`～`0.2.2-rc.3` 旧版会话 JSONL 检查点零重放崩溃恢复；捆绑 Node.js 同步升至 **`24.24.0 LTS`** 安全补丁版。
+  - **五大受管运行时同步升级**：跨平台 **`llama.cpp b13171`**（Mac Metal / Windows CUDA 12.4 / Windows CPU，提速 `Qwen4` GDN 线性注意力与 MoE 预取并原生支持 `Nanbeige4.3`）、Apple Silicon **`mlx-serve 26.12.3`**（优化 `oQ4e-mtp` 与 `Swift` 直答低思考开销下的 MTP 投机吞吐）、**`Sushi 1.9.3`**（提交 `5aa963c`，解锁 `qwen4_moe` 原生 STQ 超低比特量化并自动剔除 `38.15 GiB` 纯 NVMe SSD 直读 `ngram-*.safetensors` 词表虚占内存）、**`Splash 1.8.1`**、**`PrismML prism-b12368-cefef7c`** 与五平台离线安全扫描器 **`Trivy 0.77.0`**。
+- **新增 6 组重磅精选模型、刷新 `unsloth/Qwen4` 1207 MTP 修订版并正式打包 `Cohere Transcribe 2`**：
+  - **Nanbeige 4.3 3B · 端侧全能推理 GGUF**（[查看模型权重与用法：Nanbeige/Nanbeige4.3-3B-GGUF](https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF)）：南北阁最新 3B 端侧高密推理模型（`Q4_K_M` 仅 **`2.14 GB`**，覆盖 `Q4_K_M / Q6_K / Q8_0 / BF16` 四档），4GB/8GB 轻薄本即可流畅运行代码、数学与多轮工具调用。
+  - **Swift Qwen4 35B A3B 低思考开销双通道**：跨平台 **Swift Qwen4 35B A3B · 极速低思考 GGUF · MTP**（[查看模型权重与用法：ukisai/Swift-Qwen4-35B-A3B-GGUF](https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF)，`IQ2_XXS` 至 `Q8_K_XL` 共 7 档 + `mmproj-BF16` 视觉）与 Apple Silicon 原生 **Swift Qwen4 35B A3B · Apple 原生 MLX · MTP**（[查看模型权重与用法：mlx-community/Swift-Qwen4-35B-A3B-oQ4e-mtp](https://huggingface.co/mlx-community/Swift-Qwen4-35B-A3B-oQ4e-mtp)），大幅削减冗余思维链词元消耗，保留完整编程、看图、工具调用与 MTP 投机加速。
+  - **Qwen4 35B A3B Unbound v1.4 · 低拒答 RCO 量化 · MTP**（[查看模型权重与用法：nokeepai/Qwen4-35B-A3B-Unbound-GGUF](https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-GGUF)）：提供黎曼校准 `RCO-IQ3_XXS / RCO-IQ3_S` 至 `Q6_K` 共 7 档跨平台量化 + `mmproj-BF16` 视觉；同时将 `unsloth/Qwen4-35B-A3B-GGUF` 刷新至 `2026-12-07` 新版 MTP 修订（`3260a77d`）。
+  - **Qwen4 35B A3B · Sushi STQ 超低内存量化**（[查看 4bpw 权重与用法：beamster/Qwen4-35B-A3B-Sushi-STQ-4bpw](https://huggingface.co/beamster/Qwen4-35B-A3B-Sushi-STQ-4bpw) · [查看 3bpw 权重与用法：beamster/Qwen4-35B-A3B-Sushi-STQ-3bpw](https://huggingface.co/beamster/Qwen4-35B-A3B-Sushi-STQ-3bpw)）：Apple Silicon Sushi 1.9.3 原生 STQ 4 位/3 位量化包，主干常驻统一内存仅约 **`21.6 GiB`** / **`17.8 GiB`**，`38.15 GiB` N-gram 词表全程留驻 SSD 直读，让 24GB/32GB Mac 也能高速跑通 35B MoE。
+  - **ACE-Music V1 Flash · Apple 原生本地音乐生成**（[查看 8bit 权重与用法：mlx-community/ACE-Music-V1-Flash-8bit](https://huggingface.co/mlx-community/ACE-Music-V1-Flash-8bit) · [查看 4bit 权重与用法：mlx-community/ACE-Music-V1-Flash-4bit](https://huggingface.co/mlx-community/ACE-Music-V1-Flash-4bit)）：8bit（`8.72 GB`）与 4bit（`5.65 GB`）双档极速本地编曲与人声歌曲生成模型，直接联动主页音乐选择器。
+  - **Cohere Transcribe 2 原生 Apple MLX 语音识别正式随包上线**（[查看 2B 权重与用法：mlx-community/cohere-transcribe-2.0-8bit](https://huggingface.co/mlx-community/cohere-transcribe-2.0-8bit) · [查看 450M Nano 权重与用法：mlx-community/cohere-transcribe-2.0-nano-8bit](https://huggingface.co/mlx-community/cohere-transcribe-2.0-nano-8bit)）：支持 14 语识别、词级时间戳与原样/去口癖双模式；M5 Pro 64GB 实测 60 秒中文干声分别仅需 **`0.87s`（`69.0×` 实时）** 与 **`0.41s`（`147.5×` 实时）**，30 秒纯静默底噪 **`0` 字零幻觉**。
+
+三平台 `2.5.8` 正式安装包与校验值（Windows 与 Linux 安装包完成 CI 静默安装与 `/health` 启动冒烟测试，并使用 Tauri 更新器私钥统一签名）：
+
+- **Apple Silicon Mac（`LocalBrain_2.5.8_aarch64.dmg`）**：`82,747,863` 字节（本地签名，未 Apple 公证），SHA-256：`47723f13f004cc70ad7ae02845ad9658f8dde6c581997bc19ded08b4bb1e276e`
+- **Windows x64（`LocalBrain_2.5.8_x64-setup.exe`）**：`44,517,548` 字节，SHA-256：`d042d18f032977621fd3cd5f76744c2eba3ac8d262b0124c86b35d033487622d`
+- **Linux Debian amd64（`LocalBrain_2.5.8_amd64.deb`）**：`84,013,816` 字节，SHA-256：`1bb92c05fa35d28427a6ec4605f9866b4bfea2a5442f1d5bd9906e757bce619a`
+- **Linux AppImage amd64（`LocalBrain_2.5.8_amd64.AppImage`）**：`161,393,144` 字节，SHA-256：`44dbbd26df8e01992c009af4dec18f370335914d326489bbd2997015029b3f3f`
+
+[下载安装包：方寸智匣 LocalBrain Mac 2.5.8（Apple Silicon DMG）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_aarch64.dmg) · [下载安装包：方寸智匣 LocalBrain Windows x64 2.5.8（NSIS 安装程序）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_x64-setup.exe) · [下载安装包：方寸智匣 LocalBrain Linux Debian amd64 2.5.8（.deb）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_amd64.deb) · [下载安装包：方寸智匣 LocalBrain Linux AppImage amd64 2.5.8](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_amd64.AppImage) · [查看 SHA-256 校验文件](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/SHA256SUMS-2.5.8.txt) · [下载与更新：方寸智匣 LocalBrain 发行页](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest)
 
 ## 2.5.7（Mac / Windows / Linux 三平台同步）· 正式上线 MiniCPM5 家族（15B-A2.5B DSpark / 1B GGUF / 2B MLX）、MedGemma 2 与单文件 Qwen4 去审查包，升级 mlx-serve 26.12.2 + llama.cpp b13024
 

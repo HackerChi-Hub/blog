@@ -5,8 +5,8 @@ status: published
 lang: en
 translation_of: localbrain-local-ai-box
 date: 2026-09-28
-updated: 2026-12-06
-summary: "LocalBrain 2.5.7 (unified Mac / Windows / Linux release) officially ships the MiniCPM5 edge agent suite (MiniCPM5-15B-A2.5B Official + DSpark reaching 117.4–122.8 tok/s on M5 Pro alongside Uncensored AD GGUF, 0.69 GB ultra-light MiniCPM5-1B GGUF, and 1.43 GB native Apple MiniCPM5-2B MLX), Google MedGemma 2 (26B-A4B MoE & E4B medical multimodal VLMs for non-clinical research), and single-file AtomicChat Qwen4-35B-A3B Uncensored GGUF (24.0–44.6 GB), while upgrading mlx-serve to 26.12.2, upgrading llama.cpp to b13024, and fixing suffixed *-DSpark.gguf draft classification."
+updated: 2026-12-13
+summary: "LocalBrain 2.5.8 (unified Mac / Windows / Linux release) upgrades the embedded agent core to DeepSeek Harness 0.3.0-rc.1 on Node.js 24.24.0 LTS alongside five managed runtimes (llama.cpp b13171, mlx-serve 26.12.3, Sushi 1.9.3 unlocking qwen4_moe while excluding 38.15 GiB SSD-direct N-gram shards from RAM accounting, Splash 1.8.1, Prism b12368, and Trivy 0.77.0), while shipping Cohere Transcribe 2 zero-hallucination MLX ASR, Nanbeige4.3-3B edge reasoning, Swift-Qwen4-35B-A3B low-thinking-overhead packs, Qwen4 Unbound v1.4, Qwen4 Sushi STQ 4bpw/3bpw, and ACE-Music-V1-Flash local music generation."
 categories:
   - Resources
 tags:
@@ -15,6 +15,28 @@ tags:
 cover: https://hyphentech.top/obsidian-assets/localbrain-local-ai-box/cover-7a52f6d721.jpg
 legacy_paths: []
 ---
+
+## 2.5.8 (Mac / Windows / Linux Unified Release) · DeepSeek Harness 0.3.0-rc.1 + Node 24.24.0 Core & Five Managed Runtime Upgrades, plus Cohere Transcribe 2, Nanbeige4.3-3B, Swift / Unbound / Sushi Qwen4 & ACE-Music-V1-Flash
+
+- **Embedded Agent Core + Five Managed Runtime & Security Baseline Upgrades (Backward-Compatible)**:
+  - **DeepSeek Harness `0.3.0-rc.1` (`cordis 4.2.0`) + `Node.js 24.24.0 LTS`**: Upgrades LocalBrain's embedded agent runtime from `0.2.2-rc.3` to **`0.3.0-rc.1`**, adopting split `dsh-session-store` / `dsh-session-data-persisted` services and `dsh-tool-registry-native`; switches mid-turn rule changes to prefix-cache-friendly `<system-reminder>` deltas folded back into the `system` head after compaction/resume, while preserving zero-replay crash recovery across `0.1.5-rc.3`–`0.2.2-rc.3` checkpoints on **`Node.js 24.24.0 LTS`**.
+  - **Five Managed Runtimes & Scanner Upgraded**: Cross-platform **`llama.cpp b13171`** (Mac Metal / Windows CUDA 12.4 / Windows CPU, faster `Qwen4` GDN linear attention + MoE prefetch and native `Nanbeige4.3`), Apple Silicon **`mlx-serve 26.12.3`**, **`Sushi 1.9.3`** (commit `5aa963c`, unlocking `qwen4_moe` STQ ultra-low-bit inference and excluding `38.15 GiB` SSD-direct `ngram-*.safetensors` shards from unified-memory estimates), **`Splash 1.8.1`**, **`PrismML prism-b12368-cefef7c`**, and 5-platform **`Trivy 0.77.0`**.
+- **Six Curated Model Additions, `unsloth/Qwen4` 1207 MTP Refresh & Official `Cohere Transcribe 2` Release**:
+  - **Nanbeige 4.3 3B · Edge All-Rounder Reasoning GGUF** ([Model weights & usage: Nanbeige/Nanbeige4.3-3B-GGUF](https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF)): Compact 3B reasoning & agent model (`Q4_K_M` takes only **`2.14 GB`**, spanning `Q4_K_M / Q6_K / Q8_0 / BF16`), delivering strong coding, math, and multi-turn tool calling on 4GB/8GB laptops.
+  - **Swift Qwen4 35B A3B Low-Thinking-Overhead Dual Packs**: Cross-platform **Swift Qwen4 35B A3B · Low-Thinking GGUF · MTP** ([Model weights & usage: ukisai/Swift-Qwen4-35B-A3B-GGUF](https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF), 7 tiers from `IQ2_XXS` to `Q8_K_XL` + `mmproj-BF16` vision) and native Apple Silicon **Swift Qwen4 35B A3B · Native Apple MLX · MTP** ([Model weights & usage: mlx-community/Swift-Qwen4-35B-A3B-oQ4e-mtp](https://huggingface.co/mlx-community/Swift-Qwen4-35B-A3B-oQ4e-mtp)), drastically cutting thinking-chain token burn while preserving coding, vision, tool calling, and MTP acceleration.
+  - **Qwen4 35B A3B Unbound v1.4 · Low-Refusal RCO GGUF · MTP** ([Model weights & usage: nokeepai/Qwen4-35B-A3B-Unbound-GGUF](https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-GGUF)): Spans Riemannian-calibrated `RCO-IQ3_XXS / RCO-IQ3_S` to `Q6_K` across 7 tiers + `mmproj-BF16` vision; refreshes `unsloth/Qwen4-35B-A3B-GGUF` to its `2026-12-07` MTP revision (`3260a77d`).
+  - **Qwen4 35B A3B · Sushi STQ Ultra-Low-Memory Packs** ([4bpw weights & usage: beamster/Qwen4-35B-A3B-Sushi-STQ-4bpw](https://huggingface.co/beamster/Qwen4-35B-A3B-Sushi-STQ-4bpw) · [3bpw weights & usage: beamster/Qwen4-35B-A3B-Sushi-STQ-3bpw](https://huggingface.co/beamster/Qwen4-35B-A3B-Sushi-STQ-3bpw)): Native Apple Silicon Sushi 1.9.3 STQ 4-bit/3-bit packs needing only ~**`21.6 GiB`** / **`17.8 GiB`** resident unified memory while streaming `38.15 GiB` N-gram shards directly from NVMe SSD for 24GB/32GB Macs.
+  - **ACE-Music V1 Flash · Native Apple MLX Music Generation** ([8bit weights & usage: mlx-community/ACE-Music-V1-Flash-8bit](https://huggingface.co/mlx-community/ACE-Music-V1-Flash-8bit) · [4bit weights & usage: mlx-community/ACE-Music-V1-Flash-4bit](https://huggingface.co/mlx-community/ACE-Music-V1-Flash-4bit)): Dual-tier 8bit (`8.72 GB`) and 4bit (`5.65 GB`) local music and vocal arrangement models integrated into the Home music selector.
+  - **Cohere Transcribe 2 Native Apple MLX ASR Officially Shipped** ([2B weights & usage: mlx-community/cohere-transcribe-2.0-8bit](https://huggingface.co/mlx-community/cohere-transcribe-2.0-8bit) · [450M Nano weights & usage: mlx-community/cohere-transcribe-2.0-nano-8bit](https://huggingface.co/mlx-community/cohere-transcribe-2.0-nano-8bit)): 14-language ASR with word-level timestamps and verbatim/clean modes; M5 Pro 64GB benchmarks finish 60s Mandarin audio in **`0.87s` (`69.0×` real-time)** and **`0.41s` (`147.5×` real-time)** respectively with **`0` hallucinated chars** across 30s ambient silence.
+
+Unified `2.5.8` desktop installers & SHA-256 checksums (Windows and Linux packages passed CI silent-install and `/health` startup smoke tests, signed with the Tauri updater key):
+
+- **Apple Silicon Mac (`LocalBrain_2.5.8_aarch64.dmg`)**: `82,747,863` bytes (ad-hoc signed, not Apple-notarized), SHA-256: `47723f13f004cc70ad7ae02845ad9658f8dde6c581997bc19ded08b4bb1e276e`
+- **Windows x64 (`LocalBrain_2.5.8_x64-setup.exe`)**: `44,517,548` bytes, SHA-256: `d042d18f032977621fd3cd5f76744c2eba3ac8d262b0124c86b35d033487622d`
+- **Linux Debian amd64 (`LocalBrain_2.5.8_amd64.deb`)**: `84,013,816` bytes, SHA-256: `1bb92c05fa35d28427a6ec4605f9866b4bfea2a5442f1d5bd9906e757bce619a`
+- **Linux AppImage amd64 (`LocalBrain_2.5.8_amd64.AppImage`)**: `161,393,144` bytes, SHA-256: `44dbbd26df8e01992c009af4dec18f370335914d326489bbd2997015029b3f3f`
+
+[Download Installer: LocalBrain Mac 2.5.8 (Apple Silicon DMG)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_aarch64.dmg) · [Download Installer: LocalBrain Windows x64 2.5.8 (NSIS Setup)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_x64-setup.exe) · [Download Installer: LocalBrain Linux Debian amd64 2.5.8 (.deb)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_amd64.deb) · [Download Installer: LocalBrain Linux AppImage amd64 2.5.8](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_amd64.AppImage) · [SHA-256 Checksums](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/SHA256SUMS-2.5.8.txt) · [Downloads & updates: LocalBrain Releases](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest)
 
 ## 2.5.7 (Mac / Windows / Linux Unified Release) · Official MiniCPM5 Suite (15B-A2.5B DSpark / 1B GGUF / 2B MLX), Google MedGemma 2 & Single-File Qwen4 Uncensored, plus mlx-serve 26.12.2 + llama.cpp b13024
 
