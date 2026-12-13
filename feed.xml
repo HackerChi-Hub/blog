@@ -5,11 +5,41 @@
     <link>https://hyphentech.top</link>
     <description>让AI成为你的超能力。黑粉科技记录本地部署、免费白嫖与自制软件的真实实测。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 11:43:37 GMT</lastBuildDate>
-    <pubDate>Sun, 06 Dec 2026 11:43:37 GMT</pubDate>
+    <lastBuildDate>Sun, 13 Dec 2026 20:33:08 GMT</lastBuildDate>
+    <pubDate>Sun, 13 Dec 2026 20:33:08 GMT</pubDate>
     <ttl>60</ttl>
     <atom:link href="https://hyphentech.top/feed.xml" rel="self" type="application/rss+xml" />
     <generator>Next.js RSS Generator</generator>
+    <item>
+      <title>Mac本地看图少占空间：腾讯口袋模型4位版怎么选</title>
+      <link>https://hyphentech.top/2026-12-09-official-59846f69167b/</link>
+      <guid isPermaLink="true">https://hyphentech.top/2026-12-09-official-59846f69167b/</guid>
+      <description>腾讯口袋模型新增苹果芯片量化版，下载体积更紧凑，但任务效果与运行条件仍要分开看。</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    <category>技术分享</category>
+    <category>AI</category>
+    <category>新锐模型</category>
+    </item>
+    <item>
+      <title>直接做判断，不写长回答：腾讯 WeMM-Decision-9B 有何用？</title>
+      <link>https://hyphentech.top/2026-12-07-official-67678eef7cdc/</link>
+      <guid isPermaLink="true">https://hyphentech.top/2026-12-07-official-67678eef7cdc/</guid>
+      <description>直接做判断，不写长回答：腾讯 WeMM-Decision-9B 有何用？</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    <category>技术分享</category>
+    <category>AI</category>
+    <category>新锐模型</category>
+    </item>
+    <item>
+      <title>自动化别再等长回答：腾讯这款决策模型怎么用？</title>
+      <link>https://hyphentech.top/2026-12-07-official-7eed5254e2c9/</link>
+      <guid isPermaLink="true">https://hyphentech.top/2026-12-07-official-7eed5254e2c9/</guid>
+      <description>腾讯这款模型直接输出选择、判断和评分，但接入前得看清显存、访问条件与验收方法。</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    <category>技术分享</category>
+    <category>AI</category>
+    <category>新锐模型</category>
+    </item>
     <item>
       <title>只激活3B，推荐80GB显存：腾讯决策模型适合谁</title>
       <link>https://hyphentech.top/2026-12-06-official-d316f264af0e/</link>
@@ -184,36 +214,6 @@
     <category>技术分享</category>
     <category>AI</category>
     <category>热点速递</category>
-    </item>
-    <item>
-      <title>腾讯WeMM-Video-9B能同时看画面、听原声，接入前要准备什么？</title>
-      <link>https://hyphentech.top/2026-11-22-official-f70f1895e086/</link>
-      <guid isPermaLink="true">https://hyphentech.top/2026-11-22-official-f70f1895e086/</guid>
-      <description>官方已列出权重与部署方法，但视频原声需要明确接入，运行环境也有补丁要求。</description>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-    <category>技术分享</category>
-    <category>AI</category>
-    <category>新锐模型</category>
-    </item>
-    <item>
-      <title>腾讯WeMM-Video能连画面带声音理解视频，部署前该看哪些条件？</title>
-      <link>https://hyphentech.top/2026-11-22-official-54156d2227e5/</link>
-      <guid isPermaLink="true">https://hyphentech.top/2026-11-22-official-54156d2227e5/</guid>
-      <description>腾讯WeMM-Video能连画面带声音理解视频，部署前该看哪些条件？</description>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-    <category>技术分享</category>
-    <category>AI</category>
-    <category>新锐模型</category>
-    </item>
-    <item>
-      <title>腾讯WeMM-Video-4B能结合画面与原声理解视频，部署前要确认什么？</title>
-      <link>https://hyphentech.top/2026-11-21-official-6a1fa8a670ef/</link>
-      <guid isPermaLink="true">https://hyphentech.top/2026-11-21-official-6a1fa8a670ef/</guid>
-      <description>腾讯WeMM-Video-4B能结合画面与原声理解视频，部署前要确认什么？</description>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
-    <category>技术分享</category>
-    <category>AI</category>
-    <category>新锐模型</category>
     </item>
   </channel>
 </rss>
