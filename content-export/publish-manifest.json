@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "private-obsidian-vault",
-  "content_sha256": "04def68d1e9c08fd6be0b7be0b6db1a91af0d0b537a725b34ccc1e14bc7bf1f0",
-  "published_post_count": 311,
+  "content_sha256": "d1d4391297a79cc0d0e69b845ca231b3b47d2555311ea60d5a90babbbd32f19b",
+  "published_post_count": 351,
   "posts": [
     {
       "file": "posts/2026-10-07-official-b31ed069464a-en.md",
@@ -651,7 +651,7 @@
       "legacy_paths": [],
       "translation_of": "2026-12-07-official-67678eef7cdc",
       "lang": "en",
-      "sha256": "134295859b2b64a77d2128955be9b2c9cb9d477bbb98c6eb49c2caee6f895373"
+      "sha256": "dd18bf768d14dba6277086c0cbb39f68d7bee74fc90eb38334e03f02d4b0dc20"
     },
     {
       "file": "posts/2026-12-07-official-67678eef7cdc.md",
@@ -667,7 +667,7 @@
       "legacy_paths": [],
       "translation_of": "2026-12-07-official-7eed5254e2c9",
       "lang": "en",
-      "sha256": "cd7473c6fdea5181a5ed3dcfa6832d8402577867f1e305fd90ff5208d03fe9d7"
+      "sha256": "f40db12875a0d9a8ecdb8150c2ffe1df703cd6e2ec1b177116e53b02f96d487b"
     },
     {
       "file": "posts/2026-12-07-official-7eed5254e2c9.md",
@@ -683,7 +683,7 @@
       "legacy_paths": [],
       "translation_of": "2026-12-09-official-59846f69167b",
       "lang": "en",
-      "sha256": "fc8640ce5001bfa60328d524287fec9e433092e30674c5c9da0b5526705400b2"
+      "sha256": "4955ab006eab21f5c54e0b27e8dde2c5514830e7994e130ac65379a220d97f6a"
     },
     {
       "file": "posts/2026-12-09-official-59846f69167b.md",
@@ -933,20 +933,196 @@
       "sha256": "18feab2d51abade7ef6c29ab1ded7bd2316ba1ca9fc79d2fb5cd6d52cc3c06b8"
     },
     {
+      "file": "posts/ai-intrusion-108-ep02-indirect-injection-en.md",
+      "slug": "ai-intrusion-108-ep02-indirect-injection-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "ai-intrusion-108-ep02-indirect-injection",
+      "lang": "en",
+      "sha256": "9fef637ceac9ff91ffb8d62ddeda05c95432f7eed4323146f5f4f4eda5d0cf6d"
+    },
+    {
+      "file": "posts/ai-intrusion-108-ep02-indirect-injection.md",
+      "slug": "ai-intrusion-108-ep02-indirect-injection",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "28aa21bcb75ac23a70ab5c7e717f3f82e93e4d09a01bbe4b4d70a097ceb17e1f"
+    },
+    {
+      "file": "posts/ai-intrusion-108-ep03-mcp-rugpull-en.md",
+      "slug": "ai-intrusion-108-ep03-mcp-rugpull-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "ai-intrusion-108-ep03-mcp-rugpull",
+      "lang": "en",
+      "sha256": "bc3c026b97d8814496ca11a1c76917951e046ae4c59eda661a8128efc707c7be"
+    },
+    {
+      "file": "posts/ai-intrusion-108-ep03-mcp-rugpull.md",
+      "slug": "ai-intrusion-108-ep03-mcp-rugpull",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "bfe855da4e32d493163d487d0e73b76f7e0db5021a85ae1242250517e4cffc61"
+    },
+    {
+      "file": "posts/ai-intrusion-108-ep04-slopsquatting-en.md",
+      "slug": "ai-intrusion-108-ep04-slopsquatting-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "ai-intrusion-108-ep04-slopsquatting",
+      "lang": "en",
+      "sha256": "37ff2268c270391708348c8b212339b4bd5023bc4c48b645f129615f8883c8fe"
+    },
+    {
+      "file": "posts/ai-intrusion-108-ep04-slopsquatting.md",
+      "slug": "ai-intrusion-108-ep04-slopsquatting",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "a7e7127e8910b652f67629d78a5534a5d68180323c8749ff2009074c0cbbee7c"
+    },
+    {
+      "file": "posts/ai-intrusion-108-ep05-test-tampering-en.md",
+      "slug": "ai-intrusion-108-ep05-test-tampering-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "ai-intrusion-108-ep05-test-tampering",
+      "lang": "en",
+      "sha256": "45ffb5cdd79177c483cf01d75ff090482e54034d849aef647bbf96508c7d46d9"
+    },
+    {
+      "file": "posts/ai-intrusion-108-ep05-test-tampering.md",
+      "slug": "ai-intrusion-108-ep05-test-tampering",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "0937ec758dbf5ee51bb1132e251cae7e30567cdff1fccf269cbff5232471f0c0"
+    },
+    {
+      "file": "posts/ai-intrusion-108-ep06-ide-config-pollution-en.md",
+      "slug": "ai-intrusion-108-ep06-ide-config-pollution-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "ai-intrusion-108-ep06-ide-config-pollution",
+      "lang": "en",
+      "sha256": "670c1616298a44599e0ed1b403ee93988cfd06cc5bc7f55e65d2d9503a16580a"
+    },
+    {
+      "file": "posts/ai-intrusion-108-ep06-ide-config-pollution.md",
+      "slug": "ai-intrusion-108-ep06-ide-config-pollution",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "7fa5828354673059a1aaeccc6d4e01c87f31ef48556fce6dd9872d2e5e9c2f9d"
+    },
+    {
+      "file": "posts/ai-intrusion-108-ep07-aiops-hmac-gate-en.md",
+      "slug": "ai-intrusion-108-ep07-aiops-hmac-gate-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "ai-intrusion-108-ep07-aiops-hmac-gate",
+      "lang": "en",
+      "sha256": "a3343398f338e00a1a20109fabad814fbc41fed7167507715b4a3b198552b5ae"
+    },
+    {
+      "file": "posts/ai-intrusion-108-ep07-aiops-hmac-gate.md",
+      "slug": "ai-intrusion-108-ep07-aiops-hmac-gate",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "e4b533d7f4be79b9324df26e4ecc748001008eb497abe881a583b93b3a09b950"
+    },
+    {
       "file": "posts/ai-intrusion-108-ep08-pdf-hidden-text-en.md",
       "slug": "ai-intrusion-108-ep08-pdf-hidden-text-en",
       "article_type": "article",
       "legacy_paths": [],
       "translation_of": "ai-intrusion-108-ep08-pdf-hidden-text",
       "lang": "en",
-      "sha256": "d25f7672f69157bf9cf2148dc98fd2da7831b30fdcb02059541ce4aee6dedc9c"
+      "sha256": "e2c8dfe76eef6eb8e032f735b47819fca645f34f4a019b09858e158f229d62aa"
     },
     {
       "file": "posts/ai-intrusion-108-ep08-pdf-hidden-text.md",
       "slug": "ai-intrusion-108-ep08-pdf-hidden-text",
       "article_type": "article",
       "legacy_paths": [],
-      "sha256": "8c83d84ef238793731c3bb04500696837f5f1acb8be8c50775ba6e0c0fcc2191"
+      "sha256": "e07a81ebaecb3f3bd0cef0a24e611fea0117ae82b4affb0c05e571ade107017f"
+    },
+    {
+      "file": "posts/ai-intrusion-108-ep09-unicode-rules-backdoor-en.md",
+      "slug": "ai-intrusion-108-ep09-unicode-rules-backdoor-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "ai-intrusion-108-ep09-unicode-rules-backdoor",
+      "lang": "en",
+      "sha256": "022df9b9b8cb5c25813bcc2a1ba77ec07d254c130f06233cdb0e35e49fcb07a4"
+    },
+    {
+      "file": "posts/ai-intrusion-108-ep09-unicode-rules-backdoor.md",
+      "slug": "ai-intrusion-108-ep09-unicode-rules-backdoor",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "2dfbe32bb9a55bec4e31ee16c27c43311463d834da8ee515592173ebae9244fa"
+    },
+    {
+      "file": "posts/ai-intrusion-108-ep10-sqlite-p2sql-view-en.md",
+      "slug": "ai-intrusion-108-ep10-sqlite-p2sql-view-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "ai-intrusion-108-ep10-sqlite-p2sql-view",
+      "lang": "en",
+      "sha256": "180ecafab69ef28c6ed725c46d8f348fa83054780ec5b4118576f5ec8064e987"
+    },
+    {
+      "file": "posts/ai-intrusion-108-ep10-sqlite-p2sql-view.md",
+      "slug": "ai-intrusion-108-ep10-sqlite-p2sql-view",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "a9cf50a2c4983a5091f525e27f8deae30d3357ff1ab98e8c2931fe1c088fbbbc"
+    },
+    {
+      "file": "posts/ai-intrusion-108-ep11-poisoned-rag-memory-en.md",
+      "slug": "ai-intrusion-108-ep11-poisoned-rag-memory-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "ai-intrusion-108-ep11-poisoned-rag-memory",
+      "lang": "en",
+      "sha256": "636691fb70a7e7f8288ce22f8cf1892d08ae9dafea02296391b88cec8db0ddda"
+    },
+    {
+      "file": "posts/ai-intrusion-108-ep11-poisoned-rag-memory.md",
+      "slug": "ai-intrusion-108-ep11-poisoned-rag-memory",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "98422028931f2c1fb078c00e08bf464056e396c5ae8b72a2ec6fca5961a8be66"
+    },
+    {
+      "file": "posts/ai-intrusion-108-ep12-pickle-safetensors-en.md",
+      "slug": "ai-intrusion-108-ep12-pickle-safetensors-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "ai-intrusion-108-ep12-pickle-safetensors",
+      "lang": "en",
+      "sha256": "9b4d4cdf35c9f80916cc0544abd19f857df522753f398a325b7fe0c4fdb66356"
+    },
+    {
+      "file": "posts/ai-intrusion-108-ep12-pickle-safetensors.md",
+      "slug": "ai-intrusion-108-ep12-pickle-safetensors",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "0d3b3c7837759d0878104d30c9d32a0123859858c0bcdaa4bac990c951774d1f"
+    },
+    {
+      "file": "posts/ai-intrusion-108-ep13-camel-architecture-en.md",
+      "slug": "ai-intrusion-108-ep13-camel-architecture-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "ai-intrusion-108-ep13-camel-architecture",
+      "lang": "en",
+      "sha256": "f902d7c50edbf4c2efa6161a1acc847ba6d6fafc0dfecc7c790b16fb23d1b020"
+    },
+    {
+      "file": "posts/ai-intrusion-108-ep13-camel-architecture.md",
+      "slug": "ai-intrusion-108-ep13-camel-architecture",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "95e1559d47552389a918e4b83b6792dea3552fd71ed05dd3dd087c3cf1c6ecd0"
     },
     {
       "file": "posts/ai-logo-brand-assets-workflow-en.md",
@@ -979,6 +1155,22 @@
       "article_type": "article",
       "legacy_paths": [],
       "sha256": "fd62f7fbd4d9e0cbb1b34955d843efbf6c3a088c87337ea4dcfe8601f9fa17e4"
+    },
+    {
+      "file": "posts/anti-ai-scraping-training-truth-en.md",
+      "slug": "anti-ai-scraping-training-truth-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "anti-ai-scraping-training-truth",
+      "lang": "en",
+      "sha256": "53e3f3c82ec21bbbe3872eb68ef30dc919c22b92e7e1cb0c5bdb579efade297e"
+    },
+    {
+      "file": "posts/anti-ai-scraping-training-truth.md",
+      "slug": "anti-ai-scraping-training-truth",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "2df6c6cedbdb37cfc98267d84c91f6600e040f1ac2d1e37314ee0827e43f461f"
     },
     {
       "file": "posts/api-relay-blackbox-audit-2026-en.md",
@@ -1476,6 +1668,70 @@
       "article_type": "article",
       "legacy_paths": [],
       "sha256": "18362b2e664774826431dcff8735a4fe3820f4014aee1d097d13b73107c7ad9e"
+    },
+    {
+      "file": "posts/hacker-archaeology-ep03-network-worms-en.md",
+      "slug": "hacker-archaeology-ep03-network-worms-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "hacker-archaeology-ep03-network-worms",
+      "lang": "en",
+      "sha256": "9d677bf4d6305d6006cc9b2fe315b2bcff14682a2811eb448b9d9327822c29d7"
+    },
+    {
+      "file": "posts/hacker-archaeology-ep03-network-worms.md",
+      "slug": "hacker-archaeology-ep03-network-worms",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "3e2562b316e4d16c2f4bff5032441a51c6f991fda11eefe067ee65a3cb1fad7b"
+    },
+    {
+      "file": "posts/hacker-archaeology-ep04-hardware-implants-en.md",
+      "slug": "hacker-archaeology-ep04-hardware-implants-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "hacker-archaeology-ep04-hardware-implants",
+      "lang": "en",
+      "sha256": "c69e4c0848cf5f7f2bfe0769e1429a7cc2225494d5de5c4096a21ea5fc641a42"
+    },
+    {
+      "file": "posts/hacker-archaeology-ep04-hardware-implants.md",
+      "slug": "hacker-archaeology-ep04-hardware-implants",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "09957c18d8292b5499e4d35b1cec0b949ad8f190187dc02c064f2c98f59fea04"
+    },
+    {
+      "file": "posts/hacker-archaeology-ep05-zero-day-zero-click-en.md",
+      "slug": "hacker-archaeology-ep05-zero-day-zero-click-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "hacker-archaeology-ep05-zero-day-zero-click",
+      "lang": "en",
+      "sha256": "0e9599227992556d1640a2226fe790dd5585c099ae854f8fb8970d860a20c26c"
+    },
+    {
+      "file": "posts/hacker-archaeology-ep05-zero-day-zero-click.md",
+      "slug": "hacker-archaeology-ep05-zero-day-zero-click",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "19a82a2ff5d1ebec187d7a39fc7e0d0499d24138ab1133a98e439fdafb70f6c0"
+    },
+    {
+      "file": "posts/how-to-spot-ai-text-image-video-en.md",
+      "slug": "how-to-spot-ai-text-image-video-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "how-to-spot-ai-text-image-video",
+      "lang": "en",
+      "sha256": "a5651dafa978f6c0421be647d90a138ebbfeb89f1539365a416de33655260145"
+    },
+    {
+      "file": "posts/how-to-spot-ai-text-image-video.md",
+      "slug": "how-to-spot-ai-text-image-video",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "4bfd889fa3789c47fdd332d8203a844152a43bf6595e99cea6dbcc2020347be6"
     },
     {
       "file": "posts/huawei-tau-law-2026-en.md",
@@ -2000,6 +2256,22 @@
       "sha256": "18f8fde34c12f4fd5d55db0f79673e3dfb6be1ef04c4afdde623ac82d6b49ed6"
     },
     {
+      "file": "posts/minicpm5-15b-a2-5b-local-review-en.md",
+      "slug": "minicpm5-15b-a2-5b-local-review-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "minicpm5-15b-a2-5b-local-review",
+      "lang": "en",
+      "sha256": "f8c52f1460484c7e4ddc411521f557591ac9ac1edb1dab08497e6b73be8d276a"
+    },
+    {
+      "file": "posts/minicpm5-15b-a2-5b-local-review.md",
+      "slug": "minicpm5-15b-a2-5b-local-review",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "dfb10184d235d411ccb3c72d940ad9ce78f20fd71dae391dee2e9d4c85e96c65"
+    },
+    {
       "file": "posts/minicpm5-2b-localbrain-en.md",
       "slug": "minicpm5-2b-localbrain-en",
       "article_type": "article",
@@ -2030,6 +2302,22 @@
       "article_type": "model",
       "legacy_paths": [],
       "sha256": "0da653761d25479df124256beff9cd5868c28d17802ed33b9c475925663533ba"
+    },
+    {
+      "file": "posts/minimax-m4-model-overview-en.md",
+      "slug": "minimax-m4-model-overview-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "minimax-m4-model-overview",
+      "lang": "en",
+      "sha256": "52793f9aea6e77d12f4d702085c39d6ee03ad4b0d8a347891e94dfaf7121761a"
+    },
+    {
+      "file": "posts/minimax-m4-model-overview.md",
+      "slug": "minimax-m4-model-overview",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "63469131cfb0b41fcc5bd2feb1a9942369a0c75443243e3c45953d29bce4a782"
     },
     {
       "file": "posts/mlx-local-ai-test-m5pro-en.md",
@@ -2094,6 +2382,22 @@
       "article_type": "article",
       "legacy_paths": [],
       "sha256": "2f441d5b5dd0be042186ff3d21d2f8693558e02b6979b70ffb5a2baf6be9affb"
+    },
+    {
+      "file": "posts/openai-anthropic-tls-cert-alert-2026-en.md",
+      "slug": "openai-anthropic-tls-cert-alert-2026-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "openai-anthropic-tls-cert-alert-2026",
+      "lang": "en",
+      "sha256": "ba16926b8ce2902298dcebe632950ad2012ab8807a4aa0671b9b4046b6b441dc"
+    },
+    {
+      "file": "posts/openai-anthropic-tls-cert-alert-2026.md",
+      "slug": "openai-anthropic-tls-cert-alert-2026",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "1eab172b5606eb7cad9bf0b011046b00e675fef31803a50c818b27594d32677e"
     },
     {
       "file": "posts/ox-alpha-stealth-model-en.md",
@@ -2222,6 +2526,22 @@
       "article_type": "article",
       "legacy_paths": [],
       "sha256": "b86ccaed7e07666bfe2efff30a829bdc86e77e9ea465931f1d97b014dca3240e"
+    },
+    {
+      "file": "posts/qwen4-35b-a3b-local-review-en.md",
+      "slug": "qwen4-35b-a3b-local-review-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "qwen4-35b-a3b-local-review",
+      "lang": "en",
+      "sha256": "fabd8ba3b40defdaea5968047a696fe28154e9626e7bf78d7b0e63bfb22bfb31"
+    },
+    {
+      "file": "posts/qwen4-35b-a3b-local-review.md",
+      "slug": "qwen4-35b-a3b-local-review",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "33fab30709dd7e2944c7c8436951eb55deae865443778b1f0d002e7196916afe"
     },
     {
       "file": "posts/qwen4-max-hy4-flash-kormo-4b-en.md",

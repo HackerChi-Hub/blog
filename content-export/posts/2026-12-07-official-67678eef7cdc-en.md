@@ -4,12 +4,6 @@ slug: 2026-12-07-official-67678eef7cdc-en
 status: published
 lang: en
 translation_of: 2026-12-07-official-67678eef7cdc
-article_type: "model"
-cover_status: "generated_user_authorized"
-model_name: "WeMM-Decision-9B"
-model_category: "AI大模型"
-model_stage: "官方发布"
-model_url: "https://huggingface.co/tencent/WeMM-Decision-9B"
 translation_source: machine
 source_sha256: 5525a1a86446e655
 date: 2026-12-07
@@ -23,6 +17,12 @@ tags:
 cover: "/obsidian-assets/2026-12-07-official-67678eef7cdc/wordmark-wide-7f4414ea54c2.jpg"
 brand_slogan: 
 legacy_paths: []
+article_type: "model"
+cover_status: "generated_user_authorized"
+model_name: "WeMM-Decision-9B"
+model_category: "AI大模型"
+model_stage: "官方发布"
+model_url: "https://huggingface.co/tencent/WeMM-Decision-9B"
 ---
 
 > [!info] Machine translation
