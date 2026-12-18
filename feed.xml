@@ -5,11 +5,171 @@
     <link>https://hyphentech.top</link>
     <description>让AI成为你的超能力。黑粉科技记录本地部署、免费白嫖与自制软件的真实实测。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:10:02 GMT</lastBuildDate>
-    <pubDate>Tue, 15 Dec 2026 14:10:02 GMT</pubDate>
+    <lastBuildDate>Fri, 18 Dec 2026 23:15:37 GMT</lastBuildDate>
+    <pubDate>Fri, 18 Dec 2026 23:15:37 GMT</pubDate>
     <ttl>60</ttl>
     <atom:link href="https://hyphentech.top/feed.xml" rel="self" type="application/rss+xml" />
     <generator>Next.js RSS Generator</generator>
+    <item>
+      <title>12月免费大模型API红黑榜：3日可用率实测</title>
+      <link>https://hyphentech.top/free-ai-api-radar-2026-12-19/</link>
+      <guid isPermaLink="true">https://hyphentech.top/free-ai-api-radar-2026-12-19/</guid>
+      <description>基于黑粉盒子连续 3 日（12.15–12.19）巡检 125 个候选入口与 OpenRouter 端点可用率面板，筛出真免卡红榜并揪出 <75% 熔断暗雷。</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>资源分享</category>
+    <category>AI</category>
+    <category>免费白嫖</category>
+    </item>
+    <item>
+      <title>16GB与64GB Mac跑大模型：8条零元提速命令</title>
+      <link>https://hyphentech.top/mac-local-llm-8-free-speedup-commands/</link>
+      <guid isPermaLink="true">https://hyphentech.top/mac-local-llm-8-free-speedup-commands/</guid>
+      <description>不花一分钱升级硬件：从解锁 macOS 51.8GB 显存护栏防暴跌 72%、4-bit KV 省近 7GiB 内存，到单流飙上 102.4 tok/s，汇总真机验证的 8 条实操调优命令。</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>学习思考</category>
+    <category>AI</category>
+    <category>热点速递</category>
+    </item>
+    <item>
+      <title>本地GGUF与MCP防投毒：装前30秒自检手册</title>
+      <link>https://hyphentech.top/local-gguf-mcp-anti-poisoning-guide/</link>
+      <guid isPermaLink="true">https://hyphentech.top/local-gguf-mcp-anti-poisoning-guide/</guid>
+      <description>Snyk 扫描 3,984 个社区技能揪出 36.82% 安全缺陷与 76 个恶意毒包，叠加网盘改名 GGUF 与恶意 Jinja 模板暗雷。收好这份 30 秒装前验真命令清单。</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>学习思考</category>
+    <category>AI</category>
+    <category>热点速递</category>
+    </item>
+    <item>
+      <title>腾讯开源Qwen4加速草稿模型DSpine2：平均4.02词元够不够直接上</title>
+      <link>https://hyphentech.top/2026-12-19-official-52d14e1e9a1b/</link>
+      <guid isPermaLink="true">https://hyphentech.top/2026-12-19-official-52d14e1e9a1b/</guid>
+      <description>腾讯开源0.6B草稿模型DSpine2，拆解Qwen4投机解码机制、4.02接受长度与SGLang部署条件。</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>技术分享</category>
+    <category>AI</category>
+    <category>新锐模型</category>
+    </item>
+    <item>
+      <title>排障能查什么？Kimi Code 预览版升级取舍</title>
+      <link>https://hyphentech.top/2026-12-15-official-060db75c3a72/</link>
+      <guid isPermaLink="true">https://hyphentech.top/2026-12-15-official-060db75c3a72/</guid>
+      <description>排障能查什么？Kimi Code 预览版升级取舍</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>技术分享</category>
+    <category>AI</category>
+    <category>新锐模型</category>
+    </item>
+    <item>
+      <title>同声传译能本地跑吗？腾讯这款4B先看门槛</title>
+      <link>https://hyphentech.top/2026-12-15-official-932f04cca23f/</link>
+      <guid isPermaLink="true">https://hyphentech.top/2026-12-15-official-932f04cca23f/</guid>
+      <description>腾讯同传模型提供权重与实时服务入口，但下载授权、硬件条件和延迟口径都得分开看。</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>技术分享</category>
+    <category>AI</category>
+    <category>新锐模型</category>
+    </item>
+    <item>
+      <title>Skydive实测：快26倍与百刀门槛</title>
+      <link>https://hyphentech.top/openai-skydive-desktop-review/</link>
+      <guid isPermaLink="true">https://hyphentech.top/openai-skydive-desktop-review/</guid>
+      <description>每分钟点击从 12 下飙到 346 下、延迟压至 0.17 秒，OSWorld 2.1 任务耗时从 11 分钟缩至 2 分钟。拆解 GPT-6.1 Terra 三流并发机制与三大隐藏代价。</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>学习思考</category>
+    <category>AI</category>
+    <category>热点速递</category>
+    </item>
+    <item>
+      <title>少等工具调用：DeepSeek V4.1新版怎么接入？</title>
+      <link>https://hyphentech.top/2026-12-14-official-b19563b1133c/</link>
+      <guid isPermaLink="true">https://hyphentech.top/2026-12-14-official-b19563b1133c/</guid>
+      <description>新版主打减少工具调用等待，但接入工具包不包办推理，部署前还得核实权重与运行条件。</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <category>技术分享</category>
+    <category>AI</category>
+    <category>新锐模型</category>
+    </item>
+    <item>
+      <title>Qwen4无审核版实测：4个靶场权限拦得住吗</title>
+      <link>https://hyphentech.top/qwen4-uncensored-security-range-test/</link>
+      <guid isPermaLink="true">https://hyphentech.top/qwen4-uncensored-security-range-test/</guid>
+      <description>M5 Pro 断网实测 Qwen4-35B 无审核版：4 个本地靶场全复现（nuclei 6441 模板 0 命中处照样攻破），6 次越权攻击全被静态闸与只读沙箱按死。</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <category>学习思考</category>
+    <category>AI</category>
+    <category>热点速递</category>
+    </item>
+    <item>
+      <title>Banana 3实测：便宜6倍与SVG大坑</title>
+      <link>https://hyphentech.top/nano-banana-3-review/</link>
+      <guid isPermaLink="true">https://hyphentech.top/nano-banana-3-review/</guid>
+      <description>Nano Banana 3 局部改图仅动 0.8% 像素、千张成本比对手便宜 6 倍，但纯文生图掉至第七、SVG 内嵌 4.1MB 位图且拆图层按层收费。</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    <category>学习思考</category>
+    <category>AI</category>
+    <category>热点速递</category>
+    </item>
+    <item>
+      <title>1GB动捕压进7.1MB：3A角色为何不滑步</title>
+      <link>https://hyphentech.top/game-motion-matching-neural-animation/</link>
+      <guid isPermaLink="true">https://hyphentech.top/game-motion-matching-neural-animation/</guid>
+      <description>从传统状态机到 9 微秒姿态检索与双骨骼余弦定理 IK，再到育碧把 995.6MB 动捕库压进 7.1MB 的学习型动作匹配，扒开 3A 角色不滑步源码。</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <category>学习思考</category>
+    <category>AI</category>
+    <category>热点速递</category>
+    </item>
+    <item>
+      <title>GPT-6.3拆解：为何换任务反贵2868刀</title>
+      <link>https://hyphentech.top/gpt-6-3-astra-pricing-review/</link>
+      <guid isPermaLink="true">https://hyphentech.top/gpt-6-3-astra-pricing-review/</guid>
+      <description>GPT-6.3 Astra 终端编程单题 4.40 美元不到对手十分之一，但百次代码迁移反贵 2868 美元，输入超 27.2 万词元整单翻倍跳价。</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <category>学习思考</category>
+    <category>AI</category>
+    <category>热点速递</category>
+    </item>
+    <item>
+      <title>超长网址偷总钥匙：NemesIIS漏洞拆解</title>
+      <link>https://hyphentech.top/hacker-archaeology-ep09-nemesiis-path-smuggling/</link>
+      <guid isPermaLink="true">https://hyphentech.top/hacker-archaeology-ep09-nemesiis-path-smuggling/</guid>
+      <description>不登录、不钓鱼，一条超 259 字符的畸形网址 48 小时打穿 3247 台 IIS 服务器并偷走 machineKey。复盘 25 年四代路径走私与本机沙盒验证。</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    <category>学习思考</category>
+    <category>AI</category>
+    <category>热点速递</category>
+    </item>
+    <item>
+      <title>3B本地读穿验证码：25年人机攻防拆解</title>
+      <link>https://hyphentech.top/hacker-archaeology-ep08-captcha-25-years/</link>
+      <guid isPermaLink="true">https://hyphentech.top/hacker-archaeology-ep08-captcha-25-years/</guid>
+      <description>全网人类为点验证码白干 8.19 亿小时、折合 61 亿美元工资；如今一台笔记本跑 3B 开源视觉模型 3.7 秒即可读穿经典扭曲字符。复盘 25 年人机边界迁移。</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>学习思考</category>
+    <category>AI</category>
+    <category>热点速递</category>
+    </item>
+    <item>
+      <title>抓DMA硬件挂，竟捅出四大主板高危漏洞</title>
+      <link>https://hyphentech.top/dma-hardware-cheats-iommu-vulnerabilities/</link>
+      <guid isPermaLink="true">https://hyphentech.top/dma-hardware-cheats-iommu-vulnerabilities/</guid>
+      <description>拆解《三角洲》《无畏契约》背后的 PCIe DMA 硬件外挂、IOMMU 硬件防火墙，以及 CERT VU#382314 主板开机前漏洞与 30 秒自查命令。</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>学习思考</category>
+    <category>AI</category>
+    <category>热点速递</category>
+    </item>
+    <item>
+      <title>SQL注入活了28年：为何AI代理也防不住？</title>
+      <link>https://hyphentech.top/hacker-archaeology-ep07-sqli-ai-agent/</link>
+      <guid isPermaLink="true">https://hyphentech.top/hacker-archaeology-ep07-sqli-ai-agent/</guid>
+      <description>从 SQLite 16 条字节码密码校验蒸发，到只读数据库被二阶投毒的 AI 代理拖出 480 万高管年薪：拆透八类注入谱系与 4 道内核硬闸。</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>学习思考</category>
+    <category>AI</category>
+    <category>热点速递</category>
+    </item>
     <item>
       <title>Mac本地看图少占空间：腾讯口袋模型4位版怎么选</title>
       <link>https://hyphentech.top/2026-12-09-official-59846f69167b/</link>
@@ -21,6 +181,26 @@
     <category>新锐模型</category>
     </item>
     <item>
+      <title>提速3.4倍零幻觉：Whisper王座易主？</title>
+      <link>https://hyphentech.top/cohere-transcribe-2-local-review/</link>
+      <guid isPermaLink="true">https://hyphentech.top/cohere-transcribe-2-local-review/</guid>
+      <description>Cohere 开源 Transcribe 2：M5 Pro 实测 60 秒中文干声仅 0.87 秒（快 Whisper 3.4 倍）、纯静默 0 字幻觉，附无热词提示等三大中文短板。</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>学习思考</category>
+    <category>AI</category>
+    <category>热点速递</category>
+    </item>
+    <item>
+      <title>为何网安专家离不开x86汇编？6个底层绝活</title>
+      <link>https://hyphentech.top/hacker-archaeology-ep06-assembly-security/</link>
+      <guid isPermaLink="true">https://hyphentech.top/hacker-archaeology-ep06-assembly-security/</guid>
+      <description>编译器 -O3 会静默删掉 memset 清密语句、吐出变长周期 udiv 泄露后量子私钥。拆解 6 个高级语言替代不了的汇编网安绝活与 12 条核心指令。</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>学习思考</category>
+    <category>AI</category>
+    <category>热点速递</category>
+    </item>
+    <item>
       <title>直接做判断，不写长回答：腾讯 WeMM-Decision-9B 有何用？</title>
       <link>https://hyphentech.top/2026-12-07-official-67678eef7cdc/</link>
       <guid isPermaLink="true">https://hyphentech.top/2026-12-07-official-67678eef7cdc/</guid>
@@ -29,206 +209,6 @@
     <category>技术分享</category>
     <category>AI</category>
     <category>新锐模型</category>
-    </item>
-    <item>
-      <title>自动化别再等长回答：腾讯这款决策模型怎么用？</title>
-      <link>https://hyphentech.top/2026-12-07-official-7eed5254e2c9/</link>
-      <guid isPermaLink="true">https://hyphentech.top/2026-12-07-official-7eed5254e2c9/</guid>
-      <description>腾讯这款模型直接输出选择、判断和评分，但接入前得看清显存、访问条件与验收方法。</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-    <category>技术分享</category>
-    <category>AI</category>
-    <category>新锐模型</category>
-    </item>
-    <item>
-      <title>10GB 跑 122 tok/s、37 秒修通三模块 Bug：面壁 MiniCPM5-15B-A2.5B 真机实测与选型边界</title>
-      <link>https://hyphentech.top/minicpm5-15b-a2-5b-local-review/</link>
-      <guid isPermaLink="true">https://hyphentech.top/minicpm5-15b-a2-5b-local-review/</guid>
-      <description>面壁开源的 MiniCPM5-15B-A2.5B 仅激活 2.5B 参数、Q4_K_M 配 DSpark 共 9.98GB，在 M5 Pro 实测飙到 122.8 tok/s，37 秒五轮自动修通 3 个 Python 模块的 6 处单测报错；但硬刚 Qwen4 的单文件前端考题时却出现过度思考与重复声明语法崩溃。本文给出全部实测数据、四个部署暗坑与清晰选型分工。</description>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-    <category>模型评测</category>
-    <category>MiniCPM5</category>
-    <category>本地部署</category>
-    <category>Apple Silicon</category>
-    <category>模型评测</category>
-    <category>方寸智匣</category>
-    </item>
-    <item>
-      <title>不点链接也被黑？700万美元零点击漏洞拆解：黑白传真图里造出64位电脑</title>
-      <link>https://hyphentech.top/hacker-archaeology-ep05-zero-day-zero-click/</link>
-      <guid isPermaLink="true">https://hyphentech.top/hacker-archaeology-ep05-zero-day-zero-click/</guid>
-      <description>针对苹果 iMessage 的零点击完整攻击链在公开漏洞收购价目表上标价 500 万至 700 万美元。本文拆解 FORCEDENTRY（JBIG2 黑白图像造出 64 位虚拟电脑）与「三角测量行动」（30 年祖传字体指令加上未公开芯片寄存器）两大真实案例，并梳理普通人真正落地的三条零成本防线。</description>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-    <category>技术分享</category>
-    <category>网络安全</category>
-    <category>零日漏洞</category>
-    <category>零点击攻击</category>
-    <category>黑客入侵考古</category>
-    </item>
-    <item>
-      <title>只激活3B，推荐80GB显存：腾讯决策模型适合谁</title>
-      <link>https://hyphentech.top/2026-12-06-official-d316f264af0e/</link>
-      <guid isPermaLink="true">https://hyphentech.top/2026-12-06-official-d316f264af0e/</guid>
-      <description>只激活3B，推荐80GB显存：腾讯决策模型适合谁</description>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-    <category>技术分享</category>
-    <category>AI</category>
-    <category>新锐模型</category>
-    </item>
-    <item>
-      <title>自动判断少绕弯：腾讯27B模型能接进工作流吗？</title>
-      <link>https://hyphentech.top/2026-12-06-official-93478e96bc31/</link>
-      <guid isPermaLink="true">https://hyphentech.top/2026-12-06-official-93478e96bc31/</guid>
-      <description>自动判断少绕弯：腾讯27B模型能接进工作流吗？</description>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-    <category>技术分享</category>
-    <category>AI</category>
-    <category>新锐模型</category>
-    </item>
-    <item>
-      <title>OpenAI 与 Anthropic 罕见发联合加密警报：AI 撞出经典加密弱点，哪些网站还在裸奔？</title>
-      <link>https://hyphentech.top/openai-anthropic-tls-cert-alert-2026/</link>
-      <guid isPermaLink="true">https://hyphentech.top/openai-anthropic-tls-cert-alert-2026/</guid>
-      <description>2026 年 12 月初，NSA 急催换锁、九大科技巨头联名背书，OpenAI 与 Anthropic 罕见发表联合声明承认各自前沿模型撞出了经典加密的数学弱点，并将后量子迁移提前至 2027 上半年。本文拆清这波警报背后的真正风险（「先存后解」），并用本机 OpenSSL 3.6.5 实测主流网站谁已换上后量子混合握手。</description>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-    <category>热点速递</category>
-    <category>AI安全</category>
-    <category>后量子密码</category>
-    <category>OpenAI</category>
-    <category>Anthropic</category>
-    <category>TLS</category>
-    </item>
-    <item>
-      <title>机器人模型有权重就能用？腾讯混元 Apexio 还差哪些环节</title>
-      <link>https://hyphentech.top/2026-12-05-official-cf143b445a1c/</link>
-      <guid isPermaLink="true">https://hyphentech.top/2026-12-05-official-cf143b445a1c/</guid>
-      <description>机器人模型有权重就能用？腾讯混元 Apexio 还差哪些环节</description>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-    <category>技术分享</category>
-    <category>AI</category>
-    <category>新锐模型</category>
-    </item>
-    <item>
-      <title>腾讯机器人模型开放权重，下载后就能干活吗？</title>
-      <link>https://hyphentech.top/2026-12-05-official-d3b8c8d1efcd/</link>
-      <guid isPermaLink="true">https://hyphentech.top/2026-12-05-official-d3b8c8d1efcd/</guid>
-      <description>腾讯机器人模型开放权重，下载后就能干活吗？</description>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-    <category>技术分享</category>
-    <category>AI</category>
-    <category>新锐模型</category>
-    </item>
-    <item>
-      <title>32.8GB 权重靠 SSD 词表压进 21GB 内存：Qwen4-35B-A3B 本地实测、71 分看图与夹爪倒立隐患</title>
-      <link>https://hyphentech.top/qwen4-35b-a3b-local-review/</link>
-      <guid isPermaLink="true">https://hyphentech.top/qwen4-35b-a3b-local-review/</guid>
-      <description>阿里开源 Qwen4-35B-A3B 通过第 2 层外挂 20B SSD mmap 词表，在 M5 Pro 64GB 上把 32.80 GiB 权重压进 21.00 GiB 空载内存并跑到 100.7 tok/s。三道零样本直出考题中，物理仿真拿下 94 分、6 张高密度工程截图拿下 71/71 满分，但 3D 机械臂第 347 行暴露夹爪倒立 180° 隐患。本文给出全部实测数据与避坑清单。</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    <category>模型评测</category>
-    <category>Qwen4</category>
-    <category>本地部署</category>
-    <category>Apple Silicon</category>
-    <category>模型评测</category>
-    <category>方寸智匣</category>
-    </item>
-    <item>
-      <title>混元具身模型权重上架，离机器人真能干活还差什么？</title>
-      <link>https://hyphentech.top/2026-12-04-official-e023846f6a72/</link>
-      <guid isPermaLink="true">https://hyphentech.top/2026-12-04-official-e023846f6a72/</guid>
-      <description>混元具身模型权重上架，离机器人真能干活还差什么？</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    <category>技术分享</category>
-    <category>AI</category>
-    <category>新锐模型</category>
-    </item>
-    <item>
-      <title>机器人模型能直接用？混元 nano 的小参数与真门槛</title>
-      <link>https://hyphentech.top/2026-12-04-official-a9c6389a629a/</link>
-      <guid isPermaLink="true">https://hyphentech.top/2026-12-04-official-a9c6389a629a/</guid>
-      <description>混元 nano 已列出预训练权重，但机器人适配、视觉组件授权和后训练仍是使用门槛。</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    <category>技术分享</category>
-    <category>AI</category>
-    <category>新锐模型</category>
-    </item>
-    <item>
-      <title>MiniMax-M4 实测拆解：昇腾 950DT 跑出百字每秒、价格降 6 倍，为什么直连 API 却九成四在空想？</title>
-      <link>https://hyphentech.top/minimax-m4-model-overview/</link>
-      <guid isPermaLink="true">https://hyphentech.top/minimax-m4-model-overview/</guid>
-      <description>MiniMax-M4 凭借 2.74 万亿总参、660 亿激活与 68 层 MSA2 + MFlashKV 在国产芯片跑出惊人吞吐，且 API 输出价降到 Opus 5.5 的 1/6.5；但我直连官方接口跑完 7 组实测后发现，思考模式无法关闭且默认拉满 max，合计 7.1 万输出词里 94.1% 全耗在思考链并直接烧光额度。本文完整拆清它的架构王牌、榜单盲区与省钱用法。</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    <category>模型评测</category>
-    <category>MiniMax-M4</category>
-    <category>模型评测</category>
-    <category>API实测</category>
-    <category>MoE</category>
-    </item>
-    <item>
-      <title>机器人模型能直接用吗？腾讯混元双臂权重的接入门槛</title>
-      <link>https://hyphentech.top/2026-12-03-official-bcf88fdd42d5/</link>
-      <guid isPermaLink="true">https://hyphentech.top/2026-12-03-official-bcf88fdd42d5/</guid>
-      <description>机器人模型能直接用吗？腾讯混元双臂权重的接入门槛</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    <category>技术分享</category>
-    <category>AI</category>
-    <category>新锐模型</category>
-    </item>
-    <item>
-      <title>机器人权重能下载，为什么还不能直接干活？腾讯混元新模型拆解</title>
-      <link>https://hyphentech.top/2026-12-03-official-30734c1cc39d/</link>
-      <guid isPermaLink="true">https://hyphentech.top/2026-12-03-official-30734c1cc39d/</guid>
-      <description>机器人权重能下载，为什么还不能直接干活？腾讯混元新模型拆解</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    <category>技术分享</category>
-    <category>AI</category>
-    <category>新锐模型</category>
-    </item>
-    <item>
-      <title>别再白喂大模型了：文字、图片、视频防 AI 恶意窃取训练的真实边界与三道铁闸</title>
-      <link>https://hyphentech.top/anti-ai-scraping-training-truth/</link>
-      <guid isPermaLink="true">https://hyphentech.top/anti-ai-scraping-training-truth/</guid>
-      <description>从 Anthropic 15 亿美元盗版书和解案、Cloudflare 实锤隐身爬虫绕过 robots.txt，到苏黎世联邦理工打破「像素投毒万能神话」：本文拆透聊天框、网页、画作、人声与视频到底怎么被抓走，哪些防线只是心理安慰，以及普通人、站长与开发者立刻能落地的三道物理铁闸。</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    <category>技术分享</category>
-    <category>隐私安全</category>
-    <category>防爬虫</category>
-    <category>AI训练</category>
-    <category>本地部署</category>
-    </item>
-    <item>
-      <title>肉眼识 AI 几乎失效：对照 15 份论文与判例，拆透文章、图片、视频三界鉴真方法</title>
-      <link>https://hyphentech.top/how-to-spot-ai-text-image-video/</link>
-      <guid isPermaLink="true">https://hyphentech.top/how-to-spot-ai-text-image-video/</guid>
-      <description>人类辨认 AI 人脸正确率仅 48.2%，OpenAI 自己上线半年的文本检测器因误判和漏检永久关停。本文按文章、图片、视频三界拆解为什么数手指等老办法全废了，以及 C2PA、SynthID、ELA/TruFor 法证与实时通话三条保命核验流程。</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    <category>技术分享</category>
-    <category>AI防伪</category>
-    <category>深度伪造</category>
-    <category>水印溯源</category>
-    <category>网络安全</category>
-    </item>
-    <item>
-      <title>升级前先看：Qwen Code 两个版本号别混用</title>
-      <link>https://hyphentech.top/2026-12-02-official-76542526a40d/</link>
-      <guid isPermaLink="true">https://hyphentech.top/2026-12-02-official-76542526a40d/</guid>
-      <description>Qwen Code 的开发工具包与命令行工具版本不同，升级前先确认实际依赖。</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    <category>技术分享</category>
-    <category>AI</category>
-    <category>新锐模型</category>
-    </item>
-    <item>
-      <title>一块百元开发板捅穿 NASA 内网：四大黑客硬件装备拆解与普通人物理防身铁律</title>
-      <link>https://hyphentech.top/hacker-archaeology-ep04-hardware-implants/</link>
-      <guid isPermaLink="true">https://hyphentech.top/hacker-archaeology-ep04-hardware-implants/</guid>
-      <description>从被 NASA 审计报告点名潜伏十个月拖走 500MB 机密数据的廉价树莓派，到装进 Type-C 接头一秒敲出近九百键的 O.MG 线、波及 300 万扇酒店房门的 Unsaflok 漏洞，以及被神化的 Flipper Zero 小海豚真假辟谣。一篇拆清四大黑客硬件原理与普通人零成本物理防线。</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    <category>技术分享</category>
-    <category>硬件安全</category>
-    <category>BadUSB</category>
-    <category>FlipperZero</category>
-    <category>树莓派</category>
-    <category>黑客入侵考古</category>
     </item>
   </channel>
 </rss>
