@@ -6,9 +6,9 @@ lang: en
 translation_of: how-to-spot-ai-text-image-video
 article_type: "article"
 translation_source: machine
-source_sha256: 3594dfd68e19c61b
+source_sha256: 868e6fd0596c1681
 date: 2026-12-02
-updated: 2026-12-14
+updated: 2026-12-19
 summary: "The AI face recognition accuracy rate for humans is only 48.2%, and OpenAI's own text detector, which had been online for half a year, was permanently shut down due to false positives and missed detections. This article breaks down the old methods like counting fingers in the three categories of articles, images, and videos, as well as the life-saving verification process of C2PA, SynthID, ELA/TruFor forensics, and real-time calls."
 categories:
   - Tech

@@ -75,7 +75,7 @@ legacy_paths: []
 | --- | --- |
 | 可用模型 | qwen/qwen3.8-27b、openai/gpt-oss-120b、openai/gpt-oss-20b、allam-2-7b |
 | 接入 | OpenAI 兼容；需国际网络环境（大陆直连易受阻） |
-| Base URL | https://api.groq.com/openai/v1 |
+| Base URL | [https://api.groq.com/openai/v1](<https://api.groq.com/openai/v1>) |
 | 免费类型 | 永久周期免费层 |
 | 鉴权 | 需注册 Groq 账号创建 API Key（支持邮箱 / Google / GitHub，无需手机实名） |
 | 免费额度 | 主力模型官方免费档 30 RPM、1000 RPD、8000 TPM、200000 TPD |
@@ -90,7 +90,7 @@ legacy_paths: []
 > [!warning]
 > 单次超长上下文容易先撞 8000 TPM 分钟上限；大陆直连不可靠，必须配国际网络。
 
-- 官方来源：https://console.groq.com/docs/rate-limits
+- 官方来源：[文档：console.groq.com · rate-limits](<https://console.groq.com/docs/rate-limits>)
 
 ![Groq 官方速率限制规则页](/obsidian-assets/free-ai-api-radar-2026-11-27/image-groq-1-662b8efc41.png)
 
@@ -104,7 +104,7 @@ legacy_paths: []
 | --- | --- |
 | 可用模型 | gemini-3.5-flash-lite（主力推荐）、gemini-embedding-2、gemini-3.1-flash-lite、Gemini 4 Hydrogen（限流档）；注：Gemini 4 Carbon/Neon 仅付费 |
 | 接入 | 原生 REST + OpenAI 兼容层；需支持地区的国际网络 |
-| Base URL | https://generativelanguage.googleapis.com/v1beta/openai/ |
+| Base URL | [https://generativelanguage.googleapis.com/v1beta/openai/](<https://generativelanguage.googleapis.com/v1beta/openai/>) |
 | 免费类型 | 永久周期免费层（指定轻量型号） |
 | 鉴权 | 需登录 Google 账号在 AI Studio 一键生成 Key |
 | 免费额度 | 按模型与账户层级在 AI Studio 展示 RPM / RPD 免费配额 |
@@ -119,7 +119,7 @@ legacy_paths: []
 > [!warning]
 > 切勿把需要付费的 Gemini 4 Carbon/Neon 当免费模型调；免费层勿传私密商业代码。
 
-- 官方来源：https://ai.google.dev/gemini-api/docs/pricing
+- 官方来源：[价格说明：ai.google.dev · pricing](<https://ai.google.dev/gemini-api/docs/pricing>)
 
 ![Google Gemini API 官方定价页（右侧可见 Gemini 4 系列及 Free 层数据训练说明）](/obsidian-assets/free-ai-api-radar-2026-11-27/image-gemini-1-50221b8c6a.png)
 
@@ -133,7 +133,7 @@ legacy_paths: []
 | --- | --- |
 | 可用模型 | 在架实测通过：nvidia/nemotron-3-ultra-550b-a55b:free（1M 上下文）；其余在架含 baidu/ernie-5.5-flash-preview:free、nvidia/nemotron-3.5-super-vl:free、google/gemma-4-31b-it:free 等 |
 | 接入 | OpenAI 兼容；大陆直连可达（1377ms），挂国际网络更快（806ms） |
-| Base URL | https://openrouter.ai/api/v1 |
+| Base URL | [https://openrouter.ai/api/v1](<https://openrouter.ai/api/v1>) |
 | 免费类型 | 指定 :free 零价变体 |
 | 鉴权 | 需注册账号创建 Key（邮箱 / Google / GitHub 登录） |
 | 免费额度 | 免费账户约 20 RPM、50 次/日（充过 10 credits 账户日限 1000 次） |
@@ -148,8 +148,8 @@ legacy_paths: []
 > [!warning]
 > 10 个零价文本模型当前全部只有 1 家供应商承载（eps=1），必须挂在黑粉盒子这类支持自动冷却换路的网关后面用。
 
-- 官方来源：https://openrouter.ai/models?max_price=0
-- 官方来源：https://openrouter.ai/docs/api-reference/limits
+- 官方来源：[查看页面：openrouter.ai · models](<https://openrouter.ai/models?max_price=0>)
+- 官方来源：[文档：openrouter.ai · limits](<https://openrouter.ai/docs/api-reference/limits>)
 
 ![OpenRouter 零价模型页（仅剩 Text 10 款，且可见 Recraft 标注 11 月 28 日下架）](/obsidian-assets/free-ai-api-radar-2026-11-27/image-openrouter-1-651ed4e5ae.png)
 
@@ -163,7 +163,7 @@ legacy_paths: []
 | --- | --- |
 | 可用模型 | GLM-4.7-Flash（30B·200K 上下文）、GLM-4.6V-Flash（128K 多模态）、GLM-4-Flash-250414、CogView-3-Flash（生图） |
 | 接入 | OpenAI 兼容；中国大陆原生极速直连（137ms），无需任何代理 |
-| Base URL | https://open.bigmodel.cn/api/paas/v4 |
+| Base URL | [https://open.bigmodel.cn/api/paas/v4](<https://open.bigmodel.cn/api/paas/v4>) |
 | 免费类型 | 永久免费型号 + 新户 2000 万 Tokens 体验包 |
 | 鉴权 | 需 +86 中国手机号短信验证码登录（或微信扫码）并创建 API Key |
 | 免费额度 | 上述 Flash 系列单价为 0，按账号等级（V0–V3）限制同时在途并发请求数 |
@@ -178,7 +178,7 @@ legacy_paths: []
 > [!warning]
 > 注意区分免费后缀：GLM-5.3-Flash 与 GLM-5.4 均为收费模型，写错名字会直接扣体验金或余额。
 
-- 官方来源：https://docs.bigmodel.cn/cn/guide/models/free/glm-4.7-flash
+- 官方来源：[文档：docs.bigmodel.cn · glm-4.7-flash](<https://docs.bigmodel.cn/cn/guide/models/free/glm-4.7-flash>)
 
 ![智谱开放文档：GLM-4.7-Flash（200K 上下文、支持工具调用与思考模式）](/obsidian-assets/free-ai-api-radar-2026-11-27/image-zhipu-1-4b3f91b182.png)
 
@@ -192,7 +192,7 @@ legacy_paths: []
 | --- | --- |
 | 可用模型 | Kimi-K3.1-Pro、DeepSeek-V4.1-Flash-1017、Qwen3.8-27B、GLM-5.3-Flash 等开源与国产热门模型 |
 | 接入 | OpenAI 兼容；中国大陆直连 /v1/models 实测 200 OK 仅 84ms |
-| Base URL | https://api-inference.modelscope.cn/v1/ |
+| Base URL | [https://api-inference.modelscope.cn/v1/](<https://api-inference.modelscope.cn/v1/>) |
 | 免费类型 | 每日登录领取「魔粒」免费兑换 |
 | 鉴权 | 需 +86 手机号注册魔搭、验证邮箱，并强制绑定已实名认证的阿里云账号 |
 | 免费额度 | 每日登录送 200 短期魔粒 + 绑阿里云加送 50 短期魔粒/日（约合每日免费调 125–500 次） |
@@ -207,7 +207,7 @@ legacy_paths: []
 > [!warning]
 > 动态单并发限流，不能当商业后端高并发接口；短期魔粒不登录领取不会自动累加。
 
-- 官方来源：https://modelscope.cn/docs/model-service/API-Inference/intro
+- 官方来源：[文档：modelscope.cn · intro](<https://modelscope.cn/docs/model-service/API-Inference/intro>)
 
 ![魔搭 API-Inference 官方页：登录送 200 魔粒及绑定实名阿里云账号要求](/obsidian-assets/free-ai-api-radar-2026-11-27/image-modelscope-1-8023031cad.png)
 
@@ -221,7 +221,7 @@ legacy_paths: []
 | --- | --- |
 | 可用模型 | 36 个标注 Free Endpoint 的模型（含 kimi-k3.1-pro、Mistral Large 4、nemotron-3.5-super-vl-120b 等） |
 | 接入 | OpenAI 兼容；接口大陆直连可达（746ms），网页后台建议国际网络 |
-| Base URL | https://integrate.api.nvidia.com/v1 |
+| Base URL | [https://integrate.api.nvidia.com/v1](<https://integrate.api.nvidia.com/v1>) |
 | 免费类型 | 开发者原型免费端点（不按 token 计费） |
 | 鉴权 | 需邮箱注册并验证加入 NVIDIA Developer Program 生成 API Key |
 | 免费额度 | 免费端点最高限流约 40 RPM，账户级开发配额由控制台管理 |
@@ -236,7 +236,7 @@ legacy_paths: []
 > [!warning]
 > 仅限带 Free Endpoint 标签的模型免费，且严禁投入生产环境。
 
-- 官方来源：https://build.nvidia.com/models
+- 官方来源：[查看页面：build.nvidia.com · models](<https://build.nvidia.com/models>)
 
 ![NVIDIA Build 模型中心（筛选 Free Endpoint 共 36 款模型）](/obsidian-assets/free-ai-api-radar-2026-11-27/image-nvidia-1-9289d158d0.png)
 
@@ -250,7 +250,7 @@ legacy_paths: []
 | --- | --- |
 | 可用模型 | Qwen3.8-27B、gpt-oss-120b、Mistral-Small-3.2-24B-Instruct-2506、bge-m3（1024 维向量）等 |
 | 接入 | OpenAI 兼容；完全免注册、免 Key，中国大陆直连直接通（1366ms） |
-| Base URL | https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 |
+| Base URL | [https://oai.endpoints.kepler.ai.cloud.ovh.net/v1](<https://oai.endpoints.kepler.ai.cloud.ovh.net/v1>) |
 | 免费类型 | 公开免密试用接口（严格单 IP 限频） |
 | 鉴权 | 匿名层无需任何注册或 Key；高频使用需注册 OVH Public Cloud 账户建 Token |
 | 免费额度 | 匿名 IP 约 2 RPM 且带严格时段配额（超限 retry_after 约 2967537ms 即约 49 分钟） |
@@ -265,7 +265,7 @@ legacy_paths: []
 > [!warning]
 > 仅适合写脚本时零配置跑通第一条 Demo，绝对扛不住连续对话或 Agent 循环。
 
-- 官方来源：https://endpoints.ai.cloud.ovh.net/
+- 官方来源：[查看页面：endpoints.ai.cloud.ovh.net](<https://endpoints.ai.cloud.ovh.net/>)
 
 ![OVHcloud AI Endpoints 官网（明确标注 no sign-up required 与免费模型卡片）](/obsidian-assets/free-ai-api-radar-2026-11-27/image-ovhcloud-1-ba906871f2.png)
 
@@ -279,7 +279,7 @@ legacy_paths: []
 | --- | --- |
 | 可用模型 | openai 等社区聚合文本与基础图像接口 |
 | 接入 | OpenAI 兼容路径；大陆直连可通（7836–9470ms），国际代理更快（1696–3534ms） |
-| Base URL | https://text.pollinations.ai/openai |
+| Base URL | [查看页面：text.pollinations.ai · openai](<https://text.pollinations.ai/openai>) |
 | 免费类型 | 免 Key 公共接口（或免费注册 Key 提额） |
 | 鉴权 | 匿名直调免注册免 Key；前往 enter.pollinations.ai 注册免费 Key 可解除 45s 限制 |
 | 免费额度 | 匿名每 IP 每 45 秒限 1 次回复（超频返回 HTTP 402 FREE_LIMIT） |
@@ -294,8 +294,8 @@ legacy_paths: []
 > [!warning]
 > 匿名层只能慢速单句问答，高频调用必须去官网领免费 Key 或换 Groq。
 
-- 官方来源：https://pollinations.ai/
-- 官方来源：https://enter.pollinations.ai/
+- 官方来源：[查看页面：pollinations.ai](<https://pollinations.ai/>)
+- 官方来源：[查看页面：enter.pollinations.ai](<https://enter.pollinations.ai/>)
 
 ![Pollinations 官方主页入口](/obsidian-assets/free-ai-api-radar-2026-11-27/image-pollinations-1-cd029e81fe.png)
 
@@ -309,7 +309,7 @@ legacy_paths: []
 | --- | --- |
 | 可用模型 | Qwen/Qwen2.5-7B-Instruct、Qwen/Qwen3-8B、BAAI/bge-m3、PaddlePaddle/PaddleOCR-VL-1.5、FunAudioLLM/SenseVoiceSmall |
 | 接入 | OpenAI 兼容；中国大陆直连极快（142–200ms） |
-| Base URL | https://api.siliconflow.cn/v1 |
+| Base URL | [https://api.siliconflow.cn/v1](<https://api.siliconflow.cn/v1>) |
 | 免费类型 | 实名账户指定 L0 模型零价调用 |
 | 鉴权 | 需 +86 手机号注册并完成实名认证 |
 | 免费额度 | L0 免费模型固定限流：对话 1000 RPM / 50000–80000 TPM，向量 2000 RPM / 500000 TPM |
@@ -324,7 +324,7 @@ legacy_paths: []
 > [!warning]
 > 最容易踩坑的是同名模型前加了 Pro/ 或 LoRA/ 前缀变成收费版，一旦把赠金扣穿就会触发 402。
 
-- 官方来源：https://docs.siliconflow.cn/cn/userguide/faqs/rate-limit-and-upgradation
+- 官方来源：[文档：docs.siliconflow.cn · rate-limit-and-upgradation](<https://docs.siliconflow.cn/cn/userguide/faqs/rate-limit-and-upgradation>)
 
 ![硅基流动官方文档：实名认证后免费模型调用账单消耗为 0](/obsidian-assets/free-ai-api-radar-2026-11-27/image-siliconflow-1-cbf0a2373f.png)
 
@@ -338,7 +338,7 @@ legacy_paths: []
 | --- | --- |
 | 可用模型 | Workers Free 开放的轻量开源对话、翻译与 Embedding 模型 |
 | 接入 | Cloudflare REST（含专属 account_id）或 Worker 绑定；直连 743ms / 代理 544ms |
-| Base URL | https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run/{model} |
+| Base URL | `https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run/{model}` |
 | 免费类型 | 每日重置免费算力包 |
 | 鉴权 | 需注册 Cloudflare 账号获取 Account ID 与 API Token |
 | 免费额度 | 每天合计 10000 Neurons 免费（按算力计而非直接等于 token 数） |
@@ -353,7 +353,7 @@ legacy_paths: []
 > [!warning]
 > 接口 URL 结构带 account_id，接到标准 OpenAI 客户端前需确认兼容路径。
 
-- 官方来源：https://developers.cloudflare.com/workers-ai/platform/pricing/
+- 官方来源：[价格说明：developers.cloudflare.com · pricing](<https://developers.cloudflare.com/workers-ai/platform/pricing/>)
 
 ![Cloudflare Workers AI 官方定价页（每日 10,000 Neurons 免费重置）](/obsidian-assets/free-ai-api-radar-2026-11-27/image-cloudflare-1-88d47928ef.png)
 
@@ -367,7 +367,7 @@ legacy_paths: []
 | --- | --- |
 | 可用模型 | qwen-3.8-27b（300 RPM）、gpt-oss-120b（5 RPM / 1M TPD） |
 | 接入 | OpenAI 兼容；登录受 reCAPTCHA 保护，需国际网络 |
-| Base URL | https://api.cerebras.ai/v1 |
+| Base URL | [https://api.cerebras.ai/v1](<https://api.cerebras.ai/v1>) |
 | 免费类型 | 绑卡一次性 30 天试用金 |
 | 鉴权 | 需国际网络注册账号、过 reCAPTCHA 并绑定有效支付方式 |
 | 免费额度 | 绑卡验证后发放一次性 $5 Free Trial（30 天有效） |
@@ -382,8 +382,8 @@ legacy_paths: []
 > [!warning]
 > 不要再按旧攻略去空手注册找免费 Key；好在 $5 用完会自动停机，不买 PayGo 不会反撸扣费。
 
-- 官方来源：https://www.cerebras.ai/pricing
-- 官方来源：https://inference-docs.cerebras.ai/support/rate-limits
+- 官方来源：[价格说明：www.cerebras.ai · pricing](<https://www.cerebras.ai/pricing>)
+- 官方来源：[文档：inference-docs.cerebras.ai · rate-limits](<https://inference-docs.cerebras.ai/support/rate-limits>)
 
 ![Cerebras 官方速率限制与层级说明文档](/obsidian-assets/free-ai-api-radar-2026-11-27/image-cerebras-1-6e36af8e4a.png)
 
@@ -397,7 +397,7 @@ legacy_paths: []
 | --- | --- |
 | 可用模型 | 无免费 API 模型（Free mode 仅限网页端 Vibe / Studio 试用） |
 | 接入 | OpenAI 兼容；需国际网络且强制要求开通计费 |
-| Base URL | https://api.mistral.ai/v1 |
+| Base URL | [https://api.mistral.ai/v1](<https://api.mistral.ai/v1>) |
 | 免费类型 | 已无免费 API 层 |
 | 鉴权 | 注册账号后若要创建 API Key 必须先激活 Billing 并绑定信用卡 |
 | 免费额度 | API 端 0 免费额度（全部走 Pay-as-you-go 按量计费） |
@@ -412,7 +412,7 @@ legacy_paths: []
 > [!warning]
 > 绑卡开通后就是真金白银按量扣费，不再属于免费白嫖范畴。
 
-- 官方来源：https://docs.mistral.ai/admin/billing-usage/usage-limits
+- 官方来源：[文档：docs.mistral.ai · usage-limits](<https://docs.mistral.ai/admin/billing-usage/usage-limits>)
 
 ![Mistral 官方文档明确写明：Free mode 不包含 API 访问权限，建 Key 需激活计费](/obsidian-assets/free-ai-api-radar-2026-11-27/image-mistral-1-24a872ebfc.png)
 
@@ -426,7 +426,7 @@ legacy_paths: []
 | --- | --- |
 | 可用模型 | 无免费托管推理额度 |
 | 接入 | OpenAI 兼容；需国际网络且需充值或订 PRO |
-| Base URL | https://router.huggingface.co/v1 |
+| Base URL | [https://router.huggingface.co/v1](<https://router.huggingface.co/v1>) |
 | 免费类型 | 已取消免费账户月赠 |
 | 鉴权 | 免费注册账号已无推理赠金，需买 credits 或升 PRO（$9/月） |
 | 免费额度 | Free Users 月度赠送额度 = None |
@@ -441,7 +441,7 @@ legacy_paths: []
 > [!warning]
 > 旧脚本继续调会直接报额度不足。
 
-- 官方来源：https://huggingface.co/docs/inference-providers/pricing
+- 官方来源：[价格说明：huggingface.co · pricing](<https://huggingface.co/docs/inference-providers/pricing>)
 
 ![Hugging Face 官方定价页：Free Users 月度额度明确为 None](/obsidian-assets/free-ai-api-radar-2026-11-27/image-huggingface-1-28dd00a429.png)
 
@@ -455,7 +455,7 @@ legacy_paths: []
 | --- | --- |
 | 可用模型 | 独立 API 已下线（仅保留编辑器内 Copilot 自身体系） |
 | 接入 | 已停服 |
-| Base URL | https://models.github.ai/inference |
+| Base URL | [查看页面：models.github.ai · inference](<https://models.github.ai/inference>) |
 | 免费类型 | 已退役 |
 | 鉴权 | 原 GitHub PAT 免卡调 GPT-4 接口已于 2026-07-30 退役 |
 | 免费额度 | 无 |
@@ -470,8 +470,8 @@ legacy_paths: []
 > [!warning]
 > 看到还在教用 GitHub Token 白嫖 GPT-4 API 的过时文章可直接划走。
 
-- 官方来源：https://docs.github.com/en/github-models
-- 官方来源：https://hyphentech.top/free-ai-api-radar-2026-09-23/
+- 官方来源：[文档：docs.github.com · github-models](<https://docs.github.com/en/github-models>)
+- 官方来源：[查看页面：hyphentech.top · free-ai-api-radar-2026-09-23](<https://hyphentech.top/free-ai-api-radar-2026-09-23/>)
 
 ![黑粉科技官网 9 月 23 日上期雷达存档对照](/obsidian-assets/free-ai-api-radar-2026-11-27/image-github-models-1-a6a04a3f54.png)
 

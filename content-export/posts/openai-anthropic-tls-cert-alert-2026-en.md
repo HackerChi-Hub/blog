@@ -6,9 +6,9 @@ lang: en
 translation_of: openai-anthropic-tls-cert-alert-2026
 article_type: "article"
 translation_source: machine
-source_sha256: aa2d432cff5029e8
+source_sha256: d3e145f5ad7c24d3
 date: 2026-12-06
-updated: 2026-12-14
+updated: 2026-12-19
 summary: "In early December 2026, the NSA urgently urged for a lock replacement, nine major tech giants jointly endorsed it, and OpenAI and Anthropic issued a rare joint statement admitting that their respective frontier models had encountered mathematical weaknesses in classic encryption, and post-quantum migration was moved forward to the first half of 2027. This article unravels the real risks behind this alert (\"store first, solve later\") and uses native OpenSSL 3.6.5 to test which mainstream websites have switched to post-quantum hybrid handshakes."
 categories:
   - 热点速递

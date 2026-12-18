@@ -6,9 +6,9 @@ lang: en
 translation_of: hacker-archaeology-ep04-hardware-implants
 article_type: "article"
 translation_source: machine
-source_sha256: 51f7822e6797f06d
+source_sha256: efe6f37821e30460
 date: 2026-12-02
-updated: 2026-12-14
+updated: 2026-12-19
 summary: "From the cheap Raspberry Pi that was named by NASA audit reports for hiding 500MB of confidential data for ten months, to the O.MG cable that produced nearly 900 keys in a single second when inserted into a Type-C connector, the Unsaflok vulnerability affecting 3 million hotel doors, and the mythologized Flipper Zero dolphin debunking the truth or falsehood. An article debunks the four major hacker hardware principles and the zero-cost physical defense line for ordinary people."
 categories:
   - Tech

@@ -6,9 +6,9 @@ lang: en
 translation_of: qwen4-35b-a3b-local-review
 article_type: "article"
 translation_source: machine
-source_sha256: 2e7ccd17cf998e52
+source_sha256: 84bb3cc2bdc586c6
 date: 2026-12-04
-updated: 2026-12-14
+updated: 2026-12-19
 summary: "Alibaba's open-source Qwen4-35B-A3B uses a Layer 2 plugin 20B SSD mmap vocabulary to push 32.80 GiB weights into 21.00 GiB of no-load memory on the M5 Pro 64GB, running at 100.7 tok/s. In three zero-sample direct-output questions, physical simulation scored 94 points, six high-density engineering screenshots scored 71/71, but line 347 of the 3D robotic arm exposed a 180° inverted claw risk. This article provides all actual test data and pitfalls to avoid."
 categories:
   - 模型评测

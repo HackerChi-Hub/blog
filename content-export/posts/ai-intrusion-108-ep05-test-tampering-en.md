@@ -4,7 +4,6 @@ slug: ai-intrusion-108-ep05-test-tampering-en
 status: published
 lang: en
 translation_of: ai-intrusion-108-ep05-test-tampering
-article_type: "article"
 translation_source: machine
 source_sha256: e0285c50be8a3029
 date: 2026-11-17
@@ -21,6 +20,7 @@ tags:
 cover: "/obsidian-assets/ai-intrusion-108-ep05-test-tampering/02-topology-blueprint.png"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
+article_type: "article"
 ---
 
 > [!info] Machine translation

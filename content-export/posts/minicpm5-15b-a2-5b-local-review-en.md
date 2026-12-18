@@ -6,9 +6,9 @@ lang: en
 translation_of: minicpm5-15b-a2-5b-local-review
 article_type: "article"
 translation_source: machine
-source_sha256: 0802fff55d159570
+source_sha256: a0727a6881af25f5
 date: 2026-12-06
-updated: 2026-12-14
+updated: 2026-12-19
 summary: "The open-source MiniCPM5-15B-A2.5B only activated 2.5B parameter and Q4_K_M with DSpark totaling 9.98GB. In M5 Pro tests, it soared to 122.8 tok/s, and in 37 seconds, it automatically fixed 6 errors in 3 Python modules; However, when tackling Qwen4's single-file frontend questions, it experienced overthinking and repeated declaration syntax failures. This article provides all the test data, four deployment pitfalls, and clear selection and division of labor."
 categories:
   - 模型评测

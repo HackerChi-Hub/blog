@@ -6,9 +6,9 @@ lang: en
 translation_of: minimax-m4-model-overview
 article_type: "article"
 translation_source: machine
-source_sha256: 1e38bfe521095f3b
+source_sha256: 3da43006d51c48f0
 date: 2026-12-04
-updated: 2026-12-14
+updated: 2026-12-19
 summary: "MiniMax-M4, with a total input of 2.74 trillion, 66 billion activations, and 68-layer MSA2 + MFlashKV, delivers astonishing throughput on domestic chips, with API output prices dropping to 1/6.5 of Opus 5.5; but after running 7 sets of tests directly via the official interface, I found that thinking mode cannot be turned off and is maxed out by default. Of the total 71,000 output words, 94.1% is spent on thinking chains and directly burns up the quota. This article fully breaks down its architectural trump cards, blind spots on the leaderboard, and money-saving usage."
 categories:
   - 模型评测

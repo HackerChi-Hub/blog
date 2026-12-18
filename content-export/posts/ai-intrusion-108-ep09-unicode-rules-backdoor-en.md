@@ -4,7 +4,6 @@ slug: ai-intrusion-108-ep09-unicode-rules-backdoor-en
 status: published
 lang: en
 translation_of: ai-intrusion-108-ep09-unicode-rules-backdoor
-article_type: "article"
 translation_source: machine
 source_sha256: d257d95642452612
 date: 2026-11-17
@@ -21,6 +20,7 @@ tags:
 cover: "/obsidian-assets/ai-intrusion-108-ep09-unicode-rules-backdoor/02-topology-blueprint.png"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
+article_type: "article"
 ---
 
 > [!info] Machine translation

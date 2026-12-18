@@ -6,9 +6,9 @@ lang: en
 translation_of: hacker-archaeology-ep03-network-worms
 article_type: "article"
 translation_source: machine
-source_sha256: 937bbcc059afb6d1
+source_sha256: a3974ee919fb4e4b
 date: 2026-12-01
-updated: 2026-12-14
+updated: 2026-12-19
 summary: "From 23-year-old graduate student Morris in 1988 miswriting a 1/7 chance of paralyzing 6,000 early internet hosts, to the shockwave of shutdown in 2003 that shattered thousands of nuclear centrifuges in Stuxnet, and then to the WannaCry crisis when a 22-year-old spent $10.69 on a domain name and forced it to shut down. An article thoroughly explains how network worms automatically split along network cables, and the two ironclad rules that protect computers and local large model ports today."
 categories:
   - Tech

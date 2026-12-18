@@ -4,10 +4,11 @@ slug: free-ai-api-radar-2026-11-27-en
 status: published
 lang: en
 translation_of: free-ai-api-radar-2026-11-27
+article_type: "article"
 translation_source: machine
-source_sha256: cdbf510cd85a5559
+source_sha256: 22112efe5b6849da
 date: 2026-11-27
-updated: 2026-11-28
+updated: 2026-12-19
 summary: "Review 18 mainstream entry points (including password-free interfaces and overseas/domestic platforms), use local dual telecom authentic requests to screen stable usage red lists, and clearly specify whether registration, real-name verification, card binding, and agency conditions are required."
 categories:
   - Resources
@@ -17,7 +18,6 @@ tags:
 cover: "/obsidian-assets/free-ai-api-radar-2026-11-27/cover-416a2484a1.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
-article_type: "article"
 ---
 
 > [!info] Machine translation
@@ -82,7 +82,7 @@ article_type: "article"
 | --- | --- |
 | Available models | qwen/qwen3.8-27b, openai/gpt-oss-120b, openai/gpt-oss-20b, allam-2-7b |
 | Access | OpenAI compatible; Requires an international network environment (direct connections from mainland China are easily blocked) |
-| Base URL | https://api.groq.com/openai/v1 |
+| Base URL | [https://api.groq.com/openai/v1](<https://api.groq.com/openai/v1>) |
 | Free type | Perpetual free tier |
 | Verify authority | Register a Groq account to create an API Key (supports email / Google / GitHub, no phone real-name required) |
 | Free limit | The official free mode for the main model is 30 RPM, 1000 RPD, 8000 TPM, and 200,000 TPD |
@@ -97,7 +97,7 @@ article_type: "article"
 > [!warning]
 > A single ultra-long context can first hit the 8000 TPM minute limit; Direct connections to mainland China are unreliable and require an international network.
 
-- Official source: https://console.groq.com/docs/rate-limits
+- Official source: [Document: console.groq.com · rate-limits](<https://console.groq.com/docs/rate-limits>)
 
 ![Groq Official Rate Limit Rules Page](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-groq-1-662b8efc41.png)
 
@@ -111,7 +111,7 @@ article_type: "article"
 | --- | --- |
 | Available models | gemini-3.5-flash-lite (main recommendation), gemini-embedding-2, gemini-3.1-flash-lite, gemini 4 Hydrogen (throttle mode); Note: Gemini 4 Carbon/Neon is paid only |
 | Access | Native REST + OpenAI compatibility layer; International networks in supported regions |
-| Base URL | https://generativelanguage.googleapis.com/v1beta/openai/ |
+| Base URL | [https://generativelanguage.googleapis.com/v1beta/openai/](<https://generativelanguage.googleapis.com/v1beta/openai/>) |
 | Free type | Permanent cycle free tier (designated lightweight model) |
 | Verify authority | You need to log in to your Google account and generate a key with one click in AI Studio |
 | Free limit | Display RPM/RPD free quotas in AI Studio by model and account level |
@@ -126,7 +126,7 @@ article_type: "article"
 > [!warning]
 > Never use paid Gemini 4 Carbon/Neon as free models; Do not share private commercial code on free tiers.
 
-- Official source: https://ai.google.dev/gemini-api/docs/pricing
+- Official source: [Price details: ai.google.dev · pricing](<https://ai.google.dev/gemini-api/docs/pricing>)
 
 ![Google Gemini API Official Pricing Page (Gemini 4 series and Free tier data training instructions are available on the right)](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-gemini-1-50221b8c6a.png)
 
@@ -140,7 +140,7 @@ article_type: "article"
 | --- | --- |
 | Available models | Passed in-shelf tests: nvidia/nemotron-3-ultra-550b-a55b:free (1M context); Other in-shelf tests include baidu/ernie-5.5-flash-preview:free, nvidia/nemotron-3.5-super-vl:free, google/gemma-4-31b-it:free, etc |
 | Access | OpenAI compatible; Direct connection to mainland China (1377ms), faster international network (806ms) |
-| Base URL | https://openrouter.ai/api/v1 |
+| Base URL | [https://openrouter.ai/api/v1](<https://openrouter.ai/api/v1>) |
 | Free type | Specify :free zero-price variant |
 | Verify authority | You need to register an account and create a key (email / Google / GitHub login) |
 | Free limit | Free account about 20 RPM, 50 times per day (after recharging 10 credits, account limit 1000 times per day) |
@@ -155,8 +155,8 @@ article_type: "article"
 > [!warning]
 > All 10 zero-valence text models currently have only one vendor bearer (eps=1) and must be hung behind gateways like HyphenBox that support automatic cooling and routing.
 
-- Official source: https://openrouter.ai/models?max_price=0
-- Official source: https://openrouter.ai/docs/api-reference/limits
+- Official source: [View page: openrouter.ai · models](<https://openrouter.ai/models?max_price=0>)
+- Official source: [Document: openrouter.ai · limits](<https://openrouter.ai/docs/api-reference/limits>)
 
 ![OpenRouter Zero-Price Model Page (only 10 Text models left, marked as removed November 28 by Recraft)](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-openrouter-1-651ed4e5ae.png)
 
@@ -170,7 +170,7 @@ article_type: "article"
 | --- | --- |
 | Available models | GLM-4.7-Flash (30B·200K context), GLM-4.6V-Flash (128K multimodal), GLM-4-Flash-250414, CogView-3-Flash (raw images) |
 | Access | OpenAI compatible; Native Chinese mainland ultra-fast direct connection (137ms), no proxy required |
-| Base URL | https://open.bigmodel.cn/api/paas/v4 |
+| Base URL | [https://open.bigmodel.cn/api/paas/v4](<https://open.bigmodel.cn/api/paas/v4>) |
 | Free type | Permanently free model + 20 million tokens trial package for new users |
 | Verify authority | You need to log in with an SMS verification code of +86 China phone number (or scan with WeChat) and create an API Key |
 | Free limit | The above Flash series has a unit price of 0, with the number of simultaneous concurrent requests limited by account level (V0–V3). |
@@ -185,7 +185,7 @@ article_type: "article"
 > [!warning]
 > Note the free suffix: GLM-5.3-Flash and GLM-5.4 are both paid models, and typos will directly deduct the trial fund or balance.
 
-- Official source: https://docs.bigmodel.cn/cn/guide/models/free/glm-4.7-flash
+- Official source: [Document: docs.bigmodel.cn · glm-4.7-flash](<https://docs.bigmodel.cn/cn/guide/models/free/glm-4.7-flash>)
 
 ![Zhipu Open Documentation: GLM-4.7-Flash (200K context, supports tool calls and thinking patterns)](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-zhipu-1-4b3f91b182.png)
 
@@ -199,7 +199,7 @@ article_type: "article"
 | --- | --- |
 | Available models | Popular open-source and domestic models such as Kimi-K3.1-Pro, DeepSeek-V4.1-Flash-1017, Qwen3.8-27B, and GLM-5.3-Flash |
 | Access | OpenAI compatible; Direct connection to /v1/models in Chinese mainland tests shows only 84ms at 200 OK |
-| Base URL | https://api-inference.modelscope.cn/v1/ |
+| Base URL | [https://api-inference.modelscope.cn/v1/](<https://api-inference.modelscope.cn/v1/>) |
 | Free type | Log in daily to claim free "Magic Seeds" redemption |
 | Verify authority | You need to register with a +86 phone number to register and verify your email address, and forcibly bind a real-name verified Alibaba Cloud account |
 | Free limit | Log in daily to receive 200 short-term Magic Particles + add 50 short-term Magic Seeds per day when linked to Alibaba Cloud (approximately 125–500 free adjustments per day) |
@@ -214,7 +214,7 @@ article_type: "article"
 > [!warning]
 > Dynamic single concurrency limits and cannot be used as a commercial backend with high concurrency interfaces; In short-term periods, Moli will not be automatically accumulated without logging in.
 
-- Official source: https://modelscope.cn/docs/model-service/API-Inference/intro
+- Official source: [Document: modelscope.cn · intro](<https://modelscope.cn/docs/model-service/API-Inference/intro>)
 
 ![Modai API-Inference Official Page: Log in to receive 200 Magic Particles and bind a real-name Alibaba Cloud account requirement](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-modelscope-1-8023031cad.png)
 
@@ -228,7 +228,7 @@ article_type: "article"
 | --- | --- |
 | Available models | 36 models labeled Free Endpoint (including kimi-k3.1-pro, Mistral Large 4, nemotron-3.5-super-vl-120b, etc.) |
 | Access | OpenAI compatible; Interface direct connection to mainland China (746ms), webpage backend recommended for international network |
-| Base URL | https://integrate.api.nvidia.com/v1 |
+| Base URL | [https://integrate.api.nvidia.com/v1](<https://integrate.api.nvidia.com/v1>) |
 | Free type | Free developer prototype endpoint (not charged by tokens) |
 | Verify authority | Email registration and verification are required to join the NVIDIA Developer Program to generate API Keys |
 | Free limit | The free endpoint has a maximum rate limit of about 40 RPM, and account-level development quotas are managed by the console |
@@ -243,7 +243,7 @@ article_type: "article"
 > [!warning]
 > Only models labeled as Free Endpoint are free and strictly prohibited from production environments.
 
-- Official source: https://build.nvidia.com/models
+- Official source: [View page: build.nvidia.com · models](<https://build.nvidia.com/models>)
 
 ![NVIDIA Build Model Center (screens 36 models from Free Endpoint)](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-nvidia-1-9289d158d0.png)
 
@@ -257,7 +257,7 @@ article_type: "article"
 | --- | --- |
 | Available models | Qwen3.8-27B, gpt-oss-120b, Mistral-Small-3.2-24B-Instruct-2506, bge-m3 (1024-dimensional vector), etc |
 | Access | OpenAI compatible; No registration or key, direct connection to Chinese mainland (1366ms) |
-| Base URL | https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 |
+| Base URL | [https://oai.endpoints.kepler.ai.cloud.ovh.net/v1](<https://oai.endpoints.kepler.ai.cloud.ovh.net/v1>) |
 | Free type | Publicly available password-free trial interface (strict single-IP frequency limiting) |
 | Verify authority | The anonymous layer requires no registration or key; For high-frequency use, you need to register an OVH Public Cloud account to create a token |
 | Free limit | Anonymous IP about 2 RPM with strict time quotas (over-limit retry_after about 2,967,537ms, approximately 49 minutes) |
@@ -272,7 +272,7 @@ article_type: "article"
 > [!warning]
 > It's only suitable for running the first demo with zero configuration when writing scripts; it absolutely can't withstand continuous dialogues or Agent loops.
 
-- Official source: https://endpoints.ai.cloud.ovh.net/
+- Official source: [View page: endpoints.ai.cloud.ovh.net](<https://endpoints.ai.cloud.ovh.net/>)
 
 ![OVHcloud AI Endpoints Official Website (clearly marked as no sign-up required and free model card)](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-ovhcloud-1-ba906871f2.png)
 
@@ -286,7 +286,7 @@ article_type: "article"
 | --- | --- |
 | Available models | Communities like OpenAI aggregate text with basic image interfaces |
 | Access | OpenAI compatible path; Direct connection to mainland China (7836–9470ms), international proxies faster (1696–3534ms) |
-| Base URL | https://text.pollinations.ai/openai |
+| Base URL | [View page: text.pollinations.ai · openai](<https://text.pollinations.ai/openai>) |
 | Free type | Key-free public interface (or free registration for key increase) |
 | Verify authority | Anonymous direct tune, no registration required, no key; Go to enter.pollinations.ai to register for a free key to remove the 45s limit |
 | Free limit | Anonymous: Limited to 1 reply per IP every 45 seconds (overclocked returns HTTP 402 FREE_LIMIT) |
@@ -301,8 +301,8 @@ article_type: "article"
 > [!warning]
 > The anonymous layer only allows slow single-sentence Q&A; high-frequency calls require obtaining a free key from the official website or switching to Groq.
 
-- Official source: https://pollinations.ai/
-- Official source: https://enter.pollinations.ai/
+- Official source: [View page: pollinations.ai](<https://pollinations.ai/>)
+- Official source: [View page: enter.pollinations.ai](<https://enter.pollinations.ai/>)
 
 ![Pollinations Official Homepage Entry](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-pollinations-1-cd029e81fe.png)
 
@@ -316,7 +316,7 @@ article_type: "article"
 | --- | --- |
 | Available models | Qwen/Qwen2.5-7B-Instruct, Qwen/Qwen3-8B, BAAI/bge-m3, PaddlePaddle/PaddleOCR-VL-1.5, FunAudioLLM/SenseVoiceSmall |
 | Access | OpenAI compatible; Chinese mainland direct connection extremely fast (142–200ms) |
-| Base URL | https://api.siliconflow.cn/v1 |
+| Base URL | [https://api.siliconflow.cn/v1](<https://api.siliconflow.cn/v1>) |
 | Free type | Real-name account specifies zero-price call for L0 model |
 | Verify authority | Registration and real-name authentication are required with a +86 mobile number |
 | Free limit | L0 free model fixed rate limiting: dialogue 1000 RPM / 50000–80000 TPM, vector 2000 RPM / 500000 TPM |
@@ -331,7 +331,7 @@ article_type: "article"
 > [!warning]
 > The easiest pitfall is adding Pro/ or LoRA/ prefixes to the paid version of the same-name model, and once the bonus is deducted, it triggers a 402 issue.
 
-- Official source: https://docs.siliconflow.cn/cn/userguide/faqs/rate-limit-and-upgradation
+- Official source: [Document: docs.siliconflow.cn · rate-limit-and-upgradation](<https://docs.siliconflow.cn/cn/userguide/faqs/rate-limit-and-upgradation>)
 
 ![Official document on Silicon Mobile: After real-name authentication, the free model call bill consumption is 0](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-siliconflow-1-cbf0a2373f.png)
 
@@ -345,7 +345,7 @@ article_type: "article"
 | --- | --- |
 | Available models | Workers Free is an open, lightweight, open-source model for conversation, translation, and embedding |
 | Access | Cloudflare REST (with dedicated account_id) or Worker binding; Direct connection 743ms / Agent 544ms |
-| Base URL | https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run/{model} |
+| Base URL | `https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run/{model}` |
 | Free type | Resets the free computing power pack daily |
 | Verify authority | You need to register a Cloudflare account to obtain an Account ID and API Token |
 | Free limit | A total of 10,000 Neurons are free daily (calculated by hash rate, not directly equal to the number of tokens) |
@@ -360,7 +360,7 @@ article_type: "article"
 > [!warning]
 > The interface URL structure has account_id; before connecting to the standard OpenAI client, a compatible path must be confirmed.
 
-- Official source: https://developers.cloudflare.com/workers-ai/platform/pricing/
+- Official source: [Price details: developers.cloudflare.com · pricing](<https://developers.cloudflare.com/workers-ai/platform/pricing/>)
 
 ![Cloudflare Workers AI Official Pricing Page (10,000 Neurons Free Reset per Day)](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-cloudflare-1-88d47928ef.png)
 
@@ -374,7 +374,7 @@ article_type: "article"
 | --- | --- |
 | Available models | qwen-3.8-27b (300 RPM) , gpt-oss-120b (5 RPM / 1M TPD) |
 | Access | OpenAI compatible; Login is protected by reCAPTCHA and requires an international network |
-| Base URL | https://api.cerebras.ai/v1 |
+| Base URL | [https://api.cerebras.ai/v1](<https://api.cerebras.ai/v1>) |
 | Free type | A one-time 30-day trial fee for card binding |
 | Verify authority | You need to register an account internationally, complete the reCAPTCHA, and link a valid payment method |
 | Free limit | After card binding verification, a one-time $5 Free Trial (valid for 30 days) will be issued. |
@@ -389,8 +389,8 @@ article_type: "article"
 > [!warning]
 > Don't use old guides to register empty-handed and find free keys; Fortunately, the $5 will automatically shut down once you run out, so if you don't buy PayGo, you won't be charged back.
 
-- Official source: https://www.cerebras.ai/pricing
-- Official source: https://inference-docs.cerebras.ai/support/rate-limits
+- Official source: [Price details: www.cerebras.ai · pricing](<https://www.cerebras.ai/pricing>)
+- Official source: [Document: inference-docs.cerebras.ai · rate-limits](<https://inference-docs.cerebras.ai/support/rate-limits>)
 
 ![Cerebras Official Rate Limits and Tiers Documentation](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-cerebras-1-6e36af8e4a.png)
 
@@ -404,7 +404,7 @@ article_type: "article"
 | --- | --- |
 | Available models | No free API model (Free mode is only available on the web Vibe / Studio trial) |
 | Access | OpenAI compatible; Requires international network and mandatory billing activation |
-| Base URL | https://api.mistral.ai/v1 |
+| Base URL | [https://api.mistral.ai/v1](<https://api.mistral.ai/v1>) |
 | Free type | No free API layer anymore |
 | Verify authority | After registering an account, to create an API Key, you must first activate Billing and link your credit card |
 | Free limit | API side: 0 free quota (all paid as you go) |
@@ -419,7 +419,7 @@ article_type: "article"
 > [!warning]
 > Once linked to a card, you are charged with real money and usage, no longer considered free purchases.
 
-- Official source: https://docs.mistral.ai/admin/billing-usage/usage-limits
+- Official source: [Document: docs.mistral.ai · usage-limits](<https://docs.mistral.ai/admin/billing-usage/usage-limits>)
 
 ![The official Mistral documentation clearly states: Free mode does not include API access permissions; creating a key requires activation and billing](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-mistral-1-24a872ebfc.png)
 
@@ -433,7 +433,7 @@ article_type: "article"
 | --- | --- |
 | Available models | No free inference management quota |
 | Access | Compatible with OpenAI; Requires international network and requires top-up or PRO subscription |
-| Base URL | https://router.huggingface.co/v1 |
+| Base URL | [https://router.huggingface.co/v1](<https://router.huggingface.co/v1>) |
 | Free type | The monthly free account bonus has been canceled |
 | Verify authority | Free account registration no longer has deduction bonuses; you need to buy credits or upgrade to PRO ($9/month). |
 | Free limit | Free Users monthly gift limit = None |
@@ -448,7 +448,7 @@ article_type: "article"
 > [!warning]
 > If the old script is continuously adjusted, it will directly report insufficient quotas.
 
-- Official source: https://huggingface.co/docs/inference-providers/pricing
+- Official source: [Price details: huggingface.co · pricing](<https://huggingface.co/docs/inference-providers/pricing>)
 
 ![Hugging Face Official Pricing Page: Free Users monthly limit clearly set to None](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-huggingface-1-28dd00a429.png)
 
@@ -462,7 +462,7 @@ article_type: "article"
 | --- | --- |
 | Available models | Independent API has been discontinued (only Copilot within the editor is retained) |
 | Access | Discontinued |
-| Base URL | https://models.github.ai/inference |
+| Base URL | [View page: models.github.ai · inference](<https://models.github.ai/inference>) |
 | Free type | Retiring |
 | Verify authority | The original GitHub PAT card-free GPT-4 interface was retired on 2026-07-30 |
 | Free limit | None |
@@ -477,8 +477,8 @@ article_type: "article"
 > [!warning]
 > If you see outdated articles still teaching GitHub Token to get the GPT-4 API for free, you can just swipe away.
 
-- Official source: https://docs.github.com/en/github-models
-- Official source: https://hyphentech.top/free-ai-api-radar-2026-09-23/
+- Official source: [Document: docs.github.com · github-models](<https://docs.github.com/en/github-models>)
+- Official source: [View page: hyphentech.top · free-ai-api-radar-2026-09-23](<https://hyphentech.top/free-ai-api-radar-2026-09-23/>)
 
 ![HyphenTech official website Radar archive from September 23](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-github-models-1-a6a04a3f54.png)
 

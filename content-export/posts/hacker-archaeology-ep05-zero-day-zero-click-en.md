@@ -6,9 +6,9 @@ lang: en
 translation_of: hacker-archaeology-ep05-zero-day-zero-click
 article_type: "article"
 translation_source: machine
-source_sha256: 08210ad954faaeeb
+source_sha256: 1f34ab24992eed3c
 date: 2026-12-06
-updated: 2026-12-14
+updated: 2026-12-19
 summary: "The zero-click complete attack chain targeting Apple iMessage is priced between $5 million and $7 million on the public vulnerability purchase price list. This article breaks down two real cases: FORCEDENTRY (JBIG2 black-and-white images to create a 64-bit virtual computer) and the \"Triangulation Operation\" (30 years of ancestral font instructions plus undisclosed chip registers), and outlines three zero-cost defense lines that ordinary people can truly implement."
 categories:
   - Tech

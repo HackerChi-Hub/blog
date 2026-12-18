@@ -6,9 +6,9 @@ lang: en
 translation_of: anti-ai-scraping-training-truth
 article_type: "article"
 translation_source: machine
-source_sha256: dfae7f6530cc3fb2
+source_sha256: 3ff0ef4bb1e1547a
 date: 2026-12-02
-updated: 2026-12-14
+updated: 2026-12-19
 summary: "From the $1.5 billion Anthropic piracy book settlement, Cloudflare's proven invisible crawler bypassing robots.txt, to ETH Zurich's shattering of the \"pixel poisoning myth\": this article breaks down how chat boxes, web pages, artworks, voices, and videos are actually captured, which defenses are just psychological comfort, and the three physical barriers that ordinary people, webmasters, and developers can immediately land on."
 categories:
   - Tech

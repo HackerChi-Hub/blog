@@ -4,7 +4,6 @@ slug: ai-intrusion-108-ep12-pickle-safetensors-en
 status: published
 lang: en
 translation_of: ai-intrusion-108-ep12-pickle-safetensors
-article_type: "article"
 translation_source: machine
 source_sha256: 65db14fd1801ef2e
 date: 2026-11-17
@@ -21,6 +20,7 @@ tags:
 cover: "/obsidian-assets/ai-intrusion-108-ep12-pickle-safetensors/02-topology-blueprint.png"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
+article_type: "article"
 ---
 
 > [!info] Machine translation
