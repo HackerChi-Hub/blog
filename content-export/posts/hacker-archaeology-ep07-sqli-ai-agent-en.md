@@ -4,7 +4,6 @@ slug: hacker-archaeology-ep07-sqli-ai-agent-en
 status: published
 lang: en
 translation_of: hacker-archaeology-ep07-sqli-ai-agent
-article_type: "article"
 translation_source: machine
 source_sha256: ebf7b88138d95bcb
 date: 2026-12-10
@@ -18,6 +17,7 @@ tags:
 cover: "/obsidian-assets/hacker-archaeology-ep07-sqli-ai-agent/cover-b8e752c092.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
+article_type: "article"
 ---
 
 > [!info] Machine translation

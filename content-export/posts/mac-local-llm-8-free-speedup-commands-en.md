@@ -4,7 +4,6 @@ slug: mac-local-llm-8-free-speedup-commands-en
 status: published
 lang: en
 translation_of: mac-local-llm-8-free-speedup-commands
-article_type: "article"
 translation_source: machine
 source_sha256: 246f461f23833097
 date: 2026-12-19
@@ -18,6 +17,7 @@ tags:
 cover: "/obsidian-assets/mac-local-llm-8-free-speedup-commands/cover-c4263f4b0c.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
+article_type: "article"
 ---
 
 > [!info] Machine translation

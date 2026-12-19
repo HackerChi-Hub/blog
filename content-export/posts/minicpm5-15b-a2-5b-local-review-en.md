@@ -4,7 +4,6 @@ slug: minicpm5-15b-a2-5b-local-review-en
 status: published
 lang: en
 translation_of: minicpm5-15b-a2-5b-local-review
-article_type: "article"
 translation_source: machine
 source_sha256: a0727a6881af25f5
 date: 2026-12-06
@@ -21,6 +20,7 @@ tags:
 cover: "/obsidian-assets/minicpm5-15b-a2-5b-local-review/cover.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
+article_type: "article"
 ---
 
 > [!info] Machine translation

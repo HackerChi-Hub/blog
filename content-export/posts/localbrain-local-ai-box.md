@@ -3,8 +3,8 @@ title: "LocalBrain：Mac、Windows、Linux 的本地 AI 工作台"
 slug: localbrain-local-ai-box
 status: published
 date: 2026-08-30
-updated: 2026-12-13
-summary: "LocalBrain 2.5.8（Mac / Windows / Linux 三平台同步发版）全面升级智能体内核至 DeepSeek Harness 0.3.0-rc.1（捆绑 Node.js 24.24.0 LTS，支持前缀缓存无损提醒注入与旧版会话零重放恢复）及五大受管推理引擎（llama.cpp b13171、mlx-serve 26.12.3、Sushi 1.9.3 解锁 qwen4_moe 并排除 38.15 GiB SSD N-gram 虚占内存、Splash 1.8.1、Prism b12368 与 Trivy 0.77.0），正式上线 Cohere Transcribe 2 极速零幻觉语音识别、Nanbeige4.3-3B 端侧全能推理、Swift-Qwen4-35B-A3B 低思考开销双版、Qwen4 Unbound v1.4、Qwen4 Sushi STQ 4bpw/3bpw 与 ACE-Music-V1-Flash 本地音乐生成。"
+updated: 2026-12-19
+summary: "LocalBrain 2.6.0（Mac / Windows / Linux 三平台同步发版）重构运行环境中心（临时目录无痛预检升级、多版本历史快照一键回退、GitHub 与 PyPI 多源并发首包竞速、Docker Desktop / OrbStack 休眠态按需唤醒识别与五级分类排序总览），全面升级内置 DeepSeek Harness 0.3.0-rc.4（cordis 4.2.1）与八大受管推理引擎（llama.cpp b13467、mlx-serve 26.12.6、Sushi 1.11.0、oMLX 0.8.7、Locals c428bc42、sd-cpp 1260、Python 3.12.16+20261215），精选目录上新 13 类共 20 款前沿与无上锁模型（含 DeepSeek-V4.1-Flash-1214 全家桶、GSQ-RCO 黎曼低显存 Qwen4、MolmoWeb2、GLM-OCR、Bonsai-2 4B/9B 等）并清理过期旧模型，同时按中文新闻与出版规范全面升级对话输出风格与 DocFactory 全格式文档（Markdown / Word / PDF / PPT / Excel）导出。"
 categories:
   - 资源分享
 tags:
@@ -13,6 +13,31 @@ tags:
 cover: https://hyphentech.top/obsidian-assets/localbrain-local-ai-box/cover-7a52f6d721.jpg
 legacy_paths: []
 ---
+
+## 2.6.0（Mac / Windows / Linux 三平台同步）· 无痛环境升级与多源自动测速、DSH 0.3.0-rc.4 与八大运行时换代、20 款前沿/无上锁新模型与中文出版级文档导出
+
+- **后台运行环境中心重构（无痛升级预检 + 多版本回退 + 多源自动竞速 + Docker 休眠识别 + 分类排序总览）**：
+  - **100% 可用性预检与多版本历史回退**：所有推理引擎与受管工具升级先在隔离临时目录完成二进制架构、动态库与 `--version` 预检，验证可用后才原子切换激活槽位；保留多版本历史快照供一键回退，应用版本升级后自动提升内置验证基线并在槽位缺失时启动自愈。
+  - **GitHub + PyPI 多源并发测速择优**：无需手动开关国内镜像，自动对官方源与多路加速源发起 128KB 并发首包竞速与失败自动故障转移（全程 64 位 SHA-256 强校验），彻底解决部分网络环境下检测与安装卡顿失败的问题。
+  - **Docker / 容器镜像休眠态精准识别**：全面识别 `Docker Desktop`、`OrbStack`、`Rancher Desktop`、`Colima` 与 Linux `Docker Engine`；守护进程或目标容器未开启时自动标记为 **「已具备 · 按需自动唤醒」**（保留离线安全工具已核验缓存，不再误判未安装或提示重装），镜像选择器支持直接扫描已停止容器与未启动本地镜像。
+  - **五级优先级排序与待更新总览**：新增顶部「待更新环境总览」与 `待更新项` 筛选页签，34 项运行组件按 `待更新 → 待修复 → 已具备 → 未安装 → 不适用` 排序，逐项清晰写明 **核心作用** 与 **本次更新内容**。
+- **嵌入式 `DeepSeek Harness 0.3.0-rc.4` 与全套内置运行时同步升至最新稳定基线**：
+  - 内置智能体引擎升至 **`@deepseek-ai/dsh 0.3.0-rc.4`**（`cordis 4.2.1` + `Node.js 24.24.0 LTS`），完整保留历史会话检查点恢复兼容；受管推理与多媒体基线同步升至跨平台 **`llama.cpp b13467`**（原生支持 `aion`、`qwen35` 视觉代理、`glm4` 与 `--ple` 独立 N-gram 映射）、Apple Silicon **`mlx-serve 26.12.6`**（原生打通 `deepseek_v41` 路由，基础环境新增 `mlx-vlm 0.8.5`）、**`Sushi 1.11.0`**、**`oMLX 0.8.7`**、**`Locals c428bc42`**、**`stable-diffusion.cpp master-1260-4aaf34b`** 与 **`Python 3.12.16+20261215`**。
+- **精选模型目录大换代：新增 13 大类共 20 款前沿/无上锁精选模型，彻底清理早期过期旧模型**：
+  - **DeepSeek-V4.1-Flash-1214 官方与无上锁全家桶（全面迭代 1017 旧版）**：上架跨平台旗舰 [查看模型权重与用法：unsloth/DeepSeek-V4.1-Flash-1214-GGUF](https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF) 与黎曼低位宽无上锁版 [查看模型权重与用法：AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF](https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF)，以及 Apple Silicon 原生 [beamster/DeepSeek-V4.1-Flash-1214-Sushi-STQ-1.75bpw](https://huggingface.co/beamster/DeepSeek-V4.1-Flash-1214-Sushi-STQ-1.75bpw)、无上锁 [khaytbaev/DeepSeek-V4.1-Flash-1214-Uncensored-Sushi-STQ-1.75bpw](https://huggingface.co/khaytbaev/DeepSeek-V4.1-Flash-1214-Uncensored-Sushi-STQ-1.75bpw)、[mlx-community/DeepSeek-V4.1-Flash-1214-oQ2.5e-mtp](https://huggingface.co/mlx-community/DeepSeek-V4.1-Flash-1214-oQ2.5e-mtp)、[Xylolabs/DeepSeek-V4.1-Flash-1214-MLX-3bit](https://huggingface.co/Xylolabs/DeepSeek-V4.1-Flash-1214-MLX-3bit) 与无上锁 [Xylolabs/DeepSeek-V4.1-Flash-1214-Uncensored-MLX-3bit](https://huggingface.co/Xylolabs/DeepSeek-V4.1-Flash-1214-Uncensored-MLX-3bit)。
+  - **黎曼极限低显存、红队安全、编程蒸馏与语音/去审查特化**：上架奥地利科技学院黎曼校准 [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF)（`15.54 GB` 起跑 35B 视觉，自动桥接 SSD N-gram 分片）、精简思考合体 [ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF)、网络安全与红队微调 [sergiogmn/Qwen4-35B-A3B-Cyber-GGUF](https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF)、编程调试轨迹蒸馏 [banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF](https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF)、6GB 显存 27B 三值奇兵 [LoyalAI/loyal-6gb](https://huggingface.co/LoyalAI/loyal-6gb)、自然语音人设精调 [ego-ai/Gemma-4-31B-Persona-Voice-GGUF](https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF)，以及 [HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Balanced](https://huggingface.co/HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Balanced)、[SC117/gemma-4-26B-A4B-it-qat-heretic-GGUF](https://huggingface.co/SC117/gemma-4-26B-A4B-it-qat-heretic-GGUF) 与 24GB Mac 甜点 [mlx-community/Qwen4-35B-A3B-oQ3e-mtp](https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ3e-mtp)。
+  - **超轻端侧、离线专业 OCR 与浏览器视觉代理**：补齐微软 2.3B 端侧 [Xylolabs/Aion-1.0-Instruct-2.3B-GGUF](https://huggingface.co/Xylolabs/Aion-1.0-Instruct-2.3B-GGUF) 与无上锁版 [AtomicChat/Aion-1.0-Instruct-2.3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Aion-1.0-Instruct-2.3B-Uncensored-GGUF)（`1.18 GB` 起）、4–8GB 独显可跑的超轻三值视觉 [prism-ml/Ternary-Bonsai-2-4B-gguf](https://huggingface.co/prism-ml/Ternary-Bonsai-2-4B-gguf)（`1.27 GB`）与 [prism-ml/Ternary-Bonsai-2-9B-gguf](https://huggingface.co/prism-ml/Ternary-Bonsai-2-9B-gguf)（`2.68 GB`）、腾讯口袋多模态 [tencent/WePocketModel1.0-2B-MLX-4bit](https://huggingface.co/tencent/WePocketModel1.0-2B-MLX-4bit)（`1.31 GB`）、学术公式与财务版面离线 OCR 双版 [ggml-org/GLM-OCR-GGUF](https://huggingface.co/ggml-org/GLM-OCR-GGUF) & [mlx-community/GLM-OCR-bf16](https://huggingface.co/mlx-community/GLM-OCR-bf16)，以及 Ai2 网页操作视觉代理 [prithivMLmods/molmoweb2_9B-GGUF](https://huggingface.co/prithivMLmods/molmoweb2_9B-GGUF) & [mradermacher/molmoweb2_27B-GGUF](https://huggingface.co/mradermacher/molmoweb2_27B-GGUF)；同步下架清理 40+ 款早期过时旧模型。
+- **对话高清晰中文表达与 DocFactory（`dd18d0f`）新闻出版级全格式导出升级**：
+  - 对话全面升级结论先行、层次分明、拒绝套话的中文生成规范，原生渲染 GitHub 分色提示框、等宽数字斑马纹圆角表格，并支持单条回答或整段会话一键导出东亚列宽精准对齐的纯净 Markdown；内置 `DocFactory` 全面升级 **Word / PDF**（新增 `news` 新闻通稿版式、原生东亚禁则与中英自动间距、一级标题强调竖线、深海蓝白字表头、汉字视觉比例列宽、数值自动右对齐与汇总行加粗）、**PPT**（跨平台高清中文字体零手写体回退、长中文标题与大指标自适应防溢出缩放及比例列宽表格）与 **Excel**（默认汉字双倍视觉列宽自适应、数值/公式右对齐、序号自动居中、汇总行双底线加粗及横向一页打印自适应）。
+
+三平台 `2.6.0` 正式安装包与校验值（Windows 与 Linux 安装包完成 CI 静默安装与 `/health` 启动冒烟测试，并使用 Tauri 更新器私钥统一签名）：
+
+- **Apple Silicon Mac（`LocalBrain_2.6.0_aarch64.dmg`）**：`83,014,100` 字节（本地签名，未 Apple 公证），SHA-256：`ffd0cd6f09bbf11f2fe16a746670958096dac2fb5bf6fc6143e2d39d92f31a09`
+- **Windows x64（`LocalBrain_2.6.0_x64-setup.exe`）**：`44,761,766` 字节，SHA-256：`0af7cc260a822d92b171846654aa1047742304976b62e6428cbd1ac35bcc9d06`
+- **Linux Debian amd64（`LocalBrain_2.6.0_amd64.deb`）**：`84,464,660` 字节，SHA-256：`260561de6bb84561c90d4bd7a792267d915ccea468f341dd637a2a4204adb109`
+- **Linux AppImage amd64（`LocalBrain_2.6.0_amd64.AppImage`）**：`161,892,856` 字节，SHA-256：`075b12437e9a1c822c460981a711ca4d26be1c22606c46175d9425b6234dad01`
+
+[下载安装包：方寸智匣 LocalBrain Mac 2.6.0（Apple Silicon DMG）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.6.0/LocalBrain_2.6.0_aarch64.dmg) · [下载安装包：方寸智匣 LocalBrain Windows x64 2.6.0（NSIS 安装程序）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.6.0/LocalBrain_2.6.0_x64-setup.exe) · [下载安装包：方寸智匣 LocalBrain Linux Debian amd64 2.6.0（.deb）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.6.0/LocalBrain_2.6.0_amd64.deb) · [下载安装包：方寸智匣 LocalBrain Linux AppImage amd64 2.6.0](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.6.0/LocalBrain_2.6.0_amd64.AppImage) · [查看 SHA-256 校验文件](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.6.0/SHA256SUMS-2.6.0.txt) · [下载与更新：方寸智匣 LocalBrain 发行页](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest)
 
 ## 2.5.8（Mac / Windows / Linux 三平台同步）· DSH 0.3.0-rc.1 + Node 24.24.0 核心与五大推理引擎全面升级，正式上线 Cohere Transcribe 2、Nanbeige4.3-3B、Swift / Unbound / Sushi Qwen4 与 ACE-Music-V1-Flash
 

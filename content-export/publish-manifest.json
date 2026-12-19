@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "private-obsidian-vault",
-  "content_sha256": "2d69ea599785d5038d7cea1ff86a722dbde85b21714915fc31655d7f13020e20",
+  "content_sha256": "57d4201aa8869f4c0f217b71da14dfb896ec5eb5d47f0ff77fbfd78a65b98c02",
   "published_post_count": 403,
   "posts": [
     {
@@ -699,7 +699,7 @@
       "legacy_paths": [],
       "translation_of": "2026-12-14-official-b19563b1133c",
       "lang": "en",
-      "sha256": "39194e298f9caf49f582871856f340887a390e4c59e44feb610e0a03d557fbdd"
+      "sha256": "1db6933ebc1f00bb9ff31d7e7809a14d00be3e5e42319358487bbb2d554c733c"
     },
     {
       "file": "posts/2026-12-14-official-b19563b1133c.md",
@@ -715,7 +715,7 @@
       "legacy_paths": [],
       "translation_of": "2026-12-15-official-060db75c3a72",
       "lang": "en",
-      "sha256": "109ad155cf9ae88d65238bd9c5cf8249cb73796e5e32536da93a7944275bf4e5"
+      "sha256": "e1d865930e28e97983e57f756b804d46a19e36c3e7555218c1381b1dfb185ec2"
     },
     {
       "file": "posts/2026-12-15-official-060db75c3a72.md",
@@ -731,7 +731,7 @@
       "legacy_paths": [],
       "translation_of": "2026-12-15-official-932f04cca23f",
       "lang": "en",
-      "sha256": "49b2f963f6bd4e013ebbf111291415f8f58395846fde8c899137ca0f6de8fe85"
+      "sha256": "5156837f5a5318305ba6443c92868b2cfcbfb818623ada0f816852a02ef2be15"
     },
     {
       "file": "posts/2026-12-15-official-932f04cca23f.md",
@@ -747,7 +747,7 @@
       "legacy_paths": [],
       "translation_of": "2026-12-19-official-52d14e1e9a1b",
       "lang": "en",
-      "sha256": "2a3e017e951fc3e03067b5e93694625371e1a6c5adca0099c895b999d97da409"
+      "sha256": "8581aea5d36c22426f63af04cf54e79bfd2fdae53801bfb0709beab37a1cbfc2"
     },
     {
       "file": "posts/2026-12-19-official-52d14e1e9a1b.md",
@@ -1227,7 +1227,7 @@
       "legacy_paths": [],
       "translation_of": "anti-ai-scraping-training-truth",
       "lang": "en",
-      "sha256": "6b99bb8610abd5d487016b4cbbd27fe396424471c9e8c59122aba02b11c24ded"
+      "sha256": "4d4b45790d424a1dc4eb42685fe572b21f3d4bfdb6065a28f45df0d517fa5041"
     },
     {
       "file": "posts/anti-ai-scraping-training-truth.md",
@@ -1307,7 +1307,7 @@
       "legacy_paths": [],
       "translation_of": "cohere-transcribe-2-local-review",
       "lang": "en",
-      "sha256": "f02e61ce0b1e4495f36a9086321f157972c228618f62f8a1b21538d77490dd40"
+      "sha256": "2b3e7bff4039229c6d70481bd1f058e876dfa3b440ed49992560ca1d59ea461b"
     },
     {
       "file": "posts/cohere-transcribe-2-local-review.md",
@@ -1355,7 +1355,7 @@
       "legacy_paths": [],
       "translation_of": "dma-hardware-cheats-iommu-vulnerabilities",
       "lang": "en",
-      "sha256": "e758ab16155e943ee62400b7ac02b86b6c34402241f428e72df3078824252db0"
+      "sha256": "387e88f53a763632d01be3e8786b91e128ed986dacbf6048cbf7e4b29f84c9d9"
     },
     {
       "file": "posts/dma-hardware-cheats-iommu-vulnerabilities.md",
@@ -1435,7 +1435,7 @@
       "legacy_paths": [],
       "translation_of": "free-ai-api-radar-2026-11-27",
       "lang": "en",
-      "sha256": "c089bdda9f19ddebc1cc98dffbf1ccd074c122c7549cbd738109cf023c1a87c7"
+      "sha256": "534da1a2c1c4e7f4f788bccb862cbc5b46efd3083e4b35c21299a62d97689593"
     },
     {
       "file": "posts/free-ai-api-radar-2026-11-27.md",
@@ -1451,7 +1451,7 @@
       "legacy_paths": [],
       "translation_of": "free-ai-api-radar-2026-12-19",
       "lang": "en",
-      "sha256": "0de79d164ca0c984605828bd20aaf1b3935214280629d2c3a30436cf8ef3b72b"
+      "sha256": "d88a5cbf4468a76dcba1f51083fa01d0a83c19c0b82f4650a17f1cde4c46df2c"
     },
     {
       "file": "posts/free-ai-api-radar-2026-12-19.md",
@@ -1643,7 +1643,7 @@
       "legacy_paths": [],
       "translation_of": "game-motion-matching-neural-animation",
       "lang": "en",
-      "sha256": "d98ceb985e1666d529e45acbae33882e2edacb17db04a409d33e71c03e25a9ee"
+      "sha256": "d0a4875ea8427bc62d966cc06f2bb77e6179dedb60dcf35ca3377c6ea5ddc4fa"
     },
     {
       "file": "posts/game-motion-matching-neural-animation.md",
@@ -1756,7 +1756,7 @@
       "legacy_paths": [],
       "translation_of": "glm-5-4-loop-transformer-review",
       "lang": "en",
-      "sha256": "faa339a91ff98a8d5901872cb3a7eb6ac5a11d4193bc7ce83a8dee13241baab0"
+      "sha256": "83104b0ec9aa94755bb6ff778e05774f48815af9af86b3123be4bea7bc093907"
     },
     {
       "file": "posts/glm-5-4-loop-transformer-review.md",
@@ -1788,7 +1788,7 @@
       "legacy_paths": [],
       "translation_of": "gpt-6-3-astra-pricing-review",
       "lang": "en",
-      "sha256": "eb626b11f27b63d73c43ad95cd056b3118315750956983b9974f7fd980c77a88"
+      "sha256": "8dfca3bed1fd67101bda6532399470519623802cc4592eeaea818d12a7c4eb43"
     },
     {
       "file": "posts/gpt-6-3-astra-pricing-review.md",
@@ -1836,7 +1836,7 @@
       "legacy_paths": [],
       "translation_of": "hacker-archaeology-ep01-trojan-horse",
       "lang": "en",
-      "sha256": "9cbb079cd458247ee2f57271a1de3bec907b40ba4df2e772a4d5fcde2e6b0aec"
+      "sha256": "c75ed5ab24b410590a30d0aeffb260c25ef48aeae746844e744a14d71641d77f"
     },
     {
       "file": "posts/hacker-archaeology-ep01-trojan-horse.md",
@@ -1852,7 +1852,7 @@
       "legacy_paths": [],
       "translation_of": "hacker-archaeology-ep02-computer-virus",
       "lang": "en",
-      "sha256": "1a4bd299ed813606c5307eef9f3da116cd1d23ded7e940fb26f2e009092313c6"
+      "sha256": "9c6648ab81260e49fc34a63d976d0d5f78babdc241b641afd9eb18c392dff368"
     },
     {
       "file": "posts/hacker-archaeology-ep02-computer-virus.md",
@@ -1868,7 +1868,7 @@
       "legacy_paths": [],
       "translation_of": "hacker-archaeology-ep03-network-worms",
       "lang": "en",
-      "sha256": "a12960572ac05c7d6f45aea936207705a3314a78af7ffa7b99a8e622f929cbe8"
+      "sha256": "80a5704b54a15ba1a9838d840e9379462329cb22f7dacb0a4726417caa161dc4"
     },
     {
       "file": "posts/hacker-archaeology-ep03-network-worms.md",
@@ -1884,7 +1884,7 @@
       "legacy_paths": [],
       "translation_of": "hacker-archaeology-ep04-hardware-implants",
       "lang": "en",
-      "sha256": "f803d9877bc047f6a02d3fe8722914aada0b63ff57cfaf0f802bd317a2cb026e"
+      "sha256": "ad437e553825f22d357923a009366cd70311476af720af1205f85161ad1c9b84"
     },
     {
       "file": "posts/hacker-archaeology-ep04-hardware-implants.md",
@@ -1900,7 +1900,7 @@
       "legacy_paths": [],
       "translation_of": "hacker-archaeology-ep05-zero-day-zero-click",
       "lang": "en",
-      "sha256": "2cc914ae0996953b2dcf3b96177d2472a5de972ff5b726b9f1544d24bee65ac9"
+      "sha256": "7ac48a1938a98438f2d9f4d962af8a73eaffa98e20c352581bde25cd834c68b7"
     },
     {
       "file": "posts/hacker-archaeology-ep05-zero-day-zero-click.md",
@@ -1916,7 +1916,7 @@
       "legacy_paths": [],
       "translation_of": "hacker-archaeology-ep06-assembly-security",
       "lang": "en",
-      "sha256": "64e9b254ace71988559cb9fb657140991b984d4c0d484e07e1ede2f83402815b"
+      "sha256": "91ce72a73d1a7b2b693a015cb840991015a70410bd183f4f8ee6d558fd6ce2a3"
     },
     {
       "file": "posts/hacker-archaeology-ep06-assembly-security.md",
@@ -1932,7 +1932,7 @@
       "legacy_paths": [],
       "translation_of": "hacker-archaeology-ep07-sqli-ai-agent",
       "lang": "en",
-      "sha256": "a991aeafb61c56460e285a0f55310a4cd0917989a86b048e3bc3818ad76f3842"
+      "sha256": "947cfd6c82b2231425a4758723c98f1dc714a44c288409ce1d135e9189967f21"
     },
     {
       "file": "posts/hacker-archaeology-ep07-sqli-ai-agent.md",
@@ -1948,7 +1948,7 @@
       "legacy_paths": [],
       "translation_of": "hacker-archaeology-ep08-captcha-25-years",
       "lang": "en",
-      "sha256": "92e28bc9cbfa36ec8ad9f02c7b24983d84ff744d659fe23d39bd5283225645da"
+      "sha256": "5a1e8a0e614b17ed7d0868175f91db325d091cd38d337ee24c171127f73101fb"
     },
     {
       "file": "posts/hacker-archaeology-ep08-captcha-25-years.md",
@@ -1964,7 +1964,7 @@
       "legacy_paths": [],
       "translation_of": "hacker-archaeology-ep09-nemesiis-path-smuggling",
       "lang": "en",
-      "sha256": "972267e5bb3ed8173a6260b0e05a7b241de661e3aece1add82a0dc75c459b937"
+      "sha256": "f053888dd29a6c1621f71c9fa9d1d2309a8a163c086d8adff60f4529a3a1e9e7"
     },
     {
       "file": "posts/hacker-archaeology-ep09-nemesiis-path-smuggling.md",
@@ -1980,7 +1980,7 @@
       "legacy_paths": [],
       "translation_of": "how-to-spot-ai-text-image-video",
       "lang": "en",
-      "sha256": "fa4ed7b6c0610cf10804db93fcefb479422ae40dce1601e166ed0d7b81af9b06"
+      "sha256": "481954b91390626b8b92eff278f6db67c287ee8534c5cf2ff41732507538d26d"
     },
     {
       "file": "posts/how-to-spot-ai-text-image-video.md",
@@ -2076,7 +2076,7 @@
       "legacy_paths": [],
       "translation_of": "inkling-looped-moe-architecture",
       "lang": "en",
-      "sha256": "0bc1efed7030864356973eb659970b9275f1c0ce19b5ae7636e3767cfdb080aa"
+      "sha256": "923959dc5fcfb52d396e0cba7e027f3b143da2bf458a940e699a9e5597432c6a"
     },
     {
       "file": "posts/inkling-looped-moe-architecture.md",
@@ -2204,7 +2204,7 @@
       "legacy_paths": [],
       "translation_of": "local-gguf-mcp-anti-poisoning-guide",
       "lang": "en",
-      "sha256": "d518c2552ed0e243cfb068c95599010d15b61765bf715824cda49497cfaf7b68"
+      "sha256": "214650d5c40b939cc737ac1f99adbb309a5e4d4b124dd2213d4c740f23c7199b"
     },
     {
       "file": "posts/local-gguf-mcp-anti-poisoning-guide.md",
@@ -2220,7 +2220,7 @@
       "legacy_paths": [],
       "translation_of": "local-llm-28-devices-buying-guide",
       "lang": "en",
-      "sha256": "3304ef8f37a990afbbd87436322e44d886ea22d909fc6282bf9907297b21428e"
+      "sha256": "e35033d6e5d859e9dfb498a7a1b36e62658e67003fbb9dd748b38b2edceff508"
     },
     {
       "file": "posts/local-llm-28-devices-buying-guide.md",
@@ -2333,7 +2333,7 @@
       "legacy_paths": [],
       "translation_of": "localbrain-local-ai-box",
       "lang": "en",
-      "sha256": "5250363af91e371f95ebc07f3063a6990c94bff84c091aed7b80ec837f289eb2"
+      "sha256": "5e5eff88f331e358245d15076e430016638adf0261a726eff48d8269d4f7854c"
     },
     {
       "file": "posts/localbrain-local-ai-box-zh-tw.md",
@@ -2342,14 +2342,14 @@
       "legacy_paths": [],
       "translation_of": "localbrain-local-ai-box",
       "lang": "zh-TW",
-      "sha256": "a755994a0cfa7f47e0369be88c541d9d8b6be71777e7e89ecc851859e0ce70c0"
+      "sha256": "0149f5faea65270fd7038de5b7c77752444bf3540994fdbe7060f66ef19e653d"
     },
     {
       "file": "posts/localbrain-local-ai-box.md",
       "slug": "localbrain-local-ai-box",
       "article_type": "article",
       "legacy_paths": [],
-      "sha256": "a63a799ea00a3982d40ef475e98088c469656a1bf2ea593461398bd8a2dbfd83"
+      "sha256": "d23c847592fd34e71676980a5fdbdd03172aeb867b8578c5441cb5e4b4c0cc2d"
     },
     {
       "file": "posts/localbrain-longtask-splash-en.md",
@@ -2550,7 +2550,7 @@
       "legacy_paths": [],
       "translation_of": "mac-local-llm-8-free-speedup-commands",
       "lang": "en",
-      "sha256": "286303fa11d555aa7248755afde5bc5c7d4baaa4aa7ba47a52dc09636da8fb75"
+      "sha256": "fbb8a856608a70b2f9025a086860a8ab7c2f4d40ac87b8f8e587b20fcbb5fd6d"
     },
     {
       "file": "posts/mac-local-llm-8-free-speedup-commands.md",
@@ -2582,7 +2582,7 @@
       "legacy_paths": [],
       "translation_of": "minicpm5-15b-a2-5b-local-review",
       "lang": "en",
-      "sha256": "b9fc26c8a7ac4d5ccefae877aa8d82ac202b9d62ce1ef7704375a55c4871055b"
+      "sha256": "5ba16ed09b089f5417ecaa7eed38b04743d2ea51c1e9880132607dcb6f6daecd"
     },
     {
       "file": "posts/minicpm5-15b-a2-5b-local-review.md",
@@ -2630,7 +2630,7 @@
       "legacy_paths": [],
       "translation_of": "minimax-m4-model-overview",
       "lang": "en",
-      "sha256": "2097b260f30edbf77aa22ecae8b52983cb8d303bc1d40b57cd6dcd67bf1bfe97"
+      "sha256": "b434767544a7279f6e01b31a4f51eef578618b76ef2deb8292ca9e9a0b3137fb"
     },
     {
       "file": "posts/minimax-m4-model-overview.md",
@@ -2678,7 +2678,7 @@
       "legacy_paths": [],
       "translation_of": "nano-banana-3-review",
       "lang": "en",
-      "sha256": "9ede27c3111396efb04c01a9d7406f6245076cd55760f6740e00723893dfc44d"
+      "sha256": "577a4c90b5290d03effeb8b4f22eb286eddc953da9438bb42fdbd7599c671229"
     },
     {
       "file": "posts/nano-banana-3-review.md",
@@ -2710,7 +2710,7 @@
       "legacy_paths": [],
       "translation_of": "niche-and-video-agent-skills-guide",
       "lang": "en",
-      "sha256": "403073b5cad82620ebd5c285087b74ce3af42a0fc6be5387bcd59400435e22da"
+      "sha256": "5edeb95779c6f22b254d322c21db74a2de99775a9e802b94e697eec96ddec00e"
     },
     {
       "file": "posts/niche-and-video-agent-skills-guide.md",
@@ -2742,7 +2742,7 @@
       "legacy_paths": [],
       "translation_of": "openai-anthropic-tls-cert-alert-2026",
       "lang": "en",
-      "sha256": "d036b9176696fd81049899c4dd3d5aaea17e16edde0555c0fbe31853f2903ed7"
+      "sha256": "a30265bf162b1d16a8dcc105ccd752eab8eb0cc8530bac6bd187fef8f6677460"
     },
     {
       "file": "posts/openai-anthropic-tls-cert-alert-2026.md",
@@ -2758,7 +2758,7 @@
       "legacy_paths": [],
       "translation_of": "openai-skydive-desktop-review",
       "lang": "en",
-      "sha256": "40f0cd822caf43d9d194d5541f681ad2e5d27935538fb3bfdb8ad344700ed2a3"
+      "sha256": "5cf496bafffdf95540ab03b700f66322a451a5dcebc1be1d30014340ea08fc10"
     },
     {
       "file": "posts/openai-skydive-desktop-review.md",
@@ -2902,7 +2902,7 @@
       "legacy_paths": [],
       "translation_of": "qwen4-35b-a3b-local-review",
       "lang": "en",
-      "sha256": "20b50a99672836df3cdb4b26a3fec6a5869174761b907fce7c5bbc8a0649da32"
+      "sha256": "3aeee68c204e3d53207886a8cf9729382d6103bf5d5412ce61288897a66dd2fb"
     },
     {
       "file": "posts/qwen4-35b-a3b-local-review.md",
@@ -2934,7 +2934,7 @@
       "legacy_paths": [],
       "translation_of": "qwen4-uncensored-security-range-test",
       "lang": "en",
-      "sha256": "b3866ec4415d3bd004503963a6aa57539e174822023231db103ec13d2fb22430"
+      "sha256": "bd14127fc7db903888863afeea0a3b7733fc33276427e92cb2a6034885bc321a"
     },
     {
       "file": "posts/qwen4-uncensored-security-range-test.md",
@@ -3190,7 +3190,7 @@
       "legacy_paths": [],
       "translation_of": "why-flagship-llms-get-dumber",
       "lang": "en",
-      "sha256": "762cb6259dee2bfe900839b9df0160dd3765a09d5e5d54efae0dc8d1e638f2e5"
+      "sha256": "1edf44f18b3a740d77ef4df00ce6855bd8d569e10a3d52f0dcccee2424f417e7"
     },
     {
       "file": "posts/why-flagship-llms-get-dumber.md",
@@ -3206,7 +3206,7 @@
       "legacy_paths": [],
       "translation_of": "why-linux-dominates-llm-era",
       "lang": "en",
-      "sha256": "de1f7b5bd793a53493ef30b02397c24065a3772ac6eb63542a5d245ed5325c58"
+      "sha256": "f2eb575f8be5d798e279032b4796120468211a5e77c60aeab56f17fb6bd2106a"
     },
     {
       "file": "posts/why-linux-dominates-llm-era.md",

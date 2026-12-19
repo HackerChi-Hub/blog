@@ -4,7 +4,6 @@ slug: why-linux-dominates-llm-era-en
 status: published
 lang: en
 translation_of: why-linux-dominates-llm-era
-article_type: "article"
 translation_source: machine
 source_sha256: 47eded96e0566371
 date: 2026-11-29
@@ -18,6 +17,7 @@ tags:
 cover: "/obsidian-assets/why-linux-dominates-llm-era/cover-aec846bdd5.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
+article_type: "article"
 ---
 
 > [!info] Machine translation

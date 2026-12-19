@@ -4,7 +4,6 @@ slug: hacker-archaeology-ep02-computer-virus-en
 status: published
 lang: en
 translation_of: hacker-archaeology-ep02-computer-virus
-article_type: "article"
 translation_source: machine
 source_sha256: 74853ec87063d4ee
 date: 2026-11-27
@@ -18,6 +17,7 @@ tags:
 cover: "/obsidian-assets/hacker-archaeology-ep02-computer-virus/cover-5dac294cec.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
+article_type: "article"
 ---
 
 > [!info] Machine translation

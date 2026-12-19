@@ -4,7 +4,6 @@ slug: nano-banana-3-review-en
 status: published
 lang: en
 translation_of: nano-banana-3-review
-article_type: "article"
 translation_source: machine
 source_sha256: a12b6e763740aa76
 date: 2026-12-13
@@ -18,6 +17,7 @@ tags:
 cover: "/obsidian-assets/nano-banana-3-review/cover-57f26b1600.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
+article_type: "article"
 ---
 
 > [!info] Machine translation

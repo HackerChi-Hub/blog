@@ -4,7 +4,6 @@ slug: hacker-archaeology-ep03-network-worms-en
 status: published
 lang: en
 translation_of: hacker-archaeology-ep03-network-worms
-article_type: "article"
 translation_source: machine
 source_sha256: a3974ee919fb4e4b
 date: 2026-12-01
@@ -21,6 +20,7 @@ tags:
 cover: "/obsidian-assets/hacker-archaeology-ep03-network-worms/cover.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
+article_type: "article"
 ---
 
 > [!info] Machine translation

@@ -4,7 +4,6 @@ slug: hacker-archaeology-ep01-trojan-horse-en
 status: published
 lang: en
 translation_of: hacker-archaeology-ep01-trojan-horse
-article_type: "article"
 translation_source: machine
 source_sha256: 349db4b84df34c29
 date: 2026-11-26
@@ -18,6 +17,7 @@ tags:
 cover: "/obsidian-assets/hacker-archaeology-ep01-trojan-horse/cover-2e03942ee9.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
+article_type: "article"
 ---
 
 > [!info] Machine translation

@@ -4,7 +4,6 @@ slug: dma-hardware-cheats-iommu-vulnerabilities-en
 status: published
 lang: en
 translation_of: dma-hardware-cheats-iommu-vulnerabilities
-article_type: "article"
 translation_source: machine
 source_sha256: 3f7a6501d2d73609
 date: 2026-12-10
@@ -18,6 +17,7 @@ tags:
 cover: "/obsidian-assets/dma-hardware-cheats-iommu-vulnerabilities/cover-4e157f26c5.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
+article_type: "article"
 ---
 
 > [!info] Machine translation

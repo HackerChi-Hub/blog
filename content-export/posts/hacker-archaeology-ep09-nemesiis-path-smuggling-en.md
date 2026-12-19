@@ -4,7 +4,6 @@ slug: hacker-archaeology-ep09-nemesiis-path-smuggling-en
 status: published
 lang: en
 translation_of: hacker-archaeology-ep09-nemesiis-path-smuggling
-article_type: "article"
 translation_source: machine
 source_sha256: d925e42f30f22111
 date: 2026-12-11
@@ -18,6 +17,7 @@ tags:
 cover: "/obsidian-assets/hacker-archaeology-ep09-nemesiis-path-smuggling/cover-a04b78e572.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
+article_type: "article"
 ---
 
 > [!info] Machine translation

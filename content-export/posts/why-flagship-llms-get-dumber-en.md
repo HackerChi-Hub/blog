@@ -4,7 +4,6 @@ slug: why-flagship-llms-get-dumber-en
 status: published
 lang: en
 translation_of: why-flagship-llms-get-dumber
-article_type: "article"
 translation_source: machine
 source_sha256: f936b9a30b722510
 date: 2026-11-30
@@ -18,6 +17,7 @@ tags:
 cover: "/obsidian-assets/why-flagship-llms-get-dumber/cover-458ed3275e.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
+article_type: "article"
 ---
 
 > [!info] Machine translation

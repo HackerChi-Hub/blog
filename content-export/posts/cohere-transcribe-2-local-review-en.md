@@ -4,7 +4,6 @@ slug: cohere-transcribe-2-local-review-en
 status: published
 lang: en
 translation_of: cohere-transcribe-2-local-review
-article_type: "article"
 translation_source: machine
 source_sha256: 4174eab5eeb9cb1c
 date: 2026-12-08
@@ -18,6 +17,7 @@ tags:
 cover: "/obsidian-assets/cohere-transcribe-2-local-review/cover-fd9ce0b4cf.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
+article_type: "article"
 ---
 
 > [!info] Machine translation

@@ -4,7 +4,6 @@ slug: anti-ai-scraping-training-truth-en
 status: published
 lang: en
 translation_of: anti-ai-scraping-training-truth
-article_type: "article"
 translation_source: machine
 source_sha256: 3ff0ef4bb1e1547a
 date: 2026-12-02
@@ -20,6 +19,7 @@ tags:
 cover: "/obsidian-assets/anti-ai-scraping-training-truth/cover.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
+article_type: "article"
 ---
 
 > [!info] Machine translation

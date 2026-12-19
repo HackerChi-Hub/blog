@@ -4,7 +4,6 @@ slug: niche-and-video-agent-skills-guide-en
 status: published
 lang: en
 translation_of: niche-and-video-agent-skills-guide
-article_type: "article"
 translation_source: machine
 source_sha256: e12a23cadfa6197f
 date: 2026-11-28
@@ -18,6 +17,7 @@ tags:
 cover: "/obsidian-assets/niche-and-video-agent-skills-guide/cover-82bfc3a6a6.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
+article_type: "article"
 ---
 
 > [!info] Machine translation

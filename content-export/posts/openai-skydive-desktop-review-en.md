@@ -4,7 +4,6 @@ slug: openai-skydive-desktop-review-en
 status: published
 lang: en
 translation_of: openai-skydive-desktop-review
-article_type: "article"
 translation_source: machine
 source_sha256: b862aeacf7725475
 date: 2026-12-15
@@ -18,6 +17,7 @@ tags:
 cover: "/obsidian-assets/openai-skydive-desktop-review/cover-e4707b5b74.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
+article_type: "article"
 ---
 
 > [!info] Machine translation

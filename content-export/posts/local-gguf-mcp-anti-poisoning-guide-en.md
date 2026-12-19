@@ -4,7 +4,6 @@ slug: local-gguf-mcp-anti-poisoning-guide-en
 status: published
 lang: en
 translation_of: local-gguf-mcp-anti-poisoning-guide
-article_type: "article"
 translation_source: machine
 source_sha256: 7c41259ac8048361
 date: 2026-12-19
@@ -18,6 +17,7 @@ tags:
 cover: "/obsidian-assets/local-gguf-mcp-anti-poisoning-guide/cover-2d309f3a9f.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
+article_type: "article"
 ---
 
 > [!info] Machine translation

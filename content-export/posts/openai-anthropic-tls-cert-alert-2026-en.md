@@ -4,7 +4,6 @@ slug: openai-anthropic-tls-cert-alert-2026-en
 status: published
 lang: en
 translation_of: openai-anthropic-tls-cert-alert-2026
-article_type: "article"
 translation_source: machine
 source_sha256: d3e145f5ad7c24d3
 date: 2026-12-06
@@ -21,6 +20,7 @@ tags:
 cover: "/obsidian-assets/openai-anthropic-tls-cert-alert-2026/cover.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
+article_type: "article"
 ---
 
 > [!info] Machine translation

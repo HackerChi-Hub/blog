@@ -4,7 +4,6 @@ slug: minimax-m4-model-overview-en
 status: published
 lang: en
 translation_of: minimax-m4-model-overview
-article_type: "article"
 translation_source: machine
 source_sha256: 3da43006d51c48f0
 date: 2026-12-04
@@ -20,6 +19,7 @@ tags:
 cover: "/obsidian-assets/minimax-m4-model-overview/cover.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
+article_type: "article"
 ---
 
 > [!info] Machine translation

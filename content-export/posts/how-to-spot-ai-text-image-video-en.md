@@ -4,7 +4,6 @@ slug: how-to-spot-ai-text-image-video-en
 status: published
 lang: en
 translation_of: how-to-spot-ai-text-image-video
-article_type: "article"
 translation_source: machine
 source_sha256: 868e6fd0596c1681
 date: 2026-12-02
@@ -20,6 +19,7 @@ tags:
 cover: "/obsidian-assets/how-to-spot-ai-text-image-video/cover.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
+article_type: "article"
 ---
 
 > [!info] Machine translation

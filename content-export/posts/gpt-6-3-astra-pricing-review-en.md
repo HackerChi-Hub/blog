@@ -4,7 +4,6 @@ slug: gpt-6-3-astra-pricing-review-en
 status: published
 lang: en
 translation_of: gpt-6-3-astra-pricing-review
-article_type: "article"
 translation_source: machine
 source_sha256: e4fbea4d23cf26c4
 date: 2026-12-12
@@ -18,6 +17,7 @@ tags:
 cover: "/obsidian-assets/gpt-6-3-astra-pricing-review/cover-7c1677d923.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
+article_type: "article"
 ---
 
 > [!info] Machine translation

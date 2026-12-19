@@ -4,7 +4,6 @@ slug: game-motion-matching-neural-animation-en
 status: published
 lang: en
 translation_of: game-motion-matching-neural-animation
-article_type: "article"
 translation_source: machine
 source_sha256: d4a0448749a4337e
 date: 2026-12-12
@@ -18,6 +17,7 @@ tags:
 cover: "/obsidian-assets/game-motion-matching-neural-animation/cover-9a0a69a640.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
+article_type: "article"
 ---
 
 > [!info] Machine translation
