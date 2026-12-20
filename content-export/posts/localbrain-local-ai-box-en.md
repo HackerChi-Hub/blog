@@ -5,8 +5,8 @@ status: published
 lang: en
 translation_of: localbrain-local-ai-box
 date: 2026-09-28
-updated: 2026-12-19
-summary: "LocalBrain 2.6.0 (unified Mac / Windows / Linux release) overhauls Runtime Center with staged preflight upgrades, multi-version rollback, concurrent GitHub/PyPI mirror racing, standby recognition for sleeping Docker Desktop / OrbStack, and 5-tier categorized sorting; upgrades embedded DeepSeek Harness to 0.3.0-rc.4 (cordis 4.2.1) alongside eight managed runtimes (llama.cpp b13467, mlx-serve 26.12.6, Sushi 1.11.0, oMLX 0.8.7, Locals c428bc42, sd-cpp 1260, Python 3.12.16+20261215); adds 20 frontier and uncensored models across 13 categories (including DeepSeek-V4.1-Flash-1214, Riemannian GSQ-RCO Qwen4, MolmoWeb2, GLM-OCR, and Bonsai-2 4B/9B) while pruning obsolete legacy entries; and upgrades chat output style plus DocFactory Markdown, Word/PDF, PowerPoint, and Excel editorial exports."
+updated: 2026-12-20
+summary: "LocalBrain 2.6.1 (unified Mac / Windows / Linux release) adds four curated Meta Muse-Glimmer-1.5-30B repositories (official QAD GGUF, AtomicChat uncensored, Unsloth dynamic GGUF, and Apple MLX) alongside llama.cpp b13530 and DFlash-2 speculative decoding; switches Runtime Center to release-bound automatic baseline alignment (disabling manual upgrade/rollback buttons) while fixing oMLX 0.8.7 space-in-path installs via pip -c and filelock 4.7.0; and hardens cross-engine tool calling (tool-protocol.mjs) across five textual tool dialects and strict Jinja chat templates."
 categories:
   - Resources
 tags:
@@ -15,6 +15,26 @@ tags:
 cover: https://hyphentech.top/obsidian-assets/localbrain-local-ai-box/cover-7a52f6d721.jpg
 legacy_paths: []
 ---
+
+## 2.6.1 (Mac / Windows / Linux Unified Release) · Meta Muse-Glimmer-1.5-30B Suite & llama.cpp b13530, Release-Bound Automatic Runtime Alignment & Cross-Engine Tool-Calling Hardening
+
+- **Full-Platform `Meta Muse-Glimmer-1.5-30B` Lineup + `llama.cpp b13530` & `DFlash-2` Speculative Decoding**:
+  - **Four Curated `Muse-Glimmer-1.5-30B` Repositories (30B MoE with 2.8B active parameters, native 256K context, image/video understanding, and multi-turn tool calling)**: Adds official Meta QAD [Model weights & usage: meta-models/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF) (`15.69 GB` `INT4-Q4_K` + `1.66 GB` `mmproj` + `1.88 GB` `DFlash-2`), uncensored [Model weights & usage: AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF) (`AD-IQ3_M` through `AD-Q8_0` + vision + `DFlash-2`), Unsloth dynamic [Model weights & usage: unsloth/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF) (from `10.17 GB` `UD-IQ2_XXS`), and native Apple Silicon [Model weights & usage: Shiftedx/Muse-Glimmer-1.5-30B-QAD-INT4-Vision-MLX](https://huggingface.co/Shiftedx/Muse-Glimmer-1.5-30B-QAD-INT4-Vision-MLX) (with `mlx_vlm_server.py` `use_ij_pos_encoding` 2D coordinate compatibility).
+  - **Cross-Platform `llama.cpp` Upgraded to `b13530` (Mac Metal / Windows CUDA 12.4 & CPU / Linux CUDA 12.8 & CPU)**: Incorporates native Glimmer 1.5 multimodal vision/video support (`--image-max-tokens 4096`) and `DFlash-2` speculative decoding (`--spec-type draft-dflash --spec-draft-n-max 15 -ngld 999 -fa on`) across contexts up to `262K` and 24GB+ discrete GPUs.
+- **Release-Bound Automatic Runtime Alignment & Space-in-Path `pip -c` Fix**:
+  - **Manual Upgrade/Rollback Controls Disabled in Favor of Release-Bound Maintenance**: Removes manual runtime upgrade and rollback buttons from Runtime Center—every managed engine and tool is strictly locked to the current release's validated baseline and automatically aligns in the background after app updates (retaining on-demand installation, health verification, and uninstallation).
+  - **Fixes `oMLX 0.8.7` Space-in-Path & Constraint Resolution**: Replaces `PIP_CONSTRAINT` environment passing with `pip install -c <path>` CLI arguments, aligns `filelock 4.7.0` for `mlx-audio 0.6.11`, and adds direct proxy-bypass rules for domestic PyPI mirrors to resolve installation errors under macOS `Application Support` and space-containing user paths.
+- **End-to-End Cross-Engine Tool-Calling Hardening**:
+  - Introduces `dsh-engine/tool-protocol.mjs` and synchronized frontend protocol normalization for unambiguous `mcp_<server>_<tool>` alias resolution, schema-aware streaming conversion of five textual tool dialects (JSON `<tool_call>`, Qwen XML, Meta `<atem:function_calls>`, Gemma 4 `<|tool_call>`, and Mistral `[TOOL_CALLS]`) into standard OpenAI `tool_calls` with zero tag leakage, and multi-turn history sanitization (stripping unsupported `store: false`, normalizing `assistant.content: null` to `""`, and backfilling `tool.name` for strict Jinja chat templates).
+
+Unified `2.6.1` desktop installers & SHA-256 checksums (Windows and Linux packages passed CI silent-install and `/health` startup smoke tests, signed with the Tauri updater key):
+
+- **Apple Silicon Mac (`LocalBrain_2.6.1_aarch64.dmg`)**: `83,032,691` bytes (ad-hoc signed, not Apple-notarized), SHA-256: `39bebe7fb1da595831b7f1e03b02d5f4d01b4bf2862db85516005d0a36aaad9a`
+- **Windows x64 (`LocalBrain_2.6.1_x64-setup.exe`)**: `44,768,076` bytes, SHA-256: `e440c877416cc841d5559a8996b1c7ed3a03ca459f4fd3ece3c431731264bf88`
+- **Linux Debian amd64 (`LocalBrain_2.6.1_amd64.deb`)**: `84,471,338` bytes, SHA-256: `836d5b984e499db4e0f2012445238ad4ba792cd9117faa96ed9a6788ac581c98`
+- **Linux AppImage amd64 (`LocalBrain_2.6.1_amd64.AppImage`)**: `161,896,952` bytes, SHA-256: `7c8f4a03bea485ed751df711f47c8f8ec35323124440b6bb1216a85b8818d6c6`
+
+[Download Installer: LocalBrain Mac 2.6.1 (Apple Silicon DMG)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.6.1/LocalBrain_2.6.1_aarch64.dmg) · [Download Installer: LocalBrain Windows x64 2.6.1 (NSIS Setup)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.6.1/LocalBrain_2.6.1_x64-setup.exe) · [Download Installer: LocalBrain Linux Debian amd64 2.6.1 (.deb)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.6.1/LocalBrain_2.6.1_amd64.deb) · [Download Installer: LocalBrain Linux AppImage amd64 2.6.1](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.6.1/LocalBrain_2.6.1_amd64.AppImage) · [SHA-256 Checksums](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.6.1/SHA256SUMS-2.6.1.txt) · [Downloads & updates: LocalBrain Releases](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest)
 
 ## 2.6.0 (Mac / Windows / Linux Unified Release) · Painless Runtime Upgrades & Auto-Mirror Racing, DSH 0.3.0-rc.4 & Eight Runtime Baselines, 20 Frontier/Uncensored Models & Editorial Document Exports
 

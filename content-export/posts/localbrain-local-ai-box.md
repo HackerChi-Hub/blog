@@ -3,8 +3,8 @@ title: "LocalBrain：Mac、Windows、Linux 的本地 AI 工作台"
 slug: localbrain-local-ai-box
 status: published
 date: 2026-08-30
-updated: 2026-12-19
-summary: "LocalBrain 2.6.0（Mac / Windows / Linux 三平台同步发版）重构运行环境中心（临时目录无痛预检升级、多版本历史快照一键回退、GitHub 与 PyPI 多源并发首包竞速、Docker Desktop / OrbStack 休眠态按需唤醒识别与五级分类排序总览），全面升级内置 DeepSeek Harness 0.3.0-rc.4（cordis 4.2.1）与八大受管推理引擎（llama.cpp b13467、mlx-serve 26.12.6、Sushi 1.11.0、oMLX 0.8.7、Locals c428bc42、sd-cpp 1260、Python 3.12.16+20261215），精选目录上新 13 类共 20 款前沿与无上锁模型（含 DeepSeek-V4.1-Flash-1214 全家桶、GSQ-RCO 黎曼低显存 Qwen4、MolmoWeb2、GLM-OCR、Bonsai-2 4B/9B 等）并清理过期旧模型，同时按中文新闻与出版规范全面升级对话输出风格与 DocFactory 全格式文档（Markdown / Word / PDF / PPT / Excel）导出。"
+updated: 2026-12-20
+summary: "LocalBrain 2.6.1（Mac / Windows / Linux 三平台同步发版）全平台上新 Meta Muse-Glimmer-1.5-30B 四大精选分支（官方 QAD GGUF、AtomicChat 无上锁去审查、Unsloth 动态校准与 Apple 原生 MLX），将跨平台 llama.cpp 基线升至 b13530 并支持 DFlash-2 草稿投机加速；运行环境全面收敛为「随软件发版强绑定 · 后台全自动同步」（关闭人工升降级入口），通过 pip -c 参数与 filelock 4.7.0 根治含空格路径下 oMLX 0.8.7 安装报错；并重构跨引擎工具调用兼容层（tool-protocol.mjs），彻底消除多流派文本标签漏解析与多轮 Jinja 模板调用故障。"
 categories:
   - 资源分享
 tags:
@@ -13,6 +13,26 @@ tags:
 cover: https://hyphentech.top/obsidian-assets/localbrain-local-ai-box/cover-7a52f6d721.jpg
 legacy_paths: []
 ---
+
+## 2.6.1（Mac / Windows / Linux 三平台同步）· 上线 Meta Muse-Glimmer-1.5-30B 全系列与 llama.cpp b13530、运行环境随软件版本强绑定自动同步、全引擎工具调用可靠性修复
+
+- **全平台上新 `Meta Muse-Glimmer-1.5-30B` 四大精选分支 + `llama.cpp b13530` 与 `DFlash-2` 投机加速**：
+  - **精选目录新增 4 款 `Muse-Glimmer-1.5-30B`（30B 混合专家每词元仅激活 2.8B，原生 256K 上下文 + 原生看图/视频 + 多轮工具调用）**：涵盖 Meta 官方 QAD 量化整包 [查看模型权重与用法：meta-models/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF)（`INT4-Q4_K` `15.69 GB` + `mmproj` `1.66 GB` + `DFlash-2` `1.88 GB`）、无上锁多档去审查版 [查看模型权重与用法：AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF)（`AD-IQ3_M` 至 `AD-Q8_0` 五档 + 视觉 + `DFlash-2`）、Unsloth 动态校准全档 [查看模型权重与用法：unsloth/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF)（`UD-IQ2_XXS` `10.17 GB` 起），以及 Apple Silicon 原生多模态 [查看模型权重与用法：Shiftedx/Muse-Glimmer-1.5-30B-QAD-INT4-Vision-MLX](https://huggingface.co/Shiftedx/Muse-Glimmer-1.5-30B-QAD-INT4-Vision-MLX)（内置 `mlx_vlm_server.py` 自动兼容 `use_ij_pos_encoding` 二维视觉坐标）。
+  - **跨平台 `llama.cpp` 升至 `b13530`（Mac Metal / Windows CUDA 12.4 & CPU / Linux CUDA 12.8 & CPU）**：完整合入 Glimmer 1.5 多模态视觉/视频推理支持（自动挂载 `--image-max-tokens 4096`），并将 `DFlash-2` 草稿投机解码升级为 `--spec-type draft-dflash --spec-draft-n-max 15 -ngld 999 -fa on`，覆盖最高 `262K` 上下文窗口及显存富余的 24GB+ 独显机型。
+- **运行环境改为「随软件发版强绑定 · 后台全自动同步」并根治含空格路径安装故障**：
+  - **关闭人工升降级入口，统一由版本发布绑定维护**：移除运行环境中心面向用户的人工升级与版本回退按钮，所有引擎与受管工具严格锁定当期应用实测通过的唯一验证基线；每次安装或升级软件新版本后，后台自动静默对齐已装旧组件（用户侧仅保留缺省组件的按需安装、校验与空间卸载）。
+  - **修复 `oMLX 0.8.7` 含空格路径与依赖约束冲突**：将 `PIP_CONSTRAINT` 环境变量改写为 `pip install -c <path>` 参数传递，并对齐 `filelock 4.7.0` 约束（适配 `mlx-audio 0.6.11`）及国内镜像直连免代理规则，彻底解决 macOS `Application Support` 与 Windows 含空格用户目录下的安装报错。
+- **跨引擎模型工具调用（Tool Calling）全链路排雷与兼容加固**：
+  - 在原生 `dsh-engine`（新增 `tool-protocol.mjs`）与前端适配器统一补齐扁平化 `mcp_<server>_<tool>` 无歧义别名还原、五种主流文本工具调用协议（JSON `<tool_call>`、Qwen XML `<function=...>`、Meta `<atem:function_calls>`、Gemma 4 `<|tool_call>`、Mistral `[TOOL_CALLS]`）按 JSON Schema 安全转型的流式兜底转标，以及多轮请求历史净化（剥离非标 `store: false`、`assistant.content: null` 归一空串、自动回填 `tool.name`），消除跨引擎与社区量化模型调用工具时的漏解析或严格 Jinja 模板 `400 / 500` 报错。
+
+三平台 `2.6.1` 正式安装包与校验值（Windows 与 Linux 安装包完成 CI 静默安装与 `/health` 启动冒烟测试，并使用 Tauri 更新器私钥统一签名）：
+
+- **Apple Silicon Mac（`LocalBrain_2.6.1_aarch64.dmg`）**：`83,032,691` 字节（本地签名，未 Apple 公证），SHA-256：`39bebe7fb1da595831b7f1e03b02d5f4d01b4bf2862db85516005d0a36aaad9a`
+- **Windows x64（`LocalBrain_2.6.1_x64-setup.exe`）**：`44,768,076` 字节，SHA-256：`e440c877416cc841d5559a8996b1c7ed3a03ca459f4fd3ece3c431731264bf88`
+- **Linux Debian amd64（`LocalBrain_2.6.1_amd64.deb`）**：`84,471,338` 字节，SHA-256：`836d5b984e499db4e0f2012445238ad4ba792cd9117faa96ed9a6788ac581c98`
+- **Linux AppImage amd64（`LocalBrain_2.6.1_amd64.AppImage`）**：`161,896,952` 字节，SHA-256：`7c8f4a03bea485ed751df711f47c8f8ec35323124440b6bb1216a85b8818d6c6`
+
+[下载安装包：方寸智匣 LocalBrain Mac 2.6.1（Apple Silicon DMG）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.6.1/LocalBrain_2.6.1_aarch64.dmg) · [下载安装包：方寸智匣 LocalBrain Windows x64 2.6.1（NSIS 安装程序）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.6.1/LocalBrain_2.6.1_x64-setup.exe) · [下载安装包：方寸智匣 LocalBrain Linux Debian amd64 2.6.1（.deb）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.6.1/LocalBrain_2.6.1_amd64.deb) · [下载安装包：方寸智匣 LocalBrain Linux AppImage amd64 2.6.1](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.6.1/LocalBrain_2.6.1_amd64.AppImage) · [查看 SHA-256 校验文件](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.6.1/SHA256SUMS-2.6.1.txt) · [下载与更新：方寸智匣 LocalBrain 发行页](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest)
 
 ## 2.6.0（Mac / Windows / Linux 三平台同步）· 无痛环境升级与多源自动测速、DSH 0.3.0-rc.4 与八大运行时换代、20 款前沿/无上锁新模型与中文出版级文档导出
 
