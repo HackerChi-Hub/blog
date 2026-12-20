@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "private-obsidian-vault",
-  "content_sha256": "d67b065a99b4c4bc954f1e9f45af6879d46a4ee91b08b2e906326afee03e96f4",
+  "content_sha256": "e24a26a5be7e6709a794675acf78bba425a09f10997b5044321bd73ce4b03d77",
   "published_post_count": 403,
   "posts": [
     {
@@ -2333,7 +2333,7 @@
       "legacy_paths": [],
       "translation_of": "localbrain-local-ai-box",
       "lang": "en",
-      "sha256": "c69d246e61f3773168ac7e697b4d86b96e2c9ccf5fe3393a12d5aade59192432"
+      "sha256": "13c234924be72a888c2b5c5078f2657d13d788d50fa4c8a0fa6e6e5ea58adba1"
     },
     {
       "file": "posts/localbrain-local-ai-box-zh-tw.md",
@@ -2342,14 +2342,14 @@
       "legacy_paths": [],
       "translation_of": "localbrain-local-ai-box",
       "lang": "zh-TW",
-      "sha256": "8c6feeb3119a3f4af4cf10fabcaa0b72d0f92fa1a92eb785c3967fc7654ed8e9"
+      "sha256": "062f32bf74a38c27b7e3fb238a2392713d75a897efda656fc1436bde08706e91"
     },
     {
       "file": "posts/localbrain-local-ai-box.md",
       "slug": "localbrain-local-ai-box",
       "article_type": "article",
       "legacy_paths": [],
-      "sha256": "6485d12da3636ce8b91a380042f7e3a13c6130183a34bfe24cc5369f9f848b07"
+      "sha256": "a5d7009ede78b16c6d252562c880c55a0653937b0f5b2bdb40989b56c4adf415"
     },
     {
       "file": "posts/localbrain-longtask-splash-en.md",

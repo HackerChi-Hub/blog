@@ -5,8 +5,8 @@ status: published
 lang: zh-TW
 translation_of: localbrain-local-ai-box
 date: 2026-09-28
-updated: 2026-12-20
-summary: "LocalBrain 2.6.1（Mac / Windows / Linux 三平台同步發行）全平台上新 Meta Muse-Glimmer-1.5-30B 四大精選分支（官方 QAD GGUF、AtomicChat 無上鎖去審查、Unsloth 動態校準與 Apple 原生 MLX），將跨平台 llama.cpp 基準升至 b13530 並支援 DFlash-2 草稿投機加速；執行環境全面收斂為「隨軟體發行強綁定 · 背景全自動同步」（關閉人工升降級入口），透過 pip -c 參數與 filelock 4.7.0 根治含空白路徑下 oMLX 0.8.7 安裝報錯；並重構跨引擎工具呼叫相容層（tool-protocol.mjs），徹底消除多流派文字標籤漏解析與多輪 Jinja 範本呼叫故障。"
+updated: 2026-12-21
+summary: "LocalBrain 2.7.1（Mac / Windows / Linux 三平台同步發行）於三端原生「桌面操控（Computer Use）」引擎（macOS AXUIElement、Windows UIAutomation、Linux X11，支援 Dry-Run 靶心預演、宿主級高危動作熔斷確認與連按兩次 Esc 實體急停）基礎上，全面升級「免按鍵即時語音操控」：macOS 採用零外部相依原生 CoreAudio 自適應底噪 VAD（背景操控其他桌面軟體同樣持續監聽，600ms 預緩衝不吞字，停頓約 0.9 秒自動由本機 Whisper / Cohere 離線轉寫並執行），對話流內即時呈現語音與桌面操控分步過程時間軸，支援口令「停止 / 別動」即時語音急停，並補齊 macOS Hardened Runtime 麥克風 Entitlements 權限宣告。"
 categories:
   - 資源分享
 tags:
@@ -15,6 +15,25 @@ tags:
 cover: https://hyphentech.top/obsidian-assets/localbrain-local-ai-box/cover-7a52f6d721.jpg
 legacy_paths: []
 ---
+
+## 2.7.1（Mac / Windows / Linux 三平台同步）· 免按鍵即時語音操控與對話流全過程紀錄、三端原生桌面操控（Computer Use）及高危動作底層熔斷
+
+- **免按鍵即時語音操控 + 對話流內分步過程時間軸 + macOS 麥克風權限徹底打通（`2.7.1`）**：
+  - **零外部相依原生 macOS CoreAudio 連續監聽與自適應底噪 VAD（背景操控其他軟體照樣回應）**：繞開 Tauri v2 macOS `WKWebView` 對 `getUserMedia` 的攔截與切背景掛起，直調系統 `AudioToolbox`（`AudioQueueNewInput` `16kHz` 單聲道 `16-bit PCM`）低開銷常駐收音；內建 `600ms` 句首環形預緩衝（不吞開頭第一個字）、桌面 40–70cm 正常輕聲說話自適應底噪門限、約 `0.9s` 自然停頓自動切句（亦支援一鍵「立即辨識本句」）與靜默幻覺過濾，開啟即背景預熱本機 `11435` 連接埠 `Whisper / Cohere Transcribe 2` 離線語音服務；Windows 與 Linux 端同步配備同參數 Web Audio 連續 VAD 監聽。
+  - **對話流內全過程視覺化紀錄 + 自由直說 / 可選喚醒詞 + 語音急停**：點擊對話欄 **「語音指令」** 一鍵開啟免按鍵即時聆聽（預設 **自由直說 · 說完即發**，支援隨時切換「喚醒詞：關/開（支援 `方寸 / 智匣 / 小匣 / LocalBrain` 及 6.5 秒跟說視窗）」與「說完即發 / 僅填輸入框」）；對話訊息流底部即時呈現 **「即時語音操控 · 對話過程紀錄」** 時間軸（逐條展示人聲偵測、收音秒數、離線轉寫原文、指令派發/排隊，以及每一步獨立不摺疊的桌面視窗觀察與控制項點擊/輸入回執）；AI 執行中直接喊 **「停止 / 別動 / 取消 / 急停」** 即刻中止產生並收回桌面控制權。
+  - **補齊 macOS Hardened Runtime 麥克風 Entitlements 與權限引導**：新增 `Entitlements.plist`（宣告 `com.apple.security.device.audio-input` 與 `com.apple.security.automation.apple-events`）及 `Info.plist` 麥克風用途說明，採用 Apple 全域 Objective-C Block（`_NSConcreteGlobalBlock`）可靠觸發系統麥克風授權彈窗並寫入系統設定清單，未授權時提供一鍵「開啟系統麥克風設定」直達按鈕。
+- **Mac / Windows / Linux 三端原生桌面操控引擎（`MCP 優先 + 桌面操控兜底`）與不可偽造安全閘（`2.7.0`）**：
+  - **三平台零額外相依原生接管**：新增 `desktop_observe / desktop_act / desktop_status` 工具，macOS 直調 `AXUIElement` 無障礙控制項樹 + `CoreGraphics` 快照，Windows 直調內建 `.NET UIAutomation` + `GDI CopyFromScreen`，Linux 對接 `X11 / xdotool`；產出 Word/Excel/PPT 仍優先走 `DocFactory`、聯網檢索走 `WebMiner`，僅在操作無介面外部桌面軟體時啟用桌面操控；自動跳過方寸智匣自身視窗鎖定下方業務視窗，並對密碼框（`AXSecureTextField / IsPassword`）底層物理去識別化為 `[密碼框已脫敏]`。
+  - **對話級三態隔離（`Off / Dry-Run / Live`）、宿主高危熔斷與連按兩次 `Esc` 實體急停**：`Dry-Run` 安全預演模式零鍵鼠注入，直接在截圖繪製青/金色靶心核驗落點；涉及刪除、垃圾桶、清空、對外傳送、付款扣款、`Cmd+Backspace`、`rm -rf` 等高危動作（含裸像素座標反查無障礙控制項）於 Rust 層強制只認宿主原生確認彈窗授權位（阻斷模型偽造確認參數），並支援連按兩次 `Esc`（`<=800ms`）或真人實體點擊滑鼠瞬間急停奪回控制權。
+
+三平台 `2.7.1` 正式安裝包與校驗值（Windows 與 Linux 安裝包完成 CI 靜默安裝與 `/health` 啟動冒煙測試，並使用 Tauri 更新器私鑰統一簽章）：
+
+- **Apple Silicon Mac（`LocalBrain_2.7.1_aarch64.dmg`）**：`83,118,665` 位元組（本機簽章，未經 Apple 公證），SHA-256：`995b4dec30c1f185ff635286ee13aeee4076dab195266cd7a3c53418f4bc2ad6`
+- **Windows x64（`LocalBrain_2.7.1_x64-setup.exe`）**：`44,820,856` 位元組，SHA-256：`83e67220510c0141a148146f614a939f4206b7ba63bb216f1ed909b79c125f70`
+- **Linux Debian amd64（`LocalBrain_2.7.1_amd64.deb`）**：`84,543,978` 位元組，SHA-256：`e70e6f5f1f9736e037f65d55fb1855b622ed0a101557c5b86c1d82dba5b018fa`
+- **Linux AppImage amd64（`LocalBrain_2.7.1_amd64.AppImage`）**：`161,958,392` 位元組，SHA-256：`d38c12cc5a741125a46003f0ec7c79ba6ed0d447e2dcce57a0398e03bc9d0a2b`
+
+[下載安裝包：方寸智匣 LocalBrain Mac 2.7.1（Apple Silicon DMG）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.1/LocalBrain_2.7.1_aarch64.dmg) · [下載安裝包：方寸智匣 LocalBrain Windows x64 2.7.1（NSIS 安裝程式）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.1/LocalBrain_2.7.1_x64-setup.exe) · [下載安裝包：方寸智匣 LocalBrain Linux Debian amd64 2.7.1（.deb）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.1/LocalBrain_2.7.1_amd64.deb) · [下載安裝包：方寸智匣 LocalBrain Linux AppImage amd64 2.7.1](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.1/LocalBrain_2.7.1_amd64.AppImage) · [查看 SHA-256 校驗檔案](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.1/SHA256SUMS-2.7.1.txt) · [下載與更新：方寸智匣 LocalBrain 發行頁](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest)
 
 ## 2.6.1（Mac / Windows / Linux 三平台同步）· 上線 Meta Muse-Glimmer-1.5-30B 全系列與 llama.cpp b13530、執行環境隨軟體版本強綁定自動同步、全引擎工具呼叫可靠性修復
 

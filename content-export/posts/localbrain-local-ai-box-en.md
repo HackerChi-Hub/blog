@@ -5,8 +5,8 @@ status: published
 lang: en
 translation_of: localbrain-local-ai-box
 date: 2026-09-28
-updated: 2026-12-20
-summary: "LocalBrain 2.6.1 (unified Mac / Windows / Linux release) adds four curated Meta Muse-Glimmer-1.5-30B repositories (official QAD GGUF, AtomicChat uncensored, Unsloth dynamic GGUF, and Apple MLX) alongside llama.cpp b13530 and DFlash-2 speculative decoding; switches Runtime Center to release-bound automatic baseline alignment (disabling manual upgrade/rollback buttons) while fixing oMLX 0.8.7 space-in-path installs via pip -c and filelock 4.7.0; and hardens cross-engine tool calling (tool-protocol.mjs) across five textual tool dialects and strict Jinja chat templates."
+updated: 2026-12-21
+summary: "LocalBrain 2.7.1 (unified Mac / Windows / Linux release) pairs native three-platform Desktop Control (Computer Use via macOS AXUIElement, Windows UIAutomation, and Linux X11 with Dry-Run reticle previews, unforgeable host safety gates, and double-Esc emergency stops) with hands-free real-time voice control: zero-dependency native macOS CoreAudio adaptive VAD (keeps listening even while controlling background desktop apps, 600ms pre-roll, ~0.9s pause offline Whisper/Cohere transcription & auto-execution), a live in-chat Voice & Desktop Control Process Timeline, spoken emergency stops ('Stop / Cancel / 停止 / 别动'), and macOS Hardened Runtime microphone entitlements."
 categories:
   - Resources
 tags:
@@ -15,6 +15,25 @@ tags:
 cover: https://hyphentech.top/obsidian-assets/localbrain-local-ai-box/cover-7a52f6d721.jpg
 legacy_paths: []
 ---
+
+## 2.7.1 (Mac / Windows / Linux Unified Release) · Hands-Free Real-Time Voice Control & Live In-Chat Process Timeline, Native Cross-Platform Desktop Control (Computer Use) & Unforgeable Host Safety Gates
+
+- **Hands-Free Real-Time Voice Control + Live In-Chat Process Timeline + macOS Microphone Entitlement Fix (`2.7.1`)**:
+  - **Zero-Dependency Native macOS CoreAudio Continuous Listening & Adaptive VAD (Works Even in the Background)**: Bypasses Tauri v2 macOS `WKWebView` `getUserMedia` blocking and background suspension by streaming `16 kHz` mono `16-bit PCM` directly via Apple `AudioToolbox` (`AudioQueueNewInput`); features a `600ms` ring pre-roll buffer (never clipping opening syllables), adaptive ambient noise-floor tracking tuned for conversational speaking distance (`40–70 cm`), automatic `~0.9s` pause utterance splitting (plus a one-click **Transcribe Now** button), silence-hallucination filtering, and background warm-up of LocalBrain's local `11435` `Whisper / Cohere Transcribe 2` ASR backend; Windows and Linux pair with a matching Web Audio continuous VAD listener.
+  - **Live In-Chat Process Log + Free-Speak / Optional Wake Word + Spoken Emergency Stop**: Clicking **Voice** in the chat composer toggles hands-free listening (defaulting to **Free-Speak · Auto-Send**, with one-click toggles for **Wake Word (`LocalBrain / 方寸 / 智匣` + 6.5s follow-up window)** and **Auto-Send vs. Fill Only**); renders a live timestamped **Real-Time Voice & Desktop Control Timeline** right inside the conversation stream (logging speech detection, live audio duration, offline Whisper transcripts, queued turns, and ungrouped step-by-step desktop window observations and clicks); saying **"Stop / Cancel / Abort / 停止 / 别动"** mid-run immediately aborts generation and revokes Desktop Control.
+  - **macOS Hardened Runtime Microphone Entitlements & Permission Shortcut**: Adds `Entitlements.plist` (`com.apple.security.device.audio-input`, `com.apple.security.automation.apple-events`) and `Info.plist` microphone usage descriptions with a global Objective-C block (`_NSConcreteGlobalBlock`) so macOS reliably triggers the native TCC Microphone prompt and registers LocalBrain in System Settings, paired with a one-click System Settings shortcut when unauthorized.
+- **Native Cross-Platform Desktop Control (`MCP-First + Desktop Fallback`) & Unforgeable Safety Gates (`2.7.0`)**:
+  - **Zero-Added-Dependency Native GUI Control Across Mac, Windows & Linux**: Introduces `desktop_observe / desktop_act / desktop_status` backed by `AXUIElement` + `CoreGraphics` on macOS, `.NET UIAutomation` + `GDI CopyFromScreen` on Windows, and `X11 / xdotool` on Linux; document generation continues routing through `DocFactory` and web research through `WebMiner`, activating GUI automation only for external desktop apps; automatically skips LocalBrain's own window to lock onto the underlying target window and physically redacts password fields (`AXSecureTextField / IsPassword`) as `[密码框已脱敏]`.
+  - **Session-Isolated 3-State Modes (`Off / Dry-Run / Live`), Host High-Risk Confirmation & Double-`Esc` Kill Switch**: `Dry-Run` injects zero mouse movement or keystrokes while drawing cyan/gold target reticles onto screenshots; destructive actions (delete, move to trash, empty, send message, payment, `Cmd+Backspace`, `rm -rf`, including raw pixel clicks via reverse AX lookup) enforce host-only native dialog approval in Rust, paired with a `<800ms` double-`Esc` physical kill switch and instant human mouse-click yield.
+
+Unified `2.7.1` desktop installers & SHA-256 checksums (Windows and Linux packages passed CI silent-install and `/health` startup smoke tests, signed with the Tauri updater key):
+
+- **Apple Silicon Mac (`LocalBrain_2.7.1_aarch64.dmg`)**: `83,118,665` bytes (ad-hoc signed, not Apple-notarized), SHA-256: `995b4dec30c1f185ff635286ee13aeee4076dab195266cd7a3c53418f4bc2ad6`
+- **Windows x64 (`LocalBrain_2.7.1_x64-setup.exe`)**: `44,820,856` bytes, SHA-256: `83e67220510c0141a148146f614a939f4206b7ba63bb216f1ed909b79c125f70`
+- **Linux Debian amd64 (`LocalBrain_2.7.1_amd64.deb`)**: `84,543,978` bytes, SHA-256: `e70e6f5f1f9736e037f65d55fb1855b622ed0a101557c5b86c1d82dba5b018fa`
+- **Linux AppImage amd64 (`LocalBrain_2.7.1_amd64.AppImage`)**: `161,958,392` bytes, SHA-256: `d38c12cc5a741125a46003f0ec7c79ba6ed0d447e2dcce57a0398e03bc9d0a2b`
+
+[Download Installer: LocalBrain Mac 2.7.1 (Apple Silicon DMG)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.1/LocalBrain_2.7.1_aarch64.dmg) · [Download Installer: LocalBrain Windows x64 2.7.1 (NSIS Setup)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.1/LocalBrain_2.7.1_x64-setup.exe) · [Download Installer: LocalBrain Linux Debian amd64 2.7.1 (.deb)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.1/LocalBrain_2.7.1_amd64.deb) · [Download Installer: LocalBrain Linux AppImage amd64 2.7.1](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.1/LocalBrain_2.7.1_amd64.AppImage) · [SHA-256 Checksums](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.1/SHA256SUMS-2.7.1.txt) · [Downloads & updates: LocalBrain Releases](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest)
 
 ## 2.6.1 (Mac / Windows / Linux Unified Release) · Meta Muse-Glimmer-1.5-30B Suite & llama.cpp b13530, Release-Bound Automatic Runtime Alignment & Cross-Engine Tool-Calling Hardening
 
