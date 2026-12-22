@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-21T00:01:22.555Z",
-  "contentHash": "2a4eb9bec8af8d56bb8dd8abfad58080b354b01759b3b531489f58435b9008f1",
+  "checkedAt": "2026-12-22T13:26:21.785Z",
+  "contentHash": "bc78d30eeabcbd615556f90044d97cdddfd24bb172e7a976cd920e25c8d3f046",
   "products": [
     {
       "slug": "hyphenbox-free-api-radar",
       "name": "黑粉盒子 HyphenBox",
-      "label": "免费 API 雷达",
+      "label": "免费 API 雷达与本地路由",
       "badge": "我做的 · 正式迭代",
       "facts": [
         "正式推出",
@@ -14,9 +14,9 @@
         "免费下载"
       ],
       "releaseRepo": "HackerChi-Hub/hyphenbox-release",
-      "fallbackDescription": "免费大模型 API 雷达与本地统一路由：持续复测可用性，Key 只存本机。",
+      "fallbackDescription": "免费大模型 API 雷达与本地统一路由：持续复测可用性，统一本地接口，密钥只存本机。",
       "action": "查看产品与下载",
-      "description": "免费大模型 API 雷达与本地统一路由：持续复测可用性，Key 只存本机。",
+      "description": "免费大模型 API 雷达与本地统一路由：持续复测可用性，统一本地接口，密钥只存本机。",
       "updateSummary": "图片与视频历史支持单条移除、批量清理已结束任务和撤销，默认只显示最近六条。清理状态与撤销信息在重开后保留，进行中的任务、生成文件、另存文件、原始事件与幂等键受保护；批量清理不受页面最近200条上限影响；新增可复用的平台协议配置：统一描述提交路径、类型化参数、模型列表、结果字段和异步查询。同协议新模型可沿用平台配置；协议、必填字段或输入…",
       "updated": "2026-11-02",
       "activityAt": "2026-11-02T15:25:18Z",
@@ -97,15 +97,15 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-21T00:01:22.555Z",
+      "checkedAt": "2026-12-22T13:26:21.785Z",
       "prerelease": false,
       "releaseNotesHash": "17bca84156c11e6eedd2be9e9c19295b6265d2a4464e27951e5891133a40bb97",
-      "revision": "9a1abc2d97317567628c835130cb2aa179e5f7b2eaabb3fc91ea550fb72cc650"
+      "revision": "533611dd49f30fdaa4e1ff47de0fc34beab9c37aa737d939f8bfede8e46dc8cf"
     },
     {
       "slug": "localbrain-local-ai-box",
       "name": "方寸智匣 LocalBrain",
-      "label": "本地 AI 工具箱",
+      "label": "本地 AI 工作台与多模态工具箱",
       "badge": "我做的 · 正式迭代",
       "facts": [
         "本地运行",
@@ -113,9 +113,9 @@
         "持续更新"
       ],
       "releaseRepo": "HackerChi-Hub/localbrain-releases",
-      "fallbackDescription": "本地 AI 工具箱：转写、配音、生图、视频和 MCP 工具集中管理；具体功能以对应平台版本为准。",
+      "fallbackDescription": "本地 AI 工作台与多模态 MCP 工具箱：本地大模型、语音转写、配音、生图、视频与桌面操控一站接入。",
       "action": "查看产品与下载",
-      "description": "本地 AI 工具箱：转写、配音、生图、视频和 MCP 工具集中管理；具体功能以对应平台版本为准。",
+      "description": "本地 AI 工作台与多模态 MCP 工具箱：本地大模型、语音转写、配音、生图、视频与桌面操控一站接入。",
       "updateSummary": "嵌入式智能体内核全面升级（DeepSeek Harness 0.3.0-rc.1 + Node.js 24.24.0 LTS）：；- DSH 0.3.0-rc.1（cordis 4.2.0）架构与前缀缓存友好升级：内置智能体引擎由 0.2.2-rc.3 升级至 0.3.0-rc.1，同步切换至独立拆分的 dsh-session-sto…",
       "updated": "2026-12-20",
       "activityAt": "2026-12-20T23:42:36Z",
@@ -180,10 +180,10 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-21T00:01:22.555Z",
+      "checkedAt": "2026-12-22T13:26:21.785Z",
       "prerelease": false,
       "releaseNotesHash": "eac2c96ea2c63ae14b76586744983836d6e9ed05bfa901f0c5e339b16beadf83",
-      "revision": "444580dd145b22ee408a4df45e053641234fddc9147821cdf11084f748d4b58c"
+      "revision": "19874c02ed2a3835ee5abc7f86e2043f0ecd3bebf46d5cfe4dc82b9dab1234c0"
     }
   ]
 }
