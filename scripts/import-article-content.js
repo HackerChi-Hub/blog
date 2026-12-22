@@ -44,7 +44,7 @@ function loadBrandContract() {
     return {
       slogan: String(channel.slogan || DEFAULT_BRAND_SLOGAN).trim() || DEFAULT_BRAND_SLOGAN,
       site: String(channel.site || DEFAULT_BRAND_SITE).trim() || DEFAULT_BRAND_SITE,
-      focus: String(footer.brand_focus || '本地部署 · 免费白嫖 · 自制软件').trim(),
+      focus: String(footer.brand_focus || '本地部署 · 免费白嫖 · 安全与底层原理 · 自制软件').trim(),
       productsTitle: String(footer.products_title || '我做的工具').trim(),
       productsIntro: String(footer.products_intro || '这些工具都由我持续维护。').trim(),
       products,
@@ -53,7 +53,7 @@ function loadBrandContract() {
     return {
       slogan: DEFAULT_BRAND_SLOGAN,
       site: DEFAULT_BRAND_SITE,
-      focus: '本地部署 · 免费白嫖 · 自制软件',
+      focus: '本地部署 · 免费白嫖 · 安全与底层原理 · 自制软件',
       productsTitle: '我做的工具',
       productsIntro: '这些工具都由我持续维护。',
       products: [],

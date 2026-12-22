@@ -236,7 +236,7 @@ const SiteNavigation = () => {
         </div>
       </details>
       <div className="home-nav__meta">
-        <span className="nav-mono">FIELD LOG / HACKERCHI.TOP</span>
+        <span className="nav-mono">FIELD LOG / HYPHENTECH.TOP</span>
         <LangToggle lang={lang} alternates={{ 'zh-CN': homeHref('zh-CN'), en: homeHref('en') }} />
       </div>
     </nav>
@@ -292,7 +292,7 @@ const FeaturedSection = ({ items = [] }) => {
 
   return (
     <div id="latest">
-      <div className="article-subhead">{t('三条主线')} · {t('频道精选')}</div>
+      <div className="article-subhead">{t('四大方向')} · {t('频道精选')}</div>
       <div className="featured-grid">
         {items.map(({ post, pillar }) => <FeaturedCard key={getPostSlug(post)} post={post} pillar={pillar} />)}
       </div>
@@ -539,8 +539,8 @@ export default function Home({
             <SideSection />
             <footer className="home-footer">
               <b>{t('黑粉科技 · 实测记录')}</b><br />
-              {t('本地部署 / 免费白嫖 / 自制软件')} —— {t('踩过的坑、测过的数据、亲手做的工具，全部交给你。')}<br />
-              <span className="home-footer__mono">HYPHENTECH · HACKERCHI.TOP</span>
+              {t('本地部署 · 免费白嫖 · 安全与底层原理 · 自制软件')} —— {t('踩过的坑、测过的数据、亲手做的工具，全部交给你。')}<br />
+              <span className="home-footer__mono">HYPHENTECH · HYPHENTECH.TOP</span>
             </footer>
           </div>
       </main>

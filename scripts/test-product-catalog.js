@@ -124,7 +124,7 @@ async function main() {
   assert.strictEqual(allCards[1].version, '1.2.28');
   assert.strictEqual(allCards[1].updated, '2026-09-01');
   assert.match(allCards[1].updateSummary, /隐藏暂存事务/);
-  assert.match(allCards[1].description, /本地 AI 工具箱/);
+  assert.match(allCards[1].description, /本地 AI 工作台与多模态 MCP 工具箱/);
 
   const fallbackCards = await buildProductCards(posts, {
     fetchImpl: async () => ({ ok: false, status: 503, json: async () => ({}) }),
@@ -134,7 +134,7 @@ async function main() {
   assert.strictEqual(fallbackCards[0].badge, '我做的 · 正式迭代');
   assert.doesNotMatch(fallbackCards[0].badge, /预览版/);
   assert.strictEqual(fallbackCards[1].updateSummary, '文章摘要兜底。');
-  assert.match(fallbackCards[1].description, /本地 AI 工具箱/);
+  assert.match(fallbackCards[1].description, /本地 AI 工作台与多模态 MCP 工具箱/);
   assert.strictEqual(fallbackCards[1].source, 'article');
   await assert.rejects(() => buildProductCards(posts, {
     fetchImpl: async () => ({ ok: false, status: 503 }), token: '', strict: true,

@@ -91,14 +91,14 @@ export default function HomeHero({ t, lang, latest, latestCover, products = [], 
       <div className="hero-wrap">
         <header className="home-hero" id="top" ref={heroRef}>
           <div>
-            <div className="hero-eyebrow">{t('HyphenTech · 本地 AI 实测记录')}</div>
+            <div className="hero-eyebrow">{t('HyphenTech · 硬核 AI 实测与自制工具')}</div>
             <h1>
               {t('让 AI 成为')}<br />
               {t('你的')}<span className="hl">{t('超能力。')}</span>
             </h1>
             <p className="hero-sub">
               <b>{t('踩过的坑、测过的数据、亲手做的工具，全部交给你。')}</b>
-              {t('参数先别吹，上机跑一回。')}{t('实测时写清设备、环境和结果边界。')}
+              {t('真机实测本地 AI 与免费资源，拆解 AI 安全攻防与底层工程原理，写清设备、环境和结果边界。')}
             </p>
             <div className="positioning">
               {CONTENT_PILLARS.map((pillar) => (
@@ -157,18 +157,18 @@ export default function HomeHero({ t, lang, latest, latestCover, products = [], 
 
       <section id="pillars">
         <div className="sec-head">
-          <h2 className="sec-title"><span className="en">CORE CONTENT</span>{t('三条主线，一眼看完我做什么')}</h2>
+          <h2 className="sec-title"><span className="en">CORE CONTENT</span>{t('核心板块，一眼看懂黑粉科技')}</h2>
           <a className="sec-more" href={articlesHref}>{t('查看全部文章')} →</a>
         </div>
         <div className="pillars">
           <a className="pillar tilt js-reveal" href={articlesHref}>
             <div className="glare"></div>
-            <span className="idx">01 / FIELD TESTS</span>
+            <span className="idx">01 / FIELD TESTS &amp; DEEP DIVES</span>
             <h3>{t('实测文章')}</h3>
             {latestCover && (
               <div className="pillar-art"><ArticleCover src={latestCover} title={t('最新实测封面')} lang={lang} /></div>
             )}
-            <p>{t('模型发布不追通稿，拖到自己机器上跑。翻车了写翻车，数据说话。')}</p>
+            <p>{t('本地部署跑分、重大模型排雷、AI 安全攻防与底层原理拆解——不追通稿，真机数据与一手原档说话。')}</p>
             <span className="go">{t('进入实测档案')} →</span>
             <span className="big-no">01</span>
           </a>

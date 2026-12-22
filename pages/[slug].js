@@ -271,7 +271,7 @@ export default function PostPage({
               <aside className="article-signature" aria-label={t('黑粉科技宣传语')}>
                 <span>{t('黑粉科技')}</span>
                 <strong>{t(SITE_CONFIG.slogan)}</strong>
-                <p>{t('本地部署 / 免费白嫖 / 自制软件')}</p>
+                <p>{t('本地部署 · 免费白嫖 · 安全与底层原理 · 自制软件')}</p>
               </aside>
             )}
             <div className="article-share">
