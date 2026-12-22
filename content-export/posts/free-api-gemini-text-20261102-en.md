@@ -115,19 +115,19 @@ I let users know in the interface that they are waiting, busy with messages, or 
 
 ## 🧰 Tools I build
 
-I maintain all of these tools myself. Preview builds are clearly labeled; the release pages are the source of truth for downloads, updates and known limits.
+I build and maintain these free desktop tools for macOS, Windows, and Linux. Check the official release pages for downloads, updates, and known limits.
 
 > [!info] HyphenBox
 > **Status:** Official releases
 >
-> A radar for free LLM APIs: availability is re-tested continuously, one local interface for all of them, and keys stay on your machine
+> Free LLM API radar and unified local router: continuously re-tested availability, one local endpoint, and API keys kept strictly on your device.
 >
 > [Downloads & updates：HyphenBox](https://github.com/HackerChi-Hub/hyphenbox-release/releases)
 
 > [!info] LocalBrain
 > **Status:** Official releases
 >
-> A multimodal MCP toolbox for local models: TTS, Whisper and video generation in one place
+> Local AI workbench and multimodal MCP toolbox: local LLMs, transcription, speech, image and video generation, and desktop control in one app.
 >
 > [Downloads & updates：LocalBrain](https://github.com/HackerChi-Hub/localbrain-releases/releases)
 
@@ -135,5 +135,5 @@ I maintain all of these tools myself. Preview builds are clearly labeled; the re
 
 > [!quote] HyphenTech
 > **Make AI your superpower**
-> Local deployment · Free resources · Self-made software
+> Local AI · Free AI Radar · Security & Systems · Self-Made Tools
 > [HyphenTech](https://hyphentech.top)

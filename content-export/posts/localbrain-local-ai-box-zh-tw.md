@@ -1042,19 +1042,19 @@ xattr -dr com.apple.quarantine /Applications/LocalBrain.app
 
 ## 🧰 我做的工具
 
-這些工具都由我持續維護。預覽版會明確標註，下載、更新和已知邊界以發行頁為準。
+這些工具都由我持續維護，macOS / Windows / Linux 免費下載；版本更新與已知邊界以官方發行頁為準。
 
 > [!info] 黑粉盒子 HyphenBox
 > **狀態：** 正式迭代
 >
-> 免費大模型 API 雷達：持續複測可用性，本機統一介面，Key 只存本機
+> 免費大模型 API 雷達與本地統一路由：持續複測可用性，統一本地接口，密鑰只存本機。
 >
 > [下載與更新：黑粉盒子 HyphenBox](https://github.com/HackerChi-Hub/hyphenbox-release/releases)
 
 > [!info] 方寸智匣 LocalBrain
 > **狀態：** 正式迭代
 >
-> 本機模型的多模態 MCP 工具箱：TTS / Whisper / 影片生成一站接入
+> 本地 AI 工作臺與多模態 MCP 工具箱：本地大模型、語音轉寫、配音、生圖、視頻與桌面操控一站接入。
 >
 > [下載與更新：方寸智匣 LocalBrain](https://github.com/HackerChi-Hub/localbrain-releases/releases)
 
@@ -1062,5 +1062,5 @@ xattr -dr com.apple.quarantine /Applications/LocalBrain.app
 
 > [!quote] 黑粉科技
 > **讓AI成為你的超能力**
-> 本機部署 · 免費白嫖 · 自製軟體
+> 本地部署 · 免費白嫖 · 安全與底層原理 · 自製軟件
 > [黑粉科技](https://hyphentech.top)
