@@ -21,6 +21,8 @@ const DEFAULT_IDENTITY_PATH = path.resolve(
 const VALID_STATUSES = new Set(['draft', 'published', 'archived']);
 const ARTICLE_COVER_SCHEMA = 'hfkj-direct-fusion-article-cover-v1';
 const ARTICLE_COVER_PIPELINE = 'direct-person-fusion-v1';
+const VIDEO_COVER_REUSE_PIPELINE = 'video-cover-reuse-v1';
+const ALLOWED_COVER_PIPELINES = new Set([ARTICLE_COVER_PIPELINE, VIDEO_COVER_REUSE_PIPELINE]);
 const FIXED_FOOTER_START = '<!-- HFKJ_FIXED_FOOTER_START：由脚本生成，请勿手改 -->';
 const FIXED_FOOTER_END = '<!-- HFKJ_FIXED_FOOTER_END -->';
 
@@ -142,9 +144,18 @@ function resolveFrom(baseDir, value) {
   return path.isAbsolute(raw) ? path.resolve(raw) : path.resolve(baseDir, raw);
 }
 
+function isValidBlogWideDimensions(width, height, { require16x9 = false } = {}) {
+  if (width <= 0 || height <= 0) return false;
+  const ratio = width / height;
+  const is16x9 = width >= 1280 && Math.abs(ratio - (16 / 9)) <= 0.025;
+  if (require16x9) return is16x9;
+  const is235 = width >= 1400 && Math.abs(ratio - 2.35) <= 0.015;
+  return is16x9 || is235;
+}
+
 function validateArticleCoverManifest(article, articleJsonPath) {
-  if (article.cover_pipeline !== ARTICLE_COVER_PIPELINE) {
-    throw new Error(`Blog 只接受最新 ${ARTICLE_COVER_PIPELINE} 封面流程`);
+  if (!ALLOWED_COVER_PIPELINES.has(article.cover_pipeline)) {
+    throw new Error(`Blog 只接受 ${[...ALLOWED_COVER_PIPELINES].join(' 或 ')} 封面流程`);
   }
   const articleDir = path.dirname(articleJsonPath);
   const manifestPath = resolveFrom(articleDir, article.cover_manifest);
@@ -152,7 +163,7 @@ function validateArticleCoverManifest(article, articleJsonPath) {
     throw new Error(`文章封面 manifest 不存在：${manifestPath}`);
   }
   const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
-  if (manifest.schema !== ARTICLE_COVER_SCHEMA || manifest.pipeline !== ARTICLE_COVER_PIPELINE) {
+  if (manifest.schema !== ARTICLE_COVER_SCHEMA || manifest.pipeline !== article.cover_pipeline) {
     throw new Error('文章封面 manifest 版本不受支持');
   }
   if (String(article.cover_article_id || '') !== String(manifest.article_id || '')) {
@@ -162,7 +173,7 @@ function validateArticleCoverManifest(article, articleJsonPath) {
     throw new Error('article_content.json 绑定的封面批次与 manifest 不一致');
   }
   if (manifest.status !== 'approved' || manifest.publication_approved !== true) {
-    throw new Error('这批双比例封面尚未获得用户批准');
+    throw new Error('这批封面尚未获得用户批准');
   }
   const review = manifest.review || {};
   if (review.approved_by !== 'user' || !String(review.note || '').trim()) {
@@ -181,31 +192,61 @@ function validateArticleCoverManifest(article, articleJsonPath) {
   if (hashFile(coverPath) !== String(entry.sha256 || '')) {
     throw new Error('Blog 横封面哈希已变化，必须重新验收');
   }
-  const sourcePath = resolveFrom(path.dirname(manifestPath), entry.source_contract);
-  if (hashFile(sourcePath) !== entry.source_contract_sha256) throw new Error('直接融合来源合同哈希变化');
-  const source = JSON.parse(fs.readFileSync(sourcePath, 'utf8'));
-  if (source.schema !== 'hfkj-direct-fusion-cover-v1' || source.generation?.method !== 'direct-person-fusion') {
-    throw new Error('旧合成不得冒充直接融合原件');
+
+  let enCoverPath = '';
+  if (manifest.pipeline === VIDEO_COVER_REUSE_PIPELINE) {
+    const srcVideoCover = resolveFrom(path.dirname(manifestPath), entry.source_video_cover);
+    if (!fs.existsSync(srcVideoCover) || hashFile(srcVideoCover) !== String(entry.source_video_cover_sha256 || '')) {
+      throw new Error('复用的源视频封面缺失或哈希已变化');
+    }
+    const width = Number(entry.width || 0);
+    const height = Number(entry.height || 0);
+    if (!isValidBlogWideDimensions(width, height, { require16x9: true })) {
+      throw new Error(`复用的视频封面必须是至少 1280px 宽的原生 16:9，当前记录 ${width}×${height}`);
+    }
+    const enEntry = manifest.covers?.blog_wide_en;
+    if (enEntry) {
+      const candidateEn = resolveFrom(path.dirname(manifestPath), enEntry.path);
+      const srcEnVideo = resolveFrom(path.dirname(manifestPath), enEntry.source_video_cover);
+      if (!fs.existsSync(candidateEn) || hashFile(candidateEn) !== String(enEntry.sha256 || '')) {
+        throw new Error('英文视频封面正本缺失或哈希已变化');
+      }
+      if (!fs.existsSync(srcEnVideo) || hashFile(srcEnVideo) !== String(enEntry.source_video_cover_sha256 || '')) {
+        throw new Error('复用的英文源视频封面缺失或哈希已变化');
+      }
+      if (!isValidBlogWideDimensions(Number(enEntry.width || 0), Number(enEntry.height || 0), { require16x9: true })) {
+        throw new Error('英文视频封面必须是至少 1280px 宽的原生 16:9');
+      }
+      enCoverPath = candidateEn;
+    }
+  } else {
+    const sourcePath = resolveFrom(path.dirname(manifestPath), entry.source_contract);
+    if (hashFile(sourcePath) !== entry.source_contract_sha256) throw new Error('直接融合来源合同哈希变化');
+    const source = JSON.parse(fs.readFileSync(sourcePath, 'utf8'));
+    if (source.schema !== 'hfkj-direct-fusion-cover-v1' || source.generation?.method !== 'direct-person-fusion') {
+      throw new Error('旧合成不得冒充直接融合原件');
+    }
+    if (source.publication?.article_id !== manifest.article_id || source.publication?.batch_id !== manifest.batch_id) {
+      throw new Error('直接融合来源文章或批次不匹配');
+    }
+    if (!source.sources?.length || hashFile(source.input) !== source.input_sha256 || hashFile(source.final) !== source.final_sha256) {
+      throw new Error('直接融合原件或输入回执不一致');
+    }
+    for (const item of source.sources) {
+      if (hashFile(item.path) !== item.sha256) throw new Error('直接融合参考或原件已变化');
+    }
+    const width = Number(entry.width || 0);
+    const height = Number(entry.height || 0);
+    if (!isValidBlogWideDimensions(width, height)) {
+      throw new Error(`Blog 正本必须是原生 16:9 (>=1280px) 或 2.35:1 (>=1400px)，当前记录 ${width}×${height}`);
+    }
   }
-  if (source.publication?.article_id !== manifest.article_id || source.publication?.batch_id !== manifest.batch_id) {
-    throw new Error('直接融合来源文章或批次不匹配');
-  }
-  if (!source.sources?.length || hashFile(source.input) !== source.input_sha256 || hashFile(source.final) !== source.final_sha256) {
-    throw new Error('直接融合原件或输入回执不一致');
-  }
-  for (const item of source.sources) {
-    if (hashFile(item.path) !== item.sha256) throw new Error('直接融合参考或原件已变化');
-  }
-  const width = Number(entry.width || 0);
-  const height = Number(entry.height || 0);
-  if (width < 1400 || height <= 0 || Math.abs(width / height - 2.35) > 0.015) {
-    throw new Error(`Blog 正本必须是至少 1400px 宽的原生 2.35:1，当前记录 ${width}×${height}`);
-  }
+
   const articleCover = resolveFrom(articleDir, article.cover_wide);
   if (articleCover !== coverPath) {
     throw new Error('cover_wide 与同批次 manifest 不一致');
   }
-  return { manifestPath, coverPath, batchId: String(manifest.batch_id || '') };
+  return { manifestPath, coverPath, enCoverPath, pipeline: manifest.pipeline, batchId: String(manifest.batch_id || '') };
 }
 
 function cleanName(value) {
@@ -464,8 +505,18 @@ function main() {
   const temporary = `${postPath}.tmp-${process.pid}`;
   fs.writeFileSync(temporary, raw, 'utf8');
   fs.renameSync(temporary, postPath);
+  if (coverContract.enCoverPath) {
+    const enSlug = `${slug}-en`;
+    const enCover = copyAsset(coverContract.enCoverPath, enSlug, 'cover-en', assetRoot, previewRoot).previewUrl;
+    const enPostPath = path.join(contentDir, 'posts', `${enSlug}.md`);
+    if (fs.existsSync(enPostPath)) {
+      const enRaw = fs.readFileSync(enPostPath, 'utf8');
+      const updatedEn = enRaw.replace(/^cover:[^\r\n]*$/m, `cover: ${enCover}`);
+      if (updatedEn !== enRaw) fs.writeFileSync(enPostPath, updatedEn, 'utf8');
+    }
+  }
   console.log(`✅ 已写入 Obsidian Blog ${args.status}：${postPath}`);
-  console.log(`   最新封面合同：batch=${coverContract.batchId} | 2.35:1`);
+  console.log(`   最新封面合同：pipeline=${coverContract.pipeline} | batch=${coverContract.batchId}`);
   console.log(`   素材目录：${path.join(assetRoot, slug)}（${Object.keys(assetUrls).length + (cover ? 1 : 0)} 个引用）`);
   console.log(`   Obsidian 本地预览：${path.join(previewRoot, slug)}`);
 }

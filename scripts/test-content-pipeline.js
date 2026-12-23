@@ -291,7 +291,86 @@ function main() {
     assert.strictEqual(previewFiles.length, 3);
     assert(previewFiles.some(file => file.endsWith('.mp4')));
 
-    console.log('✅ 内容管道回归测试通过：校验、草稿隔离、素材裁剪、幂等、失败回滚、删除与导入');
+    // 验证 2026-12-23 固化的 video-cover-reuse-v1（16:9 正式视频封面直转文章封面 + 英文视频封面自动同步）
+    const videoCover = path.join(holder, 'video-16x9.jpg');
+    const videoCoverEn = path.join(holder, 'video-16x9-en.jpg');
+    fs.writeFileSync(videoCover, Buffer.from([0xff, 0xd8, 0xff, 0xe0, 0x01, 0xff, 0xd9]));
+    fs.writeFileSync(videoCoverEn, Buffer.from([0xff, 0xd8, 0xff, 0xe0, 0x02, 0xff, 0xd9]));
+    write(path.join(content, 'posts', 'video-reused-post-en.md'), [
+      '---',
+      'title: Reused Video Cover Test',
+      'slug: video-reused-post-en',
+      'lang: en',
+      'translation_of: video-reused-post',
+      'status: draft',
+      'cover: ../preview-assets/video-reused-post/old.jpg',
+      '---',
+      '',
+      'English body.',
+      '',
+    ].join('\n'));
+    const reuseManifestPath = path.join(holder, 'video-reuse-manifest.json');
+    const reuseManifest = {
+      schema: 'hfkj-direct-fusion-article-cover-v1',
+      pipeline: 'video-cover-reuse-v1',
+      article_id: 'video-reused-post',
+      batch_id: 'video-reuse-batch-1',
+      status: 'approved',
+      publication_approved: true,
+      review: { approved_by: 'user', note: '复用已批准 16:9 正式视频封面' },
+      checks: {
+        same_article: true,
+        same_batch: true,
+        native_16x9_video_cover_reused: true,
+        wechat_center_crop_safe: true,
+        source_files_hash_matched: true,
+      },
+      covers: {
+        blog_wide: {
+          path: videoCover,
+          sha256: fixtureSha(videoCover),
+          source_video_cover: videoCover,
+          source_video_cover_sha256: fixtureSha(videoCover),
+          width: 1920,
+          height: 1080,
+        },
+        blog_wide_en: {
+          path: videoCoverEn,
+          sha256: fixtureSha(videoCoverEn),
+          source_video_cover: videoCoverEn,
+          source_video_cover_sha256: fixtureSha(videoCoverEn),
+          width: 1920,
+          height: 1080,
+        },
+      },
+    };
+    write(reuseManifestPath, JSON.stringify(reuseManifest, null, 2));
+    const reuseArticleJson = path.join(holder, 'video_reuse_article.json');
+    write(reuseArticleJson, JSON.stringify({
+      title: '视频封面复用测试',
+      digest: '零重复生图直接复用 16:9 正式视频封面',
+      date: '2026-12-23',
+      cover_pipeline: 'video-cover-reuse-v1',
+      cover_article_id: 'video-reused-post',
+      cover_batch_id: 'video-reuse-batch-1',
+      cover_manifest: reuseManifestPath,
+      cover_wide: videoCover,
+      specs: {},
+      content: [{ type: 'h2', text: '视频转文章' }, { type: 'p', text: '测试正文。' }],
+    }, null, 2));
+    run(importer, [
+      reuseArticleJson,
+      '--content-dir', content,
+      '--asset-root', assets,
+      '--slug', 'video-reused-post',
+      '--status', 'draft',
+    ]);
+    const reusedMd = fs.readFileSync(path.join(content, 'posts', 'video-reused-post.md'), 'utf8');
+    assert.match(reusedMd, /cover: \.\.\/preview-assets\/video-reused-post\/cover-[a-f0-9]+\.jpg/);
+    const reusedEnMd = fs.readFileSync(path.join(content, 'posts', 'video-reused-post-en.md'), 'utf8');
+    assert.match(reusedEnMd, /cover: \.\.\/preview-assets\/video-reused-post-en\/cover-en-[a-f0-9]+\.jpg/);
+
+    console.log('✅ 内容管道回归测试通过：校验、草稿隔离、素材裁剪、幂等、失败回滚、删除、直接融合与视频封面复用导入');
   } finally {
     fs.rmSync(holder, { recursive: true, force: true });
   }
