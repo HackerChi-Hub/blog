@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "private-obsidian-vault",
-  "content_sha256": "6d9bf871512dcc9afc669756af0eb236692afc0f9f1a6ce90e092340395c7c91",
-  "published_post_count": 403,
+  "content_sha256": "a9e2bcff9561096cfd4a301039cc7d1faba5c168be40ee5728fcc770217037d1",
+  "published_post_count": 413,
   "posts": [
     {
       "file": "posts/2026-10-07-official-b31ed069464a-en.md",
@@ -1750,6 +1750,22 @@
       "sha256": "304f4a916e3d3706fb1a854de0adac40e2aff772975e8b7332d8ddb13c468e13"
     },
     {
+      "file": "posts/gemini-titanium-ai-zero-days-25years-en.md",
+      "slug": "gemini-titanium-ai-zero-days-25years-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "gemini-titanium-ai-zero-days-25years",
+      "lang": "en",
+      "sha256": "1f6fa448ef1368c3e7cc82f744e22f0684d9f0cf3d15c63b9cab40420cd52312"
+    },
+    {
+      "file": "posts/gemini-titanium-ai-zero-days-25years.md",
+      "slug": "gemini-titanium-ai-zero-days-25years",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "102db6d9445c9fadea4d9985d8ebdb290188c895559cda82384b84f59583ab9a"
+    },
+    {
       "file": "posts/glm-5-4-loop-transformer-review-en.md",
       "slug": "glm-5-4-loop-transformer-review-en",
       "article_type": "article",
@@ -1764,6 +1780,22 @@
       "article_type": "article",
       "legacy_paths": [],
       "sha256": "6755e19ebdae1ec1e58394639ebc97a45cb859a2a3f8afe58cce2407b1ad6f7c"
+    },
+    {
+      "file": "posts/global-military-ai-three-brains-breakdown-en.md",
+      "slug": "global-military-ai-three-brains-breakdown-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "global-military-ai-three-brains-breakdown",
+      "lang": "en",
+      "sha256": "e3c2fb8da05b1de2fa5a110b3da9d1278d22cafe58bc73f28ce15713b8887e23"
+    },
+    {
+      "file": "posts/global-military-ai-three-brains-breakdown.md",
+      "slug": "global-military-ai-three-brains-breakdown",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "bc412a6711f49a3645947c9f76368adf5afd0661b28cb8c672d2447297095811"
     },
     {
       "file": "posts/google-io-2026-gemini-agentic-era-en.md",
@@ -1828,6 +1860,22 @@
       "article_type": "article",
       "legacy_paths": [],
       "sha256": "8b58c48ead04b3b038a1d3591fea4b1ce32be2373a59d5af8128b08fb0b8b81b"
+    },
+    {
+      "file": "posts/gui-agents-30-years-evolution-en.md",
+      "slug": "gui-agents-30-years-evolution-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "gui-agents-30-years-evolution",
+      "lang": "en",
+      "sha256": "d5ef4d17305298454f405cce298183e5b71adf0273dc73c98fb03dc0e981e48a"
+    },
+    {
+      "file": "posts/gui-agents-30-years-evolution.md",
+      "slug": "gui-agents-30-years-evolution",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "5596aa325f25b8b106d33867e720b87b0b130db32b7be95dc11c9444d2f1f125"
     },
     {
       "file": "posts/hacker-archaeology-ep01-trojan-horse-en.md",
@@ -1972,6 +2020,22 @@
       "article_type": "article",
       "legacy_paths": [],
       "sha256": "91cf27cf94135fbf29e89a209f019de8997df70dd1932f2a29278b09e4ae5e9a"
+    },
+    {
+      "file": "posts/hacker-archaeology-ep11-airgap-side-channels-en.md",
+      "slug": "hacker-archaeology-ep11-airgap-side-channels-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "hacker-archaeology-ep11-airgap-side-channels",
+      "lang": "en",
+      "sha256": "5bb4b4bb974cfe0c2dea7706819209811aaf4a285babc6531b5961554a3f33ed"
+    },
+    {
+      "file": "posts/hacker-archaeology-ep11-airgap-side-channels.md",
+      "slug": "hacker-archaeology-ep11-airgap-side-channels",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "a19072482701e979ea04e82667bffda537e0e75caffa6fff9410a287a8f3bfc7"
     },
     {
       "file": "posts/how-to-spot-ai-text-image-video-en.md",
@@ -2670,6 +2734,22 @@
       "article_type": "article",
       "legacy_paths": [],
       "sha256": "281ba0a80e1d814b5c9c7fa4e0e73c13af2b4b8c2dbd8a090cdd64806b8a23a1"
+    },
+    {
+      "file": "posts/muse-glimmer-15-vs-qwen4-35b-benchmark-en.md",
+      "slug": "muse-glimmer-15-vs-qwen4-35b-benchmark-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "muse-glimmer-15-vs-qwen4-35b-benchmark",
+      "lang": "en",
+      "sha256": "72c6f74145621be35e924bb5a8fb48b44b91a90e6355ffff3206e366bf1ca1c5"
+    },
+    {
+      "file": "posts/muse-glimmer-15-vs-qwen4-35b-benchmark.md",
+      "slug": "muse-glimmer-15-vs-qwen4-35b-benchmark",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "46e46b697b4646f0332feb37a5ad95f3d4bd18bc6aa608fb7e2104455da03155"
     },
     {
       "file": "posts/nano-banana-3-review-en.md",
