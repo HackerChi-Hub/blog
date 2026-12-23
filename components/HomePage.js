@@ -42,7 +42,7 @@ const truncateText = (text, maxLength = 80) =>
 const HomeContext = createContext({ lang: 'zh-CN', t: makeT('zh-CN'), en: null });
 const useHome = () => useContext(HomeContext);
 
-/** 要显示的那一版：英文页且有英文版时换标题、摘要、链接和标签，其余（日期、封面）照旧。 */
+/** 要显示的那一版：英文页且有英文版时换标题、摘要、链接、标签与专属英文封面，其余（日期等）照旧。 */
 const view = (post, en) => {
   const translated = en && en[getPostSlug(post)];
   return translated ? { ...post, ...translated } : post;
@@ -69,7 +69,7 @@ const PostCover = ({ post }) => {
   return (
     <div className="post-cover">
       <CoverVisual
-        cover={post.cover || post.thumbnail || post.heroImage}
+        cover={shown.cover || post.cover || post.thumbnail || post.heroImage}
         title={shown.title || getPostSlug(shown)}
         // 主线标签用原文匹配（关键词是中文），显示时再翻译
         label={getPostPillarLabels(post).map((label) => t(label)).join(' × ')}
