@@ -64,20 +64,40 @@
 .hero-sub { color: var(--hp-muted); font-size: 17px; line-height: 1.9; max-width: 34em; margin: 0 0 30px; }
 .hero-sub b { color: var(--hp-text); }
 
-.positioning { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 36px; }
+.positioning { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 36px; }
+:lang(en) .positioning {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 470px;
+  gap: 10px 12px;
+}
 .pos {
   font-family: var(--hp-mono);
   font-weight: 700;
-  font-size: 15px;
-  letter-spacing: .06em;
-  padding: 10px 18px;
+  font-size: 14.5px;
+  letter-spacing: .05em;
+  padding: 10px 16px;
   border-radius: var(--hp-radius-el);
   border: 1px solid rgba(105, 240, 174, .4);
   color: var(--hp-green);
   background: rgba(105, 240, 174, .07);
+  white-space: nowrap;
   transform: perspective(600px) rotateX(6deg);
   transition: transform .25s ease, background .25s ease;
   cursor: default;
+}
+@media (max-width: 1140px) {
+  .positioning {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 440px;
+  }
+}
+@media (max-width: 440px) {
+  .positioning, :lang(en) .positioning {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: none;
+  }
 }
 .pos:hover { transform: perspective(600px) rotateX(0) translateY(-3px); background: rgba(105, 240, 174, .14); }
 .pos .no { color: var(--hp-faint); margin-right: 8px; font-size: 12px; }
@@ -157,7 +177,7 @@
 
 /* 软件芯片卡：最新产品与真实版本号 */
 .card-chip {
-  left: 18%; bottom: 8%;
+  left: 6%; bottom: 6%;
   transform: translateZ(110px);
   display: flex; align-items: center; gap: 14px;
   text-decoration: none; color: inherit;
@@ -179,7 +199,7 @@
 
 /* 数据点卡：真实统计 */
 .card-stat {
-  right: 10%; bottom: 16%;
+  right: 2%; bottom: 18%;
   transform: translateZ(40px);
   background: var(--hp-paper); border: 1px solid var(--hp-line);
   border-radius: 12px; padding: 14px 20px;

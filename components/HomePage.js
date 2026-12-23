@@ -215,24 +215,24 @@ const SiteNavigation = () => {
         <span>{t('黑粉科技')}</span>
       </a>
       <div className="home-nav__links">
-        <a className="home-nav__lab" href="#lab">{t('AI 实验台')}</a>
-        <a href="#products">{t('自制软件')}</a>
-        <a href="#resources">{t('资源雷达')}</a>
-        <a href="#all-content">{t('实测文章')}</a>
-        <a href="#media">{t('我的频道')}</a>
-        <a className="home-nav__community" href={communityHref(lang)}>{t('黑粉茶馆')}</a>
+        <a className="home-nav__lab" href="#lab">{t('AI 实验台::nav')}</a>
+        <a href="#products">{t('自制软件::nav')}</a>
+        <a href="#resources">{t('资源雷达::nav')}</a>
+        <a href="#all-content">{t('实测文章::nav')}</a>
+        <a href="#media">{t('我的频道::nav')}</a>
+        <a className="home-nav__community" href={communityHref(lang)}>{t('黑粉茶馆::nav')}</a>
       </div>
       <details className="home-mobile-menu">
         <summary>{t('目录')}</summary>
         <div onClick={(event) => {
           if (event.target.closest('a')) event.currentTarget.parentElement.open = false;
         }}>
-          <a href="#lab">{t('AI 实验台')}</a>
-          <a href="#products">{t('自制软件')}</a>
-          <a href="#resources">{t('资源雷达')}</a>
-          <a href="#all-content">{t('实测文章')}</a>
-          <a href="#media">{t('我的频道')}</a>
-          <a href={communityHref(lang)}>{t('黑粉茶馆')}</a>
+          <a href="#lab">{t('AI 实验台::nav')}</a>
+          <a href="#products">{t('自制软件::nav')}</a>
+          <a href="#resources">{t('资源雷达::nav')}</a>
+          <a href="#all-content">{t('实测文章::nav')}</a>
+          <a href="#media">{t('我的频道::nav')}</a>
+          <a href={communityHref(lang)}>{t('黑粉茶馆::nav')}</a>
         </div>
       </details>
       <div className="home-nav__meta">

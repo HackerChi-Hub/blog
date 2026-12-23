@@ -98,6 +98,7 @@ export default function HomeHero({ t, lang, latest, latestCover, products = [], 
             </h1>
             <p className="hero-sub">
               <b>{t('踩过的坑、测过的数据、亲手做的工具，全部交给你。')}</b>
+              {lang === 'en' ? ' ' : ''}
               {t('真机实测本地 AI 与免费资源，拆解 AI 安全攻防与底层工程原理，写清设备、环境和结果边界。')}
             </p>
             <div className="positioning">

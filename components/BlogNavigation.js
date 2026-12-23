@@ -9,11 +9,11 @@ export default function BlogNavigation({ lang = 'zh-CN', alternates }) {
   const t = makeT(lang);
   const home = homeHref(lang);
   const links = [
-    ['#lab', t('AI 实验台')],
-    ['#products', t('自制软件')],
-    ['#resources', t('资源雷达')],
-    ['#all-content', t('实测文章')],
-    ['#media', t('我的频道')],
+    ['#lab', t('AI 实验台::nav')],
+    ['#products', t('自制软件::nav')],
+    ['#resources', t('资源雷达::nav')],
+    ['#all-content', t('实测文章::nav')],
+    ['#media', t('我的频道::nav')],
   ];
   return (
     <nav className="home-nav blog-nav" aria-label={t('主导航')}>
@@ -23,7 +23,7 @@ export default function BlogNavigation({ lang = 'zh-CN', alternates }) {
       </Link>
       <div className="home-nav__links">
         {links.map(([anchor, label]) => <Link key={anchor} href={`${home}${anchor}`}>{label}</Link>)}
-        <a className="home-nav__community" href={communityHref(lang)}>{t('黑粉茶馆')}</a>
+        <a className="home-nav__community" href={communityHref(lang)}>{t('黑粉茶馆::nav')}</a>
       </div>
       <details className="home-mobile-menu">
         <summary>{t('目录')}</summary>
@@ -31,7 +31,7 @@ export default function BlogNavigation({ lang = 'zh-CN', alternates }) {
           if (event.target.closest('a')) event.currentTarget.parentElement.open = false;
         }}>
           {links.map(([anchor, label]) => <Link key={anchor} href={`${home}${anchor}`}>{label}</Link>)}
-          <a href={communityHref(lang)}>{t('黑粉茶馆')}</a>
+          <a href={communityHref(lang)}>{t('黑粉茶馆::nav')}</a>
         </div>
       </details>
       {alternates && <div className="home-nav__meta"><LangToggle lang={lang} alternates={alternates} /></div>}

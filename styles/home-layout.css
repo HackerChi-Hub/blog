@@ -27,10 +27,23 @@
   font-weight: 900;
   font-size: 17px;
   letter-spacing: .02em;
+  white-space: nowrap;
 }
-.home-brand img { width: 34px; height: 34px; object-fit: contain; }
-.home-nav__links { display: flex; align-items: center; justify-self: center; gap: 22px; }
-.home-nav__links a { color: var(--hp-muted, #9aa7bd); font-size: 14px; text-decoration: none; }
+.home-brand img { width: 34px; height: 34px; object-fit: contain; flex-shrink: 0; }
+.home-nav__links {
+  display: flex;
+  align-items: center;
+  justify-self: center;
+  flex-wrap: nowrap;
+  gap: clamp(14px, 1.6vw, 22px);
+  min-width: 0;
+}
+.home-nav__links a {
+  color: var(--hp-muted, #9aa7bd);
+  font-size: 14px;
+  text-decoration: none;
+  white-space: nowrap;
+}
 .home-nav__links a:hover { color: var(--hp-green, #69f0ae); }
 .home-shell--v2 .home-nav__lab { color: var(--hp-yellow, #ffd34d); font-weight: 700; }
 .home-shell--v2 .home-nav__lab:hover { color: var(--hp-yellow, #ffd34d); }
