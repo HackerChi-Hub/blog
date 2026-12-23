@@ -5,11 +5,61 @@
     <link>https://hyphentech.top</link>
     <description>让AI成为你的超能力。真机实测本地 AI 与免费资源，拆解 AI 安全攻防与底层工程原理，亲手打造免费桌面工具。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 10:09:50 GMT</lastBuildDate>
-    <pubDate>Wed, 23 Dec 2026 10:09:50 GMT</pubDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:47:08 GMT</lastBuildDate>
+    <pubDate>Wed, 23 Dec 2026 11:47:08 GMT</pubDate>
     <ttl>60</ttl>
     <atom:link href="https://hyphentech.top/feed.xml" rel="self" type="application/rss+xml" />
     <generator>Next.js RSS Generator</generator>
+    <item>
+      <title>1分钟狂点346下：从按键精灵到AI控屏30年进化</title>
+      <link>https://hyphentech.top/gui-agents-30-years-evolution/</link>
+      <guid isPermaLink="true">https://hyphentech.top/gui-agents-30-years-evolution/</guid>
+      <description>从 2001 年网吧按键精灵、1997 年盲人读屏接口催生百亿美元 RPA，到 MIT Sikuli 与 0.17 秒视频流 KV Cache 神经反射弧：拆透 AI 控屏三十年与 MCP 终局分工。</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>学习思考</category>
+    <category>AI</category>
+    <category>热点速递</category>
+    </item>
+    <item>
+      <title>48小时挖百个零日洞：谷歌锁死安全AI与25年旧账</title>
+      <link>https://hyphentech.top/gemini-titanium-ai-zero-days-25years/</link>
+      <guid isPermaLink="true">https://hyphentech.top/gemini-titanium-ai-zero-days-25years/</guid>
+      <description>从 Wiz 盲测 15 分钟打穿无认证云边界，到 1998 年 OpenSSL、2003 年 Linux 内核与 2008 年主板 UEFI 固件连环爆雷：拆透 AI 翻旧账的时间剪刀差与三道自保硬防线。</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>学习思考</category>
+    <category>AI</category>
+    <category>热点速递</category>
+    </item>
+    <item>
+      <title>拔掉网线照样偷密码？实证5种物理侧信道黑科技</title>
+      <link>https://hyphentech.top/hacker-archaeology-ep11-airgap-side-channels/</link>
+      <guid isPermaLink="true">https://hyphentech.top/hacker-archaeology-ep11-airgap-side-channels/</guid>
+      <description>翻开 1985 至 2024 年五组顶级安全论文：Zoom 听音辨键准确率 93%、硬盘灯 0.064 秒传密钥、内存条隔墙变电台、AI 逆向还原 HDMI 屏幕，以及普通人零成本物理防身铁律。</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>学习思考</category>
+    <category>AI</category>
+    <category>热点速递</category>
+    </item>
+    <item>
+      <title>AI战机5比0零封王牌：50美元芯片与军用AI三道死穴</title>
+      <link>https://hyphentech.top/global-military-ai-three-brains-breakdown/</link>
+      <guid isPermaLink="true">https://hyphentech.top/global-military-ai-three-brains-breakdown/</guid>
+      <description>对照 DARPA X-62A 实飞公报、Palantir Maven 7.95 亿美元合同、西点军校电子战报告与 DoDD 3000.09 原件，拆透全球军用 AI 三套软件大脑、硅谷防务转向与三道工程死穴。</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>学习思考</category>
+    <category>AI</category>
+    <category>热点速递</category>
+    </item>
+    <item>
+      <title>17.9GB硬刚Qwen4：Meta 30B真机6关拆弹</title>
+      <link>https://hyphentech.top/muse-glimmer-15-vs-qwen4-35b-benchmark/</link>
+      <guid isPermaLink="true">https://hyphentech.top/muse-glimmer-15-vs-qwen4-35b-benchmark/</guid>
+      <description>M5 Pro 64GB 独占实测：17.91 GiB 整包连闯 Blender 建模、Three.js 沙盘、潜行游戏、1:1 界面逆向、双图 C 排雷与靶场审计六关，拆透 7.39 tok/s 裸跑与草稿提速真相。</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    <category>技术分享</category>
+    <category>AI</category>
+    <category>热点速递</category>
+    </item>
     <item>
       <title>12月免费大模型API红黑榜：3日可用率实测</title>
       <link>https://hyphentech.top/free-ai-api-radar-2026-12-19/</link>
@@ -159,56 +209,6 @@
     <category>学习思考</category>
     <category>AI</category>
     <category>热点速递</category>
-    </item>
-    <item>
-      <title>SQL注入活了28年：为何AI代理也防不住？</title>
-      <link>https://hyphentech.top/hacker-archaeology-ep07-sqli-ai-agent/</link>
-      <guid isPermaLink="true">https://hyphentech.top/hacker-archaeology-ep07-sqli-ai-agent/</guid>
-      <description>从 SQLite 16 条字节码密码校验蒸发，到只读数据库被二阶投毒的 AI 代理拖出 480 万高管年薪：拆透八类注入谱系与 4 道内核硬闸。</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <category>学习思考</category>
-    <category>AI</category>
-    <category>热点速递</category>
-    </item>
-    <item>
-      <title>Mac本地看图少占空间：腾讯口袋模型4位版怎么选</title>
-      <link>https://hyphentech.top/2026-12-09-official-59846f69167b/</link>
-      <guid isPermaLink="true">https://hyphentech.top/2026-12-09-official-59846f69167b/</guid>
-      <description>腾讯口袋模型新增苹果芯片量化版，下载体积更紧凑，但任务效果与运行条件仍要分开看。</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <category>技术分享</category>
-    <category>AI</category>
-    <category>新锐模型</category>
-    </item>
-    <item>
-      <title>提速3.4倍零幻觉：Whisper王座易主？</title>
-      <link>https://hyphentech.top/cohere-transcribe-2-local-review/</link>
-      <guid isPermaLink="true">https://hyphentech.top/cohere-transcribe-2-local-review/</guid>
-      <description>Cohere 开源 Transcribe 2：M5 Pro 实测 60 秒中文干声仅 0.87 秒（快 Whisper 3.4 倍）、纯静默 0 字幻觉，附无热词提示等三大中文短板。</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    <category>学习思考</category>
-    <category>AI</category>
-    <category>热点速递</category>
-    </item>
-    <item>
-      <title>为何网安专家离不开x86汇编？6个底层绝活</title>
-      <link>https://hyphentech.top/hacker-archaeology-ep06-assembly-security/</link>
-      <guid isPermaLink="true">https://hyphentech.top/hacker-archaeology-ep06-assembly-security/</guid>
-      <description>编译器 -O3 会静默删掉 memset 清密语句、吐出变长周期 udiv 泄露后量子私钥。拆解 6 个高级语言替代不了的汇编网安绝活与 12 条核心指令。</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    <category>学习思考</category>
-    <category>AI</category>
-    <category>热点速递</category>
-    </item>
-    <item>
-      <title>直接做判断，不写长回答：腾讯 WeMM-Decision-9B 有何用？</title>
-      <link>https://hyphentech.top/2026-12-07-official-67678eef7cdc/</link>
-      <guid isPermaLink="true">https://hyphentech.top/2026-12-07-official-67678eef7cdc/</guid>
-      <description>直接做判断，不写长回答：腾讯 WeMM-Decision-9B 有何用？</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-    <category>技术分享</category>
-    <category>AI</category>
-    <category>新锐模型</category>
     </item>
   </channel>
 </rss>
