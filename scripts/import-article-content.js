@@ -240,6 +240,25 @@ function validateArticleCoverManifest(article, articleJsonPath) {
     if (!isValidBlogWideDimensions(width, height)) {
       throw new Error(`Blog 正本必须是原生 16:9 (>=1280px) 或 2.35:1 (>=1400px)，当前记录 ${width}×${height}`);
     }
+    const enEntry = manifest.covers?.blog_wide_en;
+    if (enEntry) {
+      const candidateEn = resolveFrom(path.dirname(manifestPath), enEntry.path);
+      if (!fs.existsSync(candidateEn) || hashFile(candidateEn) !== String(enEntry.sha256 || '')) {
+        throw new Error('英文横版封面正本缺失或哈希已变化');
+      }
+      const enSourcePath = resolveFrom(path.dirname(manifestPath), enEntry.source_contract);
+      if (!fs.existsSync(enSourcePath) || hashFile(enSourcePath) !== enEntry.source_contract_sha256) {
+        throw new Error('英文直接融合来源合同缺失或哈希变化');
+      }
+      const enSource = JSON.parse(fs.readFileSync(enSourcePath, 'utf8'));
+      if (enSource.schema !== 'hfkj-direct-fusion-cover-v1' || enSource.generation?.method !== 'direct-person-fusion') {
+        throw new Error('英文封面旧合成不得冒充直接融合原件');
+      }
+      if (!isValidBlogWideDimensions(Number(enEntry.width || 0), Number(enEntry.height || 0))) {
+        throw new Error('英文 Blog 正本必须是原生 16:9 (>=1280px) 或 2.35:1 (>=1400px)');
+      }
+      enCoverPath = candidateEn;
+    }
   }
 
   const articleCover = resolveFrom(articleDir, article.cover_wide);

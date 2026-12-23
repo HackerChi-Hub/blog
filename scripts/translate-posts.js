@@ -741,14 +741,62 @@ function syncDiscoveryMetadata(source, translatedRaw) {
   return translatedRaw.replace(parsed.fmText, next);
 }
 
-function syncMachineMetadata(source, translatedRaw) {
+function resolveDedicatedEnglishCover(slug, existingCover = '', contentDir = CONTENT_DIR, assetRoot = process.env.BLOG_ASSET_ROOT || '/Volumes/BigDisk/通用素材/图片素材/blog-content') {
+  const cleanSlug = String(slug || '').trim().replace(/-en$/, '');
+  if (!cleanSlug) return '';
+  const enSlug = `${cleanSlug}-en`;
+  const trimmedExisting = String(existingCover || '').trim();
+  if (trimmedExisting && (
+    trimmedExisting.includes(`preview-assets/${enSlug}/`)
+    || trimmedExisting.includes(`/obsidian-assets/${enSlug}/`)
+  )) {
+    return trimmedExisting;
+  }
+  const previewDir = path.join(contentDir, 'preview-assets', enSlug);
+  const sourceAssetDir = assetRoot ? path.join(assetRoot, enSlug) : '';
+  const isCoverFile = (name) =>
+    /^(?:cover-en|wordmark-wide-en)\b.*\.(?:jpe?g|png|webp)$/i.test(name)
+    && !/-240\.(?:jpe?g|png|webp)$/i.test(name);
+
+  for (const dir of [previewDir, sourceAssetDir]) {
+    if (!dir || !fs.existsSync(dir)) continue;
+    const candidates = fs.readdirSync(dir)
+      .filter(isCoverFile)
+      .map((name) => ({ name, mtimeMs: fs.statSync(path.join(dir, name)).mtimeMs }))
+      .sort((a, b) => (b.mtimeMs - a.mtimeMs) || b.name.localeCompare(a.name));
+    if (!candidates.length) continue;
+    const chosen = candidates[0].name;
+    if (dir !== previewDir) {
+      fs.mkdirSync(previewDir, { recursive: true });
+      const dst = path.join(previewDir, chosen);
+      if (!fs.existsSync(dst)) fs.copyFileSync(path.join(dir, chosen), dst);
+    }
+    return `../preview-assets/${enSlug}/${chosen}`;
+  }
+  return '';
+}
+
+function syncMachineMetadata(source, translatedRaw, options = {}) {
+  const contentDir = options.contentDir || CONTENT_DIR;
+  const assetRoot = options.assetRoot !== undefined
+    ? options.assetRoot
+    : (process.env.BLOG_ASSET_ROOT || '/Volumes/BigDisk/通用素材/图片素材/blog-content');
   const raw = syncDiscoveryMetadata(source, translatedRaw);
   const parsed = parseFrontmatter(raw);
   if (readScalar(parsed.fmText, 'translation_source') !== 'machine') return translatedRaw;
   let next = parsed.fmText;
   const sourceCover = readScalar(source.fmText, 'cover');
-  // 只补空封面，保留已有的译文专用封面；正文与来源哈希都不重写。
-  if (sourceCover && !readScalar(next, 'cover')) {
+  const currentCover = readScalar(next, 'cover');
+  const sourceSlug = source.slug || readScalar(source.fmText, 'slug') || readScalar(next, 'translation_of');
+  const dedicatedEnCover = resolveDedicatedEnglishCover(sourceSlug, currentCover, contentDir, assetRoot);
+  // 优先自动绑定 <slug>-en 专属英文封面；否则仅补空封面并保留既有译文专用封面。
+  if (dedicatedEnCover && currentCover !== dedicatedEnCover) {
+    if (/^cover:[^\r\n]*$/m.test(next)) {
+      next = next.replace(/^cover:[^\r\n]*$/m, `cover: ${yamlString(dedicatedEnCover)}`);
+    } else {
+      next = `${next.trimEnd()}\ncover: ${yamlString(dedicatedEnCover)}\n`;
+    }
+  } else if (sourceCover && !currentCover) {
     next = next.replace(/^cover:[^\r\n]*(?:\r?\n|$)/m, '');
     next = `${next.trimEnd()}\ncover: ${yamlString(sourceCover)}\n`;
   }
@@ -842,8 +890,14 @@ function planWork(posts, { force }) {
   return { todo, skipped };
 }
 
-async function translatePost(post, { dryRun }) {
-  const cover = translationCoverOf(post);
+async function translatePost(post, { dryRun, existing = null, contentDir = CONTENT_DIR }) {
+  const fallbackCover = translationCoverOf(post);
+  const dedicatedEnCover = resolveDedicatedEnglishCover(
+    post.slug,
+    existing ? readScalar(existing.fmText, 'cover') : '',
+    contentDir,
+  );
+  const cover = dedicatedEnCover || fallbackCover;
   const title = readScalar(post.fmText, 'title');
   const summary = readScalar(post.fmText, 'summary');
   const categories = readList(post.fmText, 'categories');
@@ -970,7 +1024,10 @@ async function main() {
     const label = `[${index + 1}/${work.length}] ${item.post.slug}`;
     process.stdout.write(`${label} … `);
     try {
-      const { content, unknownTags, fallbackLines } = await translatePost(item.post, { dryRun });
+      const { content, unknownTags, fallbackLines } = await translatePost(item.post, {
+        dryRun,
+        existing: item.existing,
+      });
       unknownTags.forEach((t) => unknown.add(t));
       const out = path.join(POSTS_DIR, `${item.post.slug}-en.md`);
       if (dryRun) {
@@ -1003,6 +1060,7 @@ if (require.main === module) {
 
 module.exports = {
   TAG_MAP, discoveryMetadata, syncDiscoveryMetadata, syncMachineMetadata, translationCoverOf,
+  resolveDedicatedEnglishCover,
   createProtector, protectInline, restore, structureOf, assertSameStructure, absolutizeAssets,
   readScalar, readList, yamlList, halfInBrackets,
   replaceTerms, assertTermsPreserved, termsKeptInLine, translateSegmented, pangu, tidy, needsFallback,

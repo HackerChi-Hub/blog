@@ -10,11 +10,14 @@
  */
 
 const assert = require('assert');
+const fs = require('fs');
+const os = require('os');
+const path = require('path');
 const {
   createProtector, protectInline, restore, structureOf, assertSameStructure, absolutizeAssets,
   replaceTerms, assertTermsPreserved, termsKeptInLine, translateSegmented, pangu, tidy, needsFallback,
   readScalar, readList, yamlList, halfInBrackets,
-  TAG_MAP, syncMachineMetadata, translationCoverOf,
+  TAG_MAP, syncMachineMetadata, translationCoverOf, resolveDedicatedEnglishCover,
 } = require('./translate-posts.js');
 
 let passed = 0;
@@ -55,11 +58,44 @@ check('无需重译正文，也能补回空封面并统一已生成的标签', (
   assert.deepStrictEqual(readList(result, 'tags'), [...TAG_MAP.entries()].filter(([tag]) => ['本地AI', '端侧推理', '多模态', '你真的懂AI吗？'].includes(tag)).map(([, value]) => value));
   assert.strictEqual(syncMachineMetadata(metadataSource, result), result, '元数据同步必须幂等');
 });
-check('保留已有的译文专用封面，不覆盖人工译文', () => {
+check('保留已有的译文专用封面，并在 <slug>-en 素材就位后自动将中文封面升级为英文专属封面', () => {
   const dedicated = metadataTranslation.replace('cover: ', 'cover: ../preview-assets/s/english.jpg');
-  assert(syncMachineMetadata(metadataSource, dedicated).includes('cover: ../preview-assets/s/english.jpg'));
+  assert(syncMachineMetadata(metadataSource, dedicated, { assetRoot: '' }).includes('cover: ../preview-assets/s/english.jpg'));
   const human = metadataTranslation.replace('translation_source: machine', 'translation_source: human');
-  assert.strictEqual(syncMachineMetadata(metadataSource, human), human);
+  assert.strictEqual(syncMachineMetadata(metadataSource, human, { assetRoot: '' }), human);
+
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'hfkj-en-cover-'));
+  try {
+    const enPreviewDir = path.join(tmp, 'preview-assets', 'demo-post-en');
+    fs.mkdirSync(enPreviewDir, { recursive: true });
+    fs.writeFileSync(path.join(enPreviewDir, 'cover-en-abc1234567.jpg'), 'jpg');
+    fs.writeFileSync(path.join(enPreviewDir, 'wordmark-wide-en-240.jpg'), 'thumb-ignored');
+    assert.strictEqual(
+      resolveDedicatedEnglishCover('demo-post', '', tmp, ''),
+      '../preview-assets/demo-post-en/cover-en-abc1234567.jpg',
+    );
+    const zhCopied = [
+      '---',
+      'title: Demo EN',
+      'slug: demo-post-en',
+      'lang: en',
+      'translation_of: demo-post',
+      'translation_source: machine',
+      'cover: "../preview-assets/demo-post/cover-zh.jpg"',
+      '---',
+      '',
+      'English body.',
+      '',
+    ].join('\n');
+    const synced = syncMachineMetadata(
+      { slug: 'demo-post', fmText: 'slug: demo-post\ncover: "../preview-assets/demo-post/cover-zh.jpg"' },
+      zhCopied,
+      { contentDir: tmp, assetRoot: '' },
+    );
+    assert.match(synced, /cover: "\.\.\/preview-assets\/demo-post-en\/cover-en-abc1234567\.jpg"/);
+  } finally {
+    fs.rmSync(tmp, { recursive: true, force: true });
+  }
 });
 check('未知标签及标签数量不一致时不猜测、不丢弃既有译名', () => {
   const source = {fmText: 'tags: [本地AI, 自定义标签]'};
