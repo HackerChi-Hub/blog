@@ -12,7 +12,7 @@ categories:
 tags:
   - Tools
   - Development
-cover: https://hyphentech.top/obsidian-assets/localbrain-local-ai-box/cover-7a52f6d721.jpg
+cover: "/obsidian-assets/localbrain-local-ai-box-en/cover-en-ed022e67cb.jpg"
 legacy_paths: []
 ---
 

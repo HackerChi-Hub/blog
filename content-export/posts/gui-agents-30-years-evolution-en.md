@@ -14,7 +14,7 @@ categories:
 tags:
   - AI
   - News
-cover: "/obsidian-assets/gui-agents-30-years-evolution/cover-5b8d2a77a7.jpg"
+cover: "/obsidian-assets/gui-agents-30-years-evolution-en/cover-en-b88d26555c.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
 article_type: "article"

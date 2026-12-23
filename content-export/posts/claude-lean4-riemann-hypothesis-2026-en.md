@@ -16,7 +16,7 @@ tags:
   - Riemann Hypothesis
   - Claude
   - Lean4
-cover: "/obsidian-assets/claude-lean4-riemann-hypothesis-2026/cover-05ff10eadf.jpg"
+cover: "/obsidian-assets/claude-lean4-riemann-hypothesis-2026-en/cover-en-82b6e9e2bb.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
 article_type: "article"

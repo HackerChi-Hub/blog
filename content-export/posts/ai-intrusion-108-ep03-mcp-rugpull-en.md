@@ -17,7 +17,7 @@ tags:
   - MCP
   - Tools poisoning
   - LocalBrain
-cover: "/obsidian-assets/ai-intrusion-108-ep03-mcp-rugpull/02-topology-blueprint.png"
+cover: "/obsidian-assets/ai-intrusion-108-ep03-mcp-rugpull-en/cover-en-b678c8b0b7.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
 article_type: "article"

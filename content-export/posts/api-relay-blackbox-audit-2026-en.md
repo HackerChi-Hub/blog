@@ -14,7 +14,7 @@ categories:
 tags:
   - AI
   - News
-cover: "/obsidian-assets/api-relay-blackbox-audit-2026/cover-1e56e3b742.jpg"
+cover: "/obsidian-assets/api-relay-blackbox-audit-2026-en/cover-en-f96ad0f6f9.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
 article_type: "article"

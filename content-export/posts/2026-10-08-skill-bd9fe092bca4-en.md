@@ -14,7 +14,7 @@ categories:
 tags:
   - AI
   - Resource sharing
-cover: "/obsidian-assets/2026-10-08-skill-bd9fe092bca4/wordmark-wide-908f40db1bd0.jpg"
+cover: "/obsidian-assets/2026-10-08-skill-bd9fe092bca4-en/wordmark-wide-en-0a7fa450654d.jpg"
 brand_slogan: 
 legacy_paths: []
 article_type: "skill"

@@ -14,7 +14,7 @@ categories:
 tags:
   - AI
   - Free resources
-cover: "/obsidian-assets/free-ai-api-radar-2026-11-27/cover-416a2484a1.jpg"
+cover: "/obsidian-assets/free-ai-api-radar-2026-11-27-en/cover-en-4c5164e090.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
 article_type: "article"

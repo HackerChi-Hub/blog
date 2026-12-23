@@ -14,7 +14,7 @@ categories:
 tags:
   - AI
   - Frontier models
-cover: "/obsidian-assets/2026-11-21-official-6a1fa8a670ef/wordmark-wide-303d0758c443.jpg"
+cover: "/obsidian-assets/2026-11-21-official-6a1fa8a670ef-en/wordmark-wide-en-458ce6b7179b.jpg"
 brand_slogan: 
 legacy_paths: []
 article_type: "model"

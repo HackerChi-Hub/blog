@@ -17,7 +17,7 @@ tags:
   - SafeTensors
   - Pickle
   - Local large models
-cover: "/obsidian-assets/ai-intrusion-108-ep12-pickle-safetensors/02-topology-blueprint.png"
+cover: "/obsidian-assets/ai-intrusion-108-ep12-pickle-safetensors-en/cover-en-f662c843e2.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
 article_type: "article"

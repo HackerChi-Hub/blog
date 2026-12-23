@@ -15,7 +15,7 @@ tags:
   - AI
   - Free resources
   - Self-made software
-cover: "https://hyphentech.top/obsidian-assets/hyphenbox-free-api-radar/cover-8db465d484.jpg"
+cover: "/obsidian-assets/hyphenbox-free-api-radar-en/cover-en-d428e27d7b.jpg"
 brand_slogan: 
 legacy_paths: []
 

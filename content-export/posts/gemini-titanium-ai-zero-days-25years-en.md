@@ -14,7 +14,7 @@ categories:
 tags:
   - AI
   - News
-cover: "/obsidian-assets/gemini-titanium-ai-zero-days-25years/cover-5d09f052e3.jpg"
+cover: "/obsidian-assets/gemini-titanium-ai-zero-days-25years-en/cover-en-5d09f052e3.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
 article_type: "article"

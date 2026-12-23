@@ -14,7 +14,7 @@ categories:
 tags:
   - AI
   - News
-cover: "/obsidian-assets/global-military-ai-three-brains-breakdown/cover-36da179652.jpg"
+cover: "/obsidian-assets/global-military-ai-three-brains-breakdown-en/cover-en-dc3fdbd536.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
 article_type: "article"

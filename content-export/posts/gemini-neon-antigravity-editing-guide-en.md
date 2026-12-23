@@ -14,7 +14,7 @@ categories:
 tags:
   - AI
   - News
-cover: "/obsidian-assets/gemini-neon-antigravity-editing-guide/cover-a05ac27e41.jpg"
+cover: "/obsidian-assets/gemini-neon-antigravity-editing-guide-en/cover-en-6f6bae41d1.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
 article_type: "article"

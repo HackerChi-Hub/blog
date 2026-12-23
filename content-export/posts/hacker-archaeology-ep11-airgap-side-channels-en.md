@@ -14,7 +14,7 @@ categories:
 tags:
   - AI
   - News
-cover: "/obsidian-assets/hacker-archaeology-ep11-airgap-side-channels/cover-52cd4da229.jpg"
+cover: "/obsidian-assets/hacker-archaeology-ep11-airgap-side-channels-en/cover-en-6e6eabf1d3.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
 article_type: "article"
