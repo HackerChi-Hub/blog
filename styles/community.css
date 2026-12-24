@@ -1,5 +1,18 @@
 /* 社区只增加独立入口，沿用实验日志令牌；不覆盖封面、正文或现有网格。 */
 .home-nav .home-nav__community { color: var(--hp-green); white-space: nowrap; }
+.home-nav .home-nav__work { color: #ffd34d; font-weight: 600; white-space: nowrap; }
+.business-strip { margin: 18px 0 0; padding: 14px 18px; border: 1px dashed var(--hp-line-strong); border-radius: 10px; background: rgba(255, 211, 77, 0.04); color: var(--hp-muted); font-size: .84rem; line-height: 1.8; }
+.business-strip a, .home-footer__biz a, .article-biz-footer a { color: #ffd34d; text-decoration: underline; text-underline-offset: 4px; font-weight: 600; }
+.home-footer__biz, .article-biz-footer { display: inline-block; margin-top: 6px; color: var(--hp-muted); font-size: .84rem; line-height: 1.8; }
+.article-biz-footer { display: block; margin: 18px 0 0; text-align: center; }
+.work-cta-row { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; margin-top: 20px; }
+.work-cta-row .tea-button { margin-top: 0; gap: 10px; }
+.work-copy-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 16px; border: 1px solid var(--hp-line-strong); border-radius: 8px; background: var(--hp-paper); color: var(--hp-text); font: 600 .86rem/1.4 var(--hp-mono); cursor: pointer; }
+.work-copy-btn:hover { border-color: var(--hp-green); color: var(--hp-green); }
+.work-card p { color: var(--hp-muted); font-size: .92rem; line-height: 1.8; margin: 0 0 16px; }
+.work-card .work-points, .work-stack__list { list-style: disc; padding-left: 20px; margin: 0; color: var(--hp-text); font-size: .88rem; }
+.work-card .work-points li + li, .work-stack__list li + li { border-top: 0; margin-top: 10px; padding-top: 0; }
+.work-contact-bar { margin-top: 28px; border-left-color: #ffd34d; }
 .community-entry { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 22px 26px; border: 1px solid var(--hp-line-strong); border-left: 3px solid var(--hp-green); border-radius: 12px; background: var(--hp-paper); min-width: 0; color: var(--hp-text); }
 .community-entry strong { display: inline; margin-left: 16px; font-size: 1.05rem; }
 .community-entry p { margin: 8px 0 0; color: var(--hp-muted); font-size: .85rem; line-height: 1.7; }

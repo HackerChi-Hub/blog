@@ -1,4 +1,5 @@
 import { makeT, formatDateFor } from '../lib/blog-i18n.cjs';
+import { BUSINESS_EMAIL, workWithMeHref } from '../lib/community.cjs';
 
 export function ProductReleaseMeta({ product, lang = 'zh-CN' }) {
   const t = makeT(lang);
@@ -45,6 +46,12 @@ export default function CurrentProducts({ products = [], lang = 'zh-CN', focused
           </article>
         ))}
       </div>
+      <p className="business-strip">
+        {t('个人使用永久免费；软硬件评测合作、企业/工作室私有 AI 部署与硬件选型顾问：')}
+        <a href={workWithMeHref(lang)}>{t('合作与服务详情')}</a>
+        {' · '}
+        <a href={`mailto:${BUSINESS_EMAIL}`}>{BUSINESS_EMAIL}</a>
+      </p>
     </section>
   );
 }

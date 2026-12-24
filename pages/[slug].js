@@ -15,6 +15,7 @@ import { currentProductCards } from '../lib/product-release-data.cjs';
 import { getRelatedPosts } from '../lib/related-posts';
 import { getEnglishMap } from '../lib/home-data';
 import { alternatesFor, homeHref, listHref, rememberLang } from '../lib/site-lang.cjs';
+import { BUSINESS_EMAIL, workWithMeHref } from '../lib/community.cjs';
 import { estimateReadingTime, formatReadingTime } from '../lib/reading-time';
 import { SITE_CONFIG } from '../lib/seo';
 import { formatDateFor, LANG_NAMES, makeT } from '../lib/blog-i18n.cjs';
@@ -283,7 +284,15 @@ export default function PostPage({
             <Comments slug={meta.slug || slug} lang={t.lang} />
           </section>
 
-          <footer className="article-return"><Link className="hero-button hero-button--ghost" href={homeHref(t.lang)}>{t('返回首页')} →</Link></footer>
+          <footer className="article-return">
+            <Link className="hero-button hero-button--ghost" href={homeHref(t.lang)}>{t('返回首页')} →</Link>
+            <p className="article-biz-footer">
+              {t('商务评测合作 / 企业私有 AI 部署顾问：')}
+              <a href={`mailto:${BUSINESS_EMAIL}`}>{BUSINESS_EMAIL}</a>
+              {' · '}
+              <a href={workWithMeHref(t.lang)}>{t('合作与服务详情')}</a>
+            </p>
+          </footer>
         </div>
       </main>
     </>

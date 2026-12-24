@@ -12,7 +12,7 @@ import ContainedCover from './ContainedCover';
 import LangToggle from './LangToggle';
 import HomeHero from './HomeHero';
 import CommunityEntry from './CommunityEntry';
-import { communityHref } from '../lib/community.cjs';
+import { BUSINESS_EMAIL, communityHref, workWithMeHref } from '../lib/community.cjs';
 import { SITE_CONFIG } from '../lib/seo';
 import { makeT } from '../lib/blog-i18n.cjs';
 import { homeHref, listHref } from '../lib/site-lang.cjs';
@@ -221,6 +221,7 @@ const SiteNavigation = () => {
         <a href="#all-content">{t('实测文章::nav')}</a>
         <a href="#media">{t('我的频道::nav')}</a>
         <a className="home-nav__community" href={communityHref(lang)}>{t('黑粉茶馆::nav')}</a>
+        <a className="home-nav__work" href={workWithMeHref(lang)}>{t('合作与服务::nav')}</a>
       </div>
       <details className="home-mobile-menu">
         <summary>{t('目录')}</summary>
@@ -233,6 +234,7 @@ const SiteNavigation = () => {
           <a href="#all-content">{t('实测文章::nav')}</a>
           <a href="#media">{t('我的频道::nav')}</a>
           <a href={communityHref(lang)}>{t('黑粉茶馆::nav')}</a>
+          <a href={workWithMeHref(lang)}>{t('合作与服务::nav')}</a>
         </div>
       </details>
       <div className="home-nav__meta">
@@ -349,6 +351,12 @@ const ProductSection = ({ products = [] }) => {
           );
         })}
       </div>
+      <p className="business-strip">
+        {t('个人使用永久免费；软硬件评测合作、企业/工作室私有 AI 部署与硬件选型顾问：')}
+        <a href={workWithMeHref(lang)}>{t('合作与服务详情')}</a>
+        {' · '}
+        <a href={`mailto:${BUSINESS_EMAIL}`}>{BUSINESS_EMAIL}</a>
+      </p>
     </section>
   );
 };
@@ -540,6 +548,12 @@ export default function Home({
             <footer className="home-footer">
               <b>{t('黑粉科技 · 实测记录')}</b><br />
               {t('本地部署 · 免费白嫖 · 安全与底层原理 · 自制软件')} —— {t('踩过的坑、测过的数据、亲手做的工具，全部交给你。')}<br />
+              <span className="home-footer__biz">
+                {t('商务评测合作 / 企业私有 AI 部署顾问：')}
+                <a href={`mailto:${BUSINESS_EMAIL}`}>{BUSINESS_EMAIL}</a>
+                {' · '}
+                <a href={workWithMeHref(lang)}>{t('合作与服务详情')}</a>
+              </span><br />
               <span className="home-footer__mono">HYPHENTECH · HYPHENTECH.TOP</span>
             </footer>
           </div>

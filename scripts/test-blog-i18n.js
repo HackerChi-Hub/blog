@@ -29,6 +29,7 @@ const SOURCES = [
   'components/CommunityEntry.js',
   'components/TeahousePage.js',
   'components/GuidesPage.js',
+  'components/WorkWithMePage.js',
   'components/HomePage.js',
   'components/HomeHero.js',
   'components/Search.js',
