@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "private-obsidian-vault",
-  "content_sha256": "e5aa0f3d90270ca0e2ff002c8072c9c4a6ef3644f9319c471d683e67866fcf1f",
-  "published_post_count": 413,
+  "content_sha256": "d6b9ff33f0e6b5f815d907738ae452adfd905085879ab3d2fe29410cd40c2d04",
+  "published_post_count": 425,
   "posts": [
     {
       "file": "posts/2026-10-07-official-b31ed069464a-en.md",
@@ -757,6 +757,38 @@
       "sha256": "cc9d844f55f180ac3f38d70fa483b9a85b52d5073164c2d4ace22a9410805a9a"
     },
     {
+      "file": "posts/2026-12-24-official-4263cd9bf355-en.md",
+      "slug": "2026-12-24-official-4263cd9bf355-en",
+      "article_type": "model",
+      "legacy_paths": [],
+      "translation_of": "2026-12-24-official-4263cd9bf355",
+      "lang": "en",
+      "sha256": "8bf5468f7174a512f9870d6093695657a06c1323ecbc7465d4b33ea940cb08d8"
+    },
+    {
+      "file": "posts/2026-12-24-official-4263cd9bf355.md",
+      "slug": "2026-12-24-official-4263cd9bf355",
+      "article_type": "model",
+      "legacy_paths": [],
+      "sha256": "8fef3db63209883e4742d7bb94741c1c4e61ecf47a0d78a87aef0cedaab862e7"
+    },
+    {
+      "file": "posts/2026-12-24-official-d67511a96ac9-en.md",
+      "slug": "2026-12-24-official-d67511a96ac9-en",
+      "article_type": "model",
+      "legacy_paths": [],
+      "translation_of": "2026-12-24-official-d67511a96ac9",
+      "lang": "en",
+      "sha256": "eb3f4c9e553d8fb2e7733215bbd94e527b92e2fbb933324295cacc5c39ce9c1b"
+    },
+    {
+      "file": "posts/2026-12-24-official-d67511a96ac9.md",
+      "slug": "2026-12-24-official-d67511a96ac9",
+      "article_type": "model",
+      "legacy_paths": [],
+      "sha256": "ab8f73147da3decb07fca74b22f9e1b4a870fb3441e26a1e9edcb252f3b0a7f4"
+    },
+    {
       "file": "posts/33a999681bdb81499014eaf312d39728-en.md",
       "slug": "33a999681bdb81499014eaf312d39728-en",
       "article_type": "article",
@@ -1301,6 +1333,38 @@
       "sha256": "e5f8b0427cd5d877418433ffadefbb548ee4017afd97697106e7e3e1fbb41384"
     },
     {
+      "file": "posts/claude-opus-56-deep-review-en.md",
+      "slug": "claude-opus-56-deep-review-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "claude-opus-56-deep-review",
+      "lang": "en",
+      "sha256": "a993e04025d178f9e14a5c87baa8c9782a1e2687f41270277a83f838e2c438fd"
+    },
+    {
+      "file": "posts/claude-opus-56-deep-review.md",
+      "slug": "claude-opus-56-deep-review",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "3bd9519dc03c2b8e396e2d1d083650a4790c6339c935c40c87b76ac0d2481b88"
+    },
+    {
+      "file": "posts/cli-minimalist-aesthetics-and-ai-en.md",
+      "slug": "cli-minimalist-aesthetics-and-ai-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "cli-minimalist-aesthetics-and-ai",
+      "lang": "en",
+      "sha256": "f056e15bc0278d3e574a146c25f617561c18545a52203c1518287715174b120d"
+    },
+    {
+      "file": "posts/cli-minimalist-aesthetics-and-ai.md",
+      "slug": "cli-minimalist-aesthetics-and-ai",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "ccbd6517a96178def2af3a74534b1a32b865f05473ffcf4b99f13ce6ad290dcd"
+    },
+    {
       "file": "posts/cohere-transcribe-2-local-review-en.md",
       "slug": "cohere-transcribe-2-local-review-en",
       "article_type": "article",
@@ -1635,6 +1699,22 @@
       "article_type": "article",
       "legacy_paths": [],
       "sha256": "1bd7dd9943d83063ddf285398ea1f0af52b4a618eeca769310faaac88f578d16"
+    },
+    {
+      "file": "posts/game-ai-7-genres-deep-dive-en.md",
+      "slug": "game-ai-7-genres-deep-dive-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "game-ai-7-genres-deep-dive",
+      "lang": "en",
+      "sha256": "b980f08904438ccf7ac9e01860e9167e530cb777a67ec7a16eea68c0974e371d"
+    },
+    {
+      "file": "posts/game-ai-7-genres-deep-dive.md",
+      "slug": "game-ai-7-genres-deep-dive",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "5187bf4ff4f7cbcaddd95cfd06ec6302763b4a7352fee5ff6733389868d89291"
     },
     {
       "file": "posts/game-motion-matching-neural-animation-en.md",
@@ -2036,6 +2116,22 @@
       "article_type": "article",
       "legacy_paths": [],
       "sha256": "a19072482701e979ea04e82667bffda537e0e75caffa6fff9410a287a8f3bfc7"
+    },
+    {
+      "file": "posts/how-google-cut-ai-compute-cost-half-en.md",
+      "slug": "how-google-cut-ai-compute-cost-half-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "how-google-cut-ai-compute-cost-half",
+      "lang": "en",
+      "sha256": "dcea72fb0da8c3d3849a93676fa88056fceda9eb02b77c9c9e9b5839e1f2ba71"
+    },
+    {
+      "file": "posts/how-google-cut-ai-compute-cost-half.md",
+      "slug": "how-google-cut-ai-compute-cost-half",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "57ab2a1455ece62ba8156293173171886e14e92a5d89f0d0bd1207d6234fc3eb"
     },
     {
       "file": "posts/how-to-spot-ai-text-image-video-en.md",
