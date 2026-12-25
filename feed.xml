@@ -5,11 +5,22 @@
     <link>https://hyphentech.top</link>
     <description>让AI成为你的超能力。真机实测本地 AI 与免费资源，拆解 AI 安全攻防与底层工程原理，亲手打造免费桌面工具。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 23:32:53 GMT</lastBuildDate>
-    <pubDate>Thu, 24 Dec 2026 23:32:53 GMT</pubDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:51:20 GMT</lastBuildDate>
+    <pubDate>Fri, 25 Dec 2026 08:51:20 GMT</pubDate>
     <ttl>60</ttl>
     <atom:link href="https://hyphentech.top/feed.xml" rel="self" type="application/rss+xml" />
     <generator>Next.js RSS Generator</generator>
+    <item>
+      <title>ChatGPT 官方 Skydive 刚出，我用本地 M5 Pro 跑出了 147 毫秒三应用真并行：方寸智匣 HyphenControl 同题实测与架构拆解</title>
+      <link>https://hyphentech.top/hyphencontrol-vs-openai-skydive-benchmark/</link>
+      <guid isPermaLink="true">https://hyphentech.top/hyphencontrol-vs-openai-skydive-benchmark/</guid>
+      <description>OpenAI 官方桌面操控模式 Skydive（GPT-6.1 Terra）把云端点击速度推到 300 步/分钟，却依然绕不开抢占物理鼠标、全程上传桌面视频流与 200 美元月费周配额见底三道硬槛。我在 M5 Pro 64GB 上将方寸智匣 v2.7.2 原生屏幕操控内核升级为 HyphenControl，同场实测三款本地旗舰模型、20 步复杂网页拖拽下载加公式建表 A/B 速度差距，以及 3D 国际象棋、矢量手绘、Blender 建模与多轨视频剪辑实战。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>技术分享</category>
+    <category>AI</category>
+    <category>本地部署</category>
+    <category>智能体</category>
+    </item>
     <item>
       <title>逼OpenAI拉红色警报：10篇论文拆透谷歌算力砍半逆袭</title>
       <link>https://hyphentech.top/how-google-cut-ai-compute-cost-half/</link>
@@ -199,16 +210,6 @@
     <category>技术分享</category>
     <category>AI</category>
     <category>新锐模型</category>
-    </item>
-    <item>
-      <title>Qwen4无审核版实测：4个靶场权限拦得住吗</title>
-      <link>https://hyphentech.top/qwen4-uncensored-security-range-test/</link>
-      <guid isPermaLink="true">https://hyphentech.top/qwen4-uncensored-security-range-test/</guid>
-      <description>M5 Pro 断网实测 Qwen4-35B 无审核版：4 个本地靶场全复现（nuclei 6441 模板 0 命中处照样攻破），6 次越权攻击全被静态闸与只读沙箱按死。</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    <category>学习思考</category>
-    <category>AI</category>
-    <category>热点速递</category>
     </item>
   </channel>
 </rss>
