@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-25T12:55:55.344Z",
-  "contentHash": "e4dd8fdc579cb3d4a27d32a14d5032d10d9e9039ba616ee7183559e4b6c9ee83",
+  "checkedAt": "2026-12-25T16:41:03.746Z",
+  "contentHash": "ace793525c72b399632b8b3a59a36e2ebca0115432921d6d324c56af308d4647",
   "products": [
     {
       "slug": "hyphenbox-free-api-radar",
@@ -97,7 +97,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-25T12:55:55.344Z",
+      "checkedAt": "2026-12-25T16:41:03.746Z",
       "prerelease": false,
       "releaseNotesHash": "17bca84156c11e6eedd2be9e9c19295b6265d2a4464e27951e5891133a40bb97",
       "revision": "533611dd49f30fdaa4e1ff47de0fc34beab9c37aa737d939f8bfede8e46dc8cf"
@@ -116,9 +116,9 @@
       "fallbackDescription": "本地 AI 工作台与多模态 MCP 工具箱：本地大模型、语音转写、配音、生图、视频与桌面操控一站接入。",
       "action": "查看产品与下载",
       "description": "本地 AI 工作台与多模态 MCP 工具箱：本地大模型、语音转写、配音、生图、视频与桌面操控一站接入。",
-      "updateSummary": "2.7.2：原生桌面操控引擎正式升级为 HyphenControl（hyphen-control-v2），支持文字优先免截图无障碍增量 Diff、单轮多步连招宏 steps[]（含 60fps 平滑拖拽与连续轨迹手绘）、按应用 PID 后台无焦点多线程真并行 lanes[]（M5 Pro 实测 3 应用 11 步仅 147 ms 且…",
+      "updateSummary": "离线神经核（ANE）极速流式语音与双擎硬隔离（提速 15～30 倍，零显存争抢）：macOS 默认调用系统 Speech.framework 纯本机离线流式听写（0 MB 显存、0.5s 断句、35～85 ms 定稿），开启即自动关停空闲 whisper:main 归还 1.6 GB 统一内存；本地 Whisper 同步升级零 ffm…",
       "updated": "2026-12-25",
-      "activityAt": "2026-12-25T12:52:37Z",
+      "activityAt": "2026-12-25T13:09:23Z",
       "version": "2.7.3",
       "releaseUrl": "https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.7.3",
       "source": "release",
@@ -180,10 +180,10 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-25T12:55:55.344Z",
+      "checkedAt": "2026-12-25T16:41:03.746Z",
       "prerelease": false,
-      "releaseNotesHash": "de264d7494da79696e917842bc17b50aac7336d7bedaf4f8ddaf0b25dc28f76c",
-      "revision": "2431eb92f618ddf1bef9765a42f7bb04cdb1ddbd68ef9274afb55f96e8d1eabb"
+      "releaseNotesHash": "31cffcab79e610d387fb7c64ee448162a2c2d56b492a9d52c512c5f987ba4d09",
+      "revision": "02c88954c4a5c2b997c790cea1aa3627c48604f5c4e28800717f8da612bd307e"
     }
   ]
 }
