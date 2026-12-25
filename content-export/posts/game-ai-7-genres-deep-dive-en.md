@@ -4,7 +4,6 @@ slug: game-ai-7-genres-deep-dive-en
 status: published
 lang: en
 translation_of: game-ai-7-genres-deep-dive
-article_type: "article"
 translation_source: machine
 source_sha256: dc97c87a6ff3890e
 date: 2026-12-24
@@ -18,6 +17,7 @@ tags:
 cover: "/obsidian-assets/game-ai-7-genres-deep-dive-en/cover-en-63738f8395.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
+article_type: "article"
 ---
 
 > [!info] Machine translation

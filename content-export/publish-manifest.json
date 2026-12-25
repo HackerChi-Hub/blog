@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "private-obsidian-vault",
-  "content_sha256": "d6b9ff33f0e6b5f815d907738ae452adfd905085879ab3d2fe29410cd40c2d04",
-  "published_post_count": 425,
+  "content_sha256": "6c6bcf76e57e09e5db1a9579515e46c92459aa1a4ffe42d09044bc64893015ed",
+  "published_post_count": 427,
   "posts": [
     {
       "file": "posts/2026-10-07-official-b31ed069464a-en.md",
@@ -763,7 +763,7 @@
       "legacy_paths": [],
       "translation_of": "2026-12-24-official-4263cd9bf355",
       "lang": "en",
-      "sha256": "8bf5468f7174a512f9870d6093695657a06c1323ecbc7465d4b33ea940cb08d8"
+      "sha256": "546372ee021618c8bc809a9280fa79251f00d8bc16a1ef215df60cb18d73b17e"
     },
     {
       "file": "posts/2026-12-24-official-4263cd9bf355.md",
@@ -779,7 +779,7 @@
       "legacy_paths": [],
       "translation_of": "2026-12-24-official-d67511a96ac9",
       "lang": "en",
-      "sha256": "eb3f4c9e553d8fb2e7733215bbd94e527b92e2fbb933324295cacc5c39ce9c1b"
+      "sha256": "02a80f9f2e80f70fd94d753b6acda80c238bce7f9af4e599514ebd0dd92da992"
     },
     {
       "file": "posts/2026-12-24-official-d67511a96ac9.md",
@@ -1339,7 +1339,7 @@
       "legacy_paths": [],
       "translation_of": "claude-opus-56-deep-review",
       "lang": "en",
-      "sha256": "a993e04025d178f9e14a5c87baa8c9782a1e2687f41270277a83f838e2c438fd"
+      "sha256": "0341a2bca301cd2a29a191ee1ff7e37a352882a857ac426441eaec0d96a8f79a"
     },
     {
       "file": "posts/claude-opus-56-deep-review.md",
@@ -1355,7 +1355,7 @@
       "legacy_paths": [],
       "translation_of": "cli-minimalist-aesthetics-and-ai",
       "lang": "en",
-      "sha256": "f056e15bc0278d3e574a146c25f617561c18545a52203c1518287715174b120d"
+      "sha256": "2b41af3e5cfc7929a427fdf358e740cc4bd6a5cf13846c15092cb4c9531a2d7c"
     },
     {
       "file": "posts/cli-minimalist-aesthetics-and-ai.md",
@@ -1707,7 +1707,7 @@
       "legacy_paths": [],
       "translation_of": "game-ai-7-genres-deep-dive",
       "lang": "en",
-      "sha256": "b980f08904438ccf7ac9e01860e9167e530cb777a67ec7a16eea68c0974e371d"
+      "sha256": "ea043c9f1e315f54ab88c423fd53a0eac3e3a36129253860c0f346307bb3b3c5"
     },
     {
       "file": "posts/game-ai-7-genres-deep-dive.md",
@@ -2124,7 +2124,7 @@
       "legacy_paths": [],
       "translation_of": "how-google-cut-ai-compute-cost-half",
       "lang": "en",
-      "sha256": "dcea72fb0da8c3d3849a93676fa88056fceda9eb02b77c9c9e9b5839e1f2ba71"
+      "sha256": "c1a949a75685b75cf073c672818c3606233709862cbf93a0dc5dd1f7efbfb1fa"
     },
     {
       "file": "posts/how-google-cut-ai-compute-cost-half.md",
@@ -2196,6 +2196,22 @@
       "article_type": "article",
       "legacy_paths": [],
       "sha256": "eff69ef307568c9afb784fe60703883eef5f6fb8b35dfe208b4d5e35b0e56eb2"
+    },
+    {
+      "file": "posts/hyphencontrol-vs-openai-skydive-benchmark-en.md",
+      "slug": "hyphencontrol-vs-openai-skydive-benchmark-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "hyphencontrol-vs-openai-skydive-benchmark",
+      "lang": "en",
+      "sha256": "9c30089f393ef70a5c1420dbfc1242dcef29237710f520866d82691180a09e3a"
+    },
+    {
+      "file": "posts/hyphencontrol-vs-openai-skydive-benchmark.md",
+      "slug": "hyphencontrol-vs-openai-skydive-benchmark",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "fbd4a7824a28e5004a935afbdd1691a2d9695903ee3d29051d370e988c7bdf89"
     },
     {
       "file": "posts/inkling-2-mini-six-engines-qwen38-blindtest-en.md",
@@ -2493,7 +2509,7 @@
       "legacy_paths": [],
       "translation_of": "localbrain-local-ai-box",
       "lang": "en",
-      "sha256": "d49240f2e649b8a67b2f704dd7499c2a081607bae140ad41b12beb81db89207a"
+      "sha256": "658f067edfa16d3e00416d9ab6e56fa32f422ad7776d73ab6a171033ffd8907f"
     },
     {
       "file": "posts/localbrain-local-ai-box-zh-tw.md",
@@ -2502,14 +2518,14 @@
       "legacy_paths": [],
       "translation_of": "localbrain-local-ai-box",
       "lang": "zh-TW",
-      "sha256": "a591a1928c0129ff6323a9bb523886f8a8a68c0d220e4a0c0b3efb988955c641"
+      "sha256": "e9cd3d74f71dbdf7005d9038926adc8c13ab962d989cfd39837479825d9ac81f"
     },
     {
       "file": "posts/localbrain-local-ai-box.md",
       "slug": "localbrain-local-ai-box",
       "article_type": "article",
       "legacy_paths": [],
-      "sha256": "8e012f86a1756a02f59cd864bf66e4399beff2bf63526186d15a0543955226fc"
+      "sha256": "79496d8b8d4740c41f42085c09788d9b3a9685d03e4af413f04862eec252a126"
     },
     {
       "file": "posts/localbrain-longtask-splash-en.md",

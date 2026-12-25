@@ -4,7 +4,6 @@ slug: cli-minimalist-aesthetics-and-ai-en
 status: published
 lang: en
 translation_of: cli-minimalist-aesthetics-and-ai
-article_type: "article"
 translation_source: machine
 source_sha256: 8610423d573c2e8d
 date: 2026-12-24
@@ -18,6 +17,7 @@ tags:
 cover: "/obsidian-assets/cli-minimalist-aesthetics-and-ai-en/cover-en-cc6d7e45d4.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
+article_type: "article"
 ---
 
 > [!info] Machine translation

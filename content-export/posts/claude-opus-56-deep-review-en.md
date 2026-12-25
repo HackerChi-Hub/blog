@@ -4,7 +4,6 @@ slug: claude-opus-56-deep-review-en
 status: published
 lang: en
 translation_of: claude-opus-56-deep-review
-article_type: "article"
 translation_source: machine
 source_sha256: e4361f7b08f676f9
 date: 2026-12-24
@@ -18,6 +17,7 @@ tags:
 cover: "/obsidian-assets/claude-opus-56-deep-review-en/cover-en-be4d6f1698.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
+article_type: "article"
 ---
 
 > [!info] Machine translation

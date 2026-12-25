@@ -5,8 +5,8 @@ status: published
 lang: en
 translation_of: localbrain-local-ai-box
 date: 2026-09-28
-updated: 2026-12-21
-summary: "LocalBrain 2.7.1 (unified Mac / Windows / Linux release) pairs native three-platform Desktop Control (Computer Use via macOS AXUIElement, Windows UIAutomation, and Linux X11 with Dry-Run reticle previews, unforgeable host safety gates, and double-Esc emergency stops) with hands-free real-time voice control: zero-dependency native macOS CoreAudio adaptive VAD (keeps listening even while controlling background desktop apps, 600ms pre-roll, ~0.9s pause offline Whisper/Cohere transcription & auto-execution), a live in-chat Voice & Desktop Control Process Timeline, spoken emergency stops ('Stop / Cancel / 停止 / 别动'), and macOS Hardened Runtime microphone entitlements."
+updated: 2026-12-25
+summary: "LocalBrain 2.7.2 (unified Mac / Windows / Linux release) upgrades and rebrands native Desktop Control to HyphenControl (hyphen-control-v2): featuring words-before-pictures incremental AX Diff, single-call multi-step batch macros (including 60fps smooth drag and continuous vector draw_path), per-PID focusless background parallelism (147 ms across 3 apps / 11 actions with 0 px mouse interference on M5 Pro; 2.53 s end-to-end dual-app automation, 29.6x faster than serial screenshot loops), and an 11 ms zero-LLM direct reflex lane—alongside 16 new curated models led by Tencent UI-Mate 27B/9B, llama.cpp b13708 / oMLX 0.8.9 runtime baselines, and refined UI typography."
 categories:
   - Resources
 tags:
@@ -15,6 +15,24 @@ tags:
 cover: "/obsidian-assets/localbrain-local-ai-box-en/cover-en-ed022e67cb.jpg"
 legacy_paths: []
 ---
+
+## 2.7.2 (Mac / Windows / Linux Unified Release) · Desktop Control Upgraded & Rebranded to HyphenControl (Batch Macros + Smooth Drag/Draw + Focusless Background Parallelism + 11ms Reflex), 16 New Models Including Tencent UI-Mate 27B/9B & llama.cpp b13708 / oMLX 0.8.9
+
+- **Native Desktop Automation Rebranded & Rebuilt as `HyphenControl` (`hyphen-control-v2`, Eliminating Serial Screenshot Waits & Mouse Hijacking)**:
+  - **Words-Before-Pictures + Per-App Ring Incremental AX Diff**: `desktop_observe` returns rich accessibility widget tables and `+added / ~changed / -removed` deltas in milliseconds without full-screen screenshots by default, attaching shadowless single-window captures only for 3D viewports, canvases, or explicit requests; adds bidirectional macOS Chinese/English localized window owner matching.
+  - **Write-Ahead Batch Macros (`steps[]`) + Smooth Drag & Vector Drawing (`drag / draw_path`) + Per-PID Focusless Background Parallelism (`lanes[]`)**: Executes clicks, text entry, hotkeys, dynamic `target_label` matching, local 25ms `wait_text` polling, timeline drags, and continuous vector strokes in one call at `30–50 ms/step`; dispatches multi-app `lanes[]` concurrently across background threads via `AXPress / AXValue / CGEventPostToPid` (**`147 ms` across 3 apps / 11 actions on M5 Pro with `0 px` physical cursor movement**, **`2.53 s` end-to-end dual-app execution with `Qwen4-35B oQ4e-MTP` — `29.6×` faster than serial loops**).
+  - **Zero-LLM Direct Reflex Lane (`10–20 ms`) + `MCP-First + HyphenControl` Dual-Core Routing & UI Typography Polish**: Common unambiguous commands execute in `~11 ms` directly in Rust without invoking an LLM; document, spreadsheet, and file tasks continue routing straight through `DocFactory` (**`1.40 s` end-to-end / `8.83 ms` native `.xlsx` formula & chart synthesis vs `7.28 s` via `HyphenControl` GUI automation across a 20-step web-to-sheet benchmark**), while refining modal headers, reflex cards, sidebar badges, and model row typography across the app.
+- **16 New Curated Models Led by Tencent `UI-Mate 27B / 9B` + Runtime Baselines Bumped to `llama.cpp b13708` & `oMLX 0.8.9`**:
+  - Adds Tencent HY Frontier's native cross-OS GUI agent flagship [Model weights & usage: bartowski/tencent_UI-Mate-27B-GGUF](https://huggingface.co/bartowski/tencent_UI-Mate-27B-GGUF) (`77.0%` on `OSWorld-Verified` surpassing human baseline, `10.68–29.60 GB` quants + BF16 vision) and lightweight [Model weights & usage: bartowski/tencent_UI-Mate-9B-GGUF](https://huggingface.co/bartowski/tencent_UI-Mate-9B-GGUF) (`5.2–6.8 GB` for 8–16GB laptops) among 16 new models; upgrades bound runtime baselines to **`llama.cpp b13708`** and **`oMLX 0.8.9`**.
+
+Unified `2.7.2` installers and SHA-256 checksums (Windows and Linux installers passed CI silent install and `/health` launch smoke tests and are signed with the Tauri updater key):
+
+- **Apple Silicon Mac (`LocalBrain_2.7.2_aarch64.dmg`)**: `83,192,518` bytes (ad-hoc signed, not Apple-notarized), SHA-256: `f341f6cec8252a959b26b646537507ac614dd2f6f280a57801772571e80cf87c`
+- **Windows x64 (`LocalBrain_2.7.2_x64-setup.exe`)**: `44,852,894` bytes, SHA-256: `4f7e3c89bfa731b9e7aca89c2cfe7784a74c4c25937c514b40752efb85b010e1`
+- **Linux Debian amd64 (`LocalBrain_2.7.2_amd64.deb`)**: `84,594,582` bytes, SHA-256: `4fb38f0d7c4afa95ead75911b4fa73250ee699761cb8c3b34255d646a920e933`
+- **Linux AppImage amd64 (`LocalBrain_2.7.2_amd64.AppImage`)**: `162,011,640` bytes, SHA-256: `4b11744706a066759fa0341751090ac358871808736be901a6ace1ddb2cf5746`
+
+[Download Installer: LocalBrain Mac 2.7.2 (Apple Silicon DMG)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.2/LocalBrain_2.7.2_aarch64.dmg) · [Download Installer: LocalBrain Windows x64 2.7.2 (NSIS Setup)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.2/LocalBrain_2.7.2_x64-setup.exe) · [Download Installer: LocalBrain Linux Debian amd64 2.7.2 (.deb)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.2/LocalBrain_2.7.2_amd64.deb) · [Download Installer: LocalBrain Linux AppImage amd64 2.7.2](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.2/LocalBrain_2.7.2_amd64.AppImage) · [View SHA-256 Checksums](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.2/SHA256SUMS-2.7.2.txt) · [Downloads & Updates: LocalBrain Releases](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest)
 
 ## 2.7.1 (Mac / Windows / Linux Unified Release) · Hands-Free Real-Time Voice Control & Live In-Chat Process Timeline, Native Cross-Platform Desktop Control (Computer Use) & Unforgeable Host Safety Gates
 

@@ -5,8 +5,8 @@ status: published
 lang: zh-TW
 translation_of: localbrain-local-ai-box
 date: 2026-09-28
-updated: 2026-12-21
-summary: "LocalBrain 2.7.1（Mac / Windows / Linux 三平台同步發行）於三端原生「桌面操控（Computer Use）」引擎（macOS AXUIElement、Windows UIAutomation、Linux X11，支援 Dry-Run 靶心預演、宿主級高危動作熔斷確認與連按兩次 Esc 實體急停）基礎上，全面升級「免按鍵即時語音操控」：macOS 採用零外部相依原生 CoreAudio 自適應底噪 VAD（背景操控其他桌面軟體同樣持續監聽，600ms 預緩衝不吞字，停頓約 0.9 秒自動由本機 Whisper / Cohere 離線轉寫並執行），對話流內即時呈現語音與桌面操控分步過程時間軸，支援口令「停止 / 別動」即時語音急停，並補齊 macOS Hardened Runtime 麥克風 Entitlements 權限宣告。"
+updated: 2026-12-25
+summary: "LocalBrain 2.7.2（Mac / Windows / Linux 三平台同步發行）將原生桌面操控引擎正式升級為「HyphenControl（hyphen-control-v2）」：採用文字優先免截圖與多應用獨立快照環增量 Diff，支援單輪多步連招巨集（含 60fps 平滑拖曳與連續向量畫筆手繪）、按應用 PID 背景無焦點真並行（M5 Pro 實測 3 應用 11 步僅 147 ms 且 0 px 實體滑鼠干擾，雙應用端到端 2.53 s 較序列快 29.6 倍）及 11 ms 免大模型極速直通反射；同步上新騰訊 UI-Mate 27B/9B 等 16 款前沿模型，升級 llama.cpp b13708 與 oMLX 0.8.9，並全面精修介面排版。"
 categories:
   - 資源分享
 tags:
@@ -15,6 +15,24 @@ tags:
 cover: https://hyphentech.top/obsidian-assets/localbrain-local-ai-box/cover-7a52f6d721.jpg
 legacy_paths: []
 ---
+
+## 2.7.2（Mac / Windows / Linux 三平台同步）· 桌面操控引擎正式升級為「HyphenControl（單輪連招 + 連續拖曳手繪 + 背景無焦點真並行 + 11ms 直通反射）」、上線騰訊 UI-Mate 27B/9B 等 16 款前沿模型並升級 llama.cpp b13708 / oMLX 0.8.9
+
+- **原生桌面操控引擎正式定名並重構為 `HyphenControl`（`hyphen-control-v2`，告別一步一截圖序列等待與實體滑鼠搶佔）**：
+  - **文字優先免截圖 + 多應用獨立快照環增量 Diff（Words before pictures）**：`desktop_observe` 針對具備豐富無障礙控制項的視窗預設免全螢幕截圖，毫秒級回傳可互動控制項表與 `+新增 / ~變更 / -消失` 增量狀態，僅在 3D 視埠、畫布或顯式請求時按單視窗無陰影截圖；全面支援 macOS 中英文本地化視窗名雙向匹配。
+  - **單輪連招巨集（`steps[]`）+ 平滑拖曳與連續向量手繪（`drag / draw_path`）+ 按 PID 背景無焦點真並行（`lanes[]`）**：一次模型呼叫即可在本機以 `30–50 ms/步` 連貫跑完點擊、輸入、快捷鍵、`target_label` 動態新控制項匹配、`wait_text` 本機 25ms 微輪詢、時間軸拖曳與連續軌跡手繪；多軟體協同支援 `lanes[]` 按應用 PID 於背景多執行緒並行直投（`AXPress / AXValue / CGEventPostToPid`），M5 Pro 實測 3 應用 11 步底層並行派發僅 **`147 ms`** 且全程 **`0 px` 實體滑鼠干擾**（配合 `Qwen4-35B oQ4e-MTP` 雙應用端到端 **`2.53 s`**，較傳統序列提速 **`29.6×`**）。
+  - **零大模型直通反射快道（`10–20 ms`）+「MCP 優先 + `HyphenControl` 破壁兜底」雙核分流**：常見明確單步口令直接經 Rust 本機 `HyphenControl` 直通反射通道 `11 ms` 級秒執行；寫 Word / Excel / PPT / 本機檔案繼續直走毫秒級 `DocFactory`（同題 20 步複雜網頁採數加公式圖表建表實測：程式化 MCP 直生 `.xlsx` 僅 **`1.40 s`**、純底層產出 **`8.83 ms`**，無開放介面閉源視窗走 `HyphenControl` **`7.28 s`** 破壁取數），並全面精修對話操控彈窗、直通回執卡片、側欄膠囊與模型清單的字級層次與防折字排版。
+- **全平台上新騰訊 `UI-Mate 27B / 9B` 等 16 款前沿模型 + 執行環境基準升至 `llama.cpp b13708` 與 `oMLX 0.8.9`**：
+  - 精選目錄新增騰訊混元原生跨系統桌面 GUI 智慧體旗艦 [查看模型權重與用法：bartowski/tencent_UI-Mate-27B-GGUF](https://huggingface.co/bartowski/tencent_UI-Mate-27B-GGUF)（`OSWorld-Verified 77.0%` 超越人類基準，`10.68–29.60 GB` 全五檔量化含 BF16 視覺）及輕量版 [查看模型權重與用法：bartowski/tencent_UI-Mate-9B-GGUF](https://huggingface.co/bartowski/tencent_UI-Mate-9B-GGUF)（`5.2–6.8 GB`，8–16GB 裝置可常駐）等 16 款最新精選模型；跨平台綁定執行環境同步升級至 **`llama.cpp b13708`** 與 **`oMLX 0.8.9`**。
+
+三平台 `2.7.2` 正式安裝包與校驗值（Windows 與 Linux 安裝包完成 CI 靜默安裝與 `/health` 啟動冒煙測試，並使用 Tauri 更新器私鑰統一簽章）：
+
+- **Apple Silicon Mac（`LocalBrain_2.7.2_aarch64.dmg`）**：`83,192,518` 位元組（本機簽章，未 Apple 公證），SHA-256：`f341f6cec8252a959b26b646537507ac614dd2f6f280a57801772571e80cf87c`
+- **Windows x64（`LocalBrain_2.7.2_x64-setup.exe`）**：`44,852,894` 位元組，SHA-256：`4f7e3c89bfa731b9e7aca89c2cfe7784a74c4c25937c514b40752efb85b010e1`
+- **Linux Debian amd64（`LocalBrain_2.7.2_amd64.deb`）**：`84,594,582` 位元組，SHA-256：`4fb38f0d7c4afa95ead75911b4fa73250ee699761cb8c3b34255d646a920e933`
+- **Linux AppImage amd64（`LocalBrain_2.7.2_amd64.AppImage`）**：`162,011,640` 位元組，SHA-256：`4b11744706a066759fa0341751090ac358871808736be901a6ace1ddb2cf5746`
+
+[下載安裝包：方寸智匣 LocalBrain Mac 2.7.2（Apple Silicon DMG）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.2/LocalBrain_2.7.2_aarch64.dmg) · [下載安裝包：方寸智匣 LocalBrain Windows x64 2.7.2（NSIS 安裝程式）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.2/LocalBrain_2.7.2_x64-setup.exe) · [下載安裝包：方寸智匣 LocalBrain Linux Debian amd64 2.7.2（.deb）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.2/LocalBrain_2.7.2_amd64.deb) · [下載安裝包：方寸智匣 LocalBrain Linux AppImage amd64 2.7.2](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.2/LocalBrain_2.7.2_amd64.AppImage) · [查看 SHA-256 校驗檔案](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.2/SHA256SUMS-2.7.2.txt) · [下載與更新：方寸智匣 LocalBrain 發行頁](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest)
 
 ## 2.7.1（Mac / Windows / Linux 三平台同步）· 免按鍵即時語音操控與對話流全過程紀錄、三端原生桌面操控（Computer Use）及高危動作底層熔斷
 
