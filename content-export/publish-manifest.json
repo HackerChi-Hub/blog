@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "private-obsidian-vault",
-  "content_sha256": "ddd50a62250cf128060fccb1d024ae2373ee4dc78d2300e2feabe8fc90e54259",
-  "published_post_count": 439,
+  "content_sha256": "f5549326655ca93fa30e07567a00fac7a72bd8e6f10c6a5cb254925bc1fc4b0b",
+  "published_post_count": 440,
   "posts": [
     {
       "file": "posts/2026-10-07-official-b31ed069464a-en.md",
@@ -803,6 +803,13 @@
       "article_type": "model",
       "legacy_paths": [],
       "sha256": "9234629cec6959ffb674fad7b713eae47e0ab9f9cbe899c9b9abb149b2d1e7fa"
+    },
+    {
+      "file": "posts/2026-12-26-official-94a9895fc94f.md",
+      "slug": "2026-12-26-official-94a9895fc94f",
+      "article_type": "model",
+      "legacy_paths": [],
+      "sha256": "a379f6354b7c34316fa8be2dd21cb85ba3fe1e5176aed6261e34534046704970"
     },
     {
       "file": "posts/2026-12-26-official-9aa83fbd2ec4-en.md",
