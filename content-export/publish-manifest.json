@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "private-obsidian-vault",
-  "content_sha256": "1dcec7d22efa86bf446c3367f8b8211b9f0b13228d215ad0f8e4825b8d8accfa",
-  "published_post_count": 433,
+  "content_sha256": "ddd50a62250cf128060fccb1d024ae2373ee4dc78d2300e2feabe8fc90e54259",
+  "published_post_count": 439,
   "posts": [
     {
       "file": "posts/2026-10-07-official-b31ed069464a-en.md",
@@ -1045,6 +1045,22 @@
       "sha256": "cf8d14d944714e5f9d9f4a8e45b0185039b16d6c065b81416bd6f692209b453e"
     },
     {
+      "file": "posts/ai-ide-prompt-injection-rce-audit-pack-en.md",
+      "slug": "ai-ide-prompt-injection-rce-audit-pack-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "ai-ide-prompt-injection-rce-audit-pack",
+      "lang": "en",
+      "sha256": "0a88a543ce200195cdf76d34d6b33828ee666c2bdc5ce07614df48ee63d87ca1"
+    },
+    {
+      "file": "posts/ai-ide-prompt-injection-rce-audit-pack.md",
+      "slug": "ai-ide-prompt-injection-rce-audit-pack",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "457f6649c80f6c5de5d9d93cd6dffe36207949d51305d69cc4d5e176b33c8e3d"
+    },
+    {
       "file": "posts/ai-intrusion-108-ep01-overview-en.md",
       "slug": "ai-intrusion-108-ep01-overview-en",
       "article_type": "article",
@@ -1317,6 +1333,22 @@
       "sha256": "c2d7664bcddd224b55f57811a2d7c6ed2f8ae9b820682ab69e5f958ab4bbbace"
     },
     {
+      "file": "posts/apple-flito-mac-local-3d-benchmark-en.md",
+      "slug": "apple-flito-mac-local-3d-benchmark-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "apple-flito-mac-local-3d-benchmark",
+      "lang": "en",
+      "sha256": "b8d27ebcd623b447031eebc9e29d1168e561a4038f82cedfdbcfc405b0baf54b"
+    },
+    {
+      "file": "posts/apple-flito-mac-local-3d-benchmark.md",
+      "slug": "apple-flito-mac-local-3d-benchmark",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "6978cc952a4d221e6a6a802469c94db974266d610bf1db1721cbb130ce0de185"
+    },
+    {
       "file": "posts/bonsai2-mac-deploy-en.md",
       "slug": "bonsai2-mac-deploy-en",
       "article_type": "article",
@@ -1347,6 +1379,22 @@
       "article_type": "article",
       "legacy_paths": [],
       "sha256": "8d4fdb3d8f098a22bf420dee82706a8da9ad9fc881cd5a613f38aea1c8a919f4"
+    },
+    {
+      "file": "posts/christmas-2026-4models-kit-en.md",
+      "slug": "christmas-2026-4models-kit-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "christmas-2026-4models-kit",
+      "lang": "en",
+      "sha256": "c3a80d43e100121cbf168504282b7504358ee2f246e4478dd9752ab29000abd1"
+    },
+    {
+      "file": "posts/christmas-2026-4models-kit.md",
+      "slug": "christmas-2026-4models-kit",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "4ec134ad511edd915b396971618d30d6541dafffa1ad7f03316627be077f88ed"
     },
     {
       "file": "posts/claude-lean4-riemann-hypothesis-2026-en.md",
