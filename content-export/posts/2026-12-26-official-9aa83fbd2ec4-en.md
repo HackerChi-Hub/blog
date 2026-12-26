@@ -4,12 +4,6 @@ slug: 2026-12-26-official-9aa83fbd2ec4-en
 status: published
 lang: en
 translation_of: 2026-12-26-official-9aa83fbd2ec4
-article_type: "model"
-cover_status: "generated_user_authorized"
-model_name: "DeepSeek-V4.1-Flash-1214-DSpine2-b8"
-model_category: "AI大模型"
-model_stage: "官方发布"
-model_url: "https://huggingface.co/tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8"
 translation_source: machine
 source_sha256: e524f672231d868a
 date: 2026-12-26
@@ -23,6 +17,12 @@ tags:
 cover: "/obsidian-assets/2026-12-26-official-9aa83fbd2ec4-en/wordmark-wide-en-062cb7f2dd29.jpg"
 brand_slogan: 
 legacy_paths: []
+article_type: "model"
+cover_status: "generated_user_authorized"
+model_name: "DeepSeek-V4.1-Flash-1214-DSpine2-b8"
+model_category: "AI大模型"
+model_stage: "官方发布"
+model_url: "https://huggingface.co/tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8"
 ---
 
 > [!info] Machine translation

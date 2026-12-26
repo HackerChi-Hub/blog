@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "private-obsidian-vault",
-  "content_sha256": "31e475c3483218044cca25db0a67f85b857115df162eafb38ba00275586b0a05",
-  "published_post_count": 431,
+  "content_sha256": "831ba2a8b37bbbc5c50717729a32d7a0457570518067d3707b61b7962c5882f2",
+  "published_post_count": 433,
   "posts": [
     {
       "file": "posts/2026-10-07-official-b31ed069464a-en.md",
@@ -795,7 +795,7 @@
       "legacy_paths": [],
       "translation_of": "2026-12-25-official-410d701a895d",
       "lang": "en",
-      "sha256": "d9f44946cd89d125a9909d5b19b68f3ecdf3b84e11ad7297c9cbfa292919c1ad"
+      "sha256": "539e9144a2df31020c65360b94580846b2807c6c6a89424dc7a3037b6c2d9e46"
     },
     {
       "file": "posts/2026-12-25-official-410d701a895d.md",
@@ -811,7 +811,7 @@
       "legacy_paths": [],
       "translation_of": "2026-12-26-official-9aa83fbd2ec4",
       "lang": "en",
-      "sha256": "4b8a85a35a238ce181abc8db977f55260f7e701db5352e760fcc16da0e9ad3f1"
+      "sha256": "4982290b7c44f7915316349b28f942a972d4c05a57089efed7e3253b0e71bc3d"
     },
     {
       "file": "posts/2026-12-26-official-9aa83fbd2ec4.md",
@@ -3006,6 +3006,22 @@
       "article_type": "article",
       "legacy_paths": [],
       "sha256": "f8eb40de497f9712faebd9646c77ddfbe3d23ba106832494938f47ec6fef280b"
+    },
+    {
+      "file": "posts/p2p-nat-birthday-paradox-pack-en.md",
+      "slug": "p2p-nat-birthday-paradox-pack-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "p2p-nat-birthday-paradox-pack",
+      "lang": "en",
+      "sha256": "155177819e45a9fe0f7d9419b91764a9c50235d7d75ab967c2d503d86c86d2d2"
+    },
+    {
+      "file": "posts/p2p-nat-birthday-paradox-pack.md",
+      "slug": "p2p-nat-birthday-paradox-pack",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "7e700664f16cb90d7f3d7204d1d43a38e8f1066d01adad1b8bef4568fcd8e793"
     },
     {
       "file": "posts/pika-h3-flex-localbrain-mac-en.md",
