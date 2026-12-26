@@ -5,11 +5,24 @@
     <link>https://hyphentech.top</link>
     <description>让AI成为你的超能力。真机实测本地 AI 与免费资源，拆解 AI 安全攻防与底层工程原理，亲手打造免费桌面工具。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 03:09:02 GMT</lastBuildDate>
-    <pubDate>Sat, 26 Dec 2026 03:09:02 GMT</pubDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:17:36 GMT</lastBuildDate>
+    <pubDate>Sat, 26 Dec 2026 14:17:36 GMT</pubDate>
     <ttl>60</ttl>
     <atom:link href="https://hyphentech.top/feed.xml" rel="self" type="application/rss+xml" />
     <generator>Next.js RSS Generator</generator>
+    <item>
+      <title>5天连炸4大AI新王！OpenAI造芯片点亮Linux，国产三剑客成本与显存实测资料包</title>
+      <link>https://hyphentech.top/christmas-2026-4models-kit/</link>
+      <guid isPermaLink="true">https://hyphentech.top/christmas-2026-4models-kit/</guid>
+      <description>配套提供零第三方依赖的四大新王（GPT-Ada/6.2 Cyber、混元 Hy4.1 Flash、智谱 GLM-5.4、Kimi K3.2 Flash）真实 API 费用与本地内存估算脚本，以及 OpenAI 两份原版系统卡页码表、GGUF 精确分片字节数与开源协议原链索引。</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>技术分享</category>
+    <category>模型实测</category>
+    <category>AI新模型</category>
+    <category>本地部署</category>
+    <category>成本实测</category>
+    <category>配套资料</category>
+    </item>
     <item>
       <title>标着 14B 却不能单跑：腾讯 DeepSeek-V4.1-Flash 加速模型给谁用？</title>
       <link>https://hyphentech.top/2026-12-26-official-9aa83fbd2ec4/</link>
@@ -29,6 +42,35 @@
     <category>技术分享</category>
     <category>网络底层</category>
     <category>开源实战</category>
+    <category>配套资料</category>
+    </item>
+    <item>
+      <title>苹果开源3秒图生3D真能替代月费软件？M5 Pro五关验尸与Meta ActionMeshV2 4D实测</title>
+      <link>https://hyphentech.top/apple-flito-mac-local-3d-benchmark/</link>
+      <guid isPermaLink="true">https://hyphentech.top/apple-flito-mac-local-3d-benchmark/</guid>
+      <description>在 MacBook Pro M5 Pro 64GB 上从零跑通苹果 FLiTo（修复 macOS 27.3 matplotlib 与 socksio 两大报错），经 Blender 5.3.1 五关 360° 线框验尸，并接力 Meta ActionMeshV2 ZeroGPU 实测 11.1 秒生成 4D 动态骨骼模型，附一键复现脚本与完整数据包下载。</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>本地部署</category>
+    <category>模型实测</category>
+    <category>Apple FLiTo</category>
+    <category>ActionMeshV2</category>
+    <category>本地部署</category>
+    <category>MLX</category>
+    <category>图生3D</category>
+    <category>Blender</category>
+    </item>
+    <item>
+      <title>用 Cursor 打开开源项目看一眼就被黑？AI 编程 IDE 间接提示词注入 RCE 体检脚本与论文原档包</title>
+      <link>https://hyphentech.top/ai-ide-prompt-injection-rce-audit-pack/</link>
+      <guid isPermaLink="true">https://hyphentech.top/ai-ide-prompt-injection-rce-audit-pack/</guid>
+      <description>配套提供零第三方依赖的开源仓库 AI 投毒体检脚本（专查隐形 Unicode Tag、autoApprove 与 Markdown 终端注入 URI）、Google DeepMind CaMeL 双流能力隔离 Python 最小原型，以及五大官方 CVE 档案与六篇顶会论文原链索引。</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>技术分享</category>
+    <category>网络安全</category>
+    <category>AI安全</category>
+    <category>提示词注入</category>
+    <category>Cursor</category>
+    <category>CaMeL</category>
     <category>配套资料</category>
     </item>
     <item>
@@ -181,36 +223,6 @@
     <category>学习思考</category>
     <category>AI</category>
     <category>热点速递</category>
-    </item>
-    <item>
-      <title>本地GGUF与MCP防投毒：装前30秒自检手册</title>
-      <link>https://hyphentech.top/local-gguf-mcp-anti-poisoning-guide/</link>
-      <guid isPermaLink="true">https://hyphentech.top/local-gguf-mcp-anti-poisoning-guide/</guid>
-      <description>Snyk 扫描 3,984 个社区技能揪出 36.82% 安全缺陷与 76 个恶意毒包，叠加网盘改名 GGUF 与恶意 Jinja 模板暗雷。收好这份 30 秒装前验真命令清单。</description>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>学习思考</category>
-    <category>AI</category>
-    <category>热点速递</category>
-    </item>
-    <item>
-      <title>腾讯开源Qwen4加速草稿模型DSpine2：平均4.02词元够不够直接上</title>
-      <link>https://hyphentech.top/2026-12-19-official-52d14e1e9a1b/</link>
-      <guid isPermaLink="true">https://hyphentech.top/2026-12-19-official-52d14e1e9a1b/</guid>
-      <description>腾讯开源0.6B草稿模型DSpine2，拆解Qwen4投机解码机制、4.02接受长度与SGLang部署条件。</description>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>技术分享</category>
-    <category>AI</category>
-    <category>新锐模型</category>
-    </item>
-    <item>
-      <title>排障能查什么？Kimi Code 预览版升级取舍</title>
-      <link>https://hyphentech.top/2026-12-15-official-060db75c3a72/</link>
-      <guid isPermaLink="true">https://hyphentech.top/2026-12-15-official-060db75c3a72/</guid>
-      <description>排障能查什么？Kimi Code 预览版升级取舍</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>技术分享</category>
-    <category>AI</category>
-    <category>新锐模型</category>
     </item>
   </channel>
 </rss>
