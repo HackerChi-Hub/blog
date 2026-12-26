@@ -14,7 +14,7 @@ categories:
 tags:
   - AI
   - News
-cover: "/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark-en/cover-en-6af0c31505.jpg"
+cover: "/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark-en/cover-en-722ae56eef.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
 article_type: "article"
