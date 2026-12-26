@@ -5,11 +5,21 @@
     <link>https://hyphentech.top</link>
     <description>让AI成为你的超能力。真机实测本地 AI 与免费资源，拆解 AI 安全攻防与底层工程原理，亲手打造免费桌面工具。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 16:45:40 GMT</lastBuildDate>
-    <pubDate>Fri, 25 Dec 2026 16:45:40 GMT</pubDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:29:12 GMT</lastBuildDate>
+    <pubDate>Sat, 26 Dec 2026 00:29:12 GMT</pubDate>
     <ttl>60</ttl>
     <atom:link href="https://hyphentech.top/feed.xml" rel="self" type="application/rss+xml" />
     <generator>Next.js RSS Generator</generator>
+    <item>
+      <title>标着 14B 却不能单跑：腾讯 DeepSeek-V4.1-Flash 加速模型给谁用？</title>
+      <link>https://hyphentech.top/2026-12-26-official-9aa83fbd2ec4/</link>
+      <guid isPermaLink="true">https://hyphentech.top/2026-12-26-official-9aa83fbd2ec4/</guid>
+      <description>腾讯上架 14B 并行投机草稿模型，拆解其加速机制、官方成绩与 SGLang 部署门槛。</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>技术分享</category>
+    <category>AI</category>
+    <category>新锐模型</category>
+    </item>
     <item>
       <title>ChatGPT 官方 Skydive 刚出，我用本地 M5 Pro 跑出了 147 毫秒三应用真并行：方寸智匣 HyphenControl 同题实测与架构拆解</title>
       <link>https://hyphentech.top/hyphencontrol-vs-openai-skydive-benchmark/</link>
@@ -20,6 +30,16 @@
     <category>AI</category>
     <category>本地部署</category>
     <category>智能体</category>
+    </item>
+    <item>
+      <title>GLM-5.4 开放 754B 权重：Loop 架构现在能本地跑还是先接 API？</title>
+      <link>https://hyphentech.top/2026-12-25-official-410d701a895d/</link>
+      <guid isPermaLink="true">https://hyphentech.top/2026-12-25-official-410d701a895d/</guid>
+      <description>智谱开放 754B 参数 GLM-5.4 权重，主打 Loop 架构，拆解部署框架与接入条件。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>技术分享</category>
+    <category>AI</category>
+    <category>新锐模型</category>
     </item>
     <item>
       <title>逼OpenAI拉红色警报：10篇论文拆透谷歌算力砍半逆袭</title>
@@ -187,26 +207,6 @@
       <guid isPermaLink="true">https://hyphentech.top/2026-12-15-official-932f04cca23f/</guid>
       <description>腾讯同传模型提供权重与实时服务入口，但下载授权、硬件条件和延迟口径都得分开看。</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>技术分享</category>
-    <category>AI</category>
-    <category>新锐模型</category>
-    </item>
-    <item>
-      <title>Skydive实测：快26倍与百刀门槛</title>
-      <link>https://hyphentech.top/openai-skydive-desktop-review/</link>
-      <guid isPermaLink="true">https://hyphentech.top/openai-skydive-desktop-review/</guid>
-      <description>每分钟点击从 12 下飙到 346 下、延迟压至 0.17 秒，OSWorld 2.1 任务耗时从 11 分钟缩至 2 分钟。拆解 GPT-6.1 Terra 三流并发机制与三大隐藏代价。</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>学习思考</category>
-    <category>AI</category>
-    <category>热点速递</category>
-    </item>
-    <item>
-      <title>少等工具调用：DeepSeek V4.1新版怎么接入？</title>
-      <link>https://hyphentech.top/2026-12-14-official-b19563b1133c/</link>
-      <guid isPermaLink="true">https://hyphentech.top/2026-12-14-official-b19563b1133c/</guid>
-      <description>新版主打减少工具调用等待，但接入工具包不包办推理，部署前还得核实权重与运行条件。</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     <category>技术分享</category>
     <category>AI</category>
     <category>新锐模型</category>
