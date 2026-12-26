@@ -5,8 +5,8 @@
     <link>https://hyphentech.top</link>
     <description>让AI成为你的超能力。真机实测本地 AI 与免费资源，拆解 AI 安全攻防与底层工程原理，亲手打造免费桌面工具。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 14:17:36 GMT</lastBuildDate>
-    <pubDate>Sat, 26 Dec 2026 14:17:36 GMT</pubDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:53:31 GMT</lastBuildDate>
+    <pubDate>Sat, 26 Dec 2026 14:53:31 GMT</pubDate>
     <ttl>60</ttl>
     <atom:link href="https://hyphentech.top/feed.xml" rel="self" type="application/rss+xml" />
     <generator>Next.js RSS Generator</generator>
@@ -72,6 +72,16 @@
     <category>Cursor</category>
     <category>CaMeL</category>
     <category>配套资料</category>
+    </item>
+    <item>
+      <title>Qwen Code SDK 升至 v0.1.62：内置 CLI 换回源码构建，能直接升吗？</title>
+      <link>https://hyphentech.top/2026-12-26-official-94a9895fc94f/</link>
+      <guid isPermaLink="true">https://hyphentech.top/2026-12-26-official-94a9895fc94f/</guid>
+      <description>Qwen Code TS SDK v0.1.62 打包 CLI 0.32.0 并切回源码构建，拆解升级前必核对的三处边界。</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>技术分享</category>
+    <category>AI</category>
+    <category>新锐模型</category>
     </item>
     <item>
       <title>ChatGPT 官方 Skydive 刚出，我用本地 M5 Pro 跑出了 147 毫秒三应用真并行：方寸智匣 HyphenControl 同题实测与架构拆解</title>
@@ -213,16 +223,6 @@
     <category>资源分享</category>
     <category>AI</category>
     <category>免费白嫖</category>
-    </item>
-    <item>
-      <title>16GB与64GB Mac跑大模型：8条零元提速命令</title>
-      <link>https://hyphentech.top/mac-local-llm-8-free-speedup-commands/</link>
-      <guid isPermaLink="true">https://hyphentech.top/mac-local-llm-8-free-speedup-commands/</guid>
-      <description>不花一分钱升级硬件：从解锁 macOS 51.8GB 显存护栏防暴跌 72%、4-bit KV 省近 7GiB 内存，到单流飙上 102.4 tok/s，汇总真机验证的 8 条实操调优命令。</description>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>学习思考</category>
-    <category>AI</category>
-    <category>热点速递</category>
     </item>
   </channel>
 </rss>
