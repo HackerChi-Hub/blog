@@ -5,11 +5,33 @@
     <link>https://hyphentech.top</link>
     <description>让AI成为你的超能力。真机实测本地 AI 与免费资源，拆解 AI 安全攻防与底层工程原理，亲手打造免费桌面工具。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 09:09:45 GMT</lastBuildDate>
-    <pubDate>Sun, 27 Dec 2026 09:09:45 GMT</pubDate>
+    <lastBuildDate>Sun, 27 Dec 2026 09:34:59 GMT</lastBuildDate>
+    <pubDate>Sun, 27 Dec 2026 09:34:59 GMT</pubDate>
     <ttl>60</ttl>
     <atom:link href="https://hyphentech.top/feed.xml" rel="self" type="application/rss+xml" />
     <generator>Next.js RSS Generator</generator>
+    <item>
+      <title>换掉整块 SSD 病毒还能复活？UEFI 固件幽灵 5 阶段启动链拆解与只读自检资料包（含 NIST/EDK2 原档）</title>
+      <link>https://hyphentech.top/uefi-firmware-ghost-audit-pack/</link>
+      <guid isPermaLink="true">https://hyphentech.top/uefi-firmware-ghost-audit-pack/</guid>
+      <description>配套提供 100% 纯防御只读的 Windows PowerShell 与 Linux UEFI 固件安全巡检脚本（核查 Secure Boot、PKfail 测试密钥、TPM 2.0 与 LVFS/DBX 状态），以及 TianoCore EDK2 验签源码拆解、五大官方 CVE 档案与 NIST SP 800-147/800-193 原始标准直达清单。</description>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>网络安全</category>
+    <category>网络安全</category>
+    <category>固件安全</category>
+    <category>配套资料</category>
+    </item>
+    <item>
+      <title>审计 5,079 份 Stripe 真实账单：AI 独立开发者月收入中位数仅 156 美元？完整数据口径与复算脚本包</title>
+      <link>https://hyphentech.top/stripe-5079-indie-ai-audit-pack/</link>
+      <guid isPermaLink="true">https://hyphentech.top/stripe-5079-indie-ai-audit-pack/</guid>
+      <description>整理 5,079 份 Stripe 验证独立项目全量分位数据、TrustMRR 与 BigIdeasDB 四套独立口径边界、已验证徽章暗藏的四大审计盲区，并附零第三方依赖的独立 AI 扣费净利复算 Python 脚本包。</description>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>技术分享</category>
+    <category>AI创业</category>
+    <category>数据审计</category>
+    <category>配套资料</category>
+    </item>
     <item>
       <title>5天连炸4大AI新王！OpenAI造芯片点亮Linux，国产三剑客成本与显存实测资料包</title>
       <link>https://hyphentech.top/christmas-2026-4models-kit/</link>
@@ -84,6 +106,26 @@
     <category>新锐模型</category>
     </item>
     <item>
+      <title>笔记本4分钟手搓大模型：真机训1223万参数与1亿美元门槛</title>
+      <link>https://hyphentech.top/train-your-own-llm-from-scratch/</link>
+      <guid isPermaLink="true">https://hyphentech.top/train-your-own-llm-from-scratch/</guid>
+      <description>M5 Pro 笔记本连跑三组真机训练：199 行纯 Python 造词、7 分钟训 1223 万参数《三国》小模型、3 分 37 秒 3.53GB 内存完成 LoRA 微调，拆透亿元三堵硬墙与 0.18% 个人切口。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>技术分享</category>
+    <category>AI</category>
+    <category>热点速递</category>
+    </item>
+    <item>
+      <title>鲨鱼咬断7000米海缆为何不断网？拆透0.2秒穿深海底层奇迹</title>
+      <link>https://hyphentech.top/how-the-internet-works-undersea-cables-bgp/</link>
+      <guid isPermaLink="true">https://hyphentech.top/how-the-internet-works-undersea-cables-bgp/</guid>
+      <description>全球 99% 跨洋流量趴在 7000 米深海仅 17 毫米粗的光缆里：从 1969 年首条崩溃消息 LO、万伏高压光放大器、2060 座 DNS 根镜像辟谣，拆到 BGP 路由黑洞与空芯光纤。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>学习思考</category>
+    <category>AI</category>
+    <category>热点速递</category>
+    </item>
+    <item>
       <title>ChatGPT 官方 Skydive 刚出，我用本地 M5 Pro 跑出了 147 毫秒三应用真并行：方寸智匣 HyphenControl 同题实测与架构拆解</title>
       <link>https://hyphentech.top/hyphencontrol-vs-openai-skydive-benchmark/</link>
       <guid isPermaLink="true">https://hyphentech.top/hyphencontrol-vs-openai-skydive-benchmark/</guid>
@@ -103,6 +145,16 @@
     <category>技术分享</category>
     <category>AI</category>
     <category>新锐模型</category>
+    </item>
+    <item>
+      <title>RTX 5090涨破5万当冤大头？0元到512G本地AI避坑清单</title>
+      <link>https://hyphentech.top/vram-crisis-budget-local-ai-hardware-2026/</link>
+      <guid isPermaLink="true">https://hyphentech.top/vram-crisis-budget-local-ai-hardware-2026/</guid>
+      <description>拆解 2027 HBM 售罄引发的显存涨价潮：实查 2026 年底全档位整机落地价，从 0 元旧机提速、5199 元全新 24GB 独显黑马、1.52 万 128GB 苹果工作站到 2.64 万满血 671B 双路服务器。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>技术分享</category>
+    <category>AI</category>
+    <category>热点速递</category>
     </item>
     <item>
       <title>逼OpenAI拉红色警报：10篇论文拆透谷歌算力砍半逆袭</title>
@@ -173,56 +225,6 @@
     <category>学习思考</category>
     <category>AI</category>
     <category>热点速递</category>
-    </item>
-    <item>
-      <title>48小时挖百个零日洞：谷歌锁死安全AI与25年旧账</title>
-      <link>https://hyphentech.top/gemini-titanium-ai-zero-days-25years/</link>
-      <guid isPermaLink="true">https://hyphentech.top/gemini-titanium-ai-zero-days-25years/</guid>
-      <description>从 Wiz 盲测 15 分钟打穿无认证云边界，到 1998 年 OpenSSL、2003 年 Linux 内核与 2008 年主板 UEFI 固件连环爆雷：拆透 AI 翻旧账的时间剪刀差与三道自保硬防线。</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>学习思考</category>
-    <category>AI</category>
-    <category>热点速递</category>
-    </item>
-    <item>
-      <title>拔掉网线照样偷密码？实证5种物理侧信道黑科技</title>
-      <link>https://hyphentech.top/hacker-archaeology-ep11-airgap-side-channels/</link>
-      <guid isPermaLink="true">https://hyphentech.top/hacker-archaeology-ep11-airgap-side-channels/</guid>
-      <description>翻开 1985 至 2024 年五组顶级安全论文：Zoom 听音辨键准确率 93%、硬盘灯 0.064 秒传密钥、内存条隔墙变电台、AI 逆向还原 HDMI 屏幕，以及普通人零成本物理防身铁律。</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>学习思考</category>
-    <category>AI</category>
-    <category>热点速递</category>
-    </item>
-    <item>
-      <title>AI战机5比0零封王牌：50美元芯片与军用AI三道死穴</title>
-      <link>https://hyphentech.top/global-military-ai-three-brains-breakdown/</link>
-      <guid isPermaLink="true">https://hyphentech.top/global-military-ai-three-brains-breakdown/</guid>
-      <description>对照 DARPA X-62A 实飞公报、Palantir Maven 7.95 亿美元合同、西点军校电子战报告与 DoDD 3000.09 原件，拆透全球军用 AI 三套软件大脑、硅谷防务转向与三道工程死穴。</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>学习思考</category>
-    <category>AI</category>
-    <category>热点速递</category>
-    </item>
-    <item>
-      <title>17.9GB硬刚Qwen4：Meta 30B真机6关拆弹</title>
-      <link>https://hyphentech.top/muse-glimmer-15-vs-qwen4-35b-benchmark/</link>
-      <guid isPermaLink="true">https://hyphentech.top/muse-glimmer-15-vs-qwen4-35b-benchmark/</guid>
-      <description>M5 Pro 64GB 独占实测：17.91 GiB 整包连闯 Blender 建模、Three.js 沙盘、潜行游戏、1:1 界面逆向、双图 C 排雷与靶场审计六关，拆透 7.39 tok/s 裸跑与草稿提速真相。</description>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-    <category>技术分享</category>
-    <category>AI</category>
-    <category>热点速递</category>
-    </item>
-    <item>
-      <title>12月免费大模型API红黑榜：3日可用率实测</title>
-      <link>https://hyphentech.top/free-ai-api-radar-2026-12-19/</link>
-      <guid isPermaLink="true">https://hyphentech.top/free-ai-api-radar-2026-12-19/</guid>
-      <description>基于黑粉盒子连续 3 日（12.15–12.19）巡检 125 个候选入口与 OpenRouter 端点可用率面板，筛出真免卡红榜并揪出 <75% 熔断暗雷。</description>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>资源分享</category>
-    <category>AI</category>
-    <category>免费白嫖</category>
     </item>
   </channel>
 </rss>
