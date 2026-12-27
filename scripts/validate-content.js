@@ -6,12 +6,13 @@ const matter = require('gray-matter');
 const YAML = require('yaml');
 const { normalizeReadableLinks } = require('../lib/article-links.cjs');
 
-const VALID_STATUSES = new Set(['draft', 'published', 'archived']);
+const VALID_STATUSES = new Set(['draft', 'scheduled', 'published', 'archived']);
 const VALID_ARTICLE_TYPES = new Set(['article', 'skill', 'model']);
 // 与 lib/markdown.js 的 POST_LANGS 一致：这里先拦，免得错误要到构建时才暴露。
 const VALID_LANGS = new Set(['zh-CN', 'zh-TW', 'en']);
 const SAFE_ROUTE_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
+const ISO_DATETIME_TZ_RE = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(?::\d{2})?(?:\.\d+)?(?:Z|[+-]\d{2}:\d{2})$/;
 const BACKUP_MARKDOWN_RE = /\.(?:bak|backup)\.md(?:own)?$/i;
 const TEMPORARY_ASSET_RE =
   /(?:file:\/\/|\/Volumes\/|amazonaws\.com|expirationTimestamp=|X-Amz-(?:Signature|Credential|Expires)=)/i;
@@ -66,6 +67,13 @@ function validDate(value) {
   if (!DATE_RE.test(text)) return false;
   const parsed = new Date(`${text}T00:00:00Z`);
   return !Number.isNaN(parsed.valueOf()) && parsed.toISOString().slice(0, 10) === text;
+}
+
+function validPublishAt(value) {
+  if (value instanceof Date) return !Number.isNaN(value.valueOf());
+  const text = String(value ?? '').trim();
+  if (!ISO_DATETIME_TZ_RE.test(text)) return false;
+  return !Number.isNaN(Date.parse(text));
 }
 
 function isStablePublishedAsset(value) {
@@ -193,6 +201,7 @@ function main() {
   const routes = new Map();
   const postRecords = [];
   let publishedCount = 0;
+  let scheduledCount = 0;
   let draftCount = 0;
   let archivedCount = 0;
 
@@ -225,8 +234,9 @@ function main() {
       && (articleType === 'skill' || articleType === 'model')
       && !coverValue
       && asString(data.cover_status) === 'pending_generation_and_approval';
-    // 草稿不进公开快照，素材可能只在撰写它的那台机器上；已发布文章一律严格。
-    const previewMissing = status === 'published' ? failures : warnings;
+    // 草稿不进公开快照，素材可能只在撰写它的那台机器上；已发布与定时待发文章一律严格校验，防止上线前夕才发现缺图或漏包。
+    const isReleaseGrade = status === 'published' || status === 'scheduled';
+    const previewMissing = isReleaseGrade ? failures : warnings;
     if (!discoveryCoverPending) {
       validatePreviewAsset(contentDir, coverValue, `${relativePath} 的 cover`, failures, previewMissing);
     }
@@ -254,8 +264,9 @@ function main() {
       failures.push(`${relativePath} 的 tags 必须是 YAML 数组`);
     }
 
-    if (status === 'published') {
-      publishedCount += 1;
+    if (status === 'published' || status === 'scheduled') {
+      if (status === 'published') publishedCount += 1;
+      else scheduledCount += 1;
       for (const field of ['title', 'slug', 'date', 'summary']) {
         if (!asString(data[field])) failures.push(`${relativePath} 缺少 ${field}`);
       }
@@ -266,6 +277,22 @@ function main() {
       }
       if (validDate(data.date) && validDate(data.updated) && asString(data.updated) < asString(data.date)) {
         failures.push(`${relativePath} 的 updated 早于 date`);
+      }
+      if (status === 'scheduled') {
+        if (!validPublishAt(data.publish_at)) {
+          failures.push(`${relativePath}（scheduled）缺少有效的带时区 ISO-8601 publish_at（例如 "2026-12-28T17:30:00+08:00"）：${data.publish_at || '空'}`);
+        }
+        if (data.publish_lead_minutes !== undefined) {
+          const lead = Number(data.publish_lead_minutes);
+          if (!Number.isInteger(lead) || lead < 0 || lead > 1440) {
+            failures.push(`${relativePath} 的 publish_lead_minutes 必须是 0–1440 的整数：${data.publish_lead_minutes}`);
+          }
+        }
+        if (data.title_approved !== undefined && typeof data.title_approved !== 'boolean') {
+          failures.push(`${relativePath} 的 title_approved 必须是布尔值`);
+        } else if (data.title_approved !== true) {
+          warnings.push(`${relativePath}（scheduled）尚未标记 title_approved: true，到期时将被自动发布拦截`);
+        }
       }
       if (asStringArray(data.categories).length === 0) failures.push(`${relativePath} 至少需要一个 category`);
       const cover = coverValue;
@@ -403,8 +430,9 @@ function main() {
     process.exit(1);
   }
   warnings.forEach((warning) => console.warn(`⚠️ ${warning}`));
+  const scheduledLabel = scheduledCount > 0 ? `${scheduledCount} 篇定时待发，` : '';
   console.log(
-    `✅ Obsidian 内容库校验通过：${publishedCount} 篇已发布，${draftCount} 篇草稿，` +
+    `✅ Obsidian 内容库校验通过：${publishedCount} 篇已发布，${scheduledLabel}${draftCount} 篇草稿，` +
       `${archivedCount} 篇归档，${routes.size} 条路由`
   );
 }

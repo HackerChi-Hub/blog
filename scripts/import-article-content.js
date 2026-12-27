@@ -18,7 +18,7 @@ const DEFAULT_IDENTITY_PATH = path.resolve(
   'scripts',
   'hfkj_identity.json',
 );
-const VALID_STATUSES = new Set(['draft', 'published', 'archived']);
+const VALID_STATUSES = new Set(['draft', 'scheduled', 'published', 'archived']);
 const ARTICLE_COVER_SCHEMA = 'hfkj-direct-fusion-article-cover-v1';
 const ARTICLE_COVER_PIPELINE = 'direct-person-fusion-v1';
 const VIDEO_COVER_REUSE_PIPELINE = 'video-cover-reuse-v1';
