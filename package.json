@@ -28,6 +28,7 @@
     "content:sync": "node scripts/sync-obsidian-content.js",
     "content:import": "node scripts/import-article-content.js",
     "content:fill-preview": "node scripts/fill-preview-assets.js",
+    "media:optimize": "node scripts/optimize-obsidian-media.js",
     "schedule:list": "node scripts/blog-scheduled-release.js list",
     "schedule:run-due": "node scripts/blog-scheduled-release.js run-due",
     "test:schedule": "node scripts/test-scheduled-release.js",
