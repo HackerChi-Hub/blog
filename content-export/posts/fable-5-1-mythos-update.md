@@ -24,7 +24,7 @@ legacy_paths: []
 
 Fable 5.1 面向 Claude API 客户和合作云平台；Mythos 5.1 只给可信访问计划里的机构与专业人员。一个负责把能力放到大众生产环境，另一个把网络安全和生命科学中的专业能力开放给经过审核的团队。**这不是“大杯和超大杯”，更像同一台机器装了两套门禁。**
 
-![Anthropic 官方发布页把 Fable 5.1 与 Mythos 5.1 放在同一主标题下，并明确两者共享底层模型](/obsidian-assets/fable-5-1-mythos-update/image-official-launch-61d82072a9.png)
+![Anthropic 官方发布页把 Fable 5.1 与 Mythos 5.1 放在同一主标题下，并明确两者共享底层模型](/obsidian-assets/fable-5-1-mythos-update/image-official-launch-61d82072a9.webp)
 
 这条设计决定了这次更新该怎么看。普通用户能拿到的不是“被阉割的另一个架构”，而是同一能力底座在公开环境里的安全版本；专业团队申请 Mythos，也不是交更多钱买会员，而是用组织身份、使用场景和审查责任换取更宽的专业边界。
 
@@ -32,7 +32,7 @@ Fable 5.1 面向 Claude API 客户和合作云平台；Mythos 5.1 只给可信�
 
 > Fable 与 Mythos 的差别，不是哪个更聪明，而是谁能在什么场景里被允许使用这份聪明。
 
-![同一个模型被拆成两种开放边界；缓存读取降到上代四分之一，才是成本变化的核心](/obsidian-assets/fable-5-1-mythos-update/image-model-map-de863352ae.png)
+![同一个模型被拆成两种开放边界；缓存读取降到上代四分之一，才是成本变化的核心](/obsidian-assets/fable-5-1-mythos-update/image-model-map-de863352ae.webp)
 
 ## 📊 跑分确实涨了，但别把官方成绩当成万能保票
 
@@ -40,7 +40,7 @@ Fable 5.1 面向 Claude API 客户和合作云平台；Mythos 5.1 只给可信�
 
 可这张图旁边还有一行容易被忽略的注释：每个模型的标准误差约为 ±3.5 至 4.5 个百分点，而且整套结果由 Anthropic 自己公布。**它能证明这家公司在长时程科研任务上取得了明显进步，不能证明你的代码库、合同或财务表格也会按同样比例变好。**
 
-![Anthropic 官方的 Terminal-Bench-Science 成本—准确率曲线；低、中 effort 也被单独列出](/obsidian-assets/fable-5-1-mythos-update/image-official-benchmark-d8bce24852.png)
+![Anthropic 官方的 Terminal-Bench-Science 成本—准确率曲线；低、中 effort 也被单独列出](/obsidian-assets/fable-5-1-mythos-update/image-official-benchmark-d8bce24852.webp)
 
 | 官方基准 | Fable 5.1 | Fable 5 | Opus 5 | 变化 |
 | --- | --- | --- | --- | --- |
@@ -64,7 +64,7 @@ Fable 5.1 的基础单价与 Fable 5 完全相同：输入每百万 token 10 美
 
 Anthropic 因此估算，典型按 token 计费的工作负载有效成本约降 25%，高度智能体任务最高约降 45%。
 
-![Claude Platform 官方规格：1M 上下文、128K 最大输出、$10/$50 基础价格与 $0.25 缓存读取](/obsidian-assets/fable-5-1-mythos-update/image-official-specs-73251a7452.png)
+![Claude Platform 官方规格：1M 上下文、128K 最大输出、$10/$50 基础价格与 $0.25 缓存读取](/obsidian-assets/fable-5-1-mythos-update/image-official-specs-73251a7452.webp)
 
 这也是为什么短问答用户不该把“最高省 45%”抄到自己账单上。一次提问、一次回答，缓存复用很少，最贵的输出 token 一分钱没降；只有代码 Agent、深度研究、文档流水线这类持续回看同一批上下文的任务，才有机会接近那个上限。
 

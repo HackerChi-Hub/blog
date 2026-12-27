@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: understand-ai-04-neural-networks
 translation_source: machine
-source_sha256: 0bac81daeff808ed
+source_sha256: c1a4319c438d4c27
 date: 2026-10-05
 updated: 2026-11-01
 summary: "Give the machine four sets of numbers, don't tell it patterns, yet it can turn two knobs toward the answer. Now look at the curves in the neuron melting pot: loss decreases, interfaces work, real mastery—where exactly is the gap?"
@@ -41,7 +41,7 @@ During training, the program calculates gradients based on human-designed goals,
 
 The entire article explains: how does the machine know which side to turn?
 
-![meme](https://hyphentech.top/obsidian-assets/understand-ai-04-neural-networks/image-meme-867c9a0c71.png)
+![meme](https://hyphentech.top/obsidian-assets/understand-ai-04-neural-networks/image-meme-867c9a0c71.webp)
 
 Looking out from these two knobs, the network in the AlexNet paper has about 60 million parameters. Increasing parameters means it can handle more complex computations, but also changes in training, storage, and inference costs; It is not a single progress bar that determines capability. [Original paper](https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html)
 
@@ -171,7 +171,7 @@ When reading this interface, first look at the decision boundary and sample, the
 
 This old screenshot doesn't answer all the criteria for us, so 87.5% can only be interpreted based on the records at the time, not rewritten as "model has 87.5% intelligence." Also, don't attribute the classification score from the demo network to the language model that generated the webpage. One is responsible for being displayed, the other is responsible for writing the program; the evaluation targets are different.
 
-![DIY Program | Neuron Furnace](https://hyphentech.top/obsidian-assets/understand-ai-04-neural-networks/image-neural-real-b1ca6f2e5b.png)
+![DIY Program | Neuron Furnace](https://hyphentech.top/obsidian-assets/understand-ai-04-neural-networks/image-neural-real-b1ca6f2e5b.webp)
 
 | A common saying | Why is it easy to believe? | How to verify this |
 | --- | --- | --- |

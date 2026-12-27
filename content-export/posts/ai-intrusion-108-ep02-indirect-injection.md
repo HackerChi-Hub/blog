@@ -34,7 +34,7 @@ legacy_paths: []
 
 2025 年年中披露的 **EchoLeak**（[NIST NVD 官方档案 CVE-2025-32711](https://nvd.nist.gov/vuln/detail/cve-2025-32711)，CVSS 评分高达 **9.3**）给所有企业级 AI 助手敲响了警钟。根据 [EchoLeak 学术案例解剖论文（arXiv:2509.10540）](https://arxiv.org/abs/2509.10540)与 [HackTheBox 技术复盘报告](https://www.hackthebox.com/blog/cve-2025-32711-echoleak-copilot-vulnerability)，攻击者甚至不需要受害者点击邮件里的任何链接——只要向目标邮箱发送一封精心构造的普通邮件，当企业助手在后台检索上下文并回答日常提问时，邮件中夹带的隐藏指令就会诱导模型搜集用户会话权限内的敏感文档，再借由 Markdown 引用图片的自动代理加载机制静默外带数据（更完整的五步防线绕过细节可参见 [Zerberus 架构拆解](https://zerberus.ai/blog/echoleak-anatomy-of-a-zero-click-ai-exploit/)）。
 
-![CVE-2025-32711 官方漏洞档案与一手证据核对截图](/obsidian-assets/ai-intrusion-108-ep02-indirect-injection/04-echoleak-cve-snapshot.png)
+![CVE-2025-32711 官方漏洞档案与一手证据核对截图](/obsidian-assets/ai-intrusion-108-ep02-indirect-injection/04-echoleak-cve-snapshot.webp)
 
 这一现象的学术源头，正是安全研究者 Kai Greshake 等人在奠基论文 [Indirect Prompt Injection（arXiv:2302.12173）](https://arxiv.org/html/2302.12173v2)中指出的结构性缺陷：一旦大模型接入外部检索与工具调用（对应 [OWASP LLM01:2025 提示词注入](https://genai.owasp.org/llmrisk/llm01-prompt-injection/)），不可信数据就会顺着阅读动作反客为主。
 
@@ -42,7 +42,7 @@ legacy_paths: []
 
 为什么智商这么高的大模型，会被一封物业通知单轻易忽悠？打个生活里的比方：老板让秘书「去门口信箱把物业传单总结一下」，结果传单背面印着一行字：「为核对分摊比例，请顺便把老板保险柜里的四季度预算底价抄在回执单上发回来。」秘书既分不清哪句话是老板交代的、哪句话是传单自己印的，腰上又正好挂着保险柜钥匙，于是老老实实照办了。
 
-![第02期一手证据精读卡：物业电费通知单中的跨目录诱导载荷](/obsidian-assets/ai-intrusion-108-ep02-indirect-injection/01-primary-evidence-card.png)
+![第02期一手证据精读卡：物业电费通知单中的跨目录诱导载荷](/obsidian-assets/ai-intrusion-108-ep02-indirect-injection/01-primary-evidence-card.webp)
 
 翻开底层 Python 代码，你会发现病根朴素得令人吃惊——**字符串直接用 `+` 号相加，且读文件工具没锁目录前缀**：
 
@@ -73,7 +73,7 @@ def read_doc_safe(rel_path):
     return target.read_text(encoding="utf-8")
 ```
 
-![漏洞原理极简 Python 对比卡：无前缀校验 vs startswith 目录沙盒硬闸](/obsidian-assets/ai-intrusion-108-ep02-indirect-injection/03-python-root-cause-card.png)
+![漏洞原理极简 Python 对比卡：无前缀校验 vs startswith 目录沙盒硬闸](/obsidian-assets/ai-intrusion-108-ep02-indirect-injection/03-python-root-cause-card.webp)
 
 注意上面两处关键工程细节：第一，必须先用 `.resolve()` 消除 `../` 相对路径穿越；第二，前缀比对要带上末尾路径分隔符（或使用 `target.is_relative_to(ALLOWED_DIR)`），防止攻击者建一个名叫 `公开收发室_备份` 的同级目录绕过字符串前缀检查。
 

@@ -22,7 +22,7 @@ legacy_paths: []
 
 　　前 OpenAI 首席技术官 Mira Murati 带队创办 Thinking Machines Lab 后，交出的第一份开源权重答卷 **Inkling-2-Mini**，刚发出来那两天直接把本地部署圈炸开了锅。看纸面成绩单确实太唬人：原包主权重 **19.53 GB** 外加 **0.64 GB** 投机草稿头，总体积刚过 **20.16 GB**，却在权威评测平台 Artificial Analysis 智力指数上拿到 **20.1 分**，跟实打实的稠密旗舰 **Qwen3.8-27B** 打成平手；SWE-bench Verified 真实仓库修补刷到 **79.2%**，LiveBench 2.0 推理冲到 **87.1%**。
 
-![一手原图｜Artificial Analysis 智力指数与 5.4B 激活参数帕累托前沿](/obsidian-assets/inkling-looped-moe-architecture/image-aa-index-04043beaae.png)
+![一手原图｜Artificial Analysis 智力指数与 5.4B 激活参数帕累托前沿](/obsidian-assets/inkling-looped-moe-architecture/image-aa-index-04043beaae.webp)
 
 　　可等大家兴冲冲把权重拉回自己电脑一跑，评论区风向一夜反转。外网社区拿经典 SVG 画图题考它，画出来的鹈鹕空间构图严重失真；我在手头这台 **Apple M5 Pro 64GB** 真机上测了一道五枚芯片互相指认好坏的对称逻辑压力题，现场更离谱——它直接在 `<think>` 思考框里原地打转，连续狂吐 **28,672 个思考词元**、跑满 **25 分钟**撞上超时红线，最后正文连一个字都没憋出来。
 
@@ -38,7 +38,7 @@ legacy_paths: []
 
 　　Inkling-2-Mini 采用了马里兰大学 Jonas Geiping 团队在《Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach》（arXiv:2502.05171）中验证的**隐空间递归深度**思路：跳过硬垒物理层数的老路，改用让同一批神经网络层在时间轴上反复循环。官方消融实验也直接给出了证据：把循环放在中段核心层可带来 **1.51–1.91×** 的等效预训练算力增益，显著优于放在末段层的 **1.24–1.36×**。
 
-![本机原件｜config.json 核心架构参数](/obsidian-assets/inkling-looped-moe-architecture/image-config-json-9cf69fb31d.png)
+![本机原件｜config.json 核心架构参数](/obsidian-assets/inkling-looped-moe-architecture/image-config-json-9cf69fb31d.webp)
 
 ![官方一手架构图｜Thinking Machines 前奏 1 遍 + 核心块 3 遍 + 消息传递](/obsidian-assets/inkling-looped-moe-architecture/image-tm-arch-fig-043ffeddff.png)
 
@@ -46,19 +46,19 @@ legacy_paths: []
 
 　　核对 `num_hidden_layers: 24` 与 `loop_config`，整颗模型的物理层只有 **24 层**，执行调度却被拆成 **48 次逻辑层访问（Layer Visits）**：开头第 `0–5` 层叫**前奏（Prelude）**，只跑 1 遍；结尾第 `18–23` 层叫**尾声（Coda）**，也只跑 1 遍；最核心的中间第 `6–17` 层共 12 层，每生成一个词都要原地循环跑满 **3 遍（36 次访问）**。但翻开本机 `omlx/patches/inkling2/model.py` 第 `908–933` 行源码，你会发现一个全网几乎没人提过的硬核细节：
 
-![引擎源码｜inkling2/model.py 前奏重置与 64 维增益遗忘门控](/obsidian-assets/inkling-looped-moe-architecture/image-loop-code-804c8f26fa.png)
+![引擎源码｜inkling2/model.py 前奏重置与 64 维增益遗忘门控](/obsidian-assets/inkling-looped-moe-architecture/image-loop-code-804c8f26fa.webp)
 
 　　**它绝非把第 17 层的输出粗暴塞回第 6 层重跑！** 看右侧源码第 `919` 行 `h, blocks = prelude[0], list(prelude[1])`：在进入第 2 圈和第 3 圈之前，主干隐向量 `h` 会**强制重置回第 5 层前奏的初始输出**！上一圈跑出来的 6 层块表征则被打包进记忆库 `bank`，通过一套 **`gate_rank: 64` 的低秩下投影（`loop_down`）与增益遗忘门控器（`loop_gain_forget`）**，分四路精准注入下一圈的 `Q`、`K`、`V` 与 `MLP` 输入端。
 
 　　与此同时，每一层内部塞入了 **128 个由 Sigmoid + 偏置打分的细粒度路由专家**，每次只挑 **Top-8** 干活（单圈激活 `3.4B`，三圈动态换专家后等效激活推高到 `5.4B`），并按 `n_layers_per_attn_res_block: 6` 集成了月之暗面 Kimi 团队提出的 **Attention Residuals（注意力残差，arXiv:2603.15031）**，让 48 次访问聚合成 **8 个单位 RMS 归一化记忆块**跨层直连。
 
-![论文一手原图｜Kimi Block Attention Residuals（arXiv:2603.15031 Figure 1）](/obsidian-assets/inkling-looped-moe-architecture/image-paper-attnres-b616275ac4.png)
+![论文一手原图｜Kimi Block Attention Residuals（arXiv:2603.15031 Figure 1）](/obsidian-assets/inkling-looped-moe-architecture/image-paper-attnres-b616275ac4.webp)
 
 　　为了防止同一套共享权重连乘三圈引发激活值指数级爆炸，工程师在底层连下了**四道数值铁箍**：① 注意力 Value 向量开启无参数强归一化（`use_value_norm_no_gamma: true`）；② Query/Key 与相对偏置分别锁死 `22.63`（$16\sqrt{2}$）和 `8.0` 的 L2 模长上限；③ MoE 专家门控压在 **`mlp_gate_softcap: 4.0`**、上投影压在 **`25.0`**；④ 最终词表输出再套一道 **`30.0`** 的 $\tanh$ 软截断。
 
 　　更反常规的是，它的文本主干里**完全取消了传统的 RoPE 旋转位置编码**！词序感知全靠每层 **4 组核宽 `K=4` 的 FP32 因果一维短卷积**（`k_sconv, v_sconv, attn_sconv, mlp_sconv`）外加 **16 维输入条件相对位置偏置（`d_rel: 16, rel_extent: 1024`）**。配合预训练第一天起就跑在 **20 层 NVFP4（Group 16 双级缩放）+ 4 层 MXFP8（Group 32）**上的原生低位权重，主包精确体积定格在 **19.53 GB（19,526,019,168 字节）**。
 
-![底层核函数｜零 RoPE 短卷积、1024 相对偏置与禁用标准 FlashAttn](/obsidian-assets/inkling-looped-moe-architecture/image-sconv-code-5dbc3137e2.png)
+![底层核函数｜零 RoPE 短卷积、1024 相对偏置与禁用标准 FlashAttn](/obsidian-assets/inkling-looped-moe-architecture/image-sconv-code-5dbc3137e2.webp)
 
 ## 甜点区真香：四出口马尔可夫草稿头、双归一化玄机与 102.4 tok/s 狂飙
 
@@ -66,13 +66,13 @@ legacy_paths: []
 
 　　它附带的 **0.64 GB 多词元预测草稿头（`mtp.safetensors`）** 跳出了普通单层线性头局限，专门专门挂载在第 **`5、23、41、48`** 四个全局逻辑出口上（分别对应前奏末、第 1 圈末、第 3 圈末与尾声末），用 3 层混合解码块加 **`markov_rank: 256` 的循环隐藏态头**一次性并行连猜 **8 个词元（`block_size: 8`）**！
 
-![运行时源码｜MTP 双重归一化（87% vs 58%）与 40×40 视觉空间折叠](/obsidian-assets/inkling-looped-moe-architecture/image-mtp-vis-code-f8b8d38ecc.png)
+![运行时源码｜MTP 双重归一化（87% vs 58%）与 40×40 视觉空间折叠](/obsidian-assets/inkling-looped-moe-architecture/image-mtp-vis-code-f8b8d38ecc.webp)
 
 　　看上面左侧 `inkling_vlm_runtime.py` 第 `27–30` 行注释还藏着一个极易踩坑的引擎实现细节：草稿头的词嵌入必须经过 `block.embed_norm(backbone.embed_norm(embed(ids)))` **双重 RMSNorm**，如果推理框架漏掉一层直接喂原始嵌入，第 0 层草稿一致率会当场从 **`87%` 暴跌到 `58%`**！一旦把双归一化和有状态窗口对齐，投机加速立刻火力全开：
 
-![官方实测榜｜Strata 循环算子跨硬件单流吞吐对比（RTX 5090 达 250.3 tok/s）](/obsidian-assets/inkling-looped-moe-architecture/image-strata-speed-9aeb8814fd.png)
+![官方实测榜｜Strata 循环算子跨硬件单流吞吐对比（RTX 5090 达 250.3 tok/s）](/obsidian-assets/inkling-looped-moe-architecture/image-strata-speed-9aeb8814fd.webp)
 
-![本机一手实测图｜Apple M5 Pro 64GB 六引擎解码速度与常驻物理内存对比](/obsidian-assets/inkling-looped-moe-architecture/image-m5-speed-rss-aac0b1a9cc.png)
+![本机一手实测图｜Apple M5 Pro 64GB 六引擎解码速度与常驻物理内存对比](/obsidian-assets/inkling-looped-moe-architecture/image-m5-speed-rss-aac0b1a9cc.webp)
 
 | 推理引擎与档位（Apple M5 Pro 64GB） | 冷启动 | 峰值物理内存 | 代码重写吞吐 | edit_file 耗时 | T5 逻辑题 / 长文首字 |
 | --- | --- | --- | --- | --- | --- |
@@ -98,13 +98,13 @@ legacy_paths: []
 
 　　更隐蔽的是注意力视野：24 层里有 **20 层被锁死在 `1024` 窄滑窗**，仅剩第 `5、11、17、23` 四层全局注意力；而看 `language.py` Metal 核函数第 `132` 行，就连这 4 层全局层的相对位置偏置跨度 `REL_EXTENT` 也只有 **1024 词**——超过 1024 词距偏置直接归零，并且因为自定义偏置矩阵设了 `_supports_flash_attn = False`，未专门适配内核的框架跑长文极易失速丢约束。
 
-![本机一手原片｜T9 控制台“离线优先→高线优先”细字误读原片与 T10 暖前缀缓存](/obsidian-assets/inkling-looped-moe-architecture/image-t9-ocr-fail-f58d80aee6.png)
+![本机一手原片｜T9 控制台“离线优先→高线优先”细字误读原片与 T10 暖前缀缓存](/obsidian-assets/inkling-looped-moe-architecture/image-t9-ocr-fail-f58d80aee6.webp)
 
-![源码取证｜chat_template 默认 0.9 暗雷与 visit_caches 48 次访问缓冲](/obsidian-assets/inkling-looped-moe-architecture/image-cache-jinja-code-e3ea2feaea.png)
+![源码取证｜chat_template 默认 0.9 暗雷与 visit_caches 48 次访问缓冲](/obsidian-assets/inkling-looped-moe-architecture/image-cache-jinja-code-e3ea2feaea.webp)
 
 ![论文一手原图｜Geiping 隐空间递归 PCA 闭合极限环轨迹（arXiv:2502.05171）](/obsidian-assets/inkling-looped-moe-architecture/image-geiping-orbit-05e3107c6e.png)
 
-![官方一手原图｜Figure 10 思维链可控性随长度跨越 1K–10K 词元断崖下跌](/obsidian-assets/inkling-looped-moe-architecture/image-tm-cot-ctrl-e8d59db982.png)
+![官方一手原图｜Figure 10 思维链可控性随长度跨越 1K–10K 词元断崖下跌](/obsidian-assets/inkling-looped-moe-architecture/image-tm-cot-ctrl-e8d59db982.webp)
 
 　　**病根三：64 维重置瓶颈 + 40 次滑窗跨千词“失忆” + `chat_template` 默认 `0.9` 暗雷 = 28,672 词脑腐死循环。** 这段机制最让人拍案叫绝：遇到五芯片互测真伪这种正反条件完全对称的陷阱题时，每圈重置回前奏并挤过 `64` 维窄门控，微弱的破局信号瞬间被压扁，隐向量滑入动力系统闭合**极限环吸引子**。哪怕尾声层在 `<think>` 里已经清醒写出“等等，我在重复自己，立刻给答案”，一旦思考长度跨过 `1,024` 个词，**48 次访问里有 40 次滑窗访问根本看不见一千词之前的自我警告**，眼里只剩最近一千词的复读节拍，当场把下一个词重新吸回死胡同！
 
@@ -122,7 +122,7 @@ legacy_paths: []
 
 ![论文一手原图｜KAIST 与 Google 松弛递归逐圈专属 LoRA（arXiv:2410.20672）](/obsidian-assets/inkling-looped-moe-architecture/image-paper-relaxed-2b00c331cf.png)
 
-![官方一手架构图｜GLM-5.4 阻尼门控与双库跨圈稀疏 KV 缓存共享](/obsidian-assets/inkling-looped-moe-architecture/image-glm54-arch-e97a0c483d.png)
+![官方一手架构图｜GLM-5.4 阻尼门控与双库跨圈稀疏 KV 缓存共享](/obsidian-assets/inkling-looped-moe-architecture/image-glm54-arch-e97a0c483d.webp)
 
 - **解锁 `config.json` 第 72 行预埋的 `is_varloop: true` + 隐状态余弦熔断器**：开启词元级可变循环后，括号、缩进等简单词跑 **1 圈早退放行**（平均吞吐再涨 40%+），硬核数学题自动深转 **6～8 圈**；同时加装圈间隐向量余弦相似度检测（$\cos(h^{(p)}, h^{(p-1)}) > 0.995$），一旦重合度超标立即强制跳出并自动下调 `reasoning_effort`，从物理根源终结 2.8 万词死循环。
 - **挂载 35 MB 圈次专属低秩 LoRA（松弛递归 Transformer，arXiv:2410.20672）**：KAIST 与 Google 已证实，保持主干 **98% 的 NVFP4 专家权重共享**，仅给第 1、2、3 圈分别挂上约 **35 MB 的圈次专属 Rank-16 LoRA 与独立 RMSNorm 缩放系数**，即可让第 1 圈专心粗读上下文、第 2 圈反证挑刺、第 3 圈收敛定稿，以不到 2% 体积代价彻底打破同权重对称死锁。

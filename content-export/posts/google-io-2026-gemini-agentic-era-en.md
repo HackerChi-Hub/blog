@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: google-io-2026-gemini-agentic-era
 translation_source: machine
-source_sha256: 3604734c952c4644
+source_sha256: 7320d1baf784b7e7
 date: 2026-06-10
 updated: 2026-11-13
 summary: "From \"answering questions\" to \"doing things for you,\" Google is betting $180 billion on a full-stack Agent ecosystem. Managed agents, proactive workflows, Gemini Spark 24/7 backend agents—an in-depth look at I/O 2026 — all major releases."
@@ -91,7 +91,7 @@ Omni was the most visually striking release of this I/O. It is a native multimod
 
 —— Oriol Vinyals, Vice President of Google DeepMind, Co-Head of Gemini
 
-![Gemini Omni Multimodal Capability Demonstration · Source: Google I/O 2026](https://hyphentech.top/obsidian-assets/google-io-2026-gemini-agentic-era/image-02-42bdb9fab1.png)
+![Gemini Omni Multimodal Capability Demonstration · Source: Google I/O 2026](https://hyphentech.top/obsidian-assets/google-io-2026-gemini-agentic-era/image-02-42bdb9fab1.webp)
 
 #### Gemini Spark — your 24/7 backend AI butler
 
@@ -118,7 +118,7 @@ The core conceptual shift at Google I/O 2026 is summed up in one word: **Proacti
 
 In the traditional mode, you have to proactively ask the AI: "Help me summarize today's email." In the Agentic mode, the AI will **continuously monitor→ proactively identify issues→ autonomously execute tasks→ report results**. You don't need to call it; it will keep an eye on you from the backend.
 
-![From Passive Chatting to Active Execution — The Paradigm Shift for AI Agents](https://hyphentech.top/obsidian-assets/google-io-2026-gemini-agentic-era/image-04-e88f640ddf.png)
+![From Passive Chatting to Active Execution — The Paradigm Shift for AI Agents](https://hyphentech.top/obsidian-assets/google-io-2026-gemini-agentic-era/image-04-e88f640ddf.webp)
 
 | Proactive workflow | Description |
 | --- | --- |
@@ -169,7 +169,7 @@ If Antigravity is a developer tool, then **Managed Agents** is the underlying in
 
 Each Agent runs in an independent sandboxed Linux container, supports cross-session state maintenance, multi-tool calls (code execution, API calls, file operations), and has a built-in enterprise-grade secure sandbox. Developers can deploy executable data analytics agents with a single call via the Gemini API, without needing to build their own infrastructure.
 
-![Google's Agent ecosystem full-stack architecture · Source: Google I/O 2026](https://hyphentech.top/obsidian-assets/google-io-2026-gemini-agentic-era/image-05-ef37b8caa0.png)
+![Google's Agent ecosystem full-stack architecture · Source: Google I/O 2026](https://hyphentech.top/obsidian-assets/google-io-2026-gemini-agentic-era/image-05-ef37b8caa0.webp)
 
 ### Three Kingdoms Kill: Google vs OpenAI vs Anthropic
 
@@ -186,7 +186,7 @@ The AI competition landscape in 2026 can be clearly seen in a single table showi
 
 ※ Compiled based on the latest information as of June 2026
 
-![The Competitive Landscape of the Three AI Giants in 2026](https://hyphentech.top/obsidian-assets/google-io-2026-gemini-agentic-era/image-06-efe52493f1.png)
+![The Competitive Landscape of the Three AI Giants in 2026](https://hyphentech.top/obsidian-assets/google-io-2026-gemini-agentic-era/image-06-efe52493f1.webp)
 
 Everyone is a product manager's analysis is incisive: **Google's moat has never been models, but search distribution and AI Overviews.** **Google's differentiating advantage lies in **the trinity of channel, device, and enterprise entry point**: Search AI Overview covers 2.5 billion MAU, Android devices + AR glasses (mass-produced with Samsung), and Workspace enterprise entry.
 

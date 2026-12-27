@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: understand-ai-09-reasoning
 translation_source: machine
-source_sha256: a3ec02ab9b405eba
+source_sha256: 5078618b9eb802c9
 date: 2026-10-05
 updated: 2026-11-01
 summary: "It's easy to lose middle numbers in mental arithmetic, but vertical math is more reliable. The model also learned to leave a draft first, but waiting a few seconds for the same problem means you get the correct answer or a longer incorrect explanation."
@@ -52,7 +52,7 @@ Comparing by decimal, 9.9 is 9.90, which is greater than 9.11; by software versi
 
 Then look at another question: "When I was 6, my sister was half my age. Now I'm 70, how old is my sister?" This time, both models were answered correctly (67). But the time I started thinking, it still took 7 times longer and I wrote 384 more tokens of draft.
 
-![Principle Illustration](https://hyphentech.top/obsidian-assets/understand-ai-09-reasoning/image-original-1-e3f014def1.png)
+![Principle Illustration](https://hyphentech.top/obsidian-assets/understand-ai-09-reasoning/image-original-1-e3f014def1.webp)
 
 Two questions and four old answers show a very intuitive trade-off: thinking might change the answer, but it also changes the waiting and generation overhead. Four records are insufficient to estimate reliability, and you can't deduce "the switch is right as soon as you flip it."
 
@@ -117,7 +117,7 @@ The official R1 isn't just a simple renaming of Zero. The official training proc
 
 R1-Zero trains with rewards such as verifiable correctness and formatting. You can think of it as feedback that scores results and rules—not just the teacher checking the last line and ignoring everything else.
 
-![Principle Illustration](https://hyphentech.top/obsidian-assets/understand-ai-09-reasoning/image-original-2-69605dfdfa.png)
+![Principle Illustration](https://hyphentech.top/obsidian-assets/understand-ai-09-reasoning/image-original-2-69605dfdfa.webp)
 
 If certain checks, recalculations, and splits are rewarded more frequently, training may increase the likelihood of these behaviors occurring. It requires a large number of candidates, evaluations, and parameter optimizations, not just mastering general thinking out of thin air after getting it right on the first try.
 
@@ -160,7 +160,7 @@ Also, pay attention to differences in question types. If facts are outdated, eve
 
 So I prefer to ask first: which step is most likely to go wrong, and what kind of evidence can detect it? Then decide on the budget. When comparing models, separate the initial word wait, thought length, tool time, and final correctness. One correct answer is worth keeping, but to make it evidence of stable capability, it needs to be repeated and covered.
 
-![meme](https://hyphentech.top/obsidian-assets/understand-ai-09-reasoning/image-meme-6a2da90e67.png)
+![meme](https://hyphentech.top/obsidian-assets/understand-ai-09-reasoning/image-meme-6a2da90e67.webp)
 
 ## Flip the switch with your own hands
 

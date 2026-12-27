@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: free-api-text-trial-directory-20261102
 translation_source: machine
-source_sha256: 27e47b44cec2e46a
+source_sha256: 0f90d4e82c63ea65
 date: 2026-11-03
 updated: 2026-11-13
 summary: "Classification and organization of new employee bonuses, evaluation keys, and expiration conditions."
@@ -78,7 +78,7 @@ Real-name registration required; Only Beijing region and universal Key; On Octob
 
 Official portal: [View Information](https://help.aliyun.com/zh/model-studio/new-free-quota).
 
-![Bailian Current Model Newcomer Quota Official Information](https://hyphentech.top/obsidian-assets/free-api-text-trial-directory-20261102/image-aliyun-policy-3a45a5a5ec.png)
+![Bailian Current Model Newcomer Quota Official Information](https://hyphentech.top/obsidian-assets/free-api-text-trial-directory-20261102/image-aliyun-policy-3a45a5a5ec.webp)
 
 ### Volcano Ark Newbie Reasoning Trial (To Be Tested)
 

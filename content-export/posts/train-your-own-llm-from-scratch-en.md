@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: train-your-own-llm-from-scratch
 translation_source: machine
-source_sha256: b42dbfe0659cd2ec
+source_sha256: bc4a7ba89def09dc
 date: 2026-12-25
 updated: 2026-12-27
 summary: "The M5 Pro laptop ran three sets of real machine training: 199 lines of pure Python word creation, 7 minutes of training on a 12.23 million parameter \"Three Kingdoms\" small model, 3 minutes 37 seconds with 3.53GB of memory for LoRA fine-tuning, breaking through three hard walls worth hundreds of millions and a 0.18% personal cutoff."
@@ -35,9 +35,9 @@ article_type: "article"
 
 　　Stripping the large model of mystery, there are only three steps to load text into the graphics card: first, pass through about 20 core logic `BPE` subword splitters to integer numbers—in hands-on tests with OpenAI's `o200k` word splitter, you'll see that the English `strawberry` is directly split into three integer blocks: `st`, `raw`, and `berry` (not 10 independent letters at all, which is exactly the root cause of the old large model's errors in several `r`); Next, the lookup word vector table becomes a high-dimensional coordinate, and finally fed into the 2017 Transformer self-attention layer, where the `Query / Key / Value` dot product calculates the probability distribution for the next word.
 
-![tiktoken_bpe](https://hyphentech.top/obsidian-assets/train-your-own-llm-from-scratch/image-tiktoken-bpe-bc708aea43.png)
+![tiktoken_bpe](https://hyphentech.top/obsidian-assets/train-your-own-llm-from-scratch/image-tiktoken-bpe-bc708aea43.webp)
 
-![attn_vis](https://hyphentech.top/obsidian-assets/train-your-own-llm-from-scratch/image-attn-vis-6fcf06f37f.png)
+![attn_vis](https://hyphentech.top/obsidian-assets/train-your-own-llm-from-scratch/image-attn-vis-6fcf06f37f.webp)
 
 　　Just how concise is this math system? I first ran the first set of experiments on a single-core CPU—Karpathy with only **199 lines of pure Python** (without PyTorch or even NumPy), handwritten `microgpt`:`4,192` parameter input into 32,000 personal names, ran 1,000 steps in just **`97` seconds**, and the error loss dropped from randomly guessed `3.36` to `2.06`, and I came up with new names like `karia`, `alerin`, etc.
 
@@ -57,7 +57,7 @@ article_type: "article"
 
 　　Applying the local tested `1.79 TFLOPS` throughput into DeepMind's famous **Chinchilla `1:20` golden scaling law** (training word numbers at least 20 times the number of parameters) becomes clear: training an entry-level 7B model requires feeding 140 billion words from zero training, this laptop will run day and night for **104 years** (pushing to FP16 limit for 13 years); To replicate 405B's Llama 3 (15 trillion words), you have to plug in from **670,000 years ago in the Paleolithic era** to today. And once scaled up, it would immediately crash into three invisible physical walls of a single card:
 
-![chinchilla_law](https://hyphentech.top/obsidian-assets/train-your-own-llm-from-scratch/image-chinchilla-law-c02df27679.png)
+![chinchilla_law](https://hyphentech.top/obsidian-assets/train-your-own-llm-from-scratch/image-chinchilla-law-c02df27679.webp)
 
 | Three hard walls worth hundreds of millions of yuan | Core physical/engineering bottlenecks | Authoritative papers provide direct measured data |
 | --- | --- | --- |
@@ -65,7 +65,7 @@ article_type: "article"
 | (2) VRAM 8x expansion wall | Backpropagation requires the gradient + FP32 principal weights and Adam's first- and second-order momentum | The 7.5B FP16 model weighs only 15GB, and the full-parameter training memory skyrockets eightfold to 120GB |
 | (3) Ten-thousand Card Chain Failure Wall | Bad cards every few hours + dirty characters trigger gradient explosions + silent miscalculations | Llama 3 ran 16,000 H100 cards and crashed 419 times in 54 days (averaging crashes every 3 hours). |
 
-![llama3_faults](https://hyphentech.top/obsidian-assets/train-your-own-llm-from-scratch/image-llama3-faults-377012663c.png)
+![llama3_faults](https://hyphentech.top/obsidian-assets/train-your-own-llm-from-scratch/image-llama3-faults-377012663c.webp)
 
 　　Opening the operations and maintenance grievance sheet on page 13 of the Llama 3 paper: 16,000 H100 cards ran continuously for 54 days, GPU failures **148 times**, HBM3 high-bandwidth VRAM **72 times**, and even **6 instances** of floating-point errors without errors "silent data corruption"; AllenAI's fully open-source `OLMo 2` even triggered a gradient ECG explosion due to a string of repeated `255` garbled text mixed into the corpus. Epoch AI's breakdown of cutting-edge bills revealed that electricity costs actually only account for **2%~6%** of total costs. What really consumed over 100 million dollars were **47%~67% of 100K hardware depreciation** and **29%~49% of top troubleshooting teams**.
 

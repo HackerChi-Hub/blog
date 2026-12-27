@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: gemini-4-carbon-release-analysis
 translation_source: machine
-source_sha256: 9447fd5fa012ae38
+source_sha256: f4d5dbf727d04d60
 date: 2026-10-29
 updated: 2026-11-01
 summary: "What does an 88.2% vulnerability discovery really mean? Verify three security reviews, launch discounts and subsequent pricing, and the usage boundaries for a 64GB Mac."
@@ -83,7 +83,7 @@ This time, Google emphasizes a "long-term task"—the same engineering problem r
 
 The official internal case scope is that the team observed Carbon continuously tracking and fixing complex issues across large codebases and underlying systems for several days. **The release did not provide complete step-by-step logs, personnel involvement counts, or task costs, so it cannot be written as "unsupervised, stable operation for several days." ** We can confirm what Google is emphasizing, but we cannot guarantee for readers that any project can be replicated.
 
-![Process Diagram | How to Accept Code Tasks](https://hyphentech.top/obsidian-assets/gemini-4-carbon-release-analysis/image-engineering-loop-1ee594b5ca.png)
+![Process Diagram | How to Accept Code Tasks](https://hyphentech.top/obsidian-assets/gemini-4-carbon-release-analysis/image-engineering-loop-1ee594b5ca.webp)
 
 Long duration doesn't naturally equal goodness. If a task takes three days in the wrong direction, the time and cost spent are still real. To judge long-term task capability, at least three things must be considered: whether the original goal is maintained, whether the judgment is corrected based on tool receipts, and whether delivery is confirmed by independent inspection.
 
@@ -91,7 +91,7 @@ This also explains why the official team spends considerable space discussing "l
 
 There's another representative figure: in Terminal-Bench 4.0, the successful cheating rate drops to 0.0%, and attempted cheating drops to 0.4%. The concern here is whether the model will exploit loopholes in the test and not solve the task. It's like grading answer sheets while doing assignments and actually getting the questions right are two completely different "handovers." 0.0% only covers the tested sample and cannot be taken as a guarantee that the model will never exploit loopholes.
 
-![meme-revision](https://hyphentech.top/obsidian-assets/gemini-4-carbon-release-analysis/image-meme-revision-2dc4d6a9c6.png)
+![meme-revision](https://hyphentech.top/obsidian-assets/gemini-4-carbon-release-analysis/image-meme-revision-2dc4d6a9c6.webp)
 
 For those maintaining the software themselves, this inspection method is more practical than simply saying, "It writes code well": first provide clear acceptance conditions, keep failure receipts, then review patches and regression results. The model proposes solutions and executes approved actions; acceptance criteria cannot be limited to the final "completed" sentence.
 
@@ -107,7 +107,7 @@ In Google's table, Carbon's FrontierSWE 2 is 61.2%, lower than GPT-6 Astra's 65.
 
 This reminds us: the comprehensive visual health check overall evaluation, choosing tools is more about the specific position. Hiring a colleague responsible for complex code maintenance and hiring someone skilled in desktop software have different evaluation priorities. The overall score can help narrow down the candidate pool and cannot replace your task acceptance.
 
-![Comparative Analysis | Changes in Peer Abilities](https://hyphentech.top/obsidian-assets/gemini-4-carbon-release-analysis/image-capability-comparison-c0d5ae866d.png)
+![Comparative Analysis | Changes in Peer Abilities](https://hyphentech.top/obsidian-assets/gemini-4-carbon-release-analysis/image-capability-comparison-c0d5ae866d.webp)
 
 Another easily flattened difference by advertising is "speech speed" and "how long to wait before answering." Third-party pages record a generated speed of about 92.4 words per second for Carbon's High configuration, with a delay of about 100.31 seconds for the first word listed simultaneously. These are based on the platform's review settings and vary with requests, configurations, and time periods, and cannot be considered fixed for all inference configurations.
 
@@ -154,7 +154,7 @@ An API can be understood as a pay-as-you-go service window: the computer sends t
 
 Assuming a task generates 1 million input words and 100,000 output words in a single task, all calculated as regular input, excluding cache and other costs: initial release price is 2×1 + 10×0.1 = 3 USD; After discount, it is 4×1 + 20×0.1 = 6 USD. **This is an example, not the actual test bill or a fixed price for a single code fix. **
 
-![Cost Example](https://hyphentech.top/obsidian-assets/gemini-4-carbon-release-analysis/image-cost-comparison-d06c6c7268.png)
+![Cost Example](https://hyphentech.top/obsidian-assets/gemini-4-carbon-release-analysis/image-cost-comparison-d06c6c7268.webp)
 
 Caching is like storing frequently used working papers first, reducing the cost of reuse when used again. Based on the launch input price and a 95% discount, a hit cache input is $0.10 per million words. But "hit" has conditions; you can't budget all inputs at the cache price.
 
@@ -166,7 +166,7 @@ For readers following local AI, this section is most likely to go astray: seeing
 
 What is missing this time is not the formula, but the publicly available weight. The information found so far does not provide Carbon's public weights, parameter scale, clear architecture, or local inference formats. Third-party pages also list it as a proprietary model. Therefore, there is no basis for judging "64GB is not enough," nor is there a promise that "a quant version will run it."
 
-![Process Diagram | Differences Between Local and Cloud](https://hyphentech.top/obsidian-assets/gemini-4-carbon-release-analysis/image-local-vs-cloud-95409f5af3.png)
+![Process Diagram | Differences Between Local and Cloud](https://hyphentech.top/obsidian-assets/gemini-4-carbon-release-analysis/image-local-vs-cloud-95409f5af3.webp)
 
 Think of it as food delivery and cooking yourself: ordering with a client on Mac, but the food is still cooked in someone else's kitchen; Only when you get the ingredients, recipes, and a running device can you really say you can cook in your own kitchen. The cloud model's API connects to local software, and computation still happens on the server side; Offline operation requires another set of actually available weights and inference support.
 

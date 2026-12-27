@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: localbrain-ltx25-video
 translation_source: machine
-source_sha256: 19c52265b8b229cd
+source_sha256: 284dffe580e49639
 date: 2026-09-30
 updated: 2026-11-13
 summary: "LocalBrain 1.4.8 connects to the second local video engine, LTX-2.5: Write a quoted line, and the person in the screen will say it. On a 64GB M5 Pro, 1024×576 in 4 seconds takes about 2 minutes, peak at 25GB; the default running parameter is originally 54GB; 43.4GB weight is directly connected to ModelScope domestically, with one-click download from the discovery page."
@@ -85,7 +85,7 @@ It also has some very obvious flaws. The 10-second puppy chasing bubbles, the ba
 
 Back to the 54 GB at the beginning.
 
-![Five running configurations for the same 4-second video: default runtime 54.0 GB, LocalBrain bridge layer 25.3 GB, all 121~128 seconds](https://hyphentech.top/obsidian-assets/localbrain-ltx25-video/image-memory-peaks-9430914a94.png)
+![Five running configurations for the same 4-second video: default runtime 54.0 GB, LocalBrain bridge layer 25.3 GB, all 121~128 seconds](https://hyphentech.top/obsidian-assets/localbrain-ltx25-video/image-memory-peaks-9430914a94.webp)
 
 During runtime, I use MLX memory every 0.25 seconds. After aligning in stages, I found that the maximum actual usage is only 21.5 GiB, with the remaining thirty-plus GB saved by two things:
 
@@ -153,9 +153,9 @@ As for why now: Lightricks released LTX-2.5 open authority in August, while also
 
 Step 4: Find the LTX-2.5 Distilled Version · 8bit in the "Discover" section. After speed testing, select ModelScope domestically and download 43.4 GB. Then select it as a video model in the settings. The first time you start, LocalBrain will automatically install its runtime, about 404 MB. Finally, write a prompt in the dialog under "Tools → Video Generation," or click a template first.
 
-![Discovery page: LTX-2.5 Distilled Edition · 8bit, download about 43.4 GB, minimum unified memory 32 GB, recommended 48 GB; For domestic use, choose ModelScope direct connection](https://hyphentech.top/obsidian-assets/localbrain-ltx25-video/image-discover-ltx25-3fca2afffc.png)
+![Discovery page: LTX-2.5 Distilled Edition · 8bit, download about 43.4 GB, minimum unified memory 32 GB, recommended 48 GB; For domestic use, choose ModelScope direct connection](https://hyphentech.top/obsidian-assets/localbrain-ltx25-video/image-discover-ltx25-3fca2afffc.webp)
 
-![Video Generation Panel: After selecting LTX-2.5, the duration can be extended to 30 seconds; over 10 seconds it automatically relays; Estimated to accumulate by segment](https://hyphentech.top/obsidian-assets/localbrain-ltx25-video/image-video-panel-ltx25-f1b8294539.png)
+![Video Generation Panel: After selecting LTX-2.5, the duration can be extended to 30 seconds; over 10 seconds it automatically relays; Estimated to accumulate by segment](https://hyphentech.top/obsidian-assets/localbrain-ltx25-video/image-video-panel-ltx25-f1b8294539.webp)
 
 If you have an Apple Silicon over 64 GB, want people in your video to speak according to your lines, but don't want to upload your footage to the cloud, it's worth installing. If you only have 32 GB, or want consistency in reference images or 2K production, don't rush to get involved: I haven't tested the former, and the latter two can't be done with the LTX-2.5 version. My suggestion is to use a template to run a 3-second video, see if the speed and sound are satisfactory, then drag it further.
 

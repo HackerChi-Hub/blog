@@ -27,7 +27,7 @@ legacy_paths: []
 
 > 结论先说：它很适合列入 LocalBrain 的轻量候选，但这篇不做本机推理，也不提前宣布已经支持。
 
-![MiniCPM5-2B 官方模型卡：模型定位、许可证、工具调用与端侧标签可直接核对](/obsidian-assets/minicpm5-2b-localbrain/image-official-card-985403ad2f.png)
+![MiniCPM5-2B 官方模型卡：模型定位、许可证、工具调用与端侧标签可直接核对](/obsidian-assets/minicpm5-2b-localbrain/image-official-card-985403ad2f.webp)
 
 ## 🎯 ▍为什么现在押 2B：大模型在云上，小模型抢设备入口
 
@@ -41,7 +41,7 @@ MiniCPM5-2B 是一个 42 层的稠密模型，hidden size 2048，16 个查询头
 
 架构是标准的 `LlamaForCausalLM`，Apache-2.0 开源。这个组合没有 512 个专家、万亿参数那种发布会冲击力，却有另一种工程上的舒服：成熟运行时更容易理解它。
 
-![MiniCPM5-2B 的参数、上下文和官方本地格式；体积来自官方仓库文件](/obsidian-assets/minicpm5-2b-localbrain/image-facts-bad2493c95.png)
+![MiniCPM5-2B 的参数、上下文和官方本地格式；体积来自官方仓库文件](/obsidian-assets/minicpm5-2b-localbrain/image-facts-bad2493c95.webp)
 
 更重要的是交付方式。早在第一轮开源大模型热潮里，常见剧本是官方只扔一个 BF16 仓库，再让社区慢慢补格式；OpenBMB 这次同步给出 GGUF、MLX 4bit、GPTQ、DSpark 和 LiteRT-LM。
 
@@ -63,7 +63,7 @@ MiniCPM5-2B 是一个 42 层的稠密模型，hidden size 2048，16 个查询头
 
 按 42 层、2 个 KV 头和 128 head dimension 做理论估算，BF16 KV 每个 token 约 43,008 bytes；如果真把 131,072 上下文吃满，仅 KV 就约 **5.25GiB**，q8 则约 **2.63GiB**。
 
-![权重体积只是入场券；聊天模板、工具协议与长上下文缓存才决定能否常驻](/obsidian-assets/minicpm5-2b-localbrain/image-runtime-fit-49e3eb6020.png)
+![权重体积只是入场券；聊天模板、工具协议与长上下文缓存才决定能否常驻](/obsidian-assets/minicpm5-2b-localbrain/image-runtime-fit-49e3eb6020.webp)
 
 这还是纸面估算，不含运行时缓冲、系统占用、输入内容处理和并发请求。好消息是，即使把这些都算进去，它仍远低于 27B、35B 模型的内存门槛；坏消息是，不能拿 1.42GB 这个下载体积承诺“任何机器都能跑满 13 万”。
 

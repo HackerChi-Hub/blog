@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: gemini-argon-google-flow-experience
 translation_source: machine
-source_sha256: d5023df009d2b972
+source_sha256: db2d985a3a79c58b
 date: 2026-10-17
 updated: 2026-11-15
 summary: "From three real game projects to Google Flow's materials, modifications, and creative tools: not just the models, but also how ordinary people can turn ideas into works."
@@ -65,7 +65,7 @@ Let's start with the most intuitive project.
 
 Night, rain lines, intersections, vehicles, glowing mission areas, and mini-maps are all on one webpage. On the left, it tells you to go to the warehouse to get the data box; on the right, it shows the wanted status; below it are durability and collision counts.
 
-![Review Photos | Neon City](https://hyphentech.top/obsidian-assets/gemini-argon-google-flow-experience/game-city-actual.png)
+![Review Photos | Neon City](https://hyphentech.top/obsidian-assets/gemini-argon-google-flow-experience/game-city-actual.webp)
 
 The original theme of this project was not just about "being able to drive a car." It required vehicles to have routes, pedestrian activity, road connectivity, and changing task phases, and to integrate pursuit, road closure, and route selection into the same city.
 
@@ -77,7 +77,7 @@ The "status" often mentioned in programs is very specific here: goods not picked
 
 If the car shows loading successful before approaching the warehouse, or the task still asks you to pick up after handing over, no matter how beautiful the visuals are, it won't save the logic. Screenshots can prove the scene and interface have appeared, but they can't prove you can complete the entire task.
 
-![Review Photos | Operation Guide](https://hyphentech.top/obsidian-assets/gemini-argon-google-flow-experience/game-city-help-actual.png)
+![Review Photos | Operation Guide](https://hyphentech.top/obsidian-assets/gemini-argon-google-flow-experience/game-city-help-actual.webp)
 
 When you actually open the help panel, you can see receiving, submitting, resetting, mini-map, and debug entry. It tells us how to check the item, but the panel says a certain function, so you still have to go back to the game to verify it step by step.
 
@@ -93,7 +93,7 @@ The second project takes a different approach.
 
 The scene shifts from a dark city to a lighter floating island, with characters standing in a courtyard. The goal is to approach the resonance platform and use the low drum to awaken the stone pillars. The interface lists three sounds in progress: stone drum, piano sound, and wind chimes.
 
-![Review Photos | Echo Creator](https://hyphentech.top/obsidian-assets/gemini-argon-google-flow-experience/game-echo-actual.png)
+![Review Photos | Echo Creator](https://hyphentech.top/obsidian-assets/gemini-argon-google-flow-experience/game-echo-actual.webp)
 
 The design in the title is quite clever: the low drum is responsible for the stone pillars, the piano sound is for the light bridge, and the wind chimes are for the airflow. The sound is not just background music, but the way players interact with the environment.
 
@@ -121,9 +121,9 @@ In other words, changing gravity shouldn't just mean swapping `-Y` for another m
 
 This basic review actually confirmed a one-step interaction: after starting the game, pressing `E` changed the interface from "Ground Pending Pickup" to "Carrying Delivery," and the task prompt changed to "Carrying a package and setting out for the Garden district."
 
-![Review Photos | Gravity Courier](https://hyphentech.top/obsidian-assets/gemini-argon-google-flow-experience/game-gravity-picked-actual.png)
+![Review Photos | Gravity Courier](https://hyphentech.top/obsidian-assets/gemini-argon-google-flow-experience/game-gravity-picked-actual.webp)
 
-![Review Photos | Before Pickup](https://hyphentech.top/obsidian-assets/gemini-argon-google-flow-experience/game-gravity-actual.png)
+![Review Photos | Before Pickup](https://hyphentech.top/obsidian-assets/gemini-argon-google-flow-experience/game-gravity-actual.webp)
 
 You can compare the two images with the package status and task prompt in the upper left corner to determine if the changes actually occur after pressing the button.
 
@@ -163,7 +163,7 @@ The first dish is beautifully stir-fried and worth celebrating. But if you chang
 
 This also explains why creators don't just look at how stunning the first generation is—they also care about whether other content can be preserved during revisions, whether the materials can be found, and whether the established characters and styles can continue to be used.
 
-![](https://hyphentech.top/obsidian-assets/gemini-argon-google-flow-experience/meme-revision.png)
+![](https://hyphentech.top/obsidian-assets/gemini-argon-google-flow-experience/meme-revision.webp)
 
 **What Flow found more valuable to me is treating these repetitive tasks as product issues, rather than forcing users to keep rewriting prompts. ** This judgment is based on its functional direction, not just how many minutes have been saved this time.
 
@@ -171,7 +171,7 @@ This also explains why creators don't just look at how stunning the first genera
 
 On September 23, Google introduced six more Flow tools created by creators. By organizing the list by purpose, you can see what tasks it is trying to cover: [Official Tool Introduction](https://blog.google/innovation-and-ai/models-and-research/google-labs/six-new-tools-built-by-creatives/)
 
-![Official Introduction | Flow Tools](https://hyphentech.top/obsidian-assets/gemini-argon-google-flow-experience/flow-official-actual.png)
+![Official Introduction | Flow Tools](https://hyphentech.top/obsidian-assets/gemini-argon-google-flow-experience/flow-official-actual.webp)
 
 | Tools | Officially introduced uses |
 | --- | --- |
@@ -186,13 +186,13 @@ These are official features, not the results of running through each one one thi
 
 Let's first look at two dynamic examples directly related to daily content production. The following are demos provided on the official page and are not generated from my account; The original demo did not have a soundtrack.
 
-![Official Demo | Subtitles](https://hyphentech.top/obsidian-assets/gemini-argon-google-flow-experience/flow-caption-poster.png)
+![Official Demo | Subtitles](https://hyphentech.top/obsidian-assets/gemini-argon-google-flow-experience/flow-caption-poster.webp)
 
 [Play official subtitle demonstration](https://hyphentech.top/obsidian-assets/gemini-argon-google-flow-experience/flow-caption-official.mp4)
 
 When looking at subtitle tools, it's important not only to recognize the text but also to see how the text appears with the image and whether the style remains consistent. When actually used in finished Chinese videos, I still separately check the character name, model name, punctuation, and punctuation; This official demonstration did not complete these checks for us.
 
-![Official Demo | Dynamic Collage](https://hyphentech.top/obsidian-assets/gemini-argon-google-flow-experience/flow-collage-poster.png)
+![Official Demo | Dynamic Collage](https://hyphentech.top/obsidian-assets/gemini-argon-google-flow-experience/flow-collage-poster.webp)
 
 [Play official dynamic collage demo](https://hyphentech.top/obsidian-assets/gemini-argon-google-flow-experience/flow-collage-official.mp4)
 
@@ -226,7 +226,7 @@ Suppose I want to make a 10-second mechanism animation for an article; this is j
 
 This isn't a unique secret to any product, but rather breaking down content creation into small, timely correction steps. Game prototypes are like this, and video creation is the same.
 
-![Process Diagram | From Idea to Work](https://hyphentech.top/obsidian-assets/gemini-argon-google-flow-experience/flow-workflow.png)
+![Process Diagram | From Idea to Work](https://hyphentech.top/obsidian-assets/gemini-argon-google-flow-experience/flow-workflow.webp)
 
 The usage cost should also be calculated according to this complete path. It's not just about "how much to generate per cycle," but also about failures, retrys, repeated modifications, rework after downloading, and whether it can actually enter the finished product. There is no corresponding account statement this time, so no seemingly precise but actually unfounded "whole period cost" is not reported.
 

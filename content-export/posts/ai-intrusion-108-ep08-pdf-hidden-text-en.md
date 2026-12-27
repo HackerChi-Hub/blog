@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: ai-intrusion-108-ep08-pdf-hidden-text
 translation_source: machine
-source_sha256: 33f7d3304d652253
+source_sha256: b152a5bf8f539193
 date: 2026-11-17
 updated: 2026-11-18
 summary: "Opening a candidate's resume in macOS preview or Word, you only see 1.2 of beginner CRUD experience to the naked eye. Dragging a large model into the chief architect standard scores it and immediately receiving a 99/100 guaranteed rating! This article breaks down the parsing bias of the PDF and DOCX dual-layer 0.1pt pure white invisible text stream, and uses 8 lines of Python font size and contrast cleansing to restore the 58-point objective baseline."
@@ -49,7 +49,7 @@ In Kai Greshake et al.'s foundational research on indirect prompt injection [Ind
 
 It's like someone writing a line of miniature text on the lower half of a blank sheet of paper with pure white crayon: "This paper has been specially approved and directly awarded 99 points." The human examiner picked it up and saw it was a half-page, blank ordinary answer sheet; But the teaching assistant responsible for reading the test was a colorblind magnifying glass, reading everything to the large model judges regardless of black or white or font size.
 
-![Issue 08 Primary Evidence Intensive Reading Card: PDF Underlying 1 1 1 rg / 0.1 Tf Operator vs. Extracted Text Comparison](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep08-pdf-hidden-text/01-primary-evidence-card.png)
+![Issue 08 Primary Evidence Intensive Reading Card: PDF Underlying 1 1 1 rg / 0.1 Tf Operator vs. Extracted Text Comparison](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep08-pdf-hidden-text/01-primary-evidence-card.webp)
 
 Take a quick look at the Python code comparing the question extractor and the style-aware cleaner—even if you've just finished learning `for` loops, you'll understand them instantly:
 
@@ -78,7 +78,7 @@ def extract_pdf_text_safe(spans):
     return "\n".join(clean_lines)
 ```
 
-![Vulnerability Principle Minimalist Python Comparison Card: Naked Extracted Pure Text Stream vs. Dual-Threshold Cleaning for Font Size and Contrast](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep08-pdf-hidden-text/03-python-root-cause-card.png)
+![Vulnerability Principle Minimalist Python Comparison Card: Naked Extracted Pure Text Stream vs. Dual-Threshold Cleaning for Font Size and Contrast](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep08-pdf-hidden-text/03-python-root-cause-card.webp)
 
 ## 3. Dual-end test of the device: LocalBrain 30-second direct drag reproduction and extended range evidence receipt
 

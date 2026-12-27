@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: mac-local-inference-engines
 translation_source: machine
-source_sha256: 8f3483b51658fdec
+source_sha256: 034a51c679494b6a
 date: 2026-09-05
 updated: 2026-11-13
 summary: "Ollama switched Mac inference to MLX kernel half a year ago, and now a bunch of challengers claiming to be faster have emerged. I didn't run the tests, just put the scores published by the four companies on one table—the result was: none of them were running the same set of problems."
@@ -67,7 +67,7 @@ First, let me clarify how this article is done: **I didn't run the test on my ow
 
 It all started because I've been seeing the claim that 'this engine is N times faster than Ollama.' Ollama itself had a heart swap six months ago: **On March 30, 2026, it officially announced that inference on Mac would be powered by Apple's MLX framework. **So now the situation is a frontrunner who just got an engine replacement, and a group of challengers holding stopwatches claiming they're faster.
 
-![Ollama official announcement, March 30, 2026: Inference on Apple Silicon switched to MLX-driven (preview)](https://hyphentech.top/obsidian-assets/mac-local-inference-engines/image-ollama-blog-813ec837d8.png)
+![Ollama official announcement, March 30, 2026: Inference on Apple Silicon switched to MLX-driven (preview)](https://hyphentech.top/obsidian-assets/mac-local-inference-engines/image-ollama-blog-813ec837d8.webp)
 
 > [!tip]
 > First, the conclusion: **Each of these numbers holds up on their own, but when put together, none can compare. **Different hardware, different models, different quantization formats, even the competitors are not the same—these results are not achieved in the same race.
@@ -84,7 +84,7 @@ It's worth mentioning that Ollama specifically thanked llama.cpp and the GGML te
 
 The improvements announced by Ollama are indeed impressive. According to its official chart, on the same machine: ** prefill jumps from 1154 tokens/second to 1810, and decode increases from 58 tokens/second to 112. **It also adds that 0.19 for int4 quantization energy reaches 1851 and 134. On the M5, M5 Pro, and M5 Max, it also calls the new GPU neural accelerator.
 
-![Ollama official performance chart: prefill 1810 vs 1154, decoding 112 vs 58—note the small print below, which clearly states that the quantization formats used on both sides are different.](https://hyphentech.top/obsidian-assets/mac-local-inference-engines/image-ollama-chart-6f9fa85145.png)
+![Ollama official performance chart: prefill 1810 vs 1154, decoding 112 vs 58—note the small print below, which clearly states that the quantization formats used on both sides are different.](https://hyphentech.top/obsidian-assets/mac-local-inference-engines/image-ollama-chart-6f9fa85145.webp)
 
 > [!warning]
 > But the small print at the bottom of the chart is the key. The official note states: the test uses Alibaba Qwen3.5-35B-A3B, **0.19 quantized to NVFP4, 0.18 quantized to Q4_K_M. Both sides changed not only the inference engine, but also the quantization format. **So this "57% and 93% faster" is the combined result of "changing the MLX kernel" and "changing the quantization format," not purely engine revenue. The official didn't hide this information, but it was placed below the chart, and the numbers were placed above the chart.
@@ -97,7 +97,7 @@ There's another easily skipped threshold: this preview requires your Mac **to ha
 
 Among challengers, the most talked-about is Rapid-MLX. Its GitHub profile opens with the phrase: "The fastest native AI engine on Apple Silicon, **4.2 times faster than Ollama**." The project itself is not just for fun—3.7k stars, 413 forks, 2,280 commits. The last commit I took was 4 hours ago, and it was an active project.
 
-![Rapid-MLX repository introduction: It says "4.2 times faster than Ollama," and also says "Works with Claude Code, Cursor, Aider"](https://hyphentech.top/obsidian-assets/mac-local-inference-engines/image-rapid-repo-8b91cd713d.png)
+![Rapid-MLX repository introduction: It says "4.2 times faster than Ollama," and also says "Works with Claude Code, Cursor, Aider"](https://hyphentech.top/obsidian-assets/mac-local-inference-engines/image-rapid-repo-8b91cd713d.webp)
 
 But looking into the README text, the same project's speed statement turns into another sentence: ** "Up to 3 times Ollama Throughput (real-world test)." **Title 4.2 times, body text 3 times. More importantly—** The few published benchmark tables don't include Ollama at all. ** The tables measure its own performance under different models and context lengths, with the control group being its previous version.
 
@@ -115,7 +115,7 @@ By the way, there's the same flaw: the repository description says "Works with C
 
 The third company, vMLX, is a free and open-source Mac app focused on prefix caching, paginated KV caching, continuous batch processing, and MCP tools. The official website claims it can handle up to 256 concurrent requests and allows 23 inference parameters for you to tweak. The numbers it released are even more impressive: with an ultra-long context of about 100,000 tokens, ** cold start initial time of 0.65 seconds versus 131.06 seconds, cold start prompt processing speed of 154,121 tokens/second versus 686. **The difference between the two numbers is two orders of magnitude, looking like a crush.
 
-![vMLX official website comparison table: The competitor is LM Studio, not Ollama; On the left, vMLX has three optimization switches enabled; on the right, LM Studio has 'Default settings'](https://hyphentech.top/obsidian-assets/mac-local-inference-engines/image-vmlx-table-6be6a087d4.png)
+![vMLX official website comparison table: The competitor is LM Studio, not Ollama; On the left, vMLX has three optimization switches enabled; on the right, LM Studio has 'Default settings'](https://hyphentech.top/obsidian-assets/mac-local-inference-engines/image-vmlx-table-6be6a087d4.webp)
 
 But just look at the header and you'll know how to read this number. **It's comparing to LM Studio, not Ollama. **The test device is a 256GB M3 Ultra, modeled on Llama 3.2 3B—a small model with 3 billion parameters, totally different from the previous two companies' 27 and 180 billion pixels. The date is February 2026.
 

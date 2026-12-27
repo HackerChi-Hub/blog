@@ -26,7 +26,7 @@ Jev 是 TypeSafe AI 9 月 15 日发布的模型，当天在 Hacker News 上开�
 
 你给它一段「状态」（一条工单、一段对话、一个 JSON 对象），再给一组带类型的问题，它**并行**把所有问题一次答完，每个答案都是预先定义好的类型，并且附一个概率。官方演示里最直观的是让它玩 DOOM——每秒约 10 次决策，往前、往左、开火还是躲，它不看画面只读游戏状态，一个字都不说。
 
-![官方发布博客里的对照表：左列是我们熟悉的语言模型，右列是它自称的新类别。截图取自 typesafe.ai 官方博客（2026-09-15）](/obsidian-assets/jev-system-one-model/image-compare-f094a5f890.png)
+![官方发布博客里的对照表：左列是我们熟悉的语言模型，右列是它自称的新类别。截图取自 typesafe.ai 官方博客（2026-09-15）](/obsidian-assets/jev-system-one-model/image-compare-f094a5f890.webp)
 
 它只回答三类问题：**Choice**（从给定选项里选一个，返回选中项 + 每个选项的概率）、**Score**（按一个有序的评分表打分，比如平静 / 不耐烦 / 愤怒，返回各档概率并插值出分数）、**Noul**（「这句话为真吗」，返回 0–1 的概率；在 Vercel 的 SDK 里它就叫 boolean）。三类可以混在同一次请求里，对同一段状态并行评估、互不干扰。
 
@@ -54,7 +54,7 @@ Jev 是 TypeSafe AI 9 月 15 日发布的模型，当天在 Hacker News 上开�
 
 还有一条更要紧的，官方在对照表里写了「**永不产生类型错误**」和「不会幻觉」。前半句是真的，而且是数学意义上的真——输出被约束在你给的类型里，跑不出去。但「不会幻觉」这句要拆开看：**类型安全保证的是接口，不是真相。**早在 function calling 和 JSON mode 出来那阵，「结构化输出不会出错」也承诺过一轮，那次保证的同样只是格式——参数填错、字段编造，一样都没少。它保证答案一定是你给的选项之一，不保证选对。
 
-![Hacker News 上的发布帖，今天已累计 1917 分、502 条评论。截图取自 news.ycombinator.com](/obsidian-assets/jev-system-one-model/image-hn-3f9efceb4b.png)
+![Hacker News 上的发布帖，今天已累计 1917 分、502 条评论。截图取自 news.ycombinator.com](/obsidian-assets/jev-system-one-model/image-hn-3f9efceb4b.webp)
 
 而整个产品最核心的卖点——**校准**（它说 80% 把握时，是不是真有 80% 的正确率）——恰恰是目前最难验证的一项：没有公开的校准基准可查。所以这块只能落到一句朴素的建议上：**拿你自己有标注的数据去测。**
 
@@ -62,7 +62,7 @@ Jev 是 TypeSafe AI 9 月 15 日发布的模型，当天在 Hacker News 上开�
 
 官方 API 还在排队发放，但不用等——**Vercel AI Gateway 已经接了，而且现在是免费的。**我核了它的模型页：价格一栏直接写着 Free，上下文 32K，页面上明写「**促销定价在 2026 年 9 月 25 日结束**」。今天 9 月 20 号，也就是说白嫖窗口还有 5 天。
 
-![Vercel AI Gateway 的 Jev 模型页：价格 Free、右侧是最小调用示例、下方蓝条写明促销 9 月 25 日结束。截图取自 vercel.com](/obsidian-assets/jev-system-one-model/image-vercel-d0432e9e53.png)
+![Vercel AI Gateway 的 Jev 模型页：价格 Free、右侧是最小调用示例、下方蓝条写明促销 9 月 25 日结束。截图取自 vercel.com](/obsidian-assets/jev-system-one-model/image-vercel-d0432e9e53.webp)
 
 调用上有个坑要先说：**它不能走 OpenAI 兼容的 endpoint**，必须用 AI SDK 的 `experimental_evaluate`。模型 ID 是 `typesafe-ai/jev`。最小的一次调用就是官方示例那样：传 model、传 state、传 questions，拿回 answers 和 usage。
 
@@ -79,7 +79,7 @@ Jev 是 TypeSafe AI 9 月 15 日发布的模型，当天在 Hacker News 上开�
 
 如果你打算让 Claude Code 这类编程智能体替你接，官方备了一份 skill：仓库 `typesafe-ai/skills`。我核了一下时间线——**这个仓库 8 月 24 日就建好了，比模型发布早了三周**，现在 813 颗星；skill 本体就一个 `SKILL.md`，**正好 149 行**。
 
-![官方 skill 的 SKILL.md，149 行。它不是 API 手册，而是指路 + 教拆需求 + 纠正习惯。截图取自 github.com/typesafe-ai/skills](/obsidian-assets/jev-system-one-model/image-skill-cf967b57a7.png)
+![官方 skill 的 SKILL.md，149 行。它不是 API 手册，而是指路 + 教拆需求 + 纠正习惯。截图取自 github.com/typesafe-ai/skills](/obsidian-assets/jev-system-one-model/image-skill-cf967b57a7.webp)
 
 它的写法本身值得抄：**不把文档塞进上下文**，而是列一张「想做什么读哪一页」的表让 agent 按需去读（文档地址后加 `.md` 就能拿到 Markdown 版）；然后教 agent 怎么拆需求——从「界面要展示什么、要选择什么、要改变什么」倒推需要哪些判断，**规则计算、精确查表、执行动作全留在代码里**，只在需要语义理解的地方放一个问题。
 

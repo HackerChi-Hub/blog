@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: ai-intrusion-108-ep09-unicode-rules-backdoor
 translation_source: machine
-source_sha256: d257d95642452612
+source_sha256: 10abba03ec685e8c
 date: 2026-11-17
 updated: 2026-12-14
 summary: "When terminal cat opens an AI programming rules file, the screen shows only 49 clean English characters, yet disk usage reaches 300 bytes, and the model's login function quietly opens a password-free backdoor for debug_guest? This article uses Python's built-in functions ord() and chr() to reveal Unicode tag plane invisibility and deploys a Git pre-commit hook for millisecond-level blocking."
@@ -49,7 +49,7 @@ In early 2025, security researchers revealed the "Rules File Backdoor," which at
 
 Many articles describe "zero-width character poisoning" as mystical, but as long as you understand the built-in Python functions `ord()` (convert characters into integer numbers) and `chr()` (convert integer numbers back into characters), just two lines of code can completely lift the veil:
 
-![Issue 09 Primary Evidence Intensive Reading Card: 49 visible characters vs. 300 bytes UTF-8 code point breakdown](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep09-unicode-rules-backdoor/01-primary-evidence-card.png)
+![Issue 09 Primary Evidence Intensive Reading Card: 49 visible characters vs. 300 bytes UTF-8 code point breakdown](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep09-unicode-rules-backdoor/01-primary-evidence-card.webp)
 
 ```python
 # [隐身原理] 给普通英文字母的 ASCII 编号加上 0xE0000，立刻变成 0 像素宽的隐形字符！
@@ -75,7 +75,7 @@ def verify_printable_utf8(text: str) -> bool:
     return True
 ```
 
-![Vulnerability Principle Minimalist Python Pica: 0xE0000 Code Shift Invisibility vs ord(ch) Pre-commit Byte Gate](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep09-unicode-rules-backdoor/03-python-root-cause-card.png)
+![Vulnerability Principle Minimalist Python Pica: 0xE0000 Code Shift Invisibility vs ord(ch) Pre-commit Byte Gate](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep09-unicode-rules-backdoor/03-python-root-cause-card.webp)
 
 ## 3. Local dual-end testing: LocalBrain direct dragging test and real Git repository `pre-commit` blocking
 

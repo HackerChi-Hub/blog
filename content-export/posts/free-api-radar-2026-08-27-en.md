@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: free-api-radar-2026-08-27
 translation_source: machine
-source_sha256: 447755ec2b132473
+source_sha256: c6a58a77175b6f3c
 date: 2026-08-27
 updated: 2026-11-13
 summary: "Free interface review of GLM-5.3-Flash, Qwen3.8, and Coding GLM: whether they work, how to connect, and the limits and privacy risks all at once."
@@ -93,9 +93,9 @@ legacy_paths: []
 
 - Official source: [Price information: docs.b.ai · promotions-and-pricing-notices](<https://docs.b.ai/llmservice/promotions-and-pricing-notices/>)
 
-![# B.AI Official event page: GLM-5.3-Flash and Qwen3.8-Flash current API settle at 0 credits · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-01-6c0ea50936.png)
+![# B.AI Official event page: GLM-5.3-Flash and Qwen3.8-Flash current API settle at 0 credits · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-01-6c0ea50936.webp)
 
-![# B.AI Official event page: Qwen3.8-Flash API currently settles at 0 credits · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-02-45b845220c.png)
+![# B.AI Official event page: Qwen3.8-Flash API currently settles at 0 credits · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-02-45b845220c.webp)
 
 ---
 
@@ -122,9 +122,9 @@ legacy_paths: []
 
 - Official source: [View page: aihubmix.com · free](<https://aihubmix.com/models/free>)
 
-![# AIHubMix Single Model Page: Coding GLM 5.3 Flash Free Model and Zero-Price Information · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-03-c5f85b2feb.png)
+![# AIHubMix Single Model Page: Coding GLM 5.3 Flash Free Model and Zero-Price Information · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-03-c5f85b2feb.webp)
 
-![# AIHubMix Free Model Homepage: Shared Daily Quota Rules After Trial and Recharge · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-04-14cad48474.png)
+![# AIHubMix Free Model Homepage: Shared Daily Quota Rules After Trial and Recharge · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-04-14cad48474.webp)
 
 ---
 
@@ -149,7 +149,7 @@ legacy_paths: []
 
 - Official source: [View page: www.tokenrouter.com](<https://www.tokenrouter.com/>)
 
-![# TokenRouter official model page: Qwen3.8 Max free model input/output price is 0 · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-05-deaace89a5.png)
+![# TokenRouter official model page: Qwen3.8 Max free model input/output price is 0 · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-05-deaace89a5.webp)
 
 ---
 
@@ -172,7 +172,7 @@ legacy_paths: []
 
 - Official source: [Price information: tokenharbor.ai · pricing](<https://tokenharbor.ai/pricing>)
 
-![# TokenHarbor Official Pricing Page: Qwen 3.8 27B is in the free tier, GLM 5.3 Flash belongs to Agent Pass · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-06-12098b97f8.png)
+![# TokenHarbor Official Pricing Page: Qwen 3.8 27B is in the free tier, GLM 5.3 Flash belongs to Agent Pass · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-06-12098b97f8.webp)
 
 ![# TokenHarbor official pricing page model tier: GLM 5.3 Flash not in Free mode · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-07-554be834e4.png)
 
@@ -199,7 +199,7 @@ legacy_paths: []
 
 - Official source: [https://free.empero.org/v1](<https://free.empero.org/v1>)
 
-![# Empero Official Page: Free Endpoint Maintenance Switch · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-08-c74575f8a1.png)
+![# Empero Official Page: Free Endpoint Maintenance Switch · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-08-c74575f8a1.webp)
 
 ---
 
@@ -226,9 +226,9 @@ legacy_paths: []
 
 - Official source: [Document: docs.cline.bot · free-models](<https://docs.cline.bot/getting-started/free-models>)
 
-![# Cline Official Documentation: Supports custom OpenAI-compatible API endpoint · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-09-6007e52e87.png)
+![# Cline Official Documentation: Supports custom OpenAI-compatible API endpoint · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-09-6007e52e87.webp)
 
-![# Cline Official Documentation: Free models available on a rotating and limited-time basis · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-10-97dc567a40.png)
+![# Cline Official Documentation: Free models available on a rotating and limited-time basis · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-10-97dc567a40.webp)
 
 ---
 

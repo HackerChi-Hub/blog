@@ -26,7 +26,7 @@ brand_slogan: 让AI成为你的超能力
 
 我把已有论文和这轮优化记录重新摆到一起看。最值得展示的效果，是现在能更清楚地核对文件、时间、来源和任务状态。下面把最后一轮完整论文的六页原始PDF全部放出来，两字缩进、表格和参考文献都能直接看；引用、统计时间和来源覆盖的具体问题也一起说明。原稿和过程记录保留，方便对照每一项改动的实际作用。
 
-![评测实图｜当前安装版](/obsidian-assets/localbrain-paper-delivery-179/image-installed-home-a576ec0e49.png)
+![评测实图｜当前安装版](/obsidian-assets/localbrain-paper-delivery-179/image-installed-home-a576ec0e49.webp)
 
 ## 🎯 先看实际产物：Word 和 PDF 已经能交出来
 
@@ -42,9 +42,9 @@ brand_slogan: 让AI成为你的超能力
 
 上一版1.7.8曾生成5页PDF和7页Word预览，55分12秒后在第18次模型请求失败；正文没有两字缩进。新旧两次的来源、网络和实际输出都有变化，不能把用时差宣传成严格提速比例。旧稿和安装版短样例继续保留，文章后面再完整展示新旧PDF原页，观众可以直接看排版差异。
 
-![评测实图｜修复后完整论文的任务终态](/obsidian-assets/localbrain-paper-delivery-179/image-latest-task-result-462b80fa17.png)
+![评测实图｜修复后完整论文的任务终态](/obsidian-assets/localbrain-paper-delivery-179/image-latest-task-result-462b80fa17.webp)
 
-![评测实图｜安装版排版样例](/obsidian-assets/localbrain-paper-delivery-179/image-document-layout-130c32a5c4.png)
+![评测实图｜安装版排版样例](/obsidian-assets/localbrain-paper-delivery-179/image-document-layout-130c32a5c4.webp)
 
 ## 🔍 十篇草稿，让“能写”与“能交”有了具体区别
 
@@ -58,7 +58,7 @@ brand_slogan: 让AI成为你的超能力
 
 因此，后来的优化有了明确方向：让程序管好执行、原始记录和能机械核对的要求，把剩下的判断留给内容审查。测试后做过排版整理的文件另存一份，正文文字哈希保持一致，不能把这些整理稿算成模型原生排版成功。
 
-![评测实图｜十类草稿的真实页面](/obsidian-assets/localbrain-paper-delivery-179/image-ten-paper-page-14f60fe24f.png)
+![评测实图｜十类草稿的真实页面](/obsidian-assets/localbrain-paper-delivery-179/image-ten-paper-page-14f60fe24f.webp)
 
 ## ⚡ 已生成的论文名录与实际结果
 
@@ -185,7 +185,7 @@ brand_slogan: 让AI成为你的超能力
 
 这些改动让检查更容易核对，也更难被一句完成声明盖过去。新完整任务自然结束，用时21分34秒、35次工具调用、8次工具失败，界面仍明确提醒交付核对未完成。下面这张图另保留了旧1.7.8任务的失败与恢复提示：55分12秒、39次工具、11次失败。新旧状态都有对应记录，不让“文件已经生成”盖过验收结论。
 
-![评测实图｜保留的失败与恢复提示](/obsidian-assets/localbrain-paper-delivery-179/image-task-failed-9e9cecc660.png)
+![评测实图｜保留的失败与恢复提示](/obsidian-assets/localbrain-paper-delivery-179/image-task-failed-9e9cecc660.webp)
 
 ## 🎯 中文排版，已经从提示要求落到文档工具
 
@@ -203,31 +203,31 @@ brand_slogan: 让AI成为你的超能力
 
 PDF原件保留全文与原始排版，可在电脑上放大查看；文章按页展示，移动端可打开图片查看细节。
 
-![早期不满意样品｜原PDF第1/14页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-01-612adb6f0d.png)
+![早期不满意样品｜原PDF第1/14页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-01-612adb6f0d.webp)
 
-![早期不满意样品｜原PDF第2/14页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-02-18fd30492f.png)
+![早期不满意样品｜原PDF第2/14页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-02-18fd30492f.webp)
 
-![早期不满意样品｜原PDF第3/14页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-03-60797a7781.png)
+![早期不满意样品｜原PDF第3/14页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-03-60797a7781.webp)
 
-![早期不满意样品｜原PDF第4/14页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-04-add1443a02.png)
+![早期不满意样品｜原PDF第4/14页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-04-add1443a02.webp)
 
-![早期不满意样品｜原PDF第5/14页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-05-313348569b.png)
+![早期不满意样品｜原PDF第5/14页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-05-313348569b.webp)
 
-![早期不满意样品｜原PDF第6/14页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-06-5f1806e0e5.png)
+![早期不满意样品｜原PDF第6/14页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-06-5f1806e0e5.webp)
 
-![早期不满意样品｜原PDF第7/14页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-07-71f8883bf1.png)
+![早期不满意样品｜原PDF第7/14页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-07-71f8883bf1.webp)
 
-![早期不满意样品｜原PDF第8/14页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-08-e60c2a0348.png)
+![早期不满意样品｜原PDF第8/14页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-08-e60c2a0348.webp)
 
-![早期不满意样品｜原PDF第9/14页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-09-9183a1ab47.png)
+![早期不满意样品｜原PDF第9/14页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-09-9183a1ab47.webp)
 
-![早期不满意样品｜原PDF第10/14页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-10-6ce1ce4de8.png)
+![早期不满意样品｜原PDF第10/14页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-10-6ce1ce4de8.webp)
 
-![早期不满意样品｜原PDF第11/14页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-11-d7ed054bcb.png)
+![早期不满意样品｜原PDF第11/14页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-11-d7ed054bcb.webp)
 
-![早期不满意样品｜原PDF第12/14页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-12-982246b413.png)
+![早期不满意样品｜原PDF第12/14页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-12-982246b413.webp)
 
-![早期不满意样品｜原PDF第13/14页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-13-06ed5f2915.png)
+![早期不满意样品｜原PDF第13/14页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-13-06ed5f2915.webp)
 
 ![早期不满意样品｜原PDF第14/14页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-14-29e3d40b23.png)
 
@@ -241,13 +241,13 @@ PDF原件保留全文与原始排版，可在电脑上放大查看；文章按�
 
 PDF原件保留全文与原始排版，可在电脑上放大查看；文章按页展示，移动端可打开图片查看细节。
 
-![上一版1.7.8样品｜原PDF第1/5页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-last-01-83454f79ff.png)
+![上一版1.7.8样品｜原PDF第1/5页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-last-01-83454f79ff.webp)
 
-![上一版1.7.8样品｜原PDF第2/5页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-last-02-aebf2b1cd1.png)
+![上一版1.7.8样品｜原PDF第2/5页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-last-02-aebf2b1cd1.webp)
 
-![上一版1.7.8样品｜原PDF第3/5页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-last-03-7b138b26e1.png)
+![上一版1.7.8样品｜原PDF第3/5页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-last-03-7b138b26e1.webp)
 
-![上一版1.7.8样品｜原PDF第4/5页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-last-04-931f6c1aa8.png)
+![上一版1.7.8样品｜原PDF第4/5页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-last-04-931f6c1aa8.webp)
 
 ![上一版1.7.8样品｜原PDF第5/5页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-last-05-1d784e5aa7.png)
 
@@ -261,17 +261,17 @@ PDF原件保留全文与原始排版，可在电脑上放大查看；文章按�
 
 独立审查已执行，返回缺少成品定位，而且只覆盖三个正文片段，没有覆盖整篇论文。下面展示原稿全部6页，包括第5页跨页的结论和第6页参考文献，保留原文与原始排版。
 
-![最后展示样品｜原PDF第1/6页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-fixed179-01-d9d0fa0054.png)
+![最后展示样品｜原PDF第1/6页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-fixed179-01-d9d0fa0054.webp)
 
-![最后展示样品｜原PDF第2/6页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-fixed179-02-74eea09a07.png)
+![最后展示样品｜原PDF第2/6页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-fixed179-02-74eea09a07.webp)
 
-![最后展示样品｜原PDF第3/6页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-fixed179-03-93e94a37e5.png)
+![最后展示样品｜原PDF第3/6页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-fixed179-03-93e94a37e5.webp)
 
-![最后展示样品｜原PDF第4/6页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-fixed179-04-3662d355da.png)
+![最后展示样品｜原PDF第4/6页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-fixed179-04-3662d355da.webp)
 
-![最后展示样品｜原PDF第5/6页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-fixed179-05-8a2ce7bab6.png)
+![最后展示样品｜原PDF第5/6页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-fixed179-05-8a2ce7bab6.webp)
 
-![最后展示样品｜原PDF第6/6页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-fixed179-06-4185765537.png)
+![最后展示样品｜原PDF第6/6页](/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-fixed179-06-4185765537.webp)
 
 ## 🧩 现在适合怎么用
 

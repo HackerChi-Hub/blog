@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: jensen-huang-nvidia-governance-chips
 translation_source: machine
-source_sha256: 376c4ce1f69fbb3d
+source_sha256: dbb7199848205a2b
 date: 2026-11-13
 updated: 2026-11-15
 summary: "Jensen Huang's 33-year leadership at Nvidia suddenly took a turn within four days. Private breaches triggered a governance crisis, with the Megaspeed investigation and export controls amplifying risks, and the two U.S. parties using this event to compete for the tech policy agenda."
@@ -30,9 +30,9 @@ legacy_paths: []
 
 　　In 33 years, a founder brought the company to the heart of the AI era; In just 4 days, the board went from publicly supporting the company to accepting his resignation. This reversal wasn't because of a sudden buzz from a single gossip, but because private breach, company investigations, chip exports, and political pressure converged at the same time.
 
-![Official Announcement | Board of Directors Still Expressed Trust on November 8](https://hyphentech.top/obsidian-assets/jensen-huang-nvidia-governance-chips/01-board-nov8.png)
+![Official Announcement | Board of Directors Still Expressed Trust on November 8](https://hyphentech.top/obsidian-assets/jensen-huang-nvidia-governance-chips/01-board-nov8.webp)
 
-![Official Announcement | CEO Change on November 12](https://hyphentech.top/obsidian-assets/jensen-huang-nvidia-governance-chips/02-ceo-transition-nov12.png)
+![Official Announcement | CEO Change on November 12](https://hyphentech.top/obsidian-assets/jensen-huang-nvidia-governance-chips/02-ceo-transition-nov12.webp)
 
 　　**Jensen Huang's personal issues are the fuse; Nvidia's long-term reliance on the founder's governance structure is its real weakness, while Washington politics has magnified this crisis into an industry event. **
 
@@ -40,13 +40,13 @@ legacy_paths: []
 
 　　On November 8, Jensen Huang sent an open letter to NVIDIA employees, admitting "I was unfaithful to my wife," apologizing to family, colleagues, the board, partners, and shareholders, and expressing support for the investigation and full cooperation. The company's original statement did not name anyone or admit to leaking confidential information.
 
-![Official Original | Jensen Huang Apologizes to Employees](https://hyphentech.top/obsidian-assets/jensen-huang-nvidia-governance-chips/07-huang-apology-nov8.png)
+![Official Original | Jensen Huang Apologizes to Employees](https://hyphentech.top/obsidian-assets/jensen-huang-nvidia-governance-chips/07-huang-apology-nov8.webp)
 
 　　The board launched an independent investigation on the same day. On November 10, the independent directors hired former acting U.S. Attorney Kim Joon of the Southern District of New York and an external law firm to intervene. At this point, the board was dealing with the highest leader's credit, potential conflicts of interest, and shareholder liabilities, no longer just his family affairs.
 
 　　The New York Times also cited five people who had worked at NVIDIA reporting that Jensen Huang had an extramarital affair with a subordinate executive. This claim has not been publicly confirmed by the parties involved, but it points to a direct issue: Nvidia's code of conduct requires employees to avoid conflicts of interest caused by private relationships, and top executives should also be bound by this rule.
 
-![Official Announcement | Independent Directors Hire External Lawyers](https://hyphentech.top/obsidian-assets/jensen-huang-nvidia-governance-chips/08-independent-investigation-nov10.png)
+![Official Announcement | Independent Directors Hire External Lawyers](https://hyphentech.top/obsidian-assets/jensen-huang-nvidia-governance-chips/08-independent-investigation-nov10.webp)
 
 　　SEC documents show the board accepted the resignation on November 11. Ongoing investigations, superior-subordinate relationships, and uncertainty over succession threatened the company's overall interests, so the board chose to cut off Huang's personal ties with the company. **A company that has relied on its founder for 33 years only realized on this day that personal credit is also infrastructure. **
 

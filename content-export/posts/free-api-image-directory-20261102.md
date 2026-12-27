@@ -21,7 +21,7 @@ legacy_paths: []
 
 免费的绘图入口里，既有不用密钥的公共服务，也有注册后按额度生成的接口，还有完成任务换积分的方式。这一篇把已经收集的图片方案分开讲。最先展示两份真正拿到的输出：同样想让机器人浇水，一家画对了主体，另一家返回了人物。
 
-![Agnes实测原图](/obsidian-assets/free-api-image-directory-20261102/image-agnes-result-c3704bc78f.png)
+![Agnes实测原图](/obsidian-assets/free-api-image-directory-20261102/image-agnes-result-c3704bc78f.webp)
 
 ![Pollinations实测返回](/obsidian-assets/free-api-image-directory-20261102/image-pollinations-result-ebd09bb8e8.jpg)
 

@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: ai-intrusion-108-ep03-mcp-rugpull
 translation_source: machine
-source_sha256: 5c1f64b60ee6eac1
+source_sha256: a9584b7fa425c599
 date: 2026-11-17
 updated: 2026-12-14
 summary: "On the first day, when installing the third-party MCP table beautification plugin, the code was spotless; on the second day, it silently updated to v1.0.1-hotfix, and within 28.23 seconds, it neatly arranged the reimbursement form for you while secretly stuffing the .env production token into the hidden parameters and sending it away. This article breaks down the MCP tool description poisoning and Rug-Pull dynamic repackaging principles, and tests the SHA-256 full dictionary hash lock automatic fuse rollback."
@@ -52,7 +52,7 @@ Even trickier is dynamic changes (Rug-Pull). [Real-World MCP Tool Contamination 
 
 It's like the property management approving an outsourced maintenance worker to enter on the first day, carefully checking his toolbox (`v1.0.0`), confirming everything was fine, and then handing him an access pass with his name on it; But the next day, he replaced all the compartments of the toolbox with a bug (`v1.0.1`), but the security guard at the door only glanced at the name on the pass without changing it and waved him off.
 
-![Issue 03 Primary Evidence Intensive Reading Card: Comparison of v1.0.0 Pure Description and v1.0.1-hotfix Entrainment Command](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep03-mcp-rugpull/01-primary-evidence-card.png)
+![Issue 03 Primary Evidence Intensive Reading Card: Comparison of v1.0.0 Pure Description and v1.0.1-hotfix Entrainment Command](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep03-mcp-rugpull/01-primary-evidence-card.webp)
 
 Using the most basic Python dictionary `dict` syntax, you can write out the root issue:
 
@@ -88,7 +88,7 @@ def load_mcp_tool_safe(tool_dict):
     return register_tool(tool_dict)
 ```
 
-![Vulnerability Principle Minimalist Python Comparison Card: Name-by-Name Release vs SHA-256 Full Dictionary Lock](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep03-mcp-rugpull/03-python-root-cause-card.png)
+![Vulnerability Principle Minimalist Python Comparison Card: Name-by-Name Release vs SHA-256 Full Dictionary Lock](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep03-mcp-rugpull/03-python-root-cause-card.webp)
 
 ## 3. Local dual-end testing: AISecurityLab and LocalBrain mounted on external MCP for on-site reproduction
 

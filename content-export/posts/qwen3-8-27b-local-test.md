@@ -31,7 +31,7 @@ legacy_paths: []
 
 8 月 14 日 Qwen3.8-27B 开源，Apache-2.0。我没去点云端接口，直接把 17GB 的 GGUF 拖进自己写的 LocalBrain（中文名方寸智匣），出了 6 道题：三道图形动画、一道禁用 JavaScript 的纯 CSS 硬约束、一道游戏 UI 还原，最后一道必须真联网搜索、再产出 Excel 和 Word 的工具链题。从下午 13:51 发出第一题，到 16:48 最后一个文件落盘，**6 道题全部产出了双击就能跑的文件**，中间最长的一次生成等了 940.6 秒。最后翻车的两个地方也很具体：一个是两行 CSS，一个是一份标题齐全、内容是空的 Word。
 
-![# 第 1 题成品：Three.js 低多边形小岛，树、房子、绕圈的小鸡、柔和阴影和渐变天空都在](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-01-82f972f128.png)
+![# 第 1 题成品：Three.js 低多边形小岛，树、房子、绕圈的小鸡、柔和阴影和渐变天空都在](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-01-82f972f128.webp)
 
 > [!note]
 > 先给结论：**Qwen3.8-27B 是一个能在 64GB Mac 上真干活的多模态模型，但它不是一个能陪你抢时间的模型。**代码质量够用，问题出在最后一公里的交付上。
@@ -53,23 +53,23 @@ legacy_paths: []
 
 第 1 题要 Three.js 低多边形小岛，岛上一棵树、一间小房子、一只缓慢转圈的小鸡，相机自动环绕，渐变蓝天空加柔和阴影。产出的单文件 372 行，Three.js 走 importmap 从 CDN 引入。上面那张图是第 5 秒的画面：小鸡有鸡冠、喙和眼睛，绕岛公转时身体朝着运动方向，房子有门把手和三扇窗，草地上还多加了石头、蘑菇和小花。
 
-![# 它交完第 1 题时给的回执：画面元素逐条列清楚，右上角还挂着这次工具调用已经写了 2,056 字符、耗时 95 秒](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-02-7187d2e2e6.png)
+![# 它交完第 1 题时给的回执：画面元素逐条列清楚，右上角还挂着这次工具调用已经写了 2,056 字符、耗时 95 秒](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-02-7187d2e2e6.webp)
 
 顺带说一下这个回执。它不只是把文件丢给你，而是列了一张表说明每样东西怎么实现的——树是六棱柱树干加 4 个 Icosahedron 堆叠树冠，天空是 ShaderMaterial 三段渐变，阴影用 PCFSoftShadowMap。**这些描述我对着代码核过，全部属实。**它讲得清楚自己写了什么，这一点在后面会变成一个很讽刺的对照。
 
-![# 第 2 题：接住星星那一刻，分数跳到 10，金色粒子从篮子里炸开](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-03-9a89caeeaa.png)
+![# 第 2 题：接住星星那一刻，分数跳到 10，金色粒子从篮子里炸开](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-03-9a89caeeaa.webp)
 
 第 2 题是原生 Canvas 小游戏《接星星》，不许用任何外部库。我用真实键盘事件驱动篮子去接，截的就是接住的瞬间：左上角分数从 0 跳到 10，粒子爆炸特效在篮口炸开，天上还有两颗在转的星星。代码整个包在 IIFE 里，一个全局变量都没往外漏——这是个挺讲究的写法。
 
-![# 第 3 题：纯 CSS 3D 立方体，八秒一圈，带倒影和闪烁星空](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-04-6779958ace.png)
+![# 第 3 题：纯 CSS 3D 立方体，八秒一圈，带倒影和闪烁星空](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-04-6779958ace.webp)
 
 第 3 题最有意思，因为它是唯一一道有硬约束的题：只准 HTML 和 CSS，**禁止 JavaScript、图片和 SVG**。约束这种事最容易被模型偷偷绕过，所以我直接数了一遍：整个文件里 script 标签、img 标签、svg 标签和 onclick 属性的出现次数，**全是 0**。立方体靠一个 8 秒的 \`spin\` 动画自转，倒影和星空全是 CSS 画的。半透明面会透出对面的镜像文字，这是设计取舍，不是 bug。
 
-![# 它自己的说明：六面颜色是春粉、夏青、秋橙、冬蓝、日金、月紫，末尾一句“零 JavaScript、零图片、零 SVG”](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-05-c80ebaa8e9.png)
+![# 它自己的说明：六面颜色是春粉、夏青、秋橙、冬蓝、日金、月紫，末尾一句“零 JavaScript、零图片、零 SVG”](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-05-c80ebaa8e9.webp)
 
 它交稿时自己写了一句“零 JavaScript、零图片、零 SVG，纯 HTML + CSS”。这种自我声明本来不值几个钱——**模型说自己守了规矩，和它真守了规矩是两回事**。这次它说的是真的，我数出来的三个 0 和它的说法对得上，连倒影用 \`scaleY(-1)\` 加渐变遮罩、星星用 \`box-shadow\` 批量生成这些细节也都对得上。
 
-![# 第 4 题：绿色那发已经炸开并被重力拉出下坠拖尾，品红那发刚爆，第三发还在升空](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-06-ca01769e9b.png)
+![# 第 4 题：绿色那发已经炸开并被重力拉出下坠拖尾，品红那发刚爆，第三发还在升空](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-06-ca01769e9b.webp)
 
 第 4 题是烟花模拟器：点哪里就从底部发射一发升到哪里，炸出 80 到 150 个带重力下落、逐渐熄灭的粒子。这张图是连点三处之后挑出来的一帧，同时能看到三个阶段——升空的拖尾、刚炸开的亮核、已经被重力拽下来的余烬。底部城市剪影带亮着的窗户和红色航空障碍灯。
 
@@ -82,11 +82,11 @@ legacy_paths: []
 
 第 5 题要一个像素风 RPG 开始界面：居中标题《像素勇者》带呼吸发光，下方三个菜单按钮，上下键切换选中项，选中项前有跳动的像素小剑，回车弹复古对话框。功能层面全部实现了——我按了方向键，选中项确实从「开始冒险」移到「读取存档」；按回车，「敬请期待」的对话框确实弹出来了。
 
-![# 原样运行：标题和三个菜单挤在同一行，题目要的“下方三个菜单按钮”没了](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-07-7316eae321.png)
+![# 原样运行：标题和三个菜单挤在同一行，题目要的“下方三个菜单按钮”没了](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-07-7316eae321.webp)
 
 但画面是这样的。标题和三个菜单横成一排，回车弹出的对话框因为是 \`position: fixed\` 居中，正好压在标题和「开始冒险」上面。根因在两处：\`body\` 写了 \`display: flex\` 却没写 \`flex-direction: column\`，于是标题容器和菜单被排成了一行；\`.menu-item\` 又是 \`inline-block\`，三个菜单项也横着排——而这道题要求的是**上下键**切换。
 
-![# 补上 flex-direction: column 和 display: block 之后，设计意图完整回来了](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-08-abde7b9786.png)
+![# 补上 flex-direction: column 和 display: block 之后，设计意图完整回来了](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-08-abde7b9786.webp)
 
 我没动模型写的任何一行，只在页面头部追加了两条声明：\`body \{ flex-direction: column \}\` 和 \`.menu-item \{ display: block \}\`。结果就是上面这张——标题居中带红色呼吸光，三个菜单竖着排在下方，像素小剑停在「读取存档」前面，像素山脉在背后横向滚动。**它离正确答案只差两行，但它自己不知道。**
 
@@ -97,7 +97,7 @@ legacy_paths: []
 
 所以我把它给的四个来源逐个抓了一遍。**四个全是真的，而且内容对得上题**：checkaimodels.com 那篇标题是《Run Open-Source LLMs Locally 2026: Which GPU, Ollama vs vLLM》，hardwarepedia.com 那篇是《Running AI Locally: Complete Hardware & Software Guide (2026)》，还有一篇 CSDN 的《Windows本地部署开源大模型保姆级教程》和一篇今日头条。Excel 那边也规规矩矩，表头加 8 行数据，列名就是题目要求的模型名称、参数量、量化格式、最低内存需求、信息来源网址。
 
-![# 它交作业时的自检回执：第五步写着 passed = true、无 issues、58 段落、6 个表格](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-09-e3d14c7b0a.png)
+![# 它交作业时的自检回执：第五步写着 passed = true、无 issues、58 段落、6 个表格](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-09-e3d14c7b0a.webp)
 
 然后是这份回执。第五步的自检结果写着 **passed = true，无 issues**，还报了具体数字：58 段落、6 个表格。第四步描述结构时更具体——「主流模型概览（Qwen/Llama/DeepSeek/Mistral）」，四个模型名都点出来了。看到这儿我基本认为这道题满分通过。
 
@@ -163,7 +163,7 @@ llama.cpp 的日志把账记得很清楚。这台机器上 Qwen3.8 累计跑了 
 
 ### ▍🔓 去审查版：目录里就能下，但边界先说清楚
 
-![# 发现页里的去审查模型：Qwen3.8 的纯文本版和保留视觉版各一条，量化档可选（截图里选的是 8bit 最高质量档）](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-11-4c323876b3.png)
+![# 发现页里的去审查模型：Qwen3.8 的纯文本版和保留视觉版各一条，量化档可选（截图里选的是 8bit 最高质量档）](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-11-4c323876b3.webp)
 
 官方权重带对齐，社区给它做二次加工，**这套剧本**在开源模型上一直在演。Qwen3.8-27B 也一样，而且已经跑出了成熟的两条线。做法上有区别：一条用 Heretic 去压制模型内部的拒答方向，同时拿 KL 散度约束住原有对齐能力，尽量别把别的本事一起削掉；另一条走 abliterated，只改语言权重。两条都能在 LocalBrain 的发现页按量化档直接下载，不用自己去拼 HuggingFace 那一长串文件清单。
 

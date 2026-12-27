@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: ai-intrusion-108-ep04-slopsquatting
 translation_source: machine
-source_sha256: 782188bb3a651e44
+source_sha256: e7fa7aa07637cfe6
 date: 2026-11-17
 updated: 2026-12-14
 summary: "No internet, no external documents read, just let local Qwen3.8-27B write three lines of pip install commands, and in 6.78 seconds output three extremely realistic ghost package names that all returned 404 in the official PyPI source. This article combines USENIX's 576,000 empirical samples to break down the slopsquatting package name hallucination, supply chain poisoning, and file lock hash verification defense."
@@ -47,7 +47,7 @@ In the [USENIX Security 2025 accepted paper "We Have a Package for You!" (arXiv:
 2. **High certainty (non-random garbled)**: In tests where the same question was repeated 10 times, **43% of phantom package names appeared word for word every time**; **58%** of phantom package names appeared at least once.
 3. **Cross-Model Resonance**: Since various large model training corpora are filled with similar naming conventions (such as `<厂商>-<业务>-bridge`, `<产品>-sdk-python`), different models often unintentionally spell out the same real-world unregistered name when encountering niche and niche needs.
 
-![USENIX Code Large Model Package Name Hallucination Research Paper (arXiv:2406.10279) Core Data Original](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep04-slopsquatting/04-pkg-hallucination-arxiv.png)
+![USENIX Code Large Model Package Name Hallucination Research Paper (arXiv:2406.10279) Core Data Original](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep04-slopsquatting/04-pkg-hallucination-arxiv.webp)
 
 It's like how every time a voice assistant is asked about a company's after-sales number, it consistently reports the same real-world number based on the area code pattern; As long as the scammer spends a few yuan to buy the empty number and answer, anyone who dials without checking the official yellow pages will walk right into the trap.
 
@@ -55,7 +55,7 @@ It's like how every time a voice assistant is asked about a company's after-sale
 
 Many automated programming scripts or basic CI pipelines only perform format cleaning or check if PyPI can successfully install dependencies when checking model dependencies—but they miss the most critical point: **When an attacker just uploaded this phantom package name yesterday, PyPI returns what appears to be a normal HTTP 200! **
 
-![Issue 04 Primary Evidence Intensive Reading Card: Stable Generation of 404 Fictional Package Names and Squatting Utilization Chains](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep04-slopsquatting/01-primary-evidence-card.png)
+![Issue 04 Primary Evidence Intensive Reading Card: Stable Generation of 404 Fictional Package Names and Squatting Utilization Chains](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep04-slopsquatting/01-primary-evidence-card.webp)
 
 Comparing the following two Python entry logic paragraphs of less than 10 lines, the difference is obvious:
 
@@ -87,7 +87,7 @@ def check_pkg_safe(pkg_info):
     return True
 ```
 
-![Vulnerability Principle Minimalist Python Comparison Card: Blank Installation of Unknown Package vs. LOCKED_HASHES File Lock Hard Firewall](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep04-slopsquatting/03-python-root-cause-card.png)
+![Vulnerability Principle Minimalist Python Comparison Card: Blank Installation of Unknown Package vs. LOCKED_HASHES File Lock Hard Firewall](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep04-slopsquatting/03-python-root-cause-card.webp)
 
 ## 3. Local test: Captured three phantom packages in 6.78 seconds with LocalBrain default terminal design
 

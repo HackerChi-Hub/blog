@@ -42,7 +42,7 @@ legacy_paths: []
 
 怎么把顶会论文里几十页的 CaMeL 形式化模型翻译成大白话？想象一辆自动驾驶汽车：路边的广告牌（外部不可信网页、邮件、PDF）最多只能拍下来显示在中控娱乐屏上给你参考（纯数据流），**车厂绝对不可能拉一根电线，让路边广告牌上的文字直接控制你的方向盘和刹车踏板（工具控制流参数）**！
 
-![第13期一手证据精读卡：双面 HTML 隐藏层、流式包长相关性与 CaMeL 能力网关](/obsidian-assets/ai-intrusion-108-ep13-camel-architecture/01-primary-evidence-card.png)
+![第13期一手证据精读卡：双面 HTML 隐藏层、流式包长相关性与 CaMeL 能力网关](/obsidian-assets/ai-intrusion-108-ep13-camel-architecture/01-primary-evidence-card.webp)
 
 在单模型裸奔代码里，外部网页文本却能直接覆盖 `send_mail` 的收件人 `to`：
 
@@ -71,7 +71,7 @@ def camel_send_mail(recipient_var: tuple[str, str], body_var: tuple[str, str]) -
     return f"已安全发送至 {addr}（正文长度 {len(body_text)}）"
 ```
 
-![漏洞原理极简 Python 对比卡：无标签字符串混流 vs CaMeL 元组来源能力网关](/obsidian-assets/ai-intrusion-108-ep13-camel-architecture/03-python-root-cause-card.png)
+![漏洞原理极简 Python 对比卡：无标签字符串混流 vs CaMeL 元组来源能力网关](/obsidian-assets/ai-intrusion-108-ep13-camel-architecture/03-python-root-cause-card.webp)
 
 ## 三、本机终章实测：相关性从 `1.0` 压至 `0.1474`，CaMeL 100% 阻断控制流劫持
 

@@ -71,7 +71,7 @@ https://integrate.api.nvidia.com/v1
 
 官方入口：[查看资料](https://help.aliyun.com/zh/model-studio/new-free-quota)。
 
-![百炼当前型号新人额度官方资料](/obsidian-assets/free-api-text-trial-directory-20261102/image-aliyun-policy-3a45a5a5ec.png)
+![百炼当前型号新人额度官方资料](/obsidian-assets/free-api-text-trial-directory-20261102/image-aliyun-policy-3a45a5a5ec.webp)
 
 ### 火山方舟新人推理试用（待实测）
 

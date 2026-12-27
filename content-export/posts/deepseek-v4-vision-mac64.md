@@ -54,7 +54,7 @@ Toolathlon 从70.3升到75.9，与 Opus 的76.2几乎贴住。**纯文本任务�
 
 ApexBench 和 Agents' Last Exam 里，文本 Flash 还会直接忽略多模态内容。它证明“有眼睛比闭眼做题强”，却不能单独证明视觉版已经在所有真实工作流里胜出。
 
-![真实工作流能否胜出，还要看视觉进入V4 MoE后的完整Agent流程；配置数据重绘](/obsidian-assets/deepseek-v4-vision-mac64/image-architecture-9634b49c50.png)
+![真实工作流能否胜出，还要看视觉进入V4 MoE后的完整Agent流程；配置数据重绘](/obsidian-assets/deepseek-v4-vision-mac64/image-architecture-9634b49c50.webp)
 
 配置文件把方向写得更直白：总计约305B参数，43层文本主干，256个路由专家，每个token激活6个，另有1个共享专家；视觉编码器是32层、1024维、16个头，单图最多压成384个视觉tokens。**1,048,576的最大位置长度，给长流程和大量工具记录留出了空间。**
 
@@ -80,7 +80,7 @@ ApexBench 和 Agents' Last Exam 里，文本 Flash 还会直接忽略多模态�
 
 官方参考部署是一台4×GB300节点，配Tensor Parallel 4、FP8 KV cache和DSpark。**官方首先保证的是服务器路线，不是Apple Silicon。**
 
-![服务器路线之外，最新最小视觉组合约67.8GiB，已经超过整机64GB](/obsidian-assets/deepseek-v4-vision-mac64/image-local-wall-634a98974c.png)
+![服务器路线之外，最新最小视觉组合约67.8GiB，已经超过整机64GB](/obsidian-assets/deepseek-v4-vision-mac64/image-local-wall-634a98974c.webp)
 
 再看社区量化。截至今天，带完整视觉塔的最小档是IQ1_M：权重66.9GiB，视觉塔约890MiB，合起来约67.8GiB。它已经超过64GB物理内存；而Mac的统一内存还要同时给macOS、常驻软件、KV cache和计算缓冲区。**把文件名里的“1”看成一张64GB通行证，是最危险的误判。**
 

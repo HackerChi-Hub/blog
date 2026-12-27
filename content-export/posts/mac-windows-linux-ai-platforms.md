@@ -96,7 +96,7 @@ Linux 最适合模型训练、推理服务、实验室、企业私有化部署�
 
 [Apple 中国大陆购买页](https://www.apple.com.cn/shop/buy-mac/mac-mini)｜[惠普中国官方商城现货页](https://www.hpstore.cn/omen-16l-gaming-desktop-tg03-120bcn-pc-d53w6pa.html)
 
-![2026 年 9 月 28 日万元档 AI 硬件现货配置对照](/obsidian-assets/mac-windows-linux-ai-platforms/image-hardware-price-snapshot-b2c0c06ea7.png)
+![2026 年 9 月 28 日万元档 AI 硬件现货配置对照](/obsidian-assets/mac-windows-linux-ai-platforms/image-hardware-price-snapshot-b2c0c06ea7.webp)
 
 这张表最有意思的不是谁便宜，而是 **9299 元附近出现了两种完全不同的资源分配**：Windows 整机把钱花在可扩展 PC、1TB 存储和 CUDA 入口上；再加 700 元，Mac 把重点转到 32GB 共享内存池。前者更容易接入现成的 NVIDIA 工具，后者更容易让容量大于 8GB 的量化模型进入加速内存，但统一内存与独立显存的带宽、占用方式和软件后端并不等价，不能只按 GB 判输赢。
 

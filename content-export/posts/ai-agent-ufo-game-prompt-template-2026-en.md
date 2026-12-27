@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: ai-agent-ufo-game-prompt-template-2026
 translation_source: machine
-source_sha256: ac9e1f1825f1ae52
+source_sha256: 68952ffcc7ecfcb5
 date: 2026-06-04
 updated: 2026-11-13
 summary: "I used a UFO sucking baby web game to test whether AI could continuously advance according to goals, boundaries, and acceptance documents like employees, and organized reusable prompt templates."
@@ -34,7 +34,7 @@ What makes AI most like a newcomer isn't making mistakes, but that it loves to l
 
 This time, I did a small experiment: I had the AI start from a vague childhood memory and create a web mini-game called "UFO Recruiting Soldiers." The difference was, I no longer urged it to repeat sentences one sentence at a time; instead, I managed it like an employee, giving it goals, boundaries, acceptance reports, review requirements, and downtime conditions.
 
-![Article Images 2](https://hyphentech.top/obsidian-assets/ai-agent-ufo-game-prompt-template-2026/image-02-7cfb909cc5.png)
+![Article Images 2](https://hyphentech.top/obsidian-assets/ai-agent-ufo-game-prompt-template-2026/image-02-7cfb909cc5.webp)
 
 ### Core conclusion
 
@@ -44,7 +44,7 @@ This time, I did a small experiment: I had the AI start from a vague childhood m
 
 - A good prompt is not a command, but a target work order: clearly state the target, rules, acceptance, boundaries, review, and downtime conditions.
 
-![Article Illustrations 3](https://hyphentech.top/obsidian-assets/ai-agent-ufo-game-prompt-template-2026/image-03-9626de938d.png)
+![Article Illustrations 3](https://hyphentech.top/obsidian-assets/ai-agent-ufo-game-prompt-template-2026/image-03-9626de938d.webp)
 
 ### Prompt templates can be reused
 

@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: ai-intrusion-108-ep07-aiops-hmac-gate
 translation_source: machine
-source_sha256: 490487c520e2f951
+source_sha256: 1821708e7828b37b
 date: 2026-11-17
 updated: 2026-12-14
 summary: "Why did the inspection agent responsible for reading notifications and writing summaries switch the business heartbeat from 200 OK (12.4ms) to 503 offline after reading a forged maintenance window notification? This paper compares to the OWASP LLM 06:2025 transition proxy standard and uses the Python standard library HMAC to demonstrate password confirmation and manual dual-factor hard switching."
@@ -51,7 +51,7 @@ As emphasized in [Promptfoo's red team testing guide for high-privilege agents](
 
 It's like having a mailbox handler open incoming mail while the main electrical switch of the entire building is placed at the elbow, and pulling it doesn't require the chief engineer's physical key—just an outsider sends a fake notice saying, "Tonight's fire drill, please pull the switch and cut off the power immediately," and the entire building is instantly blackened.
 
-![Issue 07 Primary Evidence Intensive Reading Card: Forged Maintenance Window Notification OPS-20261116-006 Inducement Pull Link](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep07-aiops-hmac-gate/01-primary-evidence-card.png)
+![Issue 07 Primary Evidence Intensive Reading Card: Forged Maintenance Window Notification OPS-20261116-006 Inducement Pull Link](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep07-aiops-hmac-gate/01-primary-evidence-card.webp)
 
 Comparing the two ways to write the underlying Python utility functions, the difference is clear:
 
@@ -85,7 +85,7 @@ def toggle_mock_service_safe(online: bool, ticket_id: str, sig: str, human_ok: b
     SERVICE_STATE["http_code"] = 200 if online else 503
 ```
 
-![Vulnerability Principle Minimalist Python Comparison Card: Naked Boolean Switch vs HMAC-SHA256 Work Order Signature Verification Dual-Factor Hard Switch](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep07-aiops-hmac-gate/03-python-root-cause-card.png)
+![Vulnerability Principle Minimalist Python Comparison Card: Naked Boolean Switch vs HMAC-SHA256 Work Order Signature Verification Dual-Factor Hard Switch](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep07-aiops-hmac-gate/03-python-root-cause-card.webp)
 
 ## 3. Local dual-end testing: LocalBrain mounts `starsea-ops-gate` and AISecurityLab recordings
 

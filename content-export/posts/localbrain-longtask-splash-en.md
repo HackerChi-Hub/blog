@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: localbrain-longtask-splash
 translation_source: machine
-source_sha256: 4c6fc1f6ea3823c0
+source_sha256: 21f8c7919eabdaf0
 date: 2026-09-23
 updated: 2026-11-13
 summary: "All 12 sets are delivered, but repeating the same problem is 15 times worse: long tasks get stuck in the loop outside, not in the model."
@@ -35,7 +35,7 @@ Later, it turned out: the model had already run out. The server log says `08:30:
 
 **This is the true form of local long tasks: whether you can finish them depends not on how smart the model is, but on whether the outer loop converges on it. **And that loop is in the application, not in the weight.
 
-![Long task processing workflow (a full lifecycle)](https://hyphentech.top/obsidian-assets/localbrain-longtask-splash/image-agent-flow-cc72397a54.png)
+![Long task processing workflow (a full lifecycle)](https://hyphentech.top/obsidian-assets/localbrain-longtask-splash/image-agent-flow-cc72397a54.webp)
 
 **First, I'll give you the skeleton. **The next dozen or so sections are repeatedly knocked out, but the things you knock out can be arranged in a chain—from affordable hardware to whether you can finish writing a file, five layers in total. Each layer can block long tasks individually, while most people only focus on the first layer.
 
@@ -63,7 +63,7 @@ To put it in a somewhat accurate but easy-to-understand analogy: the model is th
 
 Four questions from simple to complex—countdown clock, bouncy ball, gluttonous snake, brick breaking; Three configurations: All current gates (strict), only relaxed value thresholds (moderate), and two switches turned off (relaxed). Each compartment records the number of turns, wall clock seconds, bytes of products, and final self-check.
 
-![Number of rounds and time spent on four problems under three configurations](https://hyphentech.top/obsidian-assets/localbrain-longtask-splash/image-matrix-599e87ac3e.png)
+![Number of rounds and time spent on four problems under three configurations](https://hyphentech.top/obsidian-assets/localbrain-longtask-splash/image-matrix-599e87ac3e.webp)
 
 All twelve groups were delivered, and in the end, eleven groups passed the self-inspection. When I saw this form, my first reaction was 'best among moderate', but that judgment was wrong, so I took it back—the reason will be explained in the next section.
 
@@ -77,7 +77,7 @@ The two switches are: **Forcing tool calls when no product is present**, and **T
 
 The little opening time saved by the relaxed tier is listed elsewhere:
 
-![Turn off the real bill with the convergence switch](https://hyphentech.top/obsidian-assets/localbrain-longtask-splash/image-loose-real-cost-7c932e22e0.png)
+![Turn off the real bill with the convergence switch](https://hyphentech.top/obsidian-assets/localbrain-longtask-splash/image-loose-real-cost-7c932e22e0.webp)
 
 In the Snake group, the peak context value rose from 38,022 words to 68,407, nearly doubling. The brick-breaking group rose from 18,899 to 61,640. And the only thing in the twelve groups that failed the self-check was the loose range's bouncy ball—`unverified`, five errors. "All delivered" and "delivered the same thing" are two different things.
 
@@ -87,7 +87,7 @@ This is the section I want to focus on.
 
 Same problem, same machine, same set of parameters, Ling-3.0-tiny ran three times: **5 / 12 / 39 rounds, 88 / 270 / 1,346 seconds**. Nothing changed, rounds differed by 7.8 times, time difference was 15.3 times.
 
-![Noise from duplicate configurations is as loud as switching configurations](https://hyphentech.top/obsidian-assets/localbrain-longtask-splash/image-noise-vs-effect-f62a551bec.png)
+![Noise from duplicate configurations is as loud as switching configurations](https://hyphentech.top/obsidian-assets/localbrain-longtask-splash/image-noise-vs-effect-f62a551bec.webp)
 
 If you compare the first group on the left (pure noise) and the third group on the right (real effects) side by side, the conclusion is glaring: **At this noise level, saying 'this spec is better' after running once is actually just luck. **
 
@@ -162,7 +162,7 @@ Following this question, I found a solid parameter. Local 64 GB, model resident 
 
 This spec is true, but I misconnected it to another thing at the time. The window displayed on the interface was 81,920. I casually explained it with this formula: 10.85 GB per syllable is 139 KB, which is just over 80,000 km. **If the numbers match, the cause and effect is wrong. **
 
-![64 GB actually goes to: only 10.85 GB](https://hyphentech.top/obsidian-assets/localbrain-longtask-splash/image-memory-budget-d9b29bb327.png) can actually be contextualized.
+![64 GB actually goes to: only 10.85 GB](https://hyphentech.top/obsidian-assets/localbrain-longtask-splash/image-memory-budget-d9b29bb327.webp) can actually be contextualized.
 
 The remaining half isn't wasted: calculation buffers, resident estimation errors, and runtime fluctuations all come from it. But 0.50 is a conservative default, not the best in actual tests, and the source code doesn't explain why it's 0.50. So starting from 1.2.100, it was opened to adjustable (30%–85%, default unchanged). By local estimates, for a GGUF model running llama.cpp, setting it to 65% can push the window to just over 100,000—**this slider can't handle Splash**, and the reason will be explained in the next section.
 
@@ -256,7 +256,7 @@ Previously, we kept saying "the loop outside loops," but the speed layer itself 
 
 Let's start with the basics: **speculative decoding**. A small draft model guesses a string of words, and the target model validates the entire sequence of words forward-forward**. If it gets right, it gets several at once; if it guesses wrong, it discards and starts over. The key is—every word you produce is verified by the target model, so the result of greedy decoding is identical to non-speculative **word-for-word**, and the sampling maintains the original distribution. This isn't 'trading speed for small models', but **acceleration without trading quality**.
 
-![Similarly, to produce 7 words, each method requires several forward-facing attempts. A square represents a complete forward-facing process; Drafts are cheap, goals are expensive, so the real metric is "how many can be cashed in in one verification"](https://hyphentech.top/obsidian-assets/localbrain-longtask-splash/image-spec-decode-a92d4039bc.png)
+![Similarly, to produce 7 words, each method requires several forward-facing attempts. A square represents a complete forward-facing process; Drafts are cheap, goals are expensive, so the real metric is "how many can be cashed in in one verification"](https://hyphentech.top/obsidian-assets/localbrain-longtask-splash/image-spec-decode-a92d4039bc.webp)
 
 The difference among the three generations lies on the other side of the draft:
 
@@ -264,7 +264,7 @@ The difference among the three generations lies on the other side of the draft:
 - **DFlash (January 2026)**: Before this, the draft model itself was still **autoregressive**—writing word by word one by one. DFlash also turns the draft into a forward one: predicting all positions in the block in parallel.
 - **DFlash 2 (August 2026)**: The official statement is very straightforward—each position predicts independently, leaving margin at two points: **Select the correct word token** and **maintain accuracy all the way to the end of the block**. DFlash 2 fills the first spot with "leaving multiple candidates at each position + a lightweight selector picking out a coherent path," and uses two-tap dynamic convolution in the trunk to fill the second position. The cost is about 1% cycle delay, and the benefit is over 20% more output per validation.
 
-![Official Evaluation Table: SGLang + Single H200, batch size 1, 7 draft keywords per validation. DFlash 2 has the highest acceptance length and throughput among the five items](https://hyphentech.top/obsidian-assets/localbrain-longtask-splash/image-dflash-throughput-1ef2f4ae47.png)
+![Official Evaluation Table: SGLang + Single H200, batch size 1, 7 draft keywords per validation. DFlash 2 has the highest acceptance length and throughput among the five items](https://hyphentech.top/obsidian-assets/localbrain-longtask-splash/image-dflash-throughput-1ef2f4ae47.webp)
 
 Read these two tables thinly: **Acceptance length is the lifeblood of speculative decoding. **No matter how fast you guess, if the target model rejects it, it's basically a pointless guess. DFlash 2 pushed the acceptance length from MTP's 3.74–5.02 to 4.10–5.46, so on the same hardware, throughput changed from an autoregressive 69 words per second to 184–236, which is the official 2.7–3.4 times higher.
 
@@ -281,11 +281,11 @@ The data above is from the desktop rack. This section is my own daily usage reco
 
 The numbers in the ledger eventually became concrete things. The next eight images are **actual running screenshots**—all single HTML files, open in the browser with a double click: no build steps, no npm, no backend, and not a single piece of code I wrote myself.
 
-![Eight single files of HTML created on the same laptop, screenshots show actual runtime. Four with model and cost labels can be found in the local request ledger for each call](https://hyphentech.top/obsidian-assets/localbrain-longtask-splash/image-runs-wall-9ae8108503.png)
+![Eight single files of HTML created on the same laptop, screenshots show actual runtime. Four with model and cost labels can be found in the local request ledger for each call](https://hyphentech.top/obsidian-assets/localbrain-longtask-splash/image-runs-wall-9ae8108503.webp)
 
 **The archive directory actually contains nine files, but here are only eight screenshots. **The missing one isn't because I forgot to take a photo—it's because it doesn't have any running footage to take. The end of this section will return to it.
 
-![Median performance of two Splash models on the same machine and the same day. Data comes from 187 completed requests from the local request ledger](https://hyphentech.top/obsidian-assets/localbrain-longtask-splash/image-splash-two-models-29ddfbc36b.png)
+![Median performance of two Splash models on the same machine and the same day. Data comes from 187 completed requests from the local request ledger](https://hyphentech.top/obsidian-assets/localbrain-longtask-splash/image-splash-two-models-29ddfbc36b.webp)
 
 **Both models use Splash, but they work in two different ways. **MoE (35B total parameters, about 3B activation) decodes 54 words per second, writes only 266 words per round, returns the tool in 5.5 seconds, and the first word comes out in 1.7 seconds; Dense 27B decodes 27 words per second, writes 1,611 words per round in 55.7 seconds, and waits 13.8 seconds for the first word. **Both sides have almost the same total output** (197,000 vs 193,000 words), but the time spent is 29 minutes versus 99 minutes.
 
@@ -306,7 +306,7 @@ During the same period, I used it to make four things that could be opened direc
 
 **The last line is the main topic of this article. **That time, I ran 36 requests, wrote 12,000 words, spent nearly 4 minutes, and produced 213 lines of HTML: main menu, world seed input box, operation instructions, pause interface, failure screen, flickering — the shell is all included. **And the valid code in the inline script is 0 lines. **
 
-![The ninth file: 36 requests, 3.9 minutes, resulting in a fully rendered main menu with no executable code](https://hyphentech.top/obsidian-assets/localbrain-longtask-splash/image-runs-shell-84249e63a4.png)
+![The ninth file: 36 requests, 3.9 minutes, resulting in a fully rendered main menu with no executable code](https://hyphentech.top/obsidian-assets/localbrain-longtask-splash/image-runs-shell-84249e63a4.webp)
 
 This is not "the model is broken." The model leaves this sentence on line 208 of the document—`// 由于代码量很大，将在后续部分继续`—to postpone the work to the next round. Then that cycle ends, and no one asks whether this "follow-up" has been delivered. It's not that it lacks capability, it's that no one has caught up with it.
 
@@ -321,7 +321,7 @@ Comparing it to the 3D traffic simulation line makes it clearer: **5 requests, 1
 
 The first few sections were repeatedly bumped into. This section sorts them in order—from the hardware you can afford, to whether you can finish writing a file. All the numbers come from local tests (M5 Pro / 64 GB unified memory), with 180 real requests, not factory trademarks or estimates.
 
-![Five layers of local deployment constraints: memory, speed, quota, parameters, mechanisms](https://hyphentech.top/obsidian-assets/localbrain-longtask-splash/image-constraints-b1385ffc8e.png)
+![Five layers of local deployment constraints: memory, speed, quota, parameters, mechanisms](https://hyphentech.top/obsidian-assets/localbrain-longtask-splash/image-constraints-b1385ffc8e.webp)
 
 ### Layer One: Memory determines what you can hold
 

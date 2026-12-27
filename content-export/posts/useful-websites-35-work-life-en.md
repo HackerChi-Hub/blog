@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: useful-websites-35-work-life
 translation_source: machine
-source_sha256: a7c7824afbc5a2c0
+source_sha256: 2fe20357842e16af
 date: 2026-11-06
 updated: 2026-11-13
 summary: "35 websites are organized by office, creation, automation, development, and lifestyle: how to get started, free restrictions, privacy and authorization all explained, with invalid and pending items marked separately."
@@ -35,7 +35,7 @@ This list retains the original 35 entries and numbers, but is reorganized into 6
 
 The full version of this article is also saved at [HyphenTech official website](https://hyphentech.top/useful-websites-35-work-life/). You can click directly on the website entrance for easy access and reference. External webpage redirects to the main text of the official account are restricted by the platform. If you cannot open it directly, please copy the corresponding website URL into your browser; You can also bookmark the HyphenTech official website to check the full version anytime.
 
-![Choosing Navigation](https://hyphentech.top/obsidian-assets/useful-websites-35-work-life/image-guide-map-17d3ae51c4.png)
+![Choosing Navigation](https://hyphentech.top/obsidian-assets/useful-websites-35-work-life/image-guide-map-17d3ae51c4.webp)
 
 | What are you going to do now? | Let's start with these | What to check first |
 | --- | --- | --- |
@@ -72,7 +72,7 @@ For example, if you need to submit a "quotation + contract attachment": enter th
 
 [Check official documentation](https://tools.pdf24.org/en/).
 
-![PDF Tools](https://hyphentech.top/obsidian-assets/useful-websites-35-work-life/image-pdf24-3a122ed57e.png)
+![PDF Tools](https://hyphentech.top/obsidian-assets/useful-websites-35-work-life/image-pdf24-3a122ed57e.webp)
 
 ### 10|Photopea: Temporarily revise the design draft, keep the layers and continue handing over
 
@@ -82,7 +82,7 @@ After opening the PSD, save a copy first. In the layers panel, locate the text o
 
 **Note before use:** The official website states that regular editing runs in your local browser, and files do not need to be uploaded. Do not extend this conclusion to cloud drives, external plugins, or online AI services you actively use. If fonts are missing, the layout may change; check Chinese characters, line breaks, and font permissions before exporting; Supporting PSD does not mean all complex effects are fully reproduced.
 
-![Layer Editing](https://hyphentech.top/obsidian-assets/useful-websites-35-work-life/image-photopea-e72db0a1ec.png)
+![Layer Editing](https://hyphentech.top/obsidian-assets/useful-websites-35-work-life/image-photopea-e72db0a1ec.webp)
 
 ### 12|Excalidraw: Clearly explains reimbursement, approval, and operational processes
 
@@ -122,7 +122,7 @@ Upload images you have permission to modify, use brushes to cover passersby, des
 
 **Note before use:** It will speculate on blocked content and cannot be used to "restore" evidence, receipts, or product defects. Also, do not use the removal function to remove rights from others' works and pass them off as your own; When editing your own photos, you must still check the true meaning of the processed photos.
 
-![Image Clear](https://hyphentech.top/obsidian-assets/useful-websites-35-work-life/image-cleanup-0bbbfb692a.png)
+![Image Clear](https://hyphentech.top/obsidian-assets/useful-websites-35-work-life/image-cleanup-0bbbfb692a.webp)
 
 ### 20|RemovePhotos: Quickly remove backgrounds from products or people
 
@@ -142,7 +142,7 @@ Choose to enlarge or enhance, first use low-risk images to compare with the orig
 
 [Check official documentation](https://letsenhance.io/pricing).
 
-![Enhancement Quota](https://hyphentech.top/obsidian-assets/useful-websites-35-work-life/image-letsenhance-0fef8c654e.png)
+![Enhancement Quota](https://hyphentech.top/obsidian-assets/useful-websites-35-work-life/image-letsenhance-0fef8c654e.webp)
 
 ### 22|Pixabay: Find images, videos, and music for articles and videos
 
@@ -164,7 +164,7 @@ For training demonstrations, you can use empty shots to explain the environment 
 
 [Check official documentation](https://mixkit.co/license/).
 
-![Material Permission](https://hyphentech.top/obsidian-assets/useful-websites-35-work-life/image-mixkit-720ccd8e53.png)
+![Material Permission](https://hyphentech.top/obsidian-assets/useful-websites-35-work-life/image-mixkit-720ccd8e53.webp)
 
 ![Editing Division of Labor](https://hyphentech.top/obsidian-assets/useful-websites-35-work-life/image-guide-image-68b11272a2.png)
 
@@ -190,7 +190,7 @@ Before the meeting, check the current supported language, inform participants an
 
 [Check official documentation](https://otter.ai/pricing).
 
-![Meeting Quota](https://hyphentech.top/obsidian-assets/useful-websites-35-work-life/image-otter-e2b9b00111.png)
+![Meeting Quota](https://hyphentech.top/obsidian-assets/useful-websites-35-work-life/image-otter-e2b9b00111.webp)
 
 ### 16|Descript: Cut your voice by rewriting text
 
@@ -212,7 +212,7 @@ Select the desired window or area, first turn off notifications, hide account in
 
 [Check official documentation](https://www.loom.com/pricing).
 
-![Screen Recording Restrictions](https://hyphentech.top/obsidian-assets/useful-websites-35-work-life/image-loom-2504e71a86.png)
+![Screen Recording Restrictions](https://hyphentech.top/obsidian-assets/useful-websites-35-work-life/image-loom-2504e71a86.webp)
 
 ### 18|Zapier: Connects existing services to handle simple, repetitive actions
 
@@ -268,7 +268,7 @@ When choosing suppliers, find a decision matrix and list price, delivery time, a
 
 **Note before use:** The framework is responsible for helping with thinking and does not provide you with real data. When weighting dimensions, explain the basis and try a different combination of weights to see if the conclusion changes; Template downloads, email subscriptions, and paid products are different entry points.
 
-![Decision-Making Framework](https://hyphentech.top/obsidian-assets/useful-websites-35-work-life/image-unttools-b8204c3583.png)
+![Decision-Making Framework](https://hyphentech.top/obsidian-assets/useful-websites-35-work-life/image-unttools-b8204c3583.webp)
 
 ### 25|roadmap.sh: Know what prerequisites are needed to learn a skill
 
@@ -278,7 +278,7 @@ Choose a route that matches your goal, then work backward from the small project
 
 **Note before use:** The route recommendations are compiled by the community and are not standardized syllabi for recruiting units. A large map does not mean you must learn every item first; AI, development, and security directions update quickly; specific libraries and versions should be verified in official documentation. Paid learning entry does not mean all content on the site is free.
 
-![Learning Route](https://hyphentech.top/obsidian-assets/useful-websites-35-work-life/image-roadmap-c19428f5b3.png)
+![Learning Route](https://hyphentech.top/obsidian-assets/useful-websites-35-work-life/image-roadmap-c19428f5b3.webp)
 
 ### 26|Learn X in Y Minutes: Quickly compare the basic syntax of a language
 
@@ -312,7 +312,7 @@ For example, for "6th minute every 2 hours," you can look at the five-field expr
 
 **Note before use:** It explains time expressions, does not install tasks for you, nor does it guarantee script success. Standard cron formats differ from some schedulers with seconds fields; Computer hibernation, task overlap, permissions, and failure notifications are still handled by the runtime.
 
-![Timed Expression](https://hyphentech.top/obsidian-assets/useful-websites-35-work-life/image-cron-042ad1e35a.png)
+![Timed Expression](https://hyphentech.top/obsidian-assets/useful-websites-35-work-life/image-cron-042ad1e35a.webp)
 
 ![Study and Verification](https://hyphentech.top/obsidian-assets/useful-websites-35-work-life/image-guide-research-6a4304c01d.png)
 
@@ -354,7 +354,7 @@ Enter the public webpage URL, complete the verification code as required on the 
 
 ![Webpage screenshot](https://hyphentech.top/obsidian-assets/useful-websites-35-work-life/image-screenshot-296e1884ac.png)
 
-![Document Destination](https://hyphentech.top/obsidian-assets/useful-websites-35-work-life/image-guide-privacy-b72f9d796d.png)
+![Document Destination](https://hyphentech.top/obsidian-assets/useful-websites-35-work-life/image-guide-privacy-b72f9d796d.webp)
 
 ## 6. Usable after work: radio, Future Letter, recipes, prices, and manuals
 
@@ -376,7 +376,7 @@ Clearly state what you're doing today, what you're worried about, and what you h
 
 **Before use: **Please note that private and public anonymity should be carefully monitored; your school or workplace email may become invalid after you leave. Enhanced features such as images, videos, and attachments have paid entry points; Long-term third-party delivery cannot replace your own backup, and do not send passwords or important identity information.
 
-![Future Letter](https://hyphentech.top/obsidian-assets/useful-websites-35-work-life/image-futureme-9f06ae07ff.png)
+![Future Letter](https://hyphentech.top/obsidian-assets/useful-websites-35-work-life/image-futureme-9f06ae07ff.webp)
 
 ### 30|CopyChar: Find the correct arrows, mathematical symbols, and special characters
 
@@ -410,7 +410,7 @@ First, take a photo of the equipment nameplate, then search by brand + full mode
 
 **Note before use:** This official page is readable and accessible; if you visit directly via browser, you may encounter security verification and fail to complete download acceptance. Overseas models may differ from the Chinese version; prioritize the manufacturer's official website version; Do not treat the installation package in advertisements as a manual, and do not use similar models for electrical repairs.
 
-![Special Characters](https://hyphentech.top/obsidian-assets/useful-websites-35-work-life/image-copychar-e3a21d776c.png)
+![Special Characters](https://hyphentech.top/obsidian-assets/useful-websites-35-work-life/image-copychar-e3a21d776c.webp)
 
 ![Lifestyle Selection](https://hyphentech.top/obsidian-assets/useful-websites-35-work-life/image-guide-life-9205426593.png)
 

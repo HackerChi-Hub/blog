@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: qwen-image-21-turbo-q4-local-test
 translation_source: machine
-source_sha256: ec66fdefd3c26072
+source_sha256: f8cb43caf55abb92
 date: 2026-10-12
 updated: 2026-11-01
 summary: "M5 Pro 64GB tested standard Turbo Q4: the two comparisons are about three times faster, plus six more popular meme images of beautiful pets and dance memes, preserving the original images, motion deviations, and screenshots."
@@ -65,9 +65,9 @@ Timing includes text encoding, reference image encoding, actual on-demand loadin
 
 The poster task requires you to write "Local Model Writing Paper" accurately at the top and "LocalBrain" at the bottom, with only these two lines of text appearing. First, look at the existing plan, then look at the complete original image of Turbo.
 
-![Review Photos | Current Quality Files](https://hyphentech.top/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-baseline-chinese-ff81a52f32.png)
+![Review Photos | Current Quality Files](https://hyphentech.top/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-baseline-chinese-ff81a52f32.webp)
 
-![Review Photos | Standard Turbo Q4](https://hyphentech.top/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-turbo-chinese-8f7079202d.png)
+![Review Photos | Standard Turbo Q4](https://hyphentech.top/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-turbo-chinese-8f7079202d.webp)
 
 Both images have complete and no cropped text. Using local text recognition for verification, both lines matched word by word for both schemes. This indicates that the large-font Chinese titles in this round can be read directly or used as early drafts for subsequent covers or posters.
 
@@ -83,11 +83,11 @@ Both sets of plans use the same poster prompt
 
 Here, the goal is to change the background to a bright tech workbench, while preserving face shape, facial features, short hair, frameless transparent glasses, expressions, head orientation, complete head and neck, and black top. Below are input references and complete outputs for both options.
 
-![Author Image Reference | Generate Materials](https://hyphentech.top/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-reference-654e9f00cf.png)
+![Author Image Reference | Generate Materials](https://hyphentech.top/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-reference-654e9f00cf.webp)
 
-![Review Photos | Current Quality Files](https://hyphentech.top/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-baseline-person-5a3a14eec4.png)
+![Review Photos | Current Quality Files](https://hyphentech.top/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-baseline-person-5a3a14eec4.webp)
 
-![Review Photos | Standard Turbo Q4](https://hyphentech.top/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-turbo-person-7ef4c14662.png)
+![Review Photos | Standard Turbo Q4](https://hyphentech.top/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-turbo-person-7ef4c14662.webp)
 
 Both outputs retain glasses, short hair, surprise expressions with open mouths, and full head and neck, with backgrounds featuring a workbench, computer, and small console. Comparing with the eyes, the skin in the existing quality tier is smoother, and the character looks slightly younger; Turbo's version preserves more skin texture and age closer to the reference image. For author profile images that need to repeatedly experiment with backgrounds, this result is useful: the wait is reduced, and the main identity features are not obviously lost.
 
@@ -111,11 +111,11 @@ Standard Turbo's distillation sampling is fixed to Euler 8 steps, guide intensit
 
 I compiled this integration into a LocalBrain native candidate version. On the discovery page, you can find a regular Turbo Q4, and the model is correctly recognized as an image type. After launching, enter "Dialog → Tool → Raw Images" and select Turbo. Without starting the language model, you can generate images directly. Additionally, the prompt "Red ceramic teacup placed on the wooden table" is used. The interface shows a completion prompt, and the actual file is indeed saved and can be opened. Below, I keep the software entry point and this independent result.
 
-![Homemade Program | Standard Turbo Image Entry](https://hyphentech.top/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-native-ui-4a79cd703e.png)
+![Homemade Program | Standard Turbo Image Entry](https://hyphentech.top/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-native-ui-4a79cd703e.webp)
 
 ![Custom Program | Real Generation Completion Prompt](https://hyphentech.top/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-native-complete-20f2319cf4.png)
 
-![Review Images | Software Entry Generation Results](https://hyphentech.top/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-native-cup-de8a533779.png)
+![Review Images | Software Entry Generation Results](https://hyphentech.top/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-native-cup-de8a533779.webp)
 
 During interface review, two notes from the old model were also displayed below the new model: a pixel-by-pixel preservation record of a partial edit and historical numbers with a transparent background. These two items were changed to prompts based on the results of the selected model. They are procedural instructions and should not be considered Turbo's capability commitments; The transparent background was also not included in this round of special testing.
 
@@ -136,21 +136,21 @@ Besides the Chinese and the person's image, the article also needs images that m
 
 > Includes actual generation and file saving; Backend preparation is to be recorded separately. One item per item, untested continuous batch average.
 
-![Review Photos | Adult Beauty Playing Ball with Corgi](https://hyphentech.top/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-beauty-corgi-37ba40eec0.png)
+![Review Photos | Adult Beauty Playing Ball with Corgi](https://hyphentech.top/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-beauty-corgi-37ba40eec0.webp)
 
-![Review Photos | Adult Beauty Playing with Kittens with Feathers](https://hyphentech.top/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-beauty-kitten-5468fb2407.png)
+![Review Photos | Adult Beauty Playing with Kittens with Feathers](https://hyphentech.top/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-beauty-kitten-5468fb2407.webp)
 
-![Review Photos | Three Samoyeds Playing Ball](https://hyphentech.top/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-animal-puppies-28f716afb7.png)
+![Review Photos | Three Samoyeds Playing Ball](https://hyphentech.top/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-animal-puppies-28f716afb7.webp)
 
-![Review Photos | Two Kittens Watching Feathers](https://hyphentech.top/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-animal-kitten-4f1218bb25.png)
+![Review Photos | Two Kittens Watching Feathers](https://hyphentech.top/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-animal-kitten-4f1218bb25.webp)
 
 The figures, fur, and soft indoor lighting are quite natural. Corgi interaction, three Samoyeds, and two kittens can all recognize their outlines, and the quantity meets the requirements. The Beauty and Kitten photo is worth watching separately: this round hopes the kitten will "jump and flutter its feathers," but the output is closer to standing and lifting its paw to look at the feathers. Cute visuals don't mean every action is required; the final product selection still needs to be checked according to its purpose.
 
 Xinhua News Agency's October 6 report explained that the "flash steps" come from Anhui Huagu Lanterns, and "Bear Trembling Fur" comes from Shandong drum yangge. Recently, old dance teaching clips have regained popularity. Here, the visual fun of staggered steps and shoulder lifts and tremors is borrowed to have the orange cat and brown bear create creative poses; Static images cannot prove the accuracy of the full dance steps and are not used as teaching demonstrations.
 
-![Review Photos | Orange Cat Showcases Creative Flash Steps](https://hyphentech.top/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-meme-flash-step-7caff6f321.png)
+![Review Photos | Orange Cat Showcases Creative Flash Steps](https://hyphentech.top/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-meme-flash-step-7caff6f321.webp)
 
-![Review Photos | Brown Bear Shows Off the Creative Posture of the Bear's Trembling Fur](https://hyphentech.top/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-meme-bear-shiver-9406171104.png)
+![Review Photos | Brown Bear Shows Off the Creative Posture of the Bear's Trembling Fur](https://hyphentech.top/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-meme-bear-shiver-9406171104.webp)
 
 The text results for these two images are different: the orange cat image completely omits the required "Dodge Step" title; The five characters "Bear Trembling Fur" in the brown bear image are correctly verified by the local text recognition. The bear's posture is closer to standing with a lowered shoulder, and no continuous tremors appear in the static image. The original image is fully displayed, without any edited text or replaced with another model image. Therefore, the first two large characters are correctly written only for one example and cannot be reliably indicated by all Chinese prompts.
 

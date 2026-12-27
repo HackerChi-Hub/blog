@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: nex-n2-5-free-mac-localbrain
 translation_source: machine
-source_sha256: 19a74bcb722ff2d0
+source_sha256: b62b31c958c4b956
 date: 2026-09-09
 updated: 2026-11-13
 summary: "35B multimodal agent is open source, and online endpoints are currently free; Whether Mac capacity is sufficient means runtime is already connected."
@@ -35,7 +35,7 @@ Let's set the boundaries first: this article does not do native inference testin
 
 > To get straight to the point: a 64GB Mac already has a 4-bit version for the community; But now you can only write "Candidate accessible," not "LocalBrain already supported."
 
-![Nex-N2.5 Official GitHub repository: mini, Pro, Max, computer operation, visual feedback, and positioning are all written in the original description](https://hyphentech.top/obsidian-assets/nex-n2-5-free-mac-localbrain/image-official-repo-71449a0322.png)
+![Nex-N2.5 Official GitHub repository: mini, Pro, Max, computer operation, visual feedback, and positioning are all written in the original description](https://hyphentech.top/obsidian-assets/nex-n2-5-free-mac-localbrain/image-official-repo-71449a0322.webp)
 
 ## 🎯 ▍Why is there three levels at once now: Nex is competing for the Agent entry point
 
@@ -49,7 +49,7 @@ The three levels of the Nex-N2.5 are not simply about stacking parameters more a
 
 This is more interesting than "another model with higher benchmark scores." Back in the first wave of visual language model craze, many products would end after seeing a single image; In Nex's description, vision is the feedback loop after action: after the model clicks a button, it looks at what the interface looks like, checks the results, and continues to refine. It's closer to an executor sitting in front of a computer repeatedly confirming.
 
-![Nex-N2.5 Third-tier positioning and some official self-reported results; These numbers are not HyphenTech's independent tests](https://hyphentech.top/obsidian-assets/nex-n2-5-free-mac-localbrain/image-family-map-7a417fcfa5.png)
+![Nex-N2.5 Third-tier positioning and some official self-reported results; These numbers are not HyphenTech's independent tests](https://hyphentech.top/obsidian-assets/nex-n2-5-free-mac-localbrain/image-family-map-7a417fcfa5.webp)
 
 The official Terminal-Bench 2.1 scores are mini 73.4, Pro 82.7, Max 86.1; OS Browser-Verified is mini 71.2, Pro 82.2.
 
@@ -69,7 +69,7 @@ The official BF16 storage holds 70.24GB, already exceeding 64GB of total system 
 
 Community conversion changed the situation: MLX 4bit storage is about 19.53GB; GGUF Q4_K_M weight is about 21.17GB, plus 0.90GB mmproj, totaling about 22.07GB. This size is no longer a hard wall for 64GB of unified memory; it can even leave room for context and the system.
 
-![Capacity difference between official BF16 and community MLX/GGUF; Volume entering range does not mean runtime experience has been accepted](https://hyphentech.top/obsidian-assets/nex-n2-5-free-mac-localbrain/image-mac-wall-5036c7930e.png)
+![Capacity difference between official BF16 and community MLX/GGUF; Volume entering range does not mean runtime experience has been accepted](https://hyphentech.top/obsidian-assets/nex-n2-5-free-mac-localbrain/image-mac-wall-5036c7930e.webp)
 
 The problem is timing. Both community repositories were created on September 8, and when checked, downloads were still zero. They are not official Nex-AGI conversions, nor have they received enough usage feedback. Historically, when new architectures enter the local ecosystem, the common order is to first have weight, then quantization, and finally to add templates and visual support; The most common pitfall is that the model can be scanned, only to find after launching that one of the architecture, chat templates, visual projections, or tool calls is missing.
 

@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: movie-model-benchmark
 translation_source: machine
-source_sha256: ffcd5e5b9c07ebd3
+source_sha256: d10763fefa240fff
 date: 2026-05-31
 updated: 2026-11-13
 summary: "I assigned the same set of film data analysis tasks to Codex, Claude, DeepSeek, GLM, and MiniMax, breaking down the real data collection experience in Excel, Word, and PPT item by item. Conclusion: Codex narrowly outperformed Claude, but DeepSeek, since it did not participate in data search tests, cannot be considered a complete end-to-end sample."
@@ -31,7 +31,7 @@ legacy_paths: []
 > This article is generated based on a local large model horizontal review file and was first published on HyphenTech.
 > This article comes with a video version and is distributed across major platforms
 
-![Article Images 1](https://hyphentech.top/obsidian-assets/movie-model-benchmark/image-01-1f43b51374.gif)
+![Article Images 1](https://hyphentech.top/obsidian-assets/movie-model-benchmark/image-01-1f43b51374.webp)
 
 ## Five large models make the same movie report—who really knows how to do the work?
 

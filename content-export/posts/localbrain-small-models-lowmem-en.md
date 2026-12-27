@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: localbrain-small-models-lowmem
 translation_source: machine
-source_sha256: 664db2d148d86e28
+source_sha256: a5c23ffd240f92b4
 date: 2026-09-13
 updated: 2026-11-13
 summary: "Bringing 11 low-memory local models released this year to the local machine, using LocalBrain's built-in llama.cpp unified memory, speed, and tool calls: 6 under 8K context are within the default limit of 8GB devices. Qwen3.5-9B takes up 3GB less than last year's Qwen3-8B, and 27B of 1-bit can run but only has manufacturer numbers. This batch of models has also been added to LocalBrain's discovery page."
@@ -48,7 +48,7 @@ The model file is just a ticket to entry. To actually run, you also need to leav
 
 The cache gap is bigger than expected. In the same 32K context, Ling-3.0-tiny only needs 0.25 GB, while Granite 4.2 8B requires 5.37 GB—a 21-fold difference. **The reason isn't the number of parameters, but the attention structure.** Granite and Qwen3-8B store the entire cache at each layer; Of the 32 layers in Qwen3.5-9B, 24 are linear attention, and only 8 are stored. Gemma 4 12B has 40 layers that only look at the most recent 1024 tokens.
 
-![11 models with estimated memory for 8K to 32K context: the longer the line segment, the more cache increases; Ling-3.0-tiny barely moves, Granite 4.2 8B increases the most](https://hyphentech.top/obsidian-assets/localbrain-small-models-lowmem/image-memory-dumbbell-49f63daff4.png)
+![11 models with estimated memory for 8K to 32K context: the longer the line segment, the more cache increases; Ling-3.0-tiny barely moves, Granite 4.2 8B increases the most](https://hyphentech.top/obsidian-assets/localbrain-small-models-lowmem/image-memory-dumbbell-49f63daff4.webp)
 
 The most direct examples are the old and new generations of Qwen. The Qwen 3.5-9B has more parameters, with only 7.08 GB at 32K; The 2025 Qwen 3-8B requires 10.12 GB. **The difference of 3.04 GB is almost entirely in cache**: 1.13 GB versus 4.83 GB.
 
@@ -101,7 +101,7 @@ The 3-value version even dug me a hole. There was a 7.17 GB Q2_0 file in the war
 
 I casually tested something related to myself. I've always used the Qwen3-VL-30B-A3B 8bit for my machine's image viewing tool. The official Qwen Qwen 3.5-9B has higher image reading performance than this one, for example, OCRBench 89.2 versus 83.9. I don't want to trust the official data directly, so I used this tool to solve 6 problems: Chinese software interface, English table, bar chart with annotations, architecture diagram, Chinese experiment comparison chart, English document page. I set the standard answers by comparing the figures, totaling 71 fact points.
 
-![6 problems have a total of 71 fact points: Qwen3.5-9B 4bit all correct, Qwen3-VL-30B-A3B lost 3 points; Consumed about half the time, about a quarter of the memory](https://hyphentech.top/obsidian-assets/localbrain-small-models-lowmem/image-vision-compare-f41645ef1e.png)
+![6 problems have a total of 71 fact points: Qwen3.5-9B 4bit all correct, Qwen3-VL-30B-A3B lost 3 points; Consumed about half the time, about a quarter of the memory](https://hyphentech.top/obsidian-assets/localbrain-small-models-lowmem/image-vision-compare-f41645ef1e.webp)
 
 **9B scored 71 points, 30B got 68 points**, and the 3 points lost were all on the bar chart caption: NVFP4 was called int4, and the int4 1851/134 in the caption was read as 1810/112 on the column. 9B wasn't without error; it added a mistaken conversion itself, saying 40 Hz is a token every 40 milliseconds, but actually 25 milliseconds. It took 74.9 seconds versus 152.2 seconds, and the service process memory peak was 9.2 GB versus 36.5 GB.
 
@@ -133,7 +133,7 @@ After testing these 11, I turned back and opened my LocalBrain, only to encounte
 
 I found a new "2026-09-13 Add to LocalBrain" group, which included the 9 tested above. Ling-3.0-tiny and Qwen3-8B were already in the directory before. Each card's technical description directly states the tested memory; for example, the MiniCPM5 2B totals about 1.98 GB in an 8K context.
 
-![Discover page new grouping, displayed according to 8GB Mac hardware parameters: the card's technical manual states tested memory, MiniCPM5 2B defaults to 8bit, Qwen3.5 4B defaults to plain text files](https://hyphentech.top/obsidian-assets/localbrain-small-models-lowmem/image-discover-mac8-ced5eb5b34.png)
+![Discover page new grouping, displayed according to 8GB Mac hardware parameters: the card's technical manual states tested memory, MiniCPM5 2B defaults to 8bit, Qwen3.5 4B defaults to plain text files](https://hyphentech.top/obsidian-assets/localbrain-small-models-lowmem/image-discover-mac8-ced5eb5b34.webp)
 
 Three details were determined during testing:
 

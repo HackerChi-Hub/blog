@@ -58,7 +58,7 @@ legacy_paths: []
 
 起因是最近总看到「某某引擎比 Ollama 快 N 倍」的说法。而 Ollama 自己早在半年前就换过一次心脏：**2026 年 3 月 30 日，它官方宣布 Mac 上的推理改由苹果的 MLX 框架驱动。**所以现在的局面是，一个刚换完发动机的领跑者，和一群举着秒表说自己更快的挑战者。
 
-![Ollama 官方公告，2026 年 3 月 30 日：Apple Silicon 上的推理改由 MLX 驱动（预览版）](/obsidian-assets/mac-local-inference-engines/image-ollama-blog-813ec837d8.png)
+![Ollama 官方公告，2026 年 3 月 30 日：Apple Silicon 上的推理改由 MLX 驱动（预览版）](/obsidian-assets/mac-local-inference-engines/image-ollama-blog-813ec837d8.webp)
 
 > [!tip]
 > 先给结论：**这些数字每一个单独看都成立，放在一起却一个都不能比。**硬件不同、模型不同、量化格式不同、连对手都不是同一个——它们不是在同一场比赛里跑出来的成绩。
@@ -75,7 +75,7 @@ legacy_paths: []
 
 Ollama 公布的提升幅度确实好看。按它官方给出的图表，同一台机器上：**预填充（prefill）从 1154 token/秒 涨到 1810，解码（decode）从 58 token/秒 涨到 112。**它还补了一句，0.19 换成 int4 量化能到 1851 和 134。在 M5、M5 Pro、M5 Max 上，它还会调用新的 GPU 神经加速器。
 
-![Ollama 官方性能图表：预填充 1810 对 1154，解码 112 对 58——注意下方那行小字，它写明了两边用的量化格式并不一样](/obsidian-assets/mac-local-inference-engines/image-ollama-chart-6f9fa85145.png)
+![Ollama 官方性能图表：预填充 1810 对 1154，解码 112 对 58——注意下方那行小字，它写明了两边用的量化格式并不一样](/obsidian-assets/mac-local-inference-engines/image-ollama-chart-6f9fa85145.webp)
 
 > [!warning]
 > 但图表底下那行小字才是关键。官方注明：测试用的是阿里 Qwen3.5-35B-A3B，**0.19 这边量化成 NVFP4，0.18 那边量化成 Q4_K_M。****两边换的不只是推理引擎，连量化格式都换了。**所以这个「快了 57% 和 93%」，是「换 MLX 内核」加「换量化格式」两件事的合力，不是纯粹的引擎收益。官方没有藏这个信息，但它放在图表下面，而数字放在图表上面。
@@ -88,7 +88,7 @@ Ollama 公布的提升幅度确实好看。按它官方给出的图表，同一�
 
 挑战者里声量最大的是 Rapid-MLX。它的 GitHub 简介第一句就是「Apple Silicon 上最快的本地 AI 引擎，**比 Ollama 快 4.2 倍**」。项目本身不是玩票——3.7k 星、413 个 fork、2280 次提交，我截图那会儿最近一次提交是 4 小时前，是个活跃项目。
 
-![Rapid-MLX 仓库简介：写着「比 Ollama 快 4.2 倍」，也写着「Works with Claude Code, Cursor, Aider」](/obsidian-assets/mac-local-inference-engines/image-rapid-repo-8b91cd713d.png)
+![Rapid-MLX 仓库简介：写着「比 Ollama 快 4.2 倍」，也写着「Works with Claude Code, Cursor, Aider」](/obsidian-assets/mac-local-inference-engines/image-rapid-repo-8b91cd713d.webp)
 
 但往 README 正文里翻，同一个项目对速度的说法变成了另一句：**「最高可达 Ollama 吞吐的 3 倍（实测）」。**标题 4.2 倍，正文 3 倍。更要紧的是——**它公开的那几张跑分表里，根本没有 Ollama 这一行。**表里测的是它自己在不同模型、不同上下文长度下的成绩，对照组是它自己的上一个版本。
 
@@ -106,7 +106,7 @@ Ollama 公布的提升幅度确实好看。按它官方给出的图表，同一�
 
 第三家 vMLX 是个免费开源的 Mac 应用，主打前缀缓存、分页 KV 缓存、连续批处理和 MCP 工具，官网说最多能并发 256 路请求、开放 23 个推理参数给你调。它公布的数字更夸张：在约 10 万 token 的超长上下文下，**冷启动首字 0.65 秒对 131.06 秒，冷启动提示处理速度 154,121 token/秒 对 686。**两个数字之间差了两个数量级，看着像碾压。
 
-![vMLX 官网对比表：对手是 LM Studio 不是 Ollama；左边 vMLX 开了三个调优开关，右边 LM Studio 是「Default settings」](/obsidian-assets/mac-local-inference-engines/image-vmlx-table-6be6a087d4.png)
+![vMLX 官网对比表：对手是 LM Studio 不是 Ollama；左边 vMLX 开了三个调优开关，右边 LM Studio 是「Default settings」](/obsidian-assets/mac-local-inference-engines/image-vmlx-table-6be6a087d4.webp)
 
 但看表头就知道这个数字该怎么读。**它比的是 LM Studio，不是 Ollama。**测试机是 256GB 的 M3 Ultra，模型是 Llama 3.2 3B——一个 30 亿参数的小模型，和前面两家测的 270 亿、1800 亿完全不是一个量级。时间是 2026 年 2 月。
 

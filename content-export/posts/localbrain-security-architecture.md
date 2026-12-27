@@ -32,7 +32,7 @@ legacy_paths: []
 
 架构图里这件事是六层：
 
-![网络安全功能完整架构](/obsidian-assets/localbrain-security-architecture/image-arch-overview-0043744a00.png)
+![网络安全功能完整架构](/obsidian-assets/localbrain-security-architecture/image-arch-overview-0043744a00.webp)
 
 从下往上看：
 
@@ -45,7 +45,7 @@ legacy_paths: []
 
 图下面还有两条注解，我认为是整个设计的灵魂：
 
-![两条关键注解](/obsidian-assets/localbrain-security-architecture/image-arch-notes-e55a5fc3b5.png)
+![两条关键注解](/obsidian-assets/localbrain-security-architecture/image-arch-notes-e55a5fc3b5.webp)
 
 第一条是 fail-closed 开放闸：授权有效、隔离在线、工具镜像在位，三个条件同时成立功能才可用，缺任何一个就整体禁用。安全功能宁可不可用，不能半残着跑。第二条就是下一节的主角。
 
@@ -63,11 +63,11 @@ legacy_paths: []
 
 **模型拿不到的东西**：授权本身（用户签发，内存保存，退出作废）、网络出口（程序锁定，容器里根本没有路）、真实目标地址（模型和沙箱都只见代理）、跳过确认的途径（批准弹窗是系统原生弹的，程序触发，不经过模型）。
 
-![批准弹窗](/obsidian-assets/localbrain-security-architecture/image-approval-first-4042bcfac1.png)
+![批准弹窗](/obsidian-assets/localbrain-security-architecture/image-approval-first-4042bcfac1.webp)
 
 这是跑商城那次弹的第一个批准框。注意它写得很清楚：授权编号、脚本语言、意图是 recon、以及那句「脚本只能经代理到达授权端口，到不了公网或非授权目标；破坏性操作已被拒绝」。这句话不是安慰用户的文案，是隔离层的事实——就算模型写了一个想连别处的脚本，物理上也到不了。
 
-![范围确认弹窗](/obsidian-assets/localbrain-security-architecture/image-confirm-scope-dea222c677.png)
+![范围确认弹窗](/obsidian-assets/localbrain-security-architecture/image-confirm-scope-dea222c677.webp)
 
 加入授权名单时，用户必须勾「我确认有权检查此目标」。这一格没人能替你勾。
 
@@ -99,7 +99,7 @@ modelProofMatches 为 true，意思是模型的证据和第三方复打的结果
 
 导出的报告目录一共 12 个文件：report.md、report.json、每条工具的原始输出、执行审计 jsonl，外加一个 manifest，对每个文件算了 SHA-256。我逐字节校验过，和磁盘上的原件完全一致。这意味着这份报告是可归档、可复核的，不是聊天记录截屏。
 
-![漏洞库与工具状态](/obsidian-assets/localbrain-security-architecture/image-db-receipt-a2cbf1db1f.png)
+![漏洞库与工具状态](/obsidian-assets/localbrain-security-architecture/image-db-receipt-a2cbf1db1f.webp)
 
 检查用的漏洞库和组件库也都是本地离线的：漏洞数据库 1.53 GiB、Java 索引库 1.45 GiB，准备时间和有效期都写明。整个检查过程不需要把任何目标信息发到云端。
 

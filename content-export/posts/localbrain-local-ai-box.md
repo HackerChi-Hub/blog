@@ -92,7 +92,7 @@ legacy_paths: []
 
 打开软件，主页先回答三个问题：这台机器是什么配置，现在谁在占内存，还能再开什么。下图是我的 M5 Pro（64 GB 统一内存），正在跑 Qwen3.6-35B-A3B 的 Splash 版本。
 
-![# 主页：芯片、统一内存、可用磁盘，内存条拆成「系统」和「AI 模型」两段；运行中的服务标明预计占用。](/obsidian-assets/localbrain-local-ai-box/v146-zh-CN-home.png)
+![# 主页：芯片、统一内存、可用磁盘，内存条拆成「系统」和「AI 模型」两段；运行中的服务标明预计占用。](/obsidian-assets/localbrain-local-ai-box/v146-zh-CN-home.webp)
 
 - **内存条拆两段**：系统占多少、AI 模型占多少、还剩多少，直接写出来。模型卡片上的「预估占用」来自模型体积，Splash 按体积的 1.1 倍估算。
 - **启动前先仲裁**：内存仲裁会把已运行的后端和待启动的模型放在一起算，资源不够就明确拒绝，而不是先把系统撑爆再报错。
@@ -107,7 +107,7 @@ legacy_paths: []
 
 大模型动辄几十 GB，下完才发现跑不动是最贵的试错。发现页的每张卡片把这件事前置了。
 
-![# 发现页：能力标签、官方基准原始数字、量化档位与按本机算出的最低 / 建议内存，都在下载按钮之前。](/obsidian-assets/localbrain-local-ai-box/v146-zh-CN-discover.png)
+![# 发现页：能力标签、官方基准原始数字、量化档位与按本机算出的最低 / 建议内存，都在下载按钮之前。](/obsidian-assets/localbrain-local-ai-box/v146-zh-CN-discover.webp)
 
 - **精选目录 40 多条**：语言、视觉、语音、图像、视频和音乐模型，按加入时间排列。卡片写明能力标签、官方基准的原始数字和出处（比如上图 Qwen3.8 2B 蒸馏版的 MMLU-CoT 0.283→0.548），以及每个量化档位的体积。
 - **内存按本机算**：「最低 / 建议统一内存」不是抄模型卡，是结合本机内存和模型结构算出来的。
@@ -125,7 +125,7 @@ legacy_paths: []
 
 内置对话支持流式输出、附件、停止、会话持久化和本地工具。但我更在意的是：你让它改一个网页、做一份表格，它能不能真的交付，而且过程经得起检查。
 
-![# 对话页（演示数据）：自检报错 → 只改一行判空 → 再自检通过；完成摘要给出 8 轮、9 次工具、2 次失败和四段耗时。](/obsidian-assets/localbrain-local-ai-box/v146-zh-CN-chat.png)
+![# 对话页（演示数据）：自检报错 → 只改一行判空 → 再自检通过；完成摘要给出 8 轮、9 次工具、2 次失败和四段耗时。](/obsidian-assets/localbrain-local-ai-box/v146-zh-CN-chat.webp)
 
 上图是一段演示对话，但每一种显示都是 1.4.6 的真实界面：
 
@@ -143,7 +143,7 @@ legacy_paths: []
 
 用了一个多月，我自己的机器上积了一堆看不见的东西：检查截图、任务检查点、日志、早期版本写进临时目录的图片和配音。1.4.0 把它们全部摆到了设置里。
 
-![# 设置 · 存储与清理：产物目录和缓存目录都能换位置；按类别显示文件数与占用，勾选即可清理。](/obsidian-assets/localbrain-local-ai-box/v146-zh-CN-storage.png)
+![# 设置 · 存储与清理：产物目录和缓存目录都能换位置；按类别显示文件数与占用，勾选即可清理。](/obsidian-assets/localbrain-local-ai-box/v146-zh-CN-storage.webp)
 
 - **两个目录都能换位置**：「产物目录」放生成的文档、图片、配音、视频、音乐和网络素材；「缓存目录」放日志、任务检查点、检查截图和临时文件。都可以改到外置盘。
 - **换位置自动搬家**：同一块盘直接移动；跨盘先复制、核对无误，再把旧的移进废纸篓。
@@ -156,7 +156,7 @@ legacy_paths: []
 
 ### ▍接入：把本地能力交给别的 Agent
 
-![# 集成页：本地 MCP 工具一键写入各客户端配置，本地模型通过 OpenAI 兼容接口对外提供。](/obsidian-assets/localbrain-local-ai-box/v146-zh-CN-integrations.png)
+![# 集成页：本地 MCP 工具一键写入各客户端配置，本地模型通过 OpenAI 兼容接口对外提供。](/obsidian-assets/localbrain-local-ai-box/v146-zh-CN-integrations.webp)
 
 - **本地 MCP 工具**：文档处理、语音转写、语音合成、图像、视频和联网研究，一键写入 Claude Code、OpenCode、Codex、DeepSeek Harness 的配置。只增改 `localbrain-*` 这几项，不动你的模型设置和其它 MCP；需要时一键恢复到写入前的原样。
 - **本地模型当脑**：OpenCode、ScreenLex、DeepSeek Harness 可以通过 `127.0.0.1:11434/v1` 这个 OpenAI 兼容接口直接用本地模型，不需要 API key。
@@ -203,7 +203,7 @@ Codex 和 Claude Code 更稳的用法，是保留它们的云端推理模型，�
 
 **写一句带引号的台词，视频里的人会把它说出来。** LTX-2.5 是和 MiniMax H3 并列的第二个视频引擎：文字、首帧、首尾帧都能生成带同步立体声的视频。它和 H3 共用同一套视频界面——时长同样是 1～30 秒，单次最长 10 秒，更长的自动分段接力（下一段以上一段的最后一帧作首帧，接缝处画面连续）；提示词模板、分段拼接和 MCP `generate_video` 都照常可用，模板在 LTX 上另有一套实测结论。参考机（M5 Pro 64GB）上 1024×576 的 4 秒约 2 分钟、10 秒约 6 分钟、20 秒约 12 分钟；峰值内存文生约 25 GB，带首帧或接力的 10 秒一段约 37 GB，放不下时自动逐块加载。参考图还是要用 MiniMax H3 REF2VA。
 
-![# 视频生成面板选中 LTX-2.5：时长拉到 20 秒自动接力两段，提示写明单次 10 秒与接力时的台词重复；预估按段累加。](/obsidian-assets/localbrain-local-ai-box/v148-zh-CN-video-ltx25.png)
+![# 视频生成面板选中 LTX-2.5：时长拉到 20 秒自动接力两段，提示写明单次 10 秒与接力时的台词重复；预估按段累加。](/obsidian-assets/localbrain-local-ai-box/v148-zh-CN-video-ltx25.webp)
 
 **发现页一键下载，国内直连。** 43.4 GB，文件和 mlx-community 发布的一字不差；选 ModelScope 源即可直连——Hugging Face 上这两个仓是 Xet 存储，hf-mirror 只转发、不缓存。视频运行时 ltx-2-mlx 在首次启动时自动安装，约 404 MB。从 ModelScope 下载的模型现在也逐文件核对 SHA-256，之前只比大小。
 

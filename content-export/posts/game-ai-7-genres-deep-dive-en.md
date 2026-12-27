@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: game-ai-7-genres-deep-dive
 translation_source: machine
-source_sha256: dc97c87a6ff3890e
+source_sha256: 46bca84c15f2eac6
 date: 2026-12-24
 updated: 2026-12-25
 summary: "From the monster fighting source code in 1993's Doom, the influence heatmap of Romance of the Three Kingdoms, and the spirit parameters of the OpenAI Five team, to the truth behind commands and the hybrid brain of on-device large models in Elden Ring, it uncovers seven types of game AI in one go."
@@ -39,9 +39,9 @@ article_type: "article"
 
 　　The most brilliant part was the aggro overlay code in `P_DamageMobj`—**Whoever hurts me, I change the target to whom, even if the one who accidentally hits me is another monster**. The little devil fireball hits Hellboy and instantly wrestles in a ball. "Monster infighting" became a classic gameplay. By 1998, when Valve's Half-Life source code was released, the Marines had their first squad schedule: one person witnessed the whole team sharing aggro, and before throwing grenades, they would specifically scan the landing point to see if there were teammates in **`256` unit**. The programmer left a plain annotation beside it: `糟了，我可能会炸到自己人`.
 
-![doom_code](https://hyphentech.top/obsidian-assets/game-ai-7-genres-deep-dive/image-doom-code-e1de9303c6.png)
+![doom_code](https://hyphentech.top/obsidian-assets/game-ai-7-genres-deep-dive/image-doom-code-e1de9303c6.webp)
 
-![hl_grenade](https://hyphentech.top/obsidian-assets/game-ai-7-genres-deep-dive/image-hl-grenade-281c6185e2.png)
+![hl_grenade](https://hyphentech.top/obsidian-assets/game-ai-7-genres-deep-dive/image-hl-grenade-281c6185e2.webp)
 
 　　The modern CS2 base has been replaced with **convex polygonal navigation grid (NavMesh) + behavior tree**—for computers, 0 millisecond locks are the easiest to write; the real challenge is deliberately adding delay and reticle scattering to "pretend to be a nervous real person."
 
@@ -73,11 +73,11 @@ article_type: "article"
 
 　　2023 Stanford [Generative Agents Small Town Paper (arXiv:2304.03442)](https://arxiv.org/abs/2304.03442) Kicked open the door with **"Memory Flow + Reflection + Planning**: just shoved a single resident into their head: "Want to throw a Valentine's Day party"—within two days, the message went from 1 to 13, and 5 characters arrived at the café on time. Soon after, the mobile game "Justice Online" and "Sixteen Voices of Yan Yun" were the first to bring the free-style debate into online games with tens of millions of subscribers.
 
-![stanford_town](https://hyphentech.top/obsidian-assets/game-ai-7-genres-deep-dive/image-stanford-town-ca67999fcf.png)
+![stanford_town](https://hyphentech.top/obsidian-assets/game-ai-7-genres-deep-dive/image-stanford-town-ca67999fcf.webp)
 
 　　By 2025~2026, the industry's real watershed will be shifting from "cloud chatting" to **"device-side small model hybrid brain"**. NVIDIA ACE plugs lightweight small language models directly into players' local graphics cards, driving PUBG teammates `Ally` to understand mic commands and automatically search for supplies and report points, and "inZOI" citizens live by memory—** seeing through the engineering trump card will see that what can be implemented is far from a pure large model shuttle, but that the upper layer uses on-device small models to understand human speech and fix intent, while the underlying layer still leaves pathfinding, shelter finding, and firing to deterministic navigation grids and behavior trees to cover the bottom. This not only prevents large model hallucinations from dismantling main quests but also evades the fatal flaw of millions of players simultaneously chatting and burning through cloud server bills.
 
-![nvidia_ace](https://hyphentech.top/obsidian-assets/game-ai-7-genres-deep-dive/image-nvidia-ace-55a3a1b184.png)
+![nvidia_ace](https://hyphentech.top/obsidian-assets/game-ai-7-genres-deep-dive/image-nvidia-ace-55a3a1b184.webp)
 
 | Game categories | Core algorithm foundation | Representative works | The most critical engineering trade-off |
 | --- | --- | --- | --- |

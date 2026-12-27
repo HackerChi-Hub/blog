@@ -49,7 +49,7 @@ legacy_paths: []
 
 这里的**103项脚本检查**，主要是在脚本运行环境中执行逻辑，并用模拟页面元素触发事件。它验证了第一题暂停后时间、位置与速度不变，同参数重置可复现，改角度和速度会改变轨迹；也验证了碰撞和越界分支。但浏览器当时拒绝打开本地文件，完整网页的鼠标手感、移动端排版、帧率没有因此通过验收。第六题另做过真实三维场景的离屏渲染，也不是完整浏览器截图。
 
-![第六题的实际几何、相机和着色器生成的离屏渲染。可见三维海岛与路线；不含网页按钮和文字叠层，也不是浏览器试玩录像。](/obsidian-assets/gpt6-six-tasks-rain-mystery/image-storm-f4c12e10e1.png)
+![第六题的实际几何、相机和着色器生成的离屏渲染。可见三维海岛与路线；不含网页按钮和文字叠层，也不是浏览器试玩录像。](/obsidian-assets/gpt6-six-tasks-rain-mystery/image-storm-f4c12e10e1.webp)
 
 第五题最直观：甲的总体成功率42%，乙68%；统一为一半简单题、一半困难题后，甲变成60%，乙50%。数据没换，比较口径换了。这种小题能让计算能力直接被看见。
 
@@ -595,7 +595,7 @@ ARC Prize的独立报告尤其说明问题：同为最高推理强度，标准�
 
 图源：[原作者页面](https://arcprize.org/blog/astra)；[查看原图或原图表](https://arcprize.org/media/images/blog/astra-arc-agi-3-leaderboard.png)。
 
-![02｜用符号笔记探索未知游戏的原始动图](/obsidian-assets/gpt6-six-tasks-rain-mystery/image-web-arc-02-51519cbc49.gif)
+![02｜用符号笔记探索未知游戏的原始动图](/obsidian-assets/gpt6-six-tasks-rain-mystery/image-web-arc-02-51519cbc49.webp)
 
 图源：[原作者页面](https://arcprize.org/blog/astra)；[查看原图或原图表](https://arcprize.org/media/images/blog/astra-symbolic-model.gif)。
 

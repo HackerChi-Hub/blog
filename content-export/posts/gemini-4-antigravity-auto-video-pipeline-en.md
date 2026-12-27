@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: gemini-4-antigravity-auto-video-pipeline
 translation_source: machine
-source_sha256: 12ad34461bb3cdf0
+source_sha256: d3d89dec53f105d7
 date: 2026-11-18
 updated: 2026-11-19
 summary: "Connects Google Antigravity and Gemini 4 from \"inference prompt when watching videos\" to a complete closed loop of \"automatic model output, mute segments, original audio restore, 6-frame side-by-side frame extraction acceptance.\" Detailed explanation of the two hidden video output quotas included with Google AI members (Gemini API credits and Google Flow points) and external video CLI final frame continuation methods, including four directly copyable agent commands and actual Pro member billing records."
@@ -38,7 +38,7 @@ article_type: "article"
 
 　　The entire plan runs **3 channels**, with the first two spending [Google One AI membership](https://one.google.com/about/google-ai-plans/) already free hidden credits, which can be used directly on Pro, Ultra 5x, and Ultra 20x. All quotas, pitfalls, and deduction details below are verified based on Pro member tests, with ready-made instructions at the end of each section. Just copy them to Antigravity and run directly.
 
-![Gemini 4 + Antigravity Fully Automatic Three-Channel Closed-Loop Output Overview](https://hyphentech.top/obsidian-assets/gemini-4-antigravity-auto-video-pipeline/fig01-closed-loop-architecture.png)
+![Gemini 4 + Antigravity Fully Automatic Three-Channel Closed-Loop Output Overview](https://hyphentech.top/obsidian-assets/gemini-4-antigravity-auto-video-pipeline/fig01-closed-loop-architecture.webp)
 
 ## 1. The missing part of Antigravity: Understandable, why must auto-output be connected?
 
@@ -89,7 +89,7 @@ article_type: "article"
 2. **Pre-recharge $5 to activate prepayment status (the easiest step to get stuck)**: Right after claiming the bonus, immediately open the interface. The checkout page often pops up a yellow bar indicating the account is in prepayment mode and the balance must be greater than **$0** to restore service. In actual tests, preloading the lowest level of **$5** unlocks. After restoration, all API bills will **prioritize deducting the free bonus**.
 3. **Securely store keys and let the agent read**: Create a new key bound to this project on the left side of AI Studio. Never paste the key plaintext directly into the chat box—it is recommended to store it in a locally protected independent key profile (set file read permissions to be readable only by current system users, or have the local tool centrally host), then inform Antigravity of the profile description.
 
-![Gemini API bonus activation and quick reference diagram of four hard pit prevention boundaries](https://hyphentech.top/obsidian-assets/gemini-4-antigravity-auto-video-pipeline/fig02-gemini-api-activation-guardrails.png)
+![Gemini API bonus activation and quick reference diagram of four hard pit prevention boundaries](https://hyphentech.top/obsidian-assets/gemini-4-antigravity-auto-video-pipeline/fig02-gemini-api-activation-guardrails.webp)
 
 ### 2. Four API Hard Boundaries and Corner Swapping Methods You Only Learned After Stepping Into It
 
@@ -124,7 +124,7 @@ article_type: "article"
 2. **Depth-Anything-V2 Deep Grayscale Cracking Real Human Review Interception**: Flow strictly reviews real human reference videos. In actual tests, a four-person live stage video was uploaded directly, and when the generation progress reached **83%**, the task silently evaporated without any errors. The solution was to use the open-source monocular depth estimation model [DepthAnything/Depth-Anything-V2](https://github.com/DepthAnything/Depth-Anything-V2) to convert the original into **black-and-white deep grayscale video**—the foreground stage was bright gray, the characters became smooth silhouettes without facial features or clothing folds, and the distant stage was dark. This completely erased the sensitive features of real faces while preserving the four members' movement, bones, and spatial depth of field. Send the depth gray model on, and **once** it passed review and was released! (Note: Older Macs without dedicated graphics rely solely on the CPU to run a single video in **15 seconds** **720p**, and deep video takes about **20 minutes**. Machines with Apple Silicon or RTX dedicated graphics are much faster.) )
 3. **Check attachments and 15-second time slot before submission**: Sometimes automated web-uploaded videos miss the input box. If they miss it, Flow will degrade to pure image-based video generation and default only output **8 seconds**. Be sure to ask the agent in the command to check that the two attachments in the input box for "Composite character image + muted deep gray model video" are complete before submission, and that the duration is set to **15 seconds**.
 
-![Live original film direct transfer card 83% Compared to Depth-Anything-V2 Deep Gray Mold One-Time Three-Joint Test](https://hyphentech.top/obsidian-assets/gemini-4-antigravity-auto-video-pipeline/fig03-flow-depth-map-triad.png)
+![Live original film direct transfer card 83% Compared to Depth-Anything-V2 Deep Gray Mold One-Time Three-Joint Test](https://hyphentech.top/obsidian-assets/gemini-4-antigravity-auto-video-pipeline/fig03-flow-depth-map-triad.webp)
 
 ![Live stage shifts to black-and-white, deep gray molds, then drives precise role changes of virtual characters, dynamic sweeping and comparison](https://hyphentech.top/obsidian-assets/gemini-4-antigravity-auto-video-pipeline/clip02-depth-map-ab-wipe.mp4)
 
@@ -165,7 +165,7 @@ article_type: "article"
 
 　　Many friends are most concerned about: Without upgrading to the expensive Ultra, is the monthly quota for the basic version **Google AI Pro** really manageable? I used this assembly line to fully grind out **2 projects** (**1 four-person stage role-switching feature + **1** cat action replica short video). Including early exploration and pitfalls, I ran **over 10 ** generation times. The actual backend charges are as follows:
 
-![Overview of Hidden Limit Consumption and Capacity Conversion for Google AI Pro Members](https://hyphentech.top/obsidian-assets/gemini-4-antigravity-auto-video-pipeline/fig04-pro-vs-ultra-cost-ledger.png)
+![Overview of Hidden Limit Consumption and Capacity Conversion for Google AI Pro Members](https://hyphentech.top/obsidian-assets/gemini-4-antigravity-auto-video-pipeline/fig04-pro-vs-ultra-cost-ledger.webp)
 
 - **Gemini API USD Bonus**: Monthly bonus of **$10**, with **$3.95** left after running, totaling **$6.05** spent (half of that—**$3.16**—was the first time you produced **2 videos** in 9.5 seconds** without resolution** and paid for 720p**; If you strictly run 360p samples first, **$10** is enough to reliably deliver about **6** high-definition videos plus a dozen test samples).
 - **Google Flow monthly points**: Initial **1047 points**, 779 points** left after running, net consumption **268 points**. Based on Pro monthly bonus of **1000 points**, converting to **15 seconds** all outputs **15 seconds** **720p** (**60 points **** per item) can produce **16 pips**, running **360p** samples (**20 pips ** per coupon) can run a full **50 pips**, picking the satisfactory ones and spending **5 points** to upgrade to **1080p** is extremely cost-effective.

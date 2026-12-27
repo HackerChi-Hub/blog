@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: understand-ai-02-history
 translation_source: machine
-source_sha256: 497e8db916fbb331
+source_sha256: 32ddf2b32049b769
 date: 2026-10-05
 updated: 2026-11-01
 summary: "By 1958, people were already expecting machines that would learn. It took decades before it truly changed the industry. The middle was not a straight upward curve, but a story of promise, disappointment, and old ideas finally waiting for the right conditions."
@@ -110,7 +110,7 @@ There are two switches in your hallway: flip either one and the light will switc
 
 If you draw four cases as four points, you'll find: two "1s" on one diagonal, and two "0s" on the other.
 
-![Different or Schematic](https://hyphentech.top/obsidian-assets/understand-ai-02-history/image-xor-1e4088ead7.png)
+![Different or Schematic](https://hyphentech.top/obsidian-assets/understand-ai-02-history/image-xor-1e4088ead7.webp)
 
 A single-layer perceptron using linear weighting and threshold judgment creates a classification boundary that is essentially a straight line. No matter how you move or rotate this line, you cannot put two "1s" on one side or two "0s" on the other.
 
@@ -204,7 +204,7 @@ In this process, architecture, training, interaction, and productization all pla
 
 ## When you put the three crazes together, what exactly is repeated?
 
-![Third Wave Demonstration](https://hyphentech.top/obsidian-assets/understand-ai-02-history/image-original-2-b71992e2ff.png)
+![Third Wave Demonstration](https://hyphentech.top/obsidian-assets/understand-ai-02-history/image-original-2-b71992e2ff.webp)
 
 The curve represents the rise and fall of popularity in the narrative, not the statistical result of investment, number of papers, or talent numbers; The rise and fall of various fields are not uniform enough to share a single curve.
 
@@ -228,7 +228,7 @@ Following this line, what keeps coming up isn't "AI will crash every few years."
 
 What repeatedly appears is a kind of reasoning jump: if you succeed on a task, you push it to all tasks; if you succeed in a demo, you push it to stable use; if technology advances, you push it to the point where delivery costs are reasonable.
 
-![history_meme](https://hyphentech.top/obsidian-assets/understand-ai-02-history/image-history-meme-575997be8f.png)
+![history_meme](https://hyphentech.top/obsidian-assets/understand-ai-02-history/image-history-meme-575997be8f.webp)
 
 It may seem like we're just "a little better," but in reality, we might be missing a whole set of conditions.
 

@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: deepseek-v41-opencode-llamacpp-v1
 translation_source: machine
-source_sha256: a1bcae106f6316d5
+source_sha256: 8d1b2e17788c54bd
 date: 2026-11-18
 updated: 2026-11-18
 summary: "OpenCode seven-day 185T usage breakdown, local 500.7GB hardware boundary, and 120,000 Star Word Input plugins for real payback."
@@ -43,11 +43,11 @@ article_type: "article"
 
 　　Comparing the OrcaRouter public page with **DeepSeek V4.1 Flash** and the high-end flagship **Qwen3.8 Max** makes sense. Both models are at the 1M context window tier, with unit price and response speed on two separate lines: Flash input **$0.15** per million words, output **$0.60**, p50 initial latency **1228 ms**, stream throughput **181 tokens/s**; Qwen3.8 Max input **$2.00**, output **$6.00**, p50 latency **4305 ms**, throughput **52 tokens/s**.
 
-![OrcaRouter Public Comparison Page on Price, Latency, and Quality Index](https://hyphentech.top/obsidian-assets/deepseek-v41-opencode-llamacpp-v1/image-fig-ev-orcarouter-e893b2c817.png)
+![OrcaRouter Public Comparison Page on Price, Latency, and Quality Index](https://hyphentech.top/obsidian-assets/deepseek-v41-opencode-llamacpp-v1/image-fig-ev-orcarouter-e893b2c817.webp)
 
 　　Let's do a direct arithmetic calculation based on public unit price and throughput: assuming a single 40 consecutive rounds of code modification dialogue consumes 2 million input words and 80,000 output words, the total cost of **DeepSeek V4.1 Flash** is about **$0.348** (about two and a half RMB), with a wait of about 5.5 seconds for every 1,000 words output; If you switch to **Qwen3.8 Max**, these 40 rounds also cost **$4.480**, increasing the bill by nearly **12.9 times**, and the wait time for every 1,000 words also extends to about 19.2 seconds.
 
-![Flash Routing vs. Flagship Model Cost Simulation in 40 Rounds of Programming](https://hyphentech.top/obsidian-assets/deepseek-v41-opencode-llamacpp-v1/image-fig01-f39fc404d2.png)
+![Flash Routing vs. Flagship Model Cost Simulation in 40 Rounds of Programming](https://hyphentech.top/obsidian-assets/deepseek-v41-opencode-llamacpp-v1/image-fig01-f39fc404d2.webp)
 
 　　This doesn't mean high-level large models are being phased out. In the same OrcaRouter comparison table, **Qwen3.8 Max's overall quality index is 9.0**, which is **13%** higher than Flash's **8.0**. A common reliable setup in actual projects is letting Flash handle 90% of file reads, tests, and syntax loops, then switch to 9.0 flagship shutdowns once or twice when facing cross-module refactoring or stubborn architectural blocks. The real money saved comes from node-based tiered routing, not just downgrades.
 
@@ -55,19 +55,19 @@ article_type: "article"
 
 　　With such heavy cloud usage, many people casually searched for "DeepSeek V4.1 local deployment," only to find that two completely different types of hardware were mixed into one basket. This week, there was indeed a solid breakthrough in the local inference community: on November 13, ggml-org officially released **llama.cpp v1.0.0** on the Hugging Face blog. This foundational project supporting open-source on-device inference ran for three and a half years, and for the first time, it froze the semantic versions of Libllama and ggml's C interfaces, then did client encapsulation and upgrade dependencies, so at least they no longer had to follow the backbone every few days to dismantle and refactor.
 
-![llama.cpp v1.0.0 stable interface description released by ggml-org](https://hyphentech.top/obsidian-assets/deepseek-v41-opencode-llamacpp-v1/image-fig-ev-llamacpp-a42b2a6c86.png)
+![llama.cpp v1.0.0 stable interface description released by ggml-org](https://hyphentech.top/obsidian-assets/deepseek-v41-opencode-llamacpp-v1/image-fig-ev-llamacpp-a42b2a6c86.webp)
 
 　　There are also solid public tests on the speed side. Emergent recently conducted single-card tests based on llama.cpp v1.0.0: running speculative decoding on the well-known 24GB RAM **RTX 3090**, the generation speed increased by **55%** at its peak.
 
 　　At the same time, Unsloth's **Dynamic V3.1** quantization solution provides a comparison in the documentation: accuracy can increase by **10% to 15%** at the same size, and output output with less nonsense by about **30%** of tokens; Combined with Unsloth Desktop's CPU + VRAM + n-gram offloading llama.cpp, inference efficiency is about **3 times** faster than other conventional unloading tools.
 
-![Unsloth DeepSeek-V4.1-Flash Local Volume and Memory Document Screenshot](https://hyphentech.top/obsidian-assets/deepseek-v41-opencode-llamacpp-v1/image-fig-ev-unsloth-99e7ff145b.png)
+![Unsloth DeepSeek-V4.1-Flash Local Volume and Memory Document Screenshot](https://hyphentech.top/obsidian-assets/deepseek-v41-opencode-llamacpp-v1/image-fig-ev-unsloth-99e7ff145b.webp)
 
 　　But if you really follow the documentation to pull the weights of DeepSeek-V4.1-Flash-1017, you'll immediately hit a physical parameter wall. Its core is a **552B trunk plus 196B Engram parameters**. Even if you uninstall Engram n-grams using an SSD, the UD-Q4_K_XL still occupies **500.7 GB** of storage, while a more complete UD-Q8_K_XL is up to **508.4 GB**.
 
 　　The Unsloth page states in black and white that the minimum requirement is **128GB or more system memory**. Although 64GB RAM can be forcibly mounted, speeds will noticeably drop. Ordinary laptops with 8GB of VRAM or 16GB~32GB of memory simply can't handle this big Buddha at this stage.
 
-![500.7GB open-source large-parameter model, the boundary between a four-machine desktop cluster and a consumer-grade single card](https://hyphentech.top/obsidian-assets/deepseek-v41-opencode-llamacpp-v1/image-fig02-efeac02c80.png)
+![500.7GB open-source large-parameter model, the boundary between a four-machine desktop cluster and a consumer-grade single card](https://hyphentech.top/obsidian-assets/deepseek-v41-opencode-llamacpp-v1/image-fig02-efeac02c80.webp)
 
 　　To firmly fit 700B weights into desktops, the industry's solutions don't rely on some magical quantization code, but rather stack hardware. NVIDIA just demonstrated a solution on the SC26 blog on November 16: to string **4 DGX Spark (GB10) units with ConnectX-7 high-speed network cards into a desktop ring network**, merging them into a **512GB unified memory pool and 16TB NVMe hard drive**, so that NVFP4 can run the DeepSeek V4.1 model directly on desktop.
 
@@ -87,13 +87,13 @@ article_type: "article"
 
 　　After discussing models and graphics cards, let's look at the third most common pitfall: the influencer repository JuliusBrussee/caveman on GitHub these past few days that has **121,053 stars** and over 7,100 forks. The most widely circulated claim on social media is, "With this skill, Claude Code and endpoint agents instantly save 65% of tokens." This script sounds very satisfying because no one complains about API fees being too low, and the repository star ratings are so high that people don't bother to open the documentation.
 
-![JuliusBrussee/caveman's open source repository homepage live on GitHub](https://hyphentech.top/obsidian-assets/deepseek-v41-opencode-llamacpp-v1/image-fig-ev-caveman-03cfbef7f5.png)
+![JuliusBrussee/caveman's open source repository homepage live on GitHub](https://hyphentech.top/obsidian-assets/deepseek-v41-opencode-llamacpp-v1/image-fig-ev-caveman-03cfbef7f5.webp)
 
 　　But if you look up the HONEST-NUMBERS.md and Zentor team's 54-round Claude Code audit blog in the caveman documentation, the accounts aren't that one-size-fits-all. That famous **65% drop was only measured in the number of "output tokens" in 10 sample problems**—letting the modeling primitives speak, skipping small talk, transitions, and long explanations, the output end really gets shorter.
 
 　　The problem lies in the system prompt tax that must be included with every call. HONEST-NUMBERS.md I write very frankly: as long as this prompt skill is enabled, **each round of requests requires about 1,000 to 1,500 additional words to be inserted into the input context**. If your question originally only requires a response of one or two hundred words, or your question is already very concise, even if the output side cuts 65% of it, the saved hundred or so words cannot make up for the over 1,000 input terms submitted each round—resulting in a **net loss**, with total consumption increasing instead of decreasing.
 
-![caveman Hide input tax and wrap agent save the payback boundary for the big input head](https://hyphentech.top/obsidian-assets/deepseek-v41-opencode-llamacpp-v1/image-fig03-5035261e56.png)
+![caveman Hide input tax and wrap agent save the payback boundary for the big input head](https://hyphentech.top/obsidian-assets/deepseek-v41-opencode-llamacpp-v1/image-fig03-5035261e56.webp)
 
 　　When will it really help you save money? Zentor's control group audit of 54 real Claude Code tasks pointed out a condition: don't rely solely on soft prompts for compressed output; you need to work with the **caveman wrap local proxy** in the repository to compress terminal command output and overly long input file noise.
 

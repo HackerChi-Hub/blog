@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: ai-logo-brand-assets-workflow
 translation_source: machine
-source_sha256: fe2c281cb240ea0a
+source_sha256: 6b80b462a460a634
 date: 2026-03-26
 updated: 2026-11-13
 summary: "Use Gemini to generate logo concept images, then use ImageMagick command-line to crop, trim, and batch generate branding materials across all platforms. Zero-design software, full command-line processing."
@@ -53,7 +53,7 @@ The final HTI logo has been deployed on YouTube, Bilibili, and WeChat official a
 
 #### Bilibili
 
-![Bilibili Hosting Page](https://hyphentech.top/obsidian-assets/ai-logo-brand-assets-workflow/image-03-c934946690.png)
+![Bilibili Hosting Page](https://hyphentech.top/obsidian-assets/ai-logo-brand-assets-workflow/image-03-c934946690.webp)
 
 #### Final material file
 

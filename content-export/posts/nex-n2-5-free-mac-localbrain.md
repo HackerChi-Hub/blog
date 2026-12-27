@@ -27,7 +27,7 @@ legacy_paths: []
 
 > 结论先说：64GB Mac 在容量上已经碰得到社区 4bit 版；但现在只能写“候选可接入”，不能写“LocalBrain 已经支持”。
 
-![Nex-N2.5 官方 GitHub 仓库：mini、Pro、Max 与电脑操作、视觉反馈定位都写在原始说明中](/obsidian-assets/nex-n2-5-free-mac-localbrain/image-official-repo-71449a0322.png)
+![Nex-N2.5 官方 GitHub 仓库：mini、Pro、Max 与电脑操作、视觉反馈定位都写在原始说明中](/obsidian-assets/nex-n2-5-free-mac-localbrain/image-official-repo-71449a0322.webp)
 
 ## 🎯 ▍为什么现在一次放三档：Nex 在抢 Agent 入口
 
@@ -41,7 +41,7 @@ Nex-N2.5 的三档并不是简单地把参数越堆越大。mini 和 Pro 延续�
 
 这比“又一个跑分更高的模型”有意思。早在第一轮视觉语言模型热潮里，很多产品看到一张图就结束了；Nex 的描述里，视觉是行动之后的反馈回路：模型点完按钮，再看界面变成什么样，检查结果，继续修正。它更接近一个坐在电脑前反复确认的执行者。
 
-![Nex-N2.5 三档定位与部分官方自报成绩；这些数字不是黑粉科技独立实测](/obsidian-assets/nex-n2-5-free-mac-localbrain/image-family-map-7a417fcfa5.png)
+![Nex-N2.5 三档定位与部分官方自报成绩；这些数字不是黑粉科技独立实测](/obsidian-assets/nex-n2-5-free-mac-localbrain/image-family-map-7a417fcfa5.webp)
 
 官方自报的 Terminal-Bench 2.1 是 mini 73.4、Pro 82.7、Max 86.1；OSWorld-Verified 是 mini 71.2、Pro 82.2。
 
@@ -61,7 +61,7 @@ MoE 的好处，是总参数很大，但每次只动一部分，计算量不必�
 
 社区转换把局面改了：MLX 4bit 仓约 19.53GB；GGUF Q4_K_M 权重约 21.17GB，再加 0.90GB 的 mmproj，合计约 22.07GB。这个体积对 64GB 统一内存已经不是硬墙，甚至还能给上下文和系统留出空间。
 
-![官方 BF16 与社区 MLX/GGUF 的容量差异；体积进入射程，不代表运行时已经验收](/obsidian-assets/nex-n2-5-free-mac-localbrain/image-mac-wall-5036c7930e.png)
+![官方 BF16 与社区 MLX/GGUF 的容量差异；体积进入射程，不代表运行时已经验收](/obsidian-assets/nex-n2-5-free-mac-localbrain/image-mac-wall-5036c7930e.webp)
 
 问题在时间。两个社区仓都是 9月8日刚创建，检查时下载量还是 0。它们不是 Nex-AGI 官方转换，也没有足够使用反馈。历史上新架构进入本地生态，常见顺序都是先有权重、再有量化、最后补齐模板和视觉支持；最容易踩的坑就是模型能被扫描出来，点启动后才发现架构、聊天模板、视觉投影或工具调用有一项没跟上。
 

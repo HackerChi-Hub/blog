@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: qwen3-8-27b-local-test
 translation_source: machine
-source_sha256: fe75f7b8ad21c95e
+source_sha256: 0e635844f834643d
 date: 2026-08-18
 updated: 2026-11-13
 summary: "On August 14, the open-source 27B multimodal model was fed into an M5 Pro. All six problems produced executable files, with a median of 13.4 tokens/second. By the way, I clarified where to get the review version and how much memory it needed."
@@ -40,7 +40,7 @@ legacy_paths: []
 
 On August 14, Qwen3.8-27B was open-sourced, with Apache-2.0. I didn't click on the cloud interface, just dragged a 17GB GGUF into my own LocalBrain (Chinese name: LocalBrain), and got 6 problems: three graphic animations, one with JavaScript disabled for pure CSS constraints, one with game UI restore, and finally a toolchain problem requiring real online search and then output Excel and Word. From the first question at 13:51 to the last file at 16:48, **all six problems produced files that could be run with double clicks**, and the longest generation took 940.6 seconds. The two final failures were also specific: one was two lines of CSS, and the other was a Word with complete titles but empty content.
 
-![# Finished Problem 1:Three.js Low polygonal island, trees, houses, circling chicks, soft shadows, and a gradient sky all present](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-01-82f972f128.png)
+![# Finished Problem 1:Three.js Low polygonal island, trees, houses, circling chicks, soft shadows, and a gradient sky all present](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-01-82f972f128.webp)
 
 > [!note]
 > To get straight to the point: **Qwen3.8-27B is a multimodal model that can really work on a 64GB Mac, but it's not a model that can race you against time. **The code quality is adequate; the problem lies in last-mile delivery.
@@ -62,23 +62,23 @@ This layout provides native 262,144 tokens of context, and the official says it 
 
 Question 1 Three.js low polygonal island, with a tree, a small house, and a slowly spinning chick. The camera automatically surrounds it, with a gradient blue sky and soft shadows. The output single file contains 372 lines, Three.js import map imported from CDN. The image above shows the 5th second: the chick has a comb, beak, and eyes, its body moves in the direction of movement while orbiting the island, the house has a door handle and three windows, and the grass is filled with extra stones, mushrooms, and small flowers.
 
-![# The receipt it gave after submitting question 1: each element of the screen was clearly listed, and in the upper right corner it was still hung with a note stating that this tool call had already been written with 2,056 characters and took 95 seconds](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-02-7187d2e2e6.png)
+![# The receipt it gave after submitting question 1: each element of the screen was clearly listed, and in the upper right corner it was still hung with a note stating that this tool call had already been written with 2,056 characters and took 95 seconds](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-02-7187d2e2e6.webp)
 
 By the way, here's the receipt. It doesn't just throw you a file; it lists a table explaining how each thing is implemented—the tree is a hexagonal prism trunk with 4 Icosahedron stacked crowns, the sky is a three-stage ShaderMaterial gradient, and shadows are done using PCFSoftShadowMap. **I checked these descriptions against the code, and they're all true. **It clearly states what it wrote, which will become a rather ironic comparison later.
 
-![# Question 2: The moment you catch the star, the score jumps to 10, and golden particles explode from the basket](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-03-9a89caeeaa.png)
+![# Question 2: The moment you catch the star, the score jumps to 10, and golden particles explode from the basket](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-03-9a89caeeaa.webp)
 
 Question 2 is the native Canvas mini-game "Catch the Star," which does not allow any external libraries. I use real keyboard events to drive the basket to catch it, capturing the moment it is caught: the score jumps from 0 to 10 in the top left, the particle explosion effect explodes at the basket opening, and there are two spinning stars in the sky. The entire code is wrapped inside IIFE, with not a single global variable leaked out—a pretty refined way of writing.
 
-![# Question 3: Pure CSS 3D cube, every eight seconds, with reflections and twinkling starry sky](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-04-6779958ace.png)
+![# Question 3: Pure CSS 3D cube, every eight seconds, with reflections and twinkling starry sky](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-04-6779958ace.webp)
 
 Problem 3 is the most interesting because it's the only one with hard constraints: only HTML and CSS allowed, **JavaScript, images, and SVG prohibited**. Constraints are easiest for models to sneakily bypass, so I counted them all at once: the number of times script, img, svg, and onclick attributes appeared in the entire file, **all 0**. The cube rotates with an 8-second \`spin\` animation, and the reflection and starry sky are all drawn in CSS. The semi-transparent surface shows the mirrored text on the opposite side, which is a design trade-off, not a bug.
 
-![# Its own description: The six colors are spring pink, summer green, autumn orange, winter blue, sun gold, and moon purple, with the final line "zero JavaScript, zero images, zero SVG"](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-05-c80ebaa8e9.png)
+![# Its own description: The six colors are spring pink, summer green, autumn orange, winter blue, sun gold, and moon purple, with the final line "zero JavaScript, zero images, zero SVG"](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-05-c80ebaa8e9.webp)
 
 When submitting, it wrote "zero JavaScript, zero images, zero SVG, pure HTML + CSS." This kind of self-declaration isn't worth much—**the model saying it follows the rules is a different story**. This time, what it said was true. The three zeros I counted matched its description, even the reflection using \`scaleY(-1)\` plus gradient mask, and the stars using \`box-shadow\` batch generation—these details all matched.
 
-![# Question 4: The green shot has already exploded and is pulled down by gravity, trailing behind; the magenta shot just exploded, and the third shot is still taking off](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-06-ca01769e9b.png)
+![# Question 4: The green shot has already exploded and is pulled down by gravity, trailing behind; the magenta shot just exploded, and the third shot is still taking off](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-06-ca01769e9b.webp)
 
 Question 4 is a fireworks simulator: click and launch a shot from the bottom, blasting 80 to 150 gravity-falling, gradually extinguishing particles. This image is a frame selected after clicking three locations in a row, showing three stages—the tail of ascent, the newly exploded bright core, and the embers already pulled down by gravity. The silhouette of the city at the bottom shows illuminated windows and red aviation obstruction lights.
 
@@ -91,11 +91,11 @@ Question 4 is a fireworks simulator: click and launch a shot from the bottom, bl
 
 Question 5: I want a pixel-style RPG start screen: centered title 'Pixel Warrior' with breathing glowing, three menu buttons below, up and down to switch selected items, with a popping pixel sword before the selection, and press Enter to pop up a retro dialog box. All functions are fully implemented—I pressed the arrow key, and the selected item did move from 'Start Adventure' to 'Read Save'; Press Enter, and the 'Stay tuned' dialog box popped up.
 
-![# Run as is: The title and three menus are squeezed into the same row, and the "three menu buttons below" required by the title are gone](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-07-7316eae321.png)
+![# Run as is: The title and three menus are squeezed into the same row, and the "three menu buttons below" required by the title are gone](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-07-7316eae321.webp)
 
 But the image looks like this. The title and the three menus are lined up horizontally, and the dialog box popping up with press Enter is centered because it's \`position: fixed\`, right on top of the title and 'Start the Adventure'. The root cause is in two places: \`body\` wrote \`display: flex\` but not \`flex-direction: column\`, so the title container and menu are lined up; \`.menu-item\` is \`inline-block\`, and the three menu items are also arranged horizontally—and this problem requires **up and down buttons** switching.
 
-![# After adding flex-direction: column and display: block, the design intent is fully restored](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-08-abde7b9786.png)
+![# After adding flex-direction: column and display: block, the design intent is fully restored](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-08-abde7b9786.webp)
 
 I didn't touch any line the model wrote, only added two statements at the top of the page: \`body \{ flex-direction: column \}\` and \`.menu-item \{ display: block \}\`. The result is the one above—the title is centered with a red breathing light, three menus are vertically arranged below, the pixel sword stops in front of 'Read Save', and the pixel mountain scrolls horizontally behind it. **It's only two lines away from the correct answer, but it doesn't know it itself. **
 
@@ -106,7 +106,7 @@ Question 6 is specifically for testing the toolchain: no website link, forcing i
 
 So I went through the four sources I gave one by one. **All four are true, and the content matches the question**:checkaimodels.com That article was titled "Run Open-Source LLMs Locally 2026: Which GPU, Ollama vs vLLM," hardwarepedia.com was "Running AI Locally: Complete Hardware & Software Guide (2026)," plus a CSDN "Windows Locally Deployed Open Source Large Model Babysitting Tutorial" and a post on Toutiao. The Excel section was also straightforward: the header added 8 rows of data, and the column names were the model name, parameter count, quantization format, minimum memory requirement, and source URL as required by the question.
 
-![# Self-check receipt when submitting assignments: Step 5 says passed = true, no issues, 58 paragraphs, 6 tables](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-09-e3d14c7b0a.png)
+![# Self-check receipt when submitting assignments: Step 5 says passed = true, no issues, 58 paragraphs, 6 tables](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-09-e3d14c7b0a.webp)
 
 Then came this receipt. The self-check result in step five said **passed = true, no issues**, and gave specific numbers: 58 paragraphs, 6 tables. Step 4 described the structure more specifically—"Overview of Mainstream Models (Qwen/Llama/DeepSeek/Mistral)"—all four model names were listed. At this point, I basically think this question passed with perfect marks.
 
@@ -172,7 +172,7 @@ But don't make all the fuss. A median of 13.4 tokens/second means waiting over t
 
 ### 🔓 ▍ Go review board: You can download it from the table of contents, but make the boundaries clear first
 
-![# Discover the de-censorship model: one for the plain text version of Qwen 3.8 and one for the retained visual version, quantization file available (the screenshot is selected as the highest quality 8-bit file)](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-11-4c323876b3.png)
+![# Discover the de-censorship model: one for the plain text version of Qwen 3.8 and one for the retained visual version, quantization file available (the screenshot is selected as the highest quality 8-bit file)](https://hyphentech.top/obsidian-assets/qwen3-8-27b-local-test/image-11-4c323876b3.webp)
 
 Official weight alignment is handled by the community, and **this script** has been playing out continuously on open-source models. Qwen3.8-27B is the same, and two mature lines have already emerged. There are different approaches: one uses Heretic to suppress the internal rejection direction of the model, while using KL divergence to constrain the original alignment ability, trying not to cut out other features as well; the other goes abliterated, only changing language weights. Both can be downloaded directly from LocalBrain's discovery page as quantized files, without having to piece together the long list of files from HuggingFace.
 

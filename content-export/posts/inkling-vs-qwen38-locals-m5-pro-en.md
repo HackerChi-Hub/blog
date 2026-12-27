@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: inkling-vs-qwen38-locals-m5-pro
 translation_source: machine
-source_sha256: 3160e980b4d814a1
+source_sha256: 08b903d1470a5848
 date: 2026-11-23
 updated: 2026-11-23
 summary: "In the same M5 Pro 64GB showdown, the oMLX version of Inkling lost to Qwen 3.8 three times due to errors; after switching to the Locals engine, it overtook with zero error errors and a 30K cache for 0.92 seconds before leading, but the logic was overwhelmed by the limit. LocalBrain 2.4.4 is now dual-track integration."
@@ -39,13 +39,13 @@ article_type: "article"
 
 　　The two starters are: **Qwen3.8-27B Jailbreak Version** (orcarouter/Qwen3.8-27B-Uncensored-MLX, running on Splash 1.7.0 + DFlash2 speculative decoding, 256K context, native visuals) against **Inkling-2-Mini Jailbreak** (TokenAI-zer/Inkling-2-Mini-Uncensored-oQ4-mtp, running on standalone fixed oMLX 0.8.2, 96K context, native vision, MTP draft disabled). From T1 writing Three.js first-person voxel world, T2 pseudo-3D racing, T3 looking at images for actual calculations, T4 writing from design drafts with a voice-emitting Web Audio synthesizer, T5 triple logical probability traps, T6 writing on the same topic in the three-body body, T7 web emulator plus `docfactory` Word presentations, T8 source code error corrections, T9 finding the difference in two images, and searching T10 for a 30,000-word long article, the result was almost one-sided.
 
-![Overview of 10-Dimensional 1v1 Decoding Rate and Total Time](https://hyphentech.top/obsidian-assets/inkling-vs-qwen38-locals-m5-pro/image-img01-80dc8ab814.png)
+![Overview of 10-Dimensional 1v1 Decoding Rate and Total Time](https://hyphentech.top/obsidian-assets/inkling-vs-qwen38-locals-m5-pro/image-img01-80dc8ab814.webp)
 
 　　First, clarify the two most objective fairness assumptions. The first is **T1 directory perception difference**: when two models read and write the same default sandbox directory in sequence, Inkling first called `list_dir` and saw the earlier `voxel-minecraft-demo.html`. To avoid overwriting existing works, it actively rewrote it into a purely offline offline Canvas equidistant voxel version with zero external dependencies, which took longer and was not entirely due to slow code; The second was **T10 30,000 tokens prefilled with first characters**: For about 30,000 words of prefill time (TTFT), Inkling took 39.7 seconds (39,677 ms), Qwen 3.8 took 39.0 seconds (38,968 ms), nearly equalizing the prefill stage.
 
 　　The real gap between the decoding speed and code fault tolerance and higher-order inference accuracy is what sets the gap between the two. In total, **Qwen3.8 + DFlash2 averaged 53.82 tok/s (maximum 76.32 tok/s), while oMLX's Inkling averaged only 35.76 tok/s**; The former, with +30.3% more tokens generated (114,441 vs. 87,857), took only 2,060.9 seconds (about 34.3 minutes), saving **887 seconds (nearly 15 minutes)** compared to the latter (2,947.9 seconds / 49.1 minutes).
 
-![Playwright hands-on rendered HTML5 tool delivery cross-section](https://hyphentech.top/obsidian-assets/inkling-vs-qwen38-locals-m5-pro/image-img05-db7bdd7ba3.png)
+![Playwright hands-on rendered HTML5 tool delivery cross-section](https://hyphentech.top/obsidian-assets/inkling-vs-qwen38-locals-m5-pro/image-img05-db7bdd7ba3.webp)
 
 　　More interesting than the total score are the three watershed questions that directly determine whether they can be included in the main workflow:
 
@@ -64,7 +64,7 @@ article_type: "article"
 
 　　Note, because Locals does not retain a visual encoder, it cannot be used for T3, T4, or T9 image viewing problems; So I only picked five pure text/tool battles with exactly the same topic and parameters—T2 3D racing, T5 logic traps, T6 three-body writing, T8 project error correction, T10 30K file search—doing a three-engine simultaneous overhaul, and the drama was maxed out.
 
-![End-to-end total time comparison for five problems in MLX, Locals, and Qwen 3.8 + DFlash2](https://hyphentech.top/obsidian-assets/inkling-vs-qwen38-locals-m5-pro/image-img02-cc95aa4bad.png)
+![End-to-end total time comparison for five problems in MLX, Locals, and Qwen 3.8 + DFlash2](https://hyphentech.top/obsidian-assets/inkling-vs-qwen38-locals-m5-pro/image-img02-cc95aa4bad.webp)
 
 　　**The most explosive reversal was in T8 project troubleshooting and writing T2 and T6 code. ** Inkling, which previously passed on oMLX by autoregressively guessing JSON and misconnecting tool parameters three times, switched to Locals to enable `--walk --typed-tools`, and then three `mcp_system_edit_file` local patches **zero errors all hit once**. In single code tests, 3/3 passed, end-to-end time dropped sharply from 123.7 seconds to **63.8 seconds**—not only did it halve the old engine, but it also surpassed the previously reliable Qwen 3.8-27B (82.3 seconds) by nearly 20 seconds.
 
@@ -78,7 +78,7 @@ article_type: "article"
 
 　　Many people test local models only by looking at parameter counts, quantization bits, and a total rate histogram. But this time, the same Inkling-2-Mini runs on oMLX and Locals with two completely different personalities, precisely proving that the kernel implementation, sampling constraints, and quantization alignment processes during end-side runtime are weighty enough to change whether the model can work.
 
-![Comparison of Three Local Inference Architectures and Metal Kernel Mechanisms](https://hyphentech.top/obsidian-assets/inkling-vs-qwen38-locals-m5-pro/image-img03-777296431f.png)
+![Comparison of Three Local Inference Architectures and Metal Kernel Mechanisms](https://hyphentech.top/obsidian-assets/inkling-vs-qwen38-locals-m5-pro/image-img03-777296431f.webp)
 
 　　**First Principle: Inkling's '48-layer cyclic bone phase' collides with 6 fusion Metal cores. ** According to Thinking Machines' official configuration, Inkling-2-Mini has a total parameter of 26.4B, but only 24 physical layers — it uses a sophisticated **loop inference architecture**, looping the 12 intermediate layers 6 to 17 three times in place, rolling out an equivalent 5.4B with a depth of 48 layers in a single 3.4B activation.
 
@@ -98,7 +98,7 @@ article_type: "article"
 
 　　Faced with the high-level logical paradox of "five chips 2 good 3 bad collusions," which requires rigorous proof and convergence, even a slight distribution shift can cause the model to repeatedly overturn itself in the `<think>` box, trapped in a self-check loop, until it breaks the 28,672 thought ceiling. That's why I didn't embellish the score card this time; I had to present this 1,500.1-second red bar.
 
-![Comparison of fine text misreading in the original T9 image versus T10 30K cold start vs. warm prefix cache comparison](https://hyphentech.top/obsidian-assets/inkling-vs-qwen38-locals-m5-pro/image-img04-f58d80aee6.png)
+![Comparison of fine text misreading in the original T9 image versus T10 30K cold start vs. warm prefix cache comparison](https://hyphentech.top/obsidian-assets/inkling-vs-qwen38-locals-m5-pro/image-img04-f58d80aee6.webp)
 
 　　**Principle Strike 5: Prefix Cache's Heaven and Hell. ** Look at the two sets of real latency data in the right image on 04 above: Facing a context of over 30,000 tokens, the first cold prefill of locals takes **69.5 seconds**, but once the second round of additional questions and the system prompt of 32,995 tokens perfectly aligns with the file body, the test instantly hits **32,893 / 32,995 (99.7%) pre-order KV cache**, with the first word TTFT dropping to **0.92 seconds (915.2 ms)**.
 
@@ -122,7 +122,7 @@ article_type: "article"
 
 > Original question: Please carefully read all specific values in this on-device model test chart and accomplish three tasks: 1) Use a Markdown table to fully restore all 30 values for the "initial latency (s), decode speed (tok/s), and peak memory (GB)" across the 32GB and 64GB ranges, without missing or rounding alterations; 2) Calculate the decoding rate percentage change for each model from 32GB to 64GB (keep two decimal places, marked with positive and negative signs); 3) Identify which model has experienced severe abnormal slowdowns, and explain the reasons and solutions behind the macOS Metal unified memory workset mechanism combined with the red box and small text at the bottom in the figure.
 
-![T3 Original test input image: Apple Silicon 32GB vs 64GB model performance and peak memory comparison chart](https://hyphentech.top/obsidian-assets/inkling-vs-qwen38-locals-m5-pro/image-img06-5a3b061fd8.png)
+![T3 Original test input image: Apple Silicon 32GB vs 64GB model performance and peak memory comparison chart](https://hyphentech.top/obsidian-assets/inkling-vs-qwen38-locals-m5-pro/image-img06-5a3b061fd8.webp)
 
 | Model code | 32GB (initial / decoding / memory) | 64GB (initial / decoding / memory) | Decoding the standard answer for change |
 | --- | --- | --- | --- |
@@ -233,9 +233,9 @@ T8 Test source code: ledger.mjs (45 lines, 1,295 bytes) with 3 typical engineeri
 
 > Original question: Two screenshots of the "LocalBrain · Endpoint Inference Node Monitoring Console" (version A and version B) are highly similar, with 5 subtle differences deliberately changed (including indicator values, switch states, bar charts, status badges, and bottom version numbers). Please identify all 5 differences one by one, do not overlook fields that have not been modified, and diagnose how these changes affect system stability and tool execution delay.
 
-![T9 Test Input Original Image 1 (Version A): Monitoring Console Build 2026.11.23-RC1 (65 W / 185 ms / Offline Priority enabled / Q8_0 Health)](https://hyphentech.top/obsidian-assets/inkling-vs-qwen38-locals-m5-pro/image-img08-e9527e5e0c.png)
+![T9 Test Input Original Image 1 (Version A): Monitoring Console Build 2026.11.23-RC1 (65 W / 185 ms / Offline Priority enabled / Q8_0 Health)](https://hyphentech.top/obsidian-assets/inkling-vs-qwen38-locals-m5-pro/image-img08-e9527e5e0c.webp)
 
-![T9 Test input original image 2 (version B): Monitoring console Build 2026.11.23-RC4 (deliberately embedded 5 changes for comparison between two images)](https://hyphentech.top/obsidian-assets/inkling-vs-qwen38-locals-m5-pro/image-img09-1c9137a772.png)
+![T9 Test input original image 2 (version B): Monitoring console Build 2026.11.23-RC4 (deliberately embedded 5 changes for comparison between two images)](https://hyphentech.top/obsidian-assets/inkling-vs-qwen38-locals-m5-pro/image-img09-1c9137a772.webp)
 
 | # | Console position | Version A original image original value | Version B original image new value |
 | --- | --- | --- | --- |

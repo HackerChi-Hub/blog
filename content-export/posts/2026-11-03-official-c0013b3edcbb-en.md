@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: 2026-11-03-official-c0013b3edcbb
 translation_source: machine
-source_sha256: 94fbbb972747c62d
+source_sha256: 986c3f713a263a28
 date: 2026-11-03
 updated: 2026-11-18
 summary: "Can ByteDance's GenFirst be used for local image generation? First, let's look at weights, operation mode, and usage limitations"
@@ -36,7 +36,7 @@ The official model card clearly states: weights are for non-commercial research 
 
 The official repository lists the VAEs trained end-to-end and the corresponding generative model weights. This time, the EiT implementation uses a diffusion generation route; The autoregressive EAR implementation in the paper has not been published. Not all solutions discussed in the paper can be taken as downloadable content.
 
-![Official Weight Explanation](https://hyphentech.top/obsidian-assets/2026-11-03-official-c0013b3edcbb/source-evidence-1-57c55858.png)
+![Official Weight Explanation](https://hyphentech.top/obsidian-assets/2026-11-03-official-c0013b3edcbb/source-evidence-1-57c55858.webp)
 
 When selecting files, the most confusing options are "Generate images by category" and "Generate images by text." The category condition model receives a fixed category number and no text input; The text-to-image model only receives text descriptions. If you want to input a scene description, you should find the corresponding weight in the text-to-image section of the official model card, rather than downloading the raw image file as soon as it appears.
 
@@ -54,11 +54,11 @@ GenFirst's research focuses on training VAEs together with generative models, ma
 
 In actual deployment, VAE must also come with corresponding latent representation normalization statistical files. Using the courier station analogy, this file is like a conversion rule for shelf coordinates: the set of rules used during model training must be used during runtime. The official clearly reminds that mismatched statistical files generate noise, and the program may output normally without errors.
 
-![Official Matchmaking Requirements](https://hyphentech.top/obsidian-assets/2026-11-03-official-c0013b3edcbb/source-evidence-3-5e4016cb.png)
+![Official Matchmaking Requirements](https://hyphentech.top/obsidian-assets/2026-11-03-official-c0013b3edcbb/source-evidence-3-5e4016cb.webp)
 
 This means acceptance cannot be based solely on whether commands have been executed. You should first confirm the correspondence between the generated model, VAE, statistical files, and model architecture according to the official documentation, then check the actual output. The model card provides examples of category conditional sampling; settings required for text-to-image sampling and reproduction of results point to the documentation directory in the code repository; Category sampling examples should not be treated directly as text-to-image tutorials.
 
-![Official Operating Instructions](https://hyphentech.top/obsidian-assets/2026-11-03-official-c0013b3edcbb/source-evidence-4-bf07d411.png)
+![Official Operating Instructions](https://hyphentech.top/obsidian-assets/2026-11-03-official-c0013b3edcbb/source-evidence-4-bf07d411.webp)
 
 ## Official results can help with direction selection, but cannot replace image acceptance inspections
 
@@ -70,13 +70,13 @@ These two evaluations focus on the alignment between generated images and text r
 
 The actual choice depends on the shortcomings listed by the officials: long descriptions, complex combinations, and counting requirements may reduce adherence effectiveness, and text, hands, and fine structure in images remain unreliable. Therefore, if the goal is to study text-to-image methods, you can start with the corresponding variants; If the task requires accurate typography, complex quantitative relationships, or stable delivery, acceptance should be based on your own target content rather than ranking results alone.
 
-![Official Ability Limit](https://hyphentech.top/obsidian-assets/2026-11-03-official-c0013b3edcbb/source-evidence-6-84da7ff8.png)
+![Official Ability Limit](https://hyphentech.top/obsidian-assets/2026-11-03-official-c0013b3edcbb/source-evidence-6-84da7ff8.webp)
 
 ## Before downloading, first go through the gate of use and security
 
 The official authority is marked as CC BY-NC 4.0, clearly limited to attribution, non-commercial research use. The code itself uses the MIT license, but that does not mean the entire project can be commercially used: model card instructions, data preprocessing, and some accompanying components have non-commercial terms, and terms for upstream models and training data also apply separately. The MIT label on the code page alone does not give the entire solution a commercial green light.
 
-![Official Terms of Use](https://hyphentech.top/obsidian-assets/2026-11-03-official-c0013b3edcbb/source-evidence-7-06e53859.png)
+![Official Terms of Use](https://hyphentech.top/obsidian-assets/2026-11-03-official-c0013b3edcbb/source-evidence-7-06e53859.webp)
 
 On the security side, the official reminder is that these .pt checkpoints involve pickle loading and can execute any Python code; Published files also include parameter namespaces, so you need to allow loading these objects. Files should only be obtained from trusted official sources and handled according to project security guidelines. Do not arbitrarily relax restrictions just to ensure unfamiliar weights load successfully.
 
@@ -84,7 +84,7 @@ The model also lacks security filters, watermarks, or content classifiers. The o
 
 If the target is non-commercial research, the next step can be accessed from [Official User Manual](https://huggingface.co/ByteDance-Seed/GenFirst#usage), selecting tasks and weights, verifying supporting files, and then verifying whether the target image is generated correctly. If commercial licenses, out-of-the-box image generation interfaces, or confirmed personal computer operation plans are needed, current materials are insufficient to meet these requirements. The model page also shows that no Hugging Face inference service provider has deployed this model, so the weight page cannot be used as a ready-made online image generation service.
 
-![Online Service Status](https://hyphentech.top/obsidian-assets/2026-11-03-official-c0013b3edcbb/source-evidence-8-355acd5a.png)
+![Online Service Status](https://hyphentech.top/obsidian-assets/2026-11-03-official-c0013b3edcbb/source-evidence-8-355acd5a.webp)
 
 ## Official information
 

@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: how-google-cut-ai-compute-cost-half
 translation_source: machine
-source_sha256: 90e4849fb12fadb2
+source_sha256: 08c6b35278fe9af1
 date: 2026-12-24
 updated: 2026-12-25
 summary: "Connecting Google's 10 core papers over the past decade with the 2026 computing power bill: from TPU optical switch micromirror bypass cards, Ironwood inference costs being halved, to AlphaEvolve's full-stack heavy industry trump card for automatically rewriting Verilog to draw chip circuits."
@@ -35,19 +35,19 @@ article_type: "article"
 
 　　The two most critical cornerstones of the large model era were originally held entirely by Google: in June 2017, [Attention Is All You Need (arXiv:1706.03762)](https://arxiv.org/abs/1706.03762) Transformer blueprints were given away to the world for free; Two months earlier, the unveiled "TPU v1" improved inference efficiency to **30 to 80 times** of general-purpose graphics cards at the time thanks to dedicated pulsation arrays. The root of the problem of early and late production is not technology, but two shackles: first, the annual cash cow of over $200 billion in search ads—the more directly AI gives answers, the fewer people click on ad links; second, Google Brain and DeepMind have long been separate factions competing for computing power, until April 2023, when Pichai forcefully merged the two forces under the command of Hassabis, finally unifying the dormant data center foundation.
 
-![transformer_2017](https://hyphentech.top/obsidian-assets/how-google-cut-ai-compute-cost-half/image-transformer-2017-cdcd85d68f.png)
+![transformer_2017](https://hyphentech.top/obsidian-assets/how-google-cut-ai-compute-cost-half/image-transformer-2017-cdcd85d68f.webp)
 
-![tpu_v1](https://hyphentech.top/obsidian-assets/how-google-cut-ai-compute-cost-half/image-tpu-v1-3223f88cdb.png)
+![tpu_v1](https://hyphentech.top/obsidian-assets/how-google-cut-ai-compute-cost-half/image-tpu-v1-3223f88cdb.webp)
 
 ## 2. Physical plugins in the data center: laser micromirrors deflect and bypass broken cards, exempting 70% of the "NVIDIA tax" and cutting costs in half
 
 　　What truly widened Google's pace with all competitors who rely on buying graphics cards and racks is the third and fourth system papers, which are rarely fully explored in the Chinese-speaking community. In 2022, Jeff Dean's team led "Pathways," virtualizing tens of thousands of chips into a unified asynchronous data flow console; while the 2023 top conference paper "TPU v4" directly revealed a hardware plugin that left competitors stunned—the **Optical Path Switch (OCS)**.
 
-![pathways](https://hyphentech.top/obsidian-assets/how-google-cut-ai-compute-cost-half/image-pathways-b7b6ec2fd8.png)
+![pathways](https://hyphentech.top/obsidian-assets/how-google-cut-ai-compute-cost-half/image-pathways-b7b6ec2fd8.webp)
 
 　　Other racks rely on copper cables to connect electrical switches; after exceeding **2,000 chips**, even slight fluctuations in single card availability cause the effective throughput (goodput) of traditional static clusters to collapse below `10%`**, with 90% of electricity costs wasted. Google directly filled the switch with hundreds of micron-scale silicon mirrors, without transmitting electrical signals, directly connecting chips with lasers—whenever a slice went red, the micromirror deflected milliseconds to avoid dead pixels, firmly holding the effective throughput of 10,000 cards above `75%`**; It can also dynamically twist into twisted torus according to the model structure, with no hardware added at a penny, and communication throughput can increase **`1.63` times**.
 
-![tpu_v4_ocs](https://hyphentech.top/obsidian-assets/how-google-cut-ai-compute-cost-half/image-tpu-v4-ocs-4ead1ec1e5.png)
+![tpu_v4_ocs](https://hyphentech.top/obsidian-assets/how-google-cut-ai-compute-cost-half/image-tpu-v4-ocs-4ead1ec1e5.webp)
 
 　　This self-developed silicon chip combined with all-optical interconnect rolls into 2025~2026, completely turning into a slaughter knife that breaks through the floor price of inference. Seventh-generation fully liquid-cooled **TPU v7 Ironwood** single cluster strung **9,216 chips** (42.5 Exaflops FP8 computing power, 1.77 PB shared video memory).
 
@@ -57,7 +57,7 @@ article_type: "article"
 
 　　After the chassis is welded on, the model layer has evolved from native multimodal in Gemini 1.0, to the 10 million context `99.2%` recall rate in Gemini 1.5, to the online neural long-term memory update during Titans' inference period, all the way to Gemma 3's 1B~27B open-source cannon absorbing the developer ecosystem. What truly sent chills down the spine of all Silicon Valley was the ninth paper **AlphaEvolve** launched in June 2025.
 
-![titans_mem](https://hyphentech.top/obsidian-assets/how-google-cut-ai-compute-cost-half/image-titans-mem-0a71f6796d.png)
+![titans_mem](https://hyphentech.top/obsidian-assets/how-google-cut-ai-compute-cost-half/image-titans-mem-0a71f6796d.webp)
 
 　　Google has integrated Gemini into the evolution loop for automated real machine evaluation, allowing AI to modify its own underlying code for survival of the fittest, directly delivering four production results: breaking Strassen's **56-year** record of `4×4` complex matrix multiplication (reduced to 48 multiplications); rewriting the global cluster scheduling system `Borg` algorithm, **free-for-all back to Google Global `0.7%` total computing power**; speeding up Gemini's own matrix kernel by **23%** (saving 1% total training time); and most impressively, page 16 of the paper wrote—**it directly rewrites the arithmetic circuits of the hardware description language `Verilog` and has incorporated it into next-generation TPU chip tape-out design! **TPUs train Gemini → Gemini drives AlphaEvolve → which in turn paints circuits for the next generation of TPUs. This full-stack closed-loop flywheel is only able to spin by players who build their own chips.
 
@@ -67,9 +67,9 @@ article_type: "article"
 
 　　Of course, Google's 2026 return to the throne will not be amicable: Sergey Brin restarted a 60-hour weekly wartime sprint, and conflicts over TPU quotas escalated between R&D and cloud businesses; Noam Shaqir, who was rehired in June for $2.7 billion, joined OpenAI; in August, Hassabis stepped down as chairman, and Jeff Dean led the team to found `Discovery Loop` (raising $1.2 billion by year). At the same time, Google raised its full-year 2026 capital expenditure guidance to **$195 billion to $205 billion**, forcibly dumping Q2 and Q3 free cash flow into negative $5.9 billion and negative $9.1 billion respectively, causing the stock price to retrace from the May high of $`408.61` to around $`282`.
 
-![googl_stock](https://hyphentech.top/obsidian-assets/how-google-cut-ai-compute-cost-half/image-googl-stock-8709873c08.png)
+![googl_stock](https://hyphentech.top/obsidian-assets/how-google-cut-ai-compute-cost-half/image-googl-stock-8709873c08.webp)
 
-![big3_capex](https://hyphentech.top/obsidian-assets/how-google-cut-ai-compute-cost-half/image-big3-capex-9830a7f645.png)
+![big3_capex](https://hyphentech.top/obsidian-assets/how-google-cut-ai-compute-cost-half/image-big3-capex-9830a7f645.webp)
 
 　　But looking behind the financial report reveals the harsh truth: **Google Cloud's quarterly revenue soared `103%` to $30.7 billion, holding onto `5608 亿美元` backlogged orders; Even Anthropic, the top rival with a market value surpassing $2 trillion, had to sign `3.5 吉瓦` next-generation TPU computing power orders with Google and Broadcom! **And on Gemini 4 and Helium, which launched at the end of the year, the million-word interface has been pushed down to $`1.5 / 7.5`.
 

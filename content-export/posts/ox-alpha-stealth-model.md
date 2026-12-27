@@ -33,7 +33,7 @@ legacy_paths: []
 
 没有发布会，没有公司博客，没有 HuggingFace 仓库，连开发它的是谁都不知道。四天后我去查它的调用量——**在这个平台上跑得最多的两个应用，加起来给它送了 3.36 万亿个 token。**两件事的形状一模一样：无名之辈，突然爆红，所有人都想亲眼确认一下。
 
-![# OpenRouter 上的 Ox Alpha 页面：价格 Free、上下文 1M、发布日 Aug 20, 2026](https://hyphentech.top/obsidian-assets/ox-alpha-stealth-model/image-01-68b2ebdb24.png)
+![# OpenRouter 上的 Ox Alpha 页面：价格 Free、上下文 1M、发布日 Aug 20, 2026](https://hyphentech.top/obsidian-assets/ox-alpha-stealth-model/image-01-68b2ebdb24.webp)
 
 这几天它在中文圈也火了。零度解说 8 月 22 日发了一期实测，四万八千多次播放：把它接进编程工具，一条提示生成能在浏览器里跑的游戏，十几分钟做出一个用 A、D 键交替换腿、空格冲刺的赛跑小游戏，还拿同一条提示让它和 GPT-5.6、Fable 5 各画一个史瓦西黑洞做横向对比。**这些是别人的测试结果，我原样转述，没有复现。**
 
@@ -86,7 +86,7 @@ legacy_paths: []
 
 ### ▍🧾 代价：它自己写在第一段
 
-![# 接口返回的原始字段：定价两个零，hugging\_face\_id 与 knowledge\_cutoff 都是 null，tokenizer 只写 Other](https://hyphentech.top/obsidian-assets/ox-alpha-stealth-model/image-02-28667b3179.png)
+![# 接口返回的原始字段：定价两个零，hugging\_face\_id 与 knowledge\_cutoff 都是 null，tokenizer 只写 Other](https://hyphentech.top/obsidian-assets/ox-alpha-stealth-model/image-02-28667b3179.webp)
 
 页面顶部那段横幅，原文是这么写的：请求与回复由提供方留存，不用于训练，其余用途适用「隐身模型条款」。翻译成人话——**能确认的只有“留着”，不用于训练是它的声明，除此之外拿去做什么，你只能推断。**
 
@@ -101,7 +101,7 @@ legacy_paths: []
 
 ### ▍📈 两天冲上第一：谁在喂它
 
-![# 公开应用榜：跑在它上面的第一名是 Hermes Agent，第二名是 Claude Code](https://hyphentech.top/obsidian-assets/ox-alpha-stealth-model/image-03-d490dd864d.png)
+![# 公开应用榜：跑在它上面的第一名是 Hermes Agent，第二名是 Claude Code](https://hyphentech.top/obsidian-assets/ox-alpha-stealth-model/image-03-d490dd864d.webp)
 
 OpenRouter 会公开每个模型的应用榜。Ox Alpha 上面排第一的是 **Hermes Agent**，第二是 **Claude Code**——两个都是长任务型的编程 agent，不是聊天前端。这个组合本身就说明了它被拿去干什么：不是问答，是让它连续干几十分钟的活。
 
@@ -134,7 +134,7 @@ OpenRouter 会公开每个模型的应用榜。Ox Alpha 上面排第一的是 **
 
 我有一条每天早上七点跑的选题采集管道，专门盯 AI 圈的新东西。Ox Alpha 8 月 20 日上线，而我的管道 8 月 20 日选了 Codex 历史记录的开源替代，8 月 21 日选了 llama.cpp 改版本号，8 月 22 日选了 OpenAI 开源 Codex 引擎。**它整整三天没看见这个模型。**
 
-![# 422 个在册模型里，输入输出双零定价的共 22 个——其中 18 个带 :free 后缀，另外 4 个不带](https://hyphentech.top/obsidian-assets/ox-alpha-stealth-model/image-04-ab90471c6c.png)
+![# 422 个在册模型里，输入输出双零定价的共 22 个——其中 18 个带 :free 后缀，另外 4 个不带](https://hyphentech.top/obsidian-assets/ox-alpha-stealth-model/image-04-ab90471c6c.webp)
 
 查完根因我有点服气，因为漏得非常合理。我的模型发布信源一共 12 条：六家大厂的官方博客 RSS，四个写死的 GitHub 仓库 Release，两家科技媒体。**这 12 条源的共同前提是“某个已知厂商发布了什么”——而 Ox Alpha 没有厂商。**它对我的信源天然不可见，不是抓失败，是压根不在视野里。**早在**这套信源表建起来的时候，模型发布就等于开发布会加传权重，那时候这个假设是成立的；现在不成立了，表却没改。
 

@@ -21,9 +21,9 @@ legacy_paths: []
 
 　　33年，一个创始人把公司带到人工智能时代的中心；4天，董事会从公开力挺走到接受辞任。这个反转不是因为某一条八卦突然有多热闹，而是私人失信、公司调查、芯片出口和政治压力在同一时间汇合了。
 
-![官方公告｜11月8日董事会仍表达信任](/obsidian-assets/jensen-huang-nvidia-governance-chips/01-board-nov8.png)
+![官方公告｜11月8日董事会仍表达信任](/obsidian-assets/jensen-huang-nvidia-governance-chips/01-board-nov8.webp)
 
-![官方公告｜11月12日首席执行官更替](/obsidian-assets/jensen-huang-nvidia-governance-chips/02-ceo-transition-nov12.png)
+![官方公告｜11月12日首席执行官更替](/obsidian-assets/jensen-huang-nvidia-governance-chips/02-ceo-transition-nov12.webp)
 
 　　**黄仁勋的私人问题是引线，英伟达长期依赖创始人的治理结构才是弱点，华盛顿政治则把这场危机放大成了产业事件。**
 
@@ -31,13 +31,13 @@ legacy_paths: []
 
 　　11月8日，黄仁勋向英伟达员工发出公开信，承认“我对妻子不忠”，向家人、同事、董事会、合作伙伴和股东道歉，并表示支持调查、充分配合。公司原文没有点名任何人，也没有承认泄露机密。
 
-![官方原文｜黄仁勋向员工道歉](/obsidian-assets/jensen-huang-nvidia-governance-chips/07-huang-apology-nov8.png)
+![官方原文｜黄仁勋向员工道歉](/obsidian-assets/jensen-huang-nvidia-governance-chips/07-huang-apology-nov8.webp)
 
 　　董事会同日启动独立调查。11月10日，独立董事聘请前纽约南区代理联邦检察官金俊和外部律所介入。到了这一步，董事会要处理的是最高负责人的信用、潜在利益冲突和股东责任，已经不再只是他的家庭私事。
 
 　　《纽约时报》还援引五名曾在英伟达工作的人士，报道黄仁勋与一名下属高管存在婚外情。该说法尚未得到当事人公开确认，但它指向一个直接问题：英伟达的行为准则要求员工避免私人关系造成利益冲突，最高负责人同样应该受这条规则约束。
 
-![官方公告｜独立董事聘请外部律师](/obsidian-assets/jensen-huang-nvidia-governance-chips/08-independent-investigation-nov10.png)
+![官方公告｜独立董事聘请外部律师](/obsidian-assets/jensen-huang-nvidia-governance-chips/08-independent-investigation-nov10.webp)
 
 　　美国证券交易委员会文件显示，董事会在11月11日接受辞任。继续调查、上下级关系和继任不确定性已经威胁公司整体利益，董事会因此选择切断黄仁勋个人与公司的连带风险。**一家33年离不开创始人的公司，到了这一天才发现，个人信用也是基础设施。**
 

@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: free-api-radar
 translation_source: machine
-source_sha256: bfc43c54fd3f53eb
+source_sha256: de48ac205ff780cf
 date: 2026-08-23
 updated: 2026-12-03
 summary: "Full retesting at the end of November 2026: a list of free large model APIs that can be directly called, a full list of local network and real-name registration/card binding conditions"
@@ -70,13 +70,13 @@ resp = client.chat.completions.create(
 print(resp.choices[0].message.content)
 ```
 
-![Groq Official Rate Limiting Documentation · 2026-11-27](https://hyphentech.top/obsidian-assets/free-api-radar/groq-rate-limits-20261127.png)
+![Groq Official Rate Limiting Documentation · 2026-11-27](https://hyphentech.top/obsidian-assets/free-api-radar/groq-rate-limits-20261127.webp)
 
 ### 2. Google Gemini API (Identify Flash-Lite and Embedding 2 · Please note the privacy policy)
 
 　　After Google launched the `Gemini 4` series in November, flagship models `Gemini 4 Carbon / Argon / Neon` were all locked in the paid tier, while the free tier was reserved for the `Gemini 4 Hydrogen` limited stream and models like **`gemini-3.5-flash-lite`** and **`gemini-embedding-2`**. In this issue's tests, both `gemini-3.5-flash-lite` and `gemini-embedding-2` passed 4 times in full green (621–1387ms), while `gemini-3.6-flash` and `gemma-4-31b-it` repeatedly hit `HTTP 503 High Demand` during the evening rush hour. Also, note: **AI Studio's free tier uses input/output by default to improve Google products**; write company proprietary code and don't push it to the free tier.
 
-![Google Gemini API Official Pricing and Free Tier Privacy Statement · 2026-11-27](https://hyphentech.top/obsidian-assets/free-api-radar/gemini-pricing-20261127.png)
+![Google Gemini API Official Pricing and Free Tier Privacy Statement · 2026-11-27](https://hyphentech.top/obsidian-assets/free-api-radar/gemini-pricing-20261127.webp)
 
 ### 3. Zhipu Big Model & Moda ModelScope (Direct domestic connection, no agent, double insurance)
 
@@ -85,9 +85,9 @@ print(resp.choices[0].message.content)
 - **Zhipu Open Platform ([View Zhipu Free Model Documentation](https://docs.bigmodel.cn/cn/guide/models/free/glm-4.7-flash))**: The permanent free main force has been upgraded from offline `GLM-4.5-Flash` / `GLM-Z1-Flash` to **`GLM-4.7-Flash` (30B parameters, 200K context, supports tool calls and deep thinking)** and multimodal **`GLM-4.6V-Flash`**. Direct connection latency in mainland China is about **137ms**, and the protocol clearly states **by default no user API data is used for model training**. Be careful not to write the paid `GLM-5.3-Flash` or `GLM-5.4` in the name.
 - **Moda Community API-Inference ([View Moda API-Inference documentation](https://modelscope.cn/docs/model-service/API-Inference/intro))**: After binding a real-name Alibaba Cloud account, log in daily to receive **200+50 short-term Magic Grains** (approximately 125–500 free daily calls**), directly use OpenAI-compatible formats like `Kimi-K3.1-Pro`, `Qwen3.8-27B`, etc., with a direct connection time of only **84ms** in mainland China.
 
-![Zhipu GLM-4.7-Flash Free Model Parameter Page · 2026-11-27](https://hyphentech.top/obsidian-assets/free-api-radar/zhipu-free-glm47-20261127.png)
+![Zhipu GLM-4.7-Flash Free Model Parameter Page · 2026-11-27](https://hyphentech.top/obsidian-assets/free-api-radar/zhipu-free-glm47-20261127.webp)
 
-![Magic Collaboration API-Inference Explanation of Real-Name Binding between Magic Chip System and Alibaba Cloud · 2026-11-27](https://hyphentech.top/obsidian-assets/free-api-radar/modelscope-magicube-20261127.png)
+![Magic Collaboration API-Inference Explanation of Real-Name Binding between Magic Chip System and Alibaba Cloud · 2026-11-27](https://hyphentech.top/obsidian-assets/free-api-radar/modelscope-magicube-20261127.webp)
 
 ### 4. OpenRouter (Only 10 zero-cost text models left on the entire site · Must prevent single-point traffic limiting and removal)
 
@@ -104,7 +104,7 @@ resp = client.chat.completions.create(
 print(resp.choices[0].message.content)
 ```
 
-![OpenRouter zero-price model list real photo · 2026-11-27](https://hyphentech.top/obsidian-assets/free-api-radar/openrouter-free-models-20261127.png)
+![OpenRouter zero-price model list real photo · 2026-11-27](https://hyphentech.top/obsidian-assets/free-api-radar/openrouter-free-models-20261127.webp)
 
 ---
 
@@ -115,7 +115,7 @@ print(resp.choices[0].message.content)
 - **OVHcloud AI Endpoints([Check official directory: OVHcloud AI Endpoints](https://endpoints.ai.cloud.ovh.net/), interface base address `/v1`)**: Truly no account setup required, direct connection to Chinese mainland **1366ms** works. This device requires no key for testing `Qwen3.8-27B` and `bge-m3` (1024-dimensional vectors) with direct results in the first round `200 OK`, but anonymous single IPs repeatedly burst for 2–3 times and then returned `HTTP 429 API rate limit exceeded` (cooldown about 49 minutes), suitable only for temporary single-test connectivity.
 - **Pollinations([View official documentation: Pollinations](https://pollinations.ai/))**: Also allows direct connection without registration or key, but at the end of November, the anonymous layer speed limit was tightened to **single IP maximum 1 reply per 45 seconds**, and the third consecutive post returns `HTTP 402 FREE_LIMIT` (Go to [to apply for a free key: Pollinations console](https://enter.pollinations.ai/) to get a free key to increase your quota).
 
-![OVHcloud AI Endpoints Public Interface Page Without Registration · 2026-11-27](https://hyphentech.top/obsidian-assets/free-api-radar/ovh-ai-endpoints-20261127.png)
+![OVHcloud AI Endpoints Public Interface Page Without Registration · 2026-11-27](https://hyphentech.top/obsidian-assets/free-api-radar/ovh-ai-endpoints-20261127.webp)
 
 ### 2. The free APIs of the three major Old God sites are now a thing of the past (stop wasting your time registering)
 
@@ -123,9 +123,9 @@ print(resp.choices[0].message.content)
 - **Hugging Face Inference Providers**: Official [Check the Hugging Face Inference pricing page](https://huggingface.co/docs/inference-providers/pricing) Specifies `Free Users` The monthly bonus limit is `None`.
 - **Silicon-based Mobile Old Account 402 Reminder**: Official [Check the Silicon-based Mobile Flow Limit Document](https://docs.siliconflow.cn/cn/userguide/faqs/rate-limit-and-upgradation) The real-name free L0 model is still retained, but if the account balance status is abnormal or the `Pro/` prefix model with the same name is misselected, it will return `HTTP 402 / 30001`.
 
-![Mistral official documentation clearly states that Free mode does not include API permissions · 2026-11-27](https://hyphentech.top/obsidian-assets/free-api-radar/mistral-no-free-api-20261127.png)
+![Mistral official documentation clearly states that Free mode does not include API permissions · 2026-11-27](https://hyphentech.top/obsidian-assets/free-api-radar/mistral-no-free-api-20261127.webp)
 
-![Hugging Face official pricing page Free Users monthly limit is none · 2026-11-27](https://hyphentech.top/obsidian-assets/free-api-radar/hf-inference-pricing-20261127.png)
+![Hugging Face official pricing page Free Users monthly limit is none · 2026-11-27](https://hyphentech.top/obsidian-assets/free-api-radar/hf-inference-pricing-20261127.webp)
 
 ---
 

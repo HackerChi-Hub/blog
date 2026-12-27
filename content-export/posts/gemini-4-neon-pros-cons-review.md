@@ -41,7 +41,7 @@ legacy_paths: []
 
 　　看官方给出的家族横评图：AA 质量分上，Carbon 是 **60 分**，Neon 反而微超拿到 **61 分**，Hydrogen 是 **54 分**；每百万 token 定价上，Carbon 正价 **$4 进 / $20 出**（**11 月 30 日**前限时优惠 **$2 / $10**），Neon 定在 **$3 进 / $15 出**、隐式缓存输入低至 **$0.15**，Hydrogen 则是 **$1.50 / $7.50**；速度格数上，Carbon 只有 **2 格**，Neon 给到 **3.5 格**（约 **4 格**），Hydrogen 满格 **5 格**。单看纸面定位，标价比 Carbon 便宜 **25%**、默认 `high` 档单任务省 **32%**，分还高出 1 分。
 
-![Google 官方 Gemini 4 家族三档（Carbon / Neon / Hydrogen）质量、定价与速度对照原图](/obsidian-assets/gemini-4-neon-pros-cons-review/ev02-gemini4-family-tiers.png)
+![Google 官方 Gemini 4 家族三档（Carbon / Neon / Hydrogen）质量、定价与速度对照原图](/obsidian-assets/gemini-4-neon-pros-cons-review/ev02-gemini4-family-tiers.webp)
 
 　　平心而论，Neon 能打的长板确实够硬，主要集中在三个维度：
 
@@ -49,9 +49,9 @@ legacy_paths: []
 - **Zapier 模拟企业独立实战刷新最高分，High 档省 55%**：外部独立跑出来的数据比官方表更有说服力。[Zapier AutomationBench 实测报告](https://zapier.com/ja/benchmarks/gemini-neon-4-report)让智能体在模拟企业里独立完成 **657 个**跨系统端到端任务，Neon 开 `xhigh` 做对 **370 个**（**56.3%**）创下历史最高纪录，高出 Carbon **2.4 个百分点**、高出 GPT-6.2 Astra **3.9 个百分点**；更甜的是切回默认 `high` 档，通过率依然高达 **54.3%**，单任务只花 **$0.88**，比 Carbon（**$1.94**）足足省下 **55%**；就算降到 `medium` 档（**53.3%**，**$0.58**），准确率照样压过 Astra 且便宜 **30%**。
 - **CursorBench 4.1 包揽前二，同分位账单差出 7 倍**：在 [CursorBench 4.1 官方排行榜](https://cursor.com/cursorbench)（同步见 [Cursor 官方公告帖](https://x.com/cursor_ai/status/2123198346802450926)）上，Neon Extra High 以 **65.4%**（单任务 **$10.67**，**73 步**）夺得**第 1**；日常默认 High 档拿到 **63.7%** 排**第 2**，单任务仅 **$6.54**（**56 步**）——反观同处 **60 分**出头区间的 Carbon High（**61.5%**，**$8.52**）、Claude Opus 5.5 Max（**58.1%**，**$11.88**）乃至 Claude Fable 5.2 Max（**61.3%**，单任务高达 **$48.11**、跑了 **295 步**），开销差出好几倍。
 
-![Zapier AutomationBench 独立报告原图：657 项任务拿下 56.3% 最高分，High 档单次 $0.88 较 Carbon 省 55%](/obsidian-assets/gemini-4-neon-pros-cons-review/ev03-zapier-automationbench.png)
+![Zapier AutomationBench 独立报告原图：657 项任务拿下 56.3% 最高分，High 档单次 $0.88 较 Carbon 省 55%](/obsidian-assets/gemini-4-neon-pros-cons-review/ev03-zapier-automationbench.webp)
 
-![CursorBench 4.1 官方榜单原图：Neon 包揽前二，默认 High 档单任务 $6.54 远低于 Fable 5.2 Max 的 $48.11](/obsidian-assets/gemini-4-neon-pros-cons-review/ev04-cursorbench-41-cost.png)
+![CursorBench 4.1 官方榜单原图：Neon 包揽前二，默认 High 档单任务 $6.54 远低于 Fable 5.2 Max 的 $48.11](/obsidian-assets/gemini-4-neon-pros-cons-review/ev04-cursorbench-41-cost.webp)
 
 　　除了跑分和报价，它干活的规矩度也有明显长进。DeepMind 披露其内部捏造率降到了迄今最低，编码评测里走投机捷径的比例只有 **2.45%**（Gemini 4 系列最低）；[GitHub Copilot 更新日志](https://github.blog/changelog/2026-11-18-gemini-4-neon-in-github-copilot/)也专门指出，相比 Carbon，Neon 明显减少了「没让你改却擅自乱动周边代码」的毛病。如果放进自家的 [Google Antigravity 协同环境](https://antigravity.google/blog/gemini-4-neon-in-google-antigravity)开启 **Orchestrator 模式**，还能让 Neon 当总规划师、同时派出 **8 个**并行 worker（底层调 Hydrogen 快速执行，卡壳再交回 Neon 修计划）——官方演示里一句提示词就搭出了带浏览器自检的三维合成波迷你高尔夫 `NEONPUTT '84`，最后切到 Hydrogen 还能直接接管 **Player 2** 陪你同屏对打。
 
@@ -63,11 +63,11 @@ legacy_paths: []
 
 　　独立评测站 [Artificial Analysis 模型详情页](https://artificialanalysis.ai/models/gemini-4-neon)（总榜对比见 [Artificial Analysis 模型总榜](https://artificialanalysis.ai/leaderboards/models)）给 Neon（`xhigh`）写下的评语一点都没留情面：**慢、啰嗦、有点贵**。开到 `xhigh` 档跑完单个指数任务平均要等 **21.5 分钟**（同档模型中位数仅 **12.3 分钟**），光等第一个回答词元蹦出来就要 **56.51 秒**（约 **56.5 秒**）；整套指数测下来，它一口气狂吐了 **2.83 亿**（**283M**）个输出 token，是同档中位数（**6510 万** / **65.1M**）的 **4.3 倍**以上，直接把平均每任务账单推高到了 **$6.44**。
 
-![Artificial Analysis 实测原页：Neon (Xhigh) 虽拿 61 分，但单任务耗时 21.5 分钟、狂吐 283M 词元、均价达 $6.44](/obsidian-assets/gemini-4-neon-pros-cons-review/ev05-aa-neon-283m-bill.png)
+![Artificial Analysis 实测原页：Neon (Xhigh) 虽拿 61 分，但单任务耗时 21.5 分钟、狂吐 283M 词元、均价达 $6.44](/obsidian-assets/gemini-4-neon-pros-cons-review/ev05-aa-neon-283m-bill.webp)
 
 　　横向把单价贵 **2.67 倍**的对手 **GPT-6.2 Astra（Max）**拉出来一比，反差感就彻底拉满了：Astra 标价 **$8 进 / $40 出**看着吓人，可人家整套测试只精炼吐出了 **6580 万**（**65.8M**）个 token，耗时 **13.9 分钟**拿下更高的 **62 分**，折算下来平均每个任务反而只要 **$4.00**！单价便宜不等于总价便宜——词元单价乘上四倍多的吐字量，Neon 顶配档的真实花销反而比 Astra 还贵了一截。
 
-![同口径对照 GPT-6.2 Astra (Max) 原页：单价虽为 $8/$40，但仅输出 65.8M 词元，单任务 $4.00 且拿到 62 分](/obsidian-assets/gemini-4-neon-pros-cons-review/ev06-aa-astra-4dollar-contrast.png)
+![同口径对照 GPT-6.2 Astra (Max) 原页：单价虽为 $8/$40，但仅输出 65.8M 词元，单任务 $4.00 且拿到 62 分](/obsidian-assets/gemini-4-neon-pros-cons-review/ev06-aa-astra-4dollar-contrast.webp)
 
 ![标价 $3/$15 的 Neon Xhigh 如何因 283M 词元膨胀反超标价 $8/$40 的 Astra 动态对比](/obsidian-assets/gemini-4-neon-pros-cons-review/clip02-astra-vs-neon-bill-paradox.mp4)
 
@@ -90,7 +90,7 @@ legacy_paths: []
 
 　　为什么同一款模型，能同时交出「双榜夺冠」的成绩单和「单次反贵过 Astra」的账单？拆到底层其实就两句话：Google 把旗舰 Carbon 改造成 Neon 时，把能力拆成了**两个都得付费的旋钮**。第一个旋钮叫**深度推理档位**——推理拧得越深，分数往上拱一两分，但 **82%** 的输出全变成了内部思考词元，拿你的等待时间和 token 买单；第二个旋钮叫**专属工具环境**——靠 Antigravity 派并行子代理让「Neon 规划 + Hydrogen 干活」，能把仓库排障分拉高 **3 倍**，拿绑定特定 IDE 工作流买单。
 
-![同级六大主力模型（AA 统一口径）分数、耗时、真实单次花费与场景选型一图流](/obsidian-assets/gemini-4-neon-pros-cons-review/fig01-six-models-selection-matrix.png)
+![同级六大主力模型（AA 统一口径）分数、耗时、真实单次花费与场景选型一图流](/obsidian-assets/gemini-4-neon-pros-cons-review/fig01-six-models-selection-matrix.webp)
 
 | 模型与档位 | AA 智能分 | 标价（输入/输出） | AA 单任务均价 / 耗时 | 最佳适用定位 |
 | :--- | :--- | :--- | :--- | :--- |

@@ -21,7 +21,7 @@ legacy_paths: []
 
 OpenRouter第一轮两个免费型号都返回429。继续把本机其他免费配置试下去，才拿到完整订单答案。12次请求里，有正确结果，也有名称被翻译、输出被截断和旧型号404。不能停在最早那两个错误，也不能只挑后面的成功。
 
-![OpenRouter官网](/obsidian-assets/free-api-openrouter-text-20261102/image-openrouter-home-ae37757593.png)
+![OpenRouter官网](/obsidian-assets/free-api-openrouter-text-20261102/image-openrouter-home-ae37757593.webp)
 
 OpenRouter把多个模型供应商放在同一套接口里，像一个有许多档口的商场。拿到商场通行证，不代表每个档口都有货、同样免费或同样拥挤。接入时要看精确型号和本次实际路由。
 
@@ -46,7 +46,7 @@ OpenRouter把多个模型供应商放在同一套接口里，像一个有许多�
 
 > 本机经黑粉盒子转发；每行一次请求，非多轮平均。耗时包含网络和上游等待。
 
-![订单请求实测数据](/obsidian-assets/free-api-openrouter-text-20261102/image-openrouter-chart-46d9321d38.png)
+![订单请求实测数据](/obsidian-assets/free-api-openrouter-text-20261102/image-openrouter-chart-46d9321d38.webp)
 
 dots-studio/dots-3-note-preview:free在3.517秒后给出了完整正确结果；nvidia/nemotron-3-ultra-550b-a55b:free是7.821秒。下面保留其中一份原始回答。
 
@@ -81,7 +81,7 @@ finish_reason: length
 
 从[OpenRouter密钥页](https://openrouter.ai/settings/keys)申请自己的密钥，基础地址https://openrouter.ai/api/v1。在[模型目录](https://openrouter.ai/models)里找到当前免费型号，核对输入、输出价格，再复制完整名字。名字末尾的:free要保留，不能把收费版同名型号当成免费版。
 
-![OpenRouter官方限制](/obsidian-assets/free-api-openrouter-text-20261102/image-openrouter-limits-df244d9ee5.png)
+![OpenRouter官方限制](/obsidian-assets/free-api-openrouter-text-20261102/image-openrouter-limits-df244d9ee5.webp)
 
 日请求额度与当前账户有关，本轮没有读取你的账户权益，不给出一个对所有人都相同的数字。429要等限流恢复，404先检查型号是否仍在当前目录；负余额也可能阻止免费调用。充值后的权益和无充值账户分开看。
 

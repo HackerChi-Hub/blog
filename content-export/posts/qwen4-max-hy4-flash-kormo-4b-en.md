@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: qwen4-max-hy4-flash-kormo-4b
 translation_source: machine
-source_sha256: fb0fa53f0022ecfe
+source_sha256: e3d22782e64585b4
 date: 2026-11-18
 updated: 2026-11-18
 summary: "Breaking down the scores and fine print under Alibaba and Hunyuan's official posters, then calculating the local boundaries between 3.17GB web proxy and 504MB draft models."
@@ -37,7 +37,7 @@ article_type: "article"
 
 　　First, let's look at the **Qwen4-Max** launch notes released by Alibaba Tongyi's official account (verified to have received **14.7K** likes). This generation adopts a new MoE architecture, combining native visual understanding with **1M context window** on the same base. The official core selling point is that it surpasses Qwen3.8-Max while consuming up to about **50% less tokens** per task.
 
-![Alibaba's official Qwen4-Max core features and 16-point benchmark comparison original image](https://hyphentech.top/obsidian-assets/qwen4-max-hy4-flash-kormo-4b/image-fig-ev-qwen4max-42d93066b1.png)
+![Alibaba's official Qwen4-Max core features and 16-point benchmark comparison original image](https://hyphentech.top/obsidian-assets/qwen4-max-hy4-flash-kormo-4b/image-fig-ev-qwen4max-42d93066b1.webp)
 
 　　Zooming in on the 16 official bar charts clearly highlights its strengths and weaknesses. In DeepSWE v1.1, which tests agent code revision, **Qwen4-Max scored 75.7**, slightly outperforming Kimi K3.1 (75.5), GPT6.1-Sol (75.2), and Opus 5.5 (74.2); in the long-range complex task Agents' Last Exam v1.1, it jumped from Qwen3.8-Max's 27.9 to **46.7**, outperforming Opus 5.5 (43.4).
 
@@ -47,13 +47,13 @@ article_type: "article"
 
 　　The daily office manual blind test chart shown in the image shows that Hy4 flash scored **2.79** on a 4-point scale, with a median end-to-end time of **6.7 minutes**, while the average spending per task was only **¥0.26**; just next was Claude-Haiku-5.5 with a satisfaction rating of **2.81** and **6.8 minutes**, but a single task cost **¥4.73**—a difference of **18.2 times** (a decrease of about 94.5%).
 
-![Comparison chart of official pricing and manual blind test costs of Tencent Hunyuan Hy4 flash](https://hyphentech.top/obsidian-assets/qwen4-max-hy4-flash-kormo-4b/image-fig-ev-hy4flash-a9516b55b8.png)
+![Comparison chart of official pricing and manual blind test costs of Tencent Hunyuan Hy4 flash](https://hyphentech.top/obsidian-assets/qwen4-max-hy4-flash-kormo-4b/image-fig-ev-hy4flash-a9516b55b8.webp)
 
 　　But when reading this table, you must look at the small gray text at the bottom: **External comparison models (DeepSeek, Claude Haiku, GLM) were uniformly set to high high during testing**.
 
 　　High thinking levels naturally stretch the reasoning chain and add many intermediate words, so you'll see the DeepSeek-V4.1-Flash-1017 in the same table take a median time of **10.3 minutes**, a single session cost **¥1.20**, and the highest satisfaction rate in the entire session is **3.09**. Daily summaries, table cleaning, and simple scripts are handed over to Hy4 flash for 2.6 yuan each time, which is indeed cost-saving; But when you hit a tough problem with low margin for error, spending an extra 0.9 yuan to switch back to a high-satisfaction model actually reduces rework.
 
-![Summary of official features, prices, and footnotes for Qwen4-Max and Hunyuan Hy4 flash](https://hyphentech.top/obsidian-assets/qwen4-max-hy4-flash-kormo-4b/image-fig01-a2601f71fd.png)
+![Summary of official features, prices, and footnotes for Qwen4-Max and Hunyuan Hy4 flash](https://hyphentech.top/obsidian-assets/qwen4-max-hy4-flash-kormo-4b/image-fig01-a2601f71fd.webp)
 
 ## 2. Why is the local side still running 3.17GB web proxy and 504MB drafter?
 
@@ -63,7 +63,7 @@ article_type: "article"
 
 　　Many news reports estimate it as 4.1GB based on experience. I directly checked the warehouse's original quant file table: the most recommended main tier **Q4_K_M actually only 3.17 GB**, the more memory-efficient IQ4_XS only **2.85 GB**, and up to Q8_0, it is only **5.16 GB** (the full-precision BF16 is 9.70 GB). The repository also packaged mmproj visual projection files and used custom tensor allocation rules to reduce the Q4_K_M's KL divergence to **0.60 times the standard rule**.
 
-![True volume modes and multimodal explanations of KORMo-Web-4B-GGUF on Hugging Face](https://hyphentech.top/obsidian-assets/qwen4-max-hy4-flash-kormo-4b/image-fig-ev-kormo4b-3cff25a266.png)
+![True volume modes and multimodal explanations of KORMo-Web-4B-GGUF on Hugging Face](https://hyphentech.top/obsidian-assets/qwen4-max-hy4-flash-kormo-4b/image-fig-ev-kormo4b-3cff25a266.webp)
 
 　　It targets the hardest hard requirement for cloud replace: **local browser and desktop interface automation (GUI/Web Agent)**. If you let AI manage page buttons, fill out internal reimbursement forms, or monitor local webpage status in the backend, and send every full-screen image to the cloud, not only will visual keywords burn money, but all account cookies and internal backend data on the screen will be lost.
 
@@ -71,13 +71,13 @@ article_type: "article"
 
 　　The second repository, **Qwen3.5-0.8B-Qwen3.8-27B-Draft-GGUF**, is a completely different usage. Its origin is nvidia/Qwen3.5-0.8B-Qwen3.8-27B-Draft, distilled by NVIDIA using ModelOpt. After Bartowski quantized, the main file **Q4_K_M was only 504 MB** (0.50 GB), and IQ4_XS was pushed down to **465 MB**, and even the Q8_0 was only **812 MB**.
 
-![Qwen3.5-0.8B speculative decoding draft model warehouse page with a size of only 504MB](https://hyphentech.top/obsidian-assets/qwen4-max-hy4-flash-kormo-4b/image-fig-ev-qwendraft-880883bb74.png)
+![Qwen3.5-0.8B speculative decoding draft model warehouse page with a size of only 504MB](https://hyphentech.top/obsidian-assets/qwen4-max-hy4-flash-kormo-4b/image-fig-ev-qwendraft-880883bb74.webp)
 
 　　Never write long code on this 504 MB tiny guy alone—its purpose is to serve as a "speculative decoding drafter" for machines running **Qwen3.8-27B** locally. Running the 27B model on a computer with 32GB or 64GB of memory has sufficient logic but is often limited by memory bandwidth; Add an extra 0.8B draft model that only occupies half a GB of memory and shares a homogeneous terminology list to guess the word first, then have 27B perform a one-time parallel verification, which can speed up local generation without sacrificing 27B output quality.
 
 　　Here's another easily overlooked compliance detail: its license is **nvidia-open-model-agreement**, unlike the more lenient Apache-2.0 like KORMo. If you plan to package it into commercial software distribution, you first need to understand NVIDIA's open model agreement.
 
-![On-device 3.17GB web proxy, 504MB drafter and real parameter boundaries for inference runtime](https://hyphentech.top/obsidian-assets/qwen4-max-hy4-flash-kormo-4b/image-fig02-7f8e0590c6.png)
+![On-device 3.17GB web proxy, 504MB drafter and real parameter boundaries for inference runtime](https://hyphentech.top/obsidian-assets/qwen4-max-hy4-flash-kormo-4b/image-fig02-7f8e0590c6.webp)
 
 ## 3. From llama.cpp new build packages to robot plugins: first practice in the quarantine field before deploying the real machine
 
@@ -85,7 +85,7 @@ article_type: "article"
 
 　　Just a quick reminder: the release page also truthfully states: the KleidiAI variant on Apple Silicon is still disabled due to historical compatibility issues (#23780), and Mac users can simply use the standard arm64 package for stability.
 
-![Official build list and description of llama.cpp b12499 just released on GitHub](https://hyphentech.top/obsidian-assets/qwen4-max-hy4-flash-kormo-4b/image-fig-ev-llamacpp-45091a38ee.png)
+![Official build list and description of llama.cpp b12499 just released on GitHub](https://hyphentech.top/obsidian-assets/qwen4-max-hy4-flash-kormo-4b/image-fig-ev-llamacpp-45091a38ee.webp)
 
 　　When the model moves from "chatting with you" to "clicking webpages for you, controlling devices for you," the final hurdle is actually execution safety. Google DeepMind's **Gemini 4 Hydrogen robot plugin** demo today sets an example for all agents working on it: even when connected to their own Google Antigravity environment and able to directly teach the robotic arm in natural language, the official standard process still **first connects to the MuJoCo physical simulation environment for repeated practice and verification, confirms the actions are correct, then switches to the supported physical robotic arm for execution**.
 

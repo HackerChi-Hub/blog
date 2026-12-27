@@ -22,7 +22,7 @@ legacy_paths: []
 > 本文基于本地大模型横评文件生成，首发于黑粉科技。
 > 本文配套有视频版，在各大平台推送
 
-![文章配图 1](https://hyphentech.top/obsidian-assets/movie-model-benchmark/image-01-1f43b51374.gif)
+![文章配图 1](https://hyphentech.top/obsidian-assets/movie-model-benchmark/image-01-1f43b51374.webp)
 
 ## 五个大模型做同一份电影报告 谁真的会干活？
 

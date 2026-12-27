@@ -30,7 +30,7 @@ legacy_paths: []
 
 　　DARPA 没有打嘴仗，直接拉出一架由真实 F-16D 深度改装的变稳飞行实验室 **X-62A VISTA**。根据 [DARPA 官方试飞公报](https://www.darpa.mil/)，2023 年底至 2024 年 4 月，美军在爱德华兹空军基地完成了航空史上首次 **AI 算法驾驶全尺寸喷气战机与人类飞行员面对面视距内狗斗**；2024 年 5 月，时任美国空军部长 Frank Kendall 干脆亲自坐进 X-62A 前舱升空，在整整一小时战术机动里双手完全离开操纵杆。
 
-![darpa_ace](/obsidian-assets/global-military-ai-three-brains-breakdown/image-darpa-ace-2d36143bab.png)
+![darpa_ace](/obsidian-assets/global-military-ai-three-brains-breakdown/image-darpa-ace-2d36143bab.webp)
 
 　　为什么顶尖王牌飞行员在近距格斗里会被算法压得喘不过气？切开空战经典的 **OODA（观察—判断—决策—行动）循环**就一目了然：人类眼睛捕捉敌机姿态、大脑估算能量与角速度、再由神经指挥手臂拉杆，**生理硬延迟至少在 `200 ～ 300 毫秒`**，高 G 盘旋时还会因脑部缺血出现管状视野甚至短暂黑视；而跑在机载计算机上的强化学习网络已经在虚拟空域里自我对抗了几百万局，以毫秒级频率直读全机传感器并解算三维提前量，既不手抖也不怕过载。
 
@@ -44,7 +44,7 @@ legacy_paths: []
 
 　　滚雪球八年之后，五角大楼在 2025 年 5 月将 Palantir 主导的 `Maven Smart System` 合同上限一口气**追加了 `7.95 亿美元`**，把卫星图像、电子侦察、雷达回波与无人机画面灌进同一张实时三维态势网，几分钟内直接生成目标优先级与火力分配方案。
 
-![palantir_maven](/obsidian-assets/global-military-ai-three-brains-breakdown/image-palantir-maven-e5cfa3dd3e.png)
+![palantir_maven](/obsidian-assets/global-military-ai-three-brains-breakdown/image-palantir-maven-e5cfa3dd3e.webp)
 
 　　同赛道的安杜里尔 `Lattice` 网格操作系统同样在干一件事——让一名操作员盯着一块屏幕同时调度上百个边境哨塔、无人艇和 `Roadrunner` 拦截器，把传统上千人参谋部折腾几小时的“发现—锁定—打击”链条活活压到几十秒。
 
@@ -54,7 +54,7 @@ legacy_paths: []
 
 　　如果说前两套大脑是大国烧几十亿美元才能玩的重装工程，那么东欧前线上演的就是一场把武器价格体系彻底掀翻的**边缘端侧 AI 革命**。几百美元的 FPV 穿越机原本有一个致命软肋：只要目标阵地撑开大功率全频段电子战压制与 GPS 欺骗，飞机冲到**最后 400～500 米**时射频信噪比瞬间跌到负二十几分贝，图传变雪花、遥控直接断联，一头栽进泥地报废。
 
-![westpoint_ew](/obsidian-assets/global-military-ai-three-brains-breakdown/image-westpoint-ew-a5ac2b42b9.png)
+![westpoint_ew](/obsidian-assets/global-military-ai-three-brains-breakdown/image-westpoint-ew-a5ac2b42b9.webp)
 
 　　前线工程师给出的解法冷酷而直接：**既然最后 500 米连不上飞手，那就彻底断网靠本地视觉自己飞。**正如 [西点军校现代战争研究所（Lieber Institute / MWI）报告](https://lieber.westpoint.edu/) 所记录，工程师在机身里塞进一块仅售 **50 到 100 美元**的轻量化边缘视觉板卡（例如 `The Fourth Law` 的 `TFL-1` 模块）：人类飞手在干扰圈外先看清屏幕、手动把目标框进准星下达锁定指令；一旦冲入电子战黑障区断联，板载微型检测网络配合**卡尔曼滤波**以每秒数十帧死死咬住目标的像素质心，自己解算俯仰与偏航修正量完成末端撞击。
 
@@ -64,13 +64,13 @@ legacy_paths: []
 
 　　把成本摆到同一张天平上就知道冲击有多大：**一架带边缘视觉锁定的无人机只要几百至几千美元，而拦截它的一枚现代防空导弹动辄几十万甚至上百万美元**——这正是五角大楼火速推出 `Replicator（复制者计划）` 赶造数千廉价无人集群的底层账单。而在百亿美元级防务刚需面前，曾经高举“绝不碰军工”旗帜的硅谷大模型巨头在短短 **4 个月内集体掉头**：2024 年 11 月 Anthropic 联手 Palantir 与 AWS 把 Claude 送进美军最高机密级 `IL6` 网络；2024 年 12 月 OpenAI 官宣牵手安杜里尔接入反无人机系统；到了 **2025 年 2 月，Google 悄悄更新官网《AI 原则》，删掉了挂了整整七年的“不将 AI 用于武器与监控”明确承诺条款**。
 
-![google_principles](/obsidian-assets/global-military-ai-three-brains-breakdown/image-google-principles-70cf7146f7.png)
+![google_principles](/obsidian-assets/global-military-ai-three-brains-breakdown/image-google-principles-70cf7146f7.webp)
 
 ## 四、翻开 DoDD 3000.09 原件与真实战场的三道工程死穴
 
 　　很多人好奇：国际上难道没有禁止自主武器的硬刹车吗？翻开美国最具代表性的公开法规文件《国防部 3000.09 号指令：武器系统自主性》（见 [美国国会研究处 CRS IF11150 公开简报](https://crsreports.congress.gov/)）逐字核对就会发现一个反直觉事实：**该指令从头到尾没有一刀切禁止致命性自主武器研发，也没有要求每一帧动作都必须由人手操控**；它锁死的表述是——必须对武力使用保持**“恰当水平的人类判断（appropriate levels of human judgment）”**，并确保系统经过严苛边界验证且人类在关键节点握有终止权。
 
-![dod_3000_09](/obsidian-assets/global-military-ai-three-brains-breakdown/image-dod-3000-09-48aa164221.png)
+![dod_3000_09](/obsidian-assets/global-military-ai-three-brains-breakdown/image-dod-3000-09-48aa164221.webp)
 
 | 军用 AI 三套大脑 | 代表项目 / 硬件载体 | 核心算法机制 | 至今卡死的真实工程软肋 |
 | --- | --- | --- | --- |

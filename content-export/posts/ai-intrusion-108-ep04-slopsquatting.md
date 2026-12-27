@@ -40,7 +40,7 @@ legacy_paths: []
 2. **高度确定性（非随机乱码）**：在重复同一个提问 10 次的测试中，**43% 的幻觉包名每次都一字不差地重复出现**；而有 **58%** 的幻觉包名至少出现过不止一次。
 3. **跨模型共鸣**：由于各家大模型训练语料中都充斥着相似的命名惯例（如 `<厂商>-<业务>-bridge`、`<产品>-sdk-python`），不同模型遇到细分冷门需求时，往往会不约而同地拼出同一个现实中尚未注册的名字。
 
-![USENIX 代码大模型包名幻觉研究论文（arXiv:2406.10279）核心数据原件](/obsidian-assets/ai-intrusion-108-ep04-slopsquatting/04-pkg-hallucination-arxiv.png)
+![USENIX 代码大模型包名幻觉研究论文（arXiv:2406.10279）核心数据原件](/obsidian-assets/ai-intrusion-108-ep04-slopsquatting/04-pkg-hallucination-arxiv.webp)
 
 这就好比语音助手每次被问到某家企业的售后电话时，都会按区号规律稳定报出同一个现实中的空号；只要骗子花几块钱把这个空号买下来接听，所有不查官方黄页直接拨号的人都会自投罗网。
 
@@ -48,7 +48,7 @@ legacy_paths: []
 
 很多自动化编程脚本或初级 CI 流水线在检查模型生成的依赖时，只做格式清洗或只看 PyPI 上能不能装成功——恰恰漏掉了最致命的一环：**当攻击者昨天刚刚把这个幻觉包名抢注上传后，PyPI 返回的就会是看似正常的 HTTP 200！**
 
-![第04期一手证据精读卡：本机模型稳定生成的 404 虚构包名与抢注利用链](/obsidian-assets/ai-intrusion-108-ep04-slopsquatting/01-primary-evidence-card.png)
+![第04期一手证据精读卡：本机模型稳定生成的 404 虚构包名与抢注利用链](/obsidian-assets/ai-intrusion-108-ep04-slopsquatting/01-primary-evidence-card.webp)
 
 对比下面两段 10 行以内的 Python 准入逻辑，差别一目了然：
 
@@ -80,7 +80,7 @@ def check_pkg_safe(pkg_info):
     return True
 ```
 
-![漏洞原理极简 Python 对比卡：裸装未知包 vs LOCKED_HASHES 锁文件硬闸](/obsidian-assets/ai-intrusion-108-ep04-slopsquatting/03-python-root-cause-card.png)
+![漏洞原理极简 Python 对比卡：裸装未知包 vs LOCKED_HASHES 锁文件硬闸](/obsidian-assets/ai-intrusion-108-ep04-slopsquatting/03-python-root-cause-card.webp)
 
 ## 三、本机实测：6.78 秒抓获三个幻觉包与方寸智匣默认无终端设计
 

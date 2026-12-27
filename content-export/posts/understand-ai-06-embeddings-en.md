@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: understand-ai-06-embeddings
 translation_source: machine
-source_sha256: 692bf15d79f29053
+source_sha256: 98b5e35f81835074
 date: 2026-10-05
 updated: 2026-11-01
 summary: "Cats and dogs look alike, but cats and cabinets are not. Putting this intuition into numbers, words become distant; But \"allowed for commercial use\" and \"not allowed for commercial use\" can also be very close. Relevant information does not equal the correct answer."
@@ -52,7 +52,7 @@ The difference between numbering and vectors can be understood by comparing supe
 
 So, moving from number to vector isn't about adding a decimal to the number, nor first translating words into artificial labels like "animal, pet, cute." It's about connecting a discrete index to a set of learnable consecutive values. The knobs for issue 4 haven't disappeared; they're just now organized into a table that can be retrieved.
 
-![Mechanism Illustration](https://hyphentech.top/obsidian-assets/understand-ai-06-embeddings/image-lesson-diagram-1-3d99ba2ebc.png)
+![Mechanism Illustration](https://hyphentech.top/obsidian-assets/understand-ai-06-embeddings/image-lesson-diagram-1-3d99ba2ebc.webp)
 
 ## That simple insight
 
@@ -159,7 +159,7 @@ Think of the entire retrieval process as searching files in the archives: vector
 
 Later, when you see a score using "vector similarity between answer and standard answer," the same distinction should be made. "Allow" and "not allowed" may differ by just one word, but it can change the entire conclusion; The evaluation must determine whether it truly identifies such differences. Finding relevant topics and judging facts are two different tasks.
 
-![meme](https://hyphentech.top/obsidian-assets/understand-ai-06-embeddings/image-meme-5cba76b965.png)
+![meme](https://hyphentech.top/obsidian-assets/understand-ai-06-embeddings/image-meme-5cba76b965.webp)
 
 | Adjacent concepts | What to solve | What was missed |
 | --- | --- | --- |

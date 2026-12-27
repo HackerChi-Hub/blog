@@ -32,13 +32,13 @@ legacy_paths: []
 
 　　研究者专门挑了一台以安静著称的 **2021 款 MacBook Pro 剪刀脚键盘**，把 36 个常用键各敲 25 遍，在旁边 **17 厘米**处放一部普通 iPhone 13 mini 录音，转成梅尔频谱图喂给视觉分类网络 `CoAtNet`。
 
-![kb_setup](/obsidian-assets/hacker-archaeology-ep11-airgap-side-channels/image-kb-setup-74a42b34f3.png)
+![kb_setup](/obsidian-assets/hacker-archaeology-ep11-airgap-side-channels/image-kb-setup-74a42b34f3.webp)
 
 　　完全不借助大语言模型猜上下文，**纯靠声音识别单键的准确率直接飙到 `95%`！**更扎心的是后面那组远程测试：不放手机，直接通过 **Zoom 视频会议**录下对方麦克风传来的打字声，单键还原率依然高达 **`93%`**（换成 Skype 也有 **`91.7%`**）。
 
 　　很多人纳闷“每个键听着都是啪嗒一声，AI 凭什么分得清 A 和 K？”——人耳听的是响度，频谱图看的却是机械骨骼：**36 个按键固定在铝合金机身的不同坐标上，敲击瞬间的底板共振模态、触底冲击波与手指松开回弹的毫秒级时间差，就像指纹一样清晰可辨。**
 
-![kb_mel](/obsidian-assets/hacker-archaeology-ep11-airgap-side-channels/image-kb-mel-19a5381c6a.png)
+![kb_mel](/obsidian-assets/hacker-archaeology-ep11-airgap-side-channels/image-kb-mel-19a5381c6a.webp)
 
 　　如果机房管理员狠下心把音箱、声卡和麦克风全拆光，做成彻底的“声学隔离机”呢？
 
@@ -46,31 +46,31 @@ legacy_paths: []
 
 　　8 米外一部普通手机录下风扇嗡嗡声就能稳定解码，每小时传出 900 比特，偷走一把 256 位私钥只需十几分钟。
 
-![fan_setup](/obsidian-assets/hacker-archaeology-ep11-airgap-side-channels/image-fan-setup-40e44c1103.png)
+![fan_setup](/obsidian-assets/hacker-archaeology-ep11-airgap-side-channels/image-fan-setup-40e44c1103.webp)
 
 ## 二、光学狂飙：米粒大的硬盘灯每秒闪 5800 次，0.064 秒把密钥射出窗外
 
 　　就算机房咬牙全换无风扇被动散热，第三招直接切去光学赛道——代号 **LED-it-GO**（[arXiv:1702.06715 论文原档](https://arxiv.org/abs/1702.06715)）。几乎每台台式机、NAS 和服务器前面板都有一颗毫不起眼的硬盘读写指示灯（HDD LED）。恶意程序只要按特定节拍发起磁盘读写系统调用，就能把这颗小灯变成自由空间光通信发射器。
 
-![led_drone](/obsidian-assets/hacker-archaeology-ep11-airgap-side-channels/image-led-drone-d3885b58ae.png)
+![led_drone](/obsidian-assets/hacker-archaeology-ep11-airgap-side-channels/image-led-drone-d3885b58ae.webp)
 
 　　论文实测，普通主板硬盘灯最高可被驱动到**每秒闪烁 `5,800` 次（`5800 Hz`）**！人眼的视觉暂留极限只有几十赫兹，超过这个频率你死死盯着机箱看，只会觉得硬盘灯在微微常亮，压根察觉不到它在疯狂发报。而窗外 20 米外悬停一架带高速快门的无人机，或在对面楼架一台百元级光电二极管传感器，最高接收速率能直接飙到**每秒 `4,000` 比特**——**传完一把 256 位 AES 加密密钥只要 `0.064` 秒，一眨眼工夫机密就飞出窗户了。**
 
-![led_wave](/obsidian-assets/hacker-archaeology-ep11-airgap-side-channels/image-led-wave-68b6e223c3.png)
+![led_wave](/obsidian-assets/hacker-archaeology-ep11-airgap-side-channels/image-led-wave-68b6e223c3.webp)
 
 ## 三、隔墙电磁与穿笼磁场：内存条变无线电台，法拉第笼也锁不住低频磁脉冲
 
 　　把硬盘灯线剪断、窗户彻底砌死总行了吧？2024 年 9 月公开的 **RAMBO 攻击**（*Radiation of Air-gapped Memory Bus for Offense*，[arXiv:2409.02292 论文](https://arxiv.org/abs/2409.02292)）直接把主板上的内存条变成了穿墙电台。每次 CPU 绕过缓存向 DDR 内存条突发读写数据时，内存总线电压高速翻转，自然会在数百兆赫兹频段激发出电磁辐射。
 
-![rambo_lab](/obsidian-assets/hacker-archaeology-ep11-airgap-side-channels/image-rambo-lab-f204c35b79.png)
+![rambo_lab](/obsidian-assets/hacker-archaeology-ep11-airgap-side-channels/image-rambo-lab-f204c35b79.webp)
 
 　　恶意代码用 `clflush` 指令配合开关键控（OOK）与曼彻斯特编码控制内存读写节奏——密集刷内存代表 `1`，静默停顿代表 `0`。隔壁房间 **3 到 7 米**外，攻击者拿一台几十美元的 SDR 接收机配普通天线，穿墙截获速率高达**每秒 `1,000` 比特**：传走 256 位密钥仅需 **`0.26` 秒**，传走 4096 位 RSA 私钥也只要 **4 秒出头**。
 
-![rambo_spec](/obsidian-assets/hacker-archaeology-ep11-airgap-side-channels/image-rambo-spec-ecd5b65f72.png)
+![rambo_spec](/obsidian-assets/hacker-archaeology-ep11-airgap-side-channels/image-rambo-spec-ecd5b65f72.webp)
 
 　　那把整台电脑关进军规“法拉第金属屏蔽笼”呢？同一研究团队在 [ODINI 攻击（arXiv:1802.02700）](https://arxiv.org/abs/1802.02700) 中捅破了一个常被忽视的物理死角：**铜网法拉第笼能完美反射高频无线电波，却挡不住极低频磁场**——就像你把指南针塞进密封铁盒里，指针照样乖乖指北。恶意代码按节拍调度多核 CPU 满载与空闲电流，就能像电磁铁一样向外辐射低频磁场脉冲，穿透法拉第笼在 1.5 米外以每秒 40 比特被磁传感器稳稳收走。
 
-![odini_cage](/obsidian-assets/hacker-archaeology-ep11-airgap-side-channels/image-odini-cage-c5ce022342.png)
+![odini_cage](/obsidian-assets/hacker-archaeology-ep11-airgap-side-channels/image-odini-cage-c5ce022342.webp)
 
 ## 四、零木马隔墙看屏幕：从 1985 改装旧电视到 2024 AI 逆向重建 HDMI 画面
 

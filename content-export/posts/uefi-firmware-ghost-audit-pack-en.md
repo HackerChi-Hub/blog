@@ -18,6 +18,7 @@ tags:
 cover: "/obsidian-assets/uefi-firmware-ghost-audit-pack-en/cover-en-16x9.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
+
 ---
 
 > [!info] Machine translation

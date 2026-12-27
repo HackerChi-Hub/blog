@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: localbrain-flash-next-five-tasks
 translation_source: machine
-source_sha256: a6e4074dff931f84
+source_sha256: b8899f05f2840b37
 date: 2026-09-11
 updated: 2026-11-13
 summary: "Qwen3.8-Flash-Next on a 64GB Mac ran five offline web challenges: 1 delivered, 3 executable, 1 abandoned. Every timeout, crash, and long context stall ultimately became a universal fix for LocalBrain."
@@ -33,7 +33,7 @@ On Tuesday night, I handed five single-file web challenges to a Mac with 64GB of
 
 > First, the conclusion: **1/5 is officially delivered, 4/5 is runnable. ** The "4/5 run" here includes that one question is officially delivered, not all four passed. This 4-bit model can already write complete pages with physics simulation, pathfinding, narrative, and backpropagation; What really drags it down is the full-round effective speed dropping from 26.5 to 5.2 words per second in a long context, and whether the proxy loop can promptly stop, close, and recover after failure.
 
-![Final status of the five questions. Green means the model passed acceptance and delivery on its own; yellow means the model was not delivered yet but ran independently without errors; red means abandoned](https://hyphentech.top/obsidian-assets/localbrain-flash-next-five-tasks/image-overview-7c8cf160c7.png)
+![Final status of the five questions. Green means the model passed acceptance and delivery on its own; yellow means the model was not delivered yet but ran independently without errors; red means abandoned](https://hyphentech.top/obsidian-assets/localbrain-flash-next-five-tasks/image-overview-7c8cf160c7.webp)
 
 ## 🧩 First, a concept: what exactly is being tested by having the model "deliver a webpage itself"?
 
@@ -84,7 +84,7 @@ First, I lined up the official numbers side by side with the actual version on m
 | Multimodal | Comes with a built-in visual encoder, supporting image and video input | All five questions were plain texts and were not used |
 | Permission | Qwen Community License 1.0 | Same as above |
 
-![Official architecture diagram: Three layers of Gated DeltaNet combined with one layer of Qwen Sparse Attention form a hybrid block, repeated 12 times; The second layer additionally integrates N-gram embedding, with the MTP multi-word prediction module on top. Image source: ModelScope Qwen/Qwen3.8-Flash-Next Model Card](https://hyphentech.top/obsidian-assets/localbrain-flash-next-five-tasks/image-qwen38-architecture-e896082fde.png)
+![Official architecture diagram: Three layers of Gated DeltaNet combined with one layer of Qwen Sparse Attention form a hybrid block, repeated 12 times; The second layer additionally integrates N-gram embedding, with the MTP multi-word prediction module on top. Image source: ModelScope Qwen/Qwen3.8-Flash-Next Model Card](https://hyphentech.top/obsidian-assets/localbrain-flash-next-five-tasks/image-qwen38-architecture-e896082fde.webp)
 
 **The model has four new features, with the first two matching the phenomena from this test. **
 
@@ -99,7 +99,7 @@ First, I lined up the official numbers side by side with the actual version on m
 
 **In official benchmark scores, Flash-Next outperformed the dense Qwen3.8-27B in all 8 items I picked, with the biggest gap in agent programming and job tasks. **
 
-![Official model card 8 tests: Flash-Next and Qwen 3.8-27B scores, ranked from largest to smallest difference. Data comes from ModelScope model cards, official full-precision evaluation, not 4-bit real-world test in this article](https://hyphentech.top/obsidian-assets/localbrain-flash-next-five-tasks/image-qwen38-benchmarks-de7e8ea4d6.png)
+![Official model card 8 tests: Flash-Next and Qwen 3.8-27B scores, ranked from largest to smallest difference. Data comes from ModelScope model cards, official full-precision evaluation, not 4-bit real-world test in this article](https://hyphentech.top/obsidian-assets/localbrain-flash-next-five-tasks/image-qwen38-benchmarks-de7e8ea4d6.webp)
 
 Here is a complete comparison of the five models; all are official numbers on the model card, bolded to be the highest on the line:
 
@@ -170,17 +170,17 @@ Question 1 was the only clean delivery. In 22 rounds, the model wrote three sets
 
 I also wrote a behavioral script to check item by item by question: the number of particles changes in real time and is an integer of no less than 700; after pressing space, the status text really becomes "Paused"; the canvas pixels are changing; the self-check panel has 18 conclusion terms—19 items passed, 18 passed. The only thing that didn't pass was that at the moment of snapshot, the challenge state text did not show the words "success/crash/progress."
 
-![Question 1 "Singularity Lab" Operating State: 760 particles orbiting dual gravity sources, trajectory, console, and individual self-check refresh simultaneously](https://hyphentech.top/obsidian-assets/localbrain-flash-next-five-tasks/image-shot01-active-e6f6b59898.png)
+![Question 1 "Singularity Lab" Operating State: 760 particles orbiting dual gravity sources, trajectory, console, and individual self-check refresh simultaneously](https://hyphentech.top/obsidian-assets/localbrain-flash-next-five-tasks/image-shot01-active-e6f6b59898.webp)
 
-![Problem 1 "Singularity Lab" Paused State: Black hole, luminescent accretion ring, and particle trails remain in the frame, while the right side still displays quantity, frame rate, and self-test results](https://hyphentech.top/obsidian-assets/localbrain-flash-next-five-tasks/image-shot01-paused-185f646d27.png)
+![Problem 1 "Singularity Lab" Paused State: Black hole, luminescent accretion ring, and particle trails remain in the frame, while the right side still displays quantity, frame rate, and self-test results](https://hyphentech.top/obsidian-assets/localbrain-flash-next-five-tasks/image-shot01-paused-185f646d27.webp)
 
 Problem 3 and Problem 5 belong to the same category: two hours to arrive, the model hasn't been called and delivered in time, but the product itself is good. Problem 5: Thirty rounds are 42KB, independent runs show 0 errors, 5 canvases, 22 controls; backpropagation and numerical gradient checks can all be found in the source code; Problem 3: Twenty-three rounds are 77KB, with city, traffic lights, wayfinding, and wanted all verified, but the model's own interaction check "Accelerate speed change with W press" failed. I didn't change this item, leaving it for trial and confirmation.
 
-![Question 3 'Neon City: Last Order' Daytime Screen: Road Network, Vehicles, Mission Objectives, Minimap, and System Self-Check All Visible](https://hyphentech.top/obsidian-assets/localbrain-flash-next-five-tasks/image-shot03-day-6c0e9dce6b.png)
+![Question 3 'Neon City: Last Order' Daytime Screen: Road Network, Vehicles, Mission Objectives, Minimap, and System Self-Check All Visible](https://hyphentech.top/obsidian-assets/localbrain-flash-next-five-tasks/image-shot03-day-6c0e9dce6b.webp)
 
-![The same city enters night: building outlines and streetlights come on, visibility drops to 60%, navigation and delivery tasks continue](https://hyphentech.top/obsidian-assets/localbrain-flash-next-five-tasks/image-shot03-night-fdfbf74d74.png)
+![The same city enters night: building outlines and streetlights come on, visibility drops to 60%, navigation and delivery tasks continue](https://hyphentech.top/obsidian-assets/localbrain-flash-next-five-tasks/image-shot03-night-fdfbf74d74.webp)
 
-![Problem 5 'Neuron Furnace' Training State: XOR Dataset, Two-Layer Network, Loss Curve, Decision Boundaries, and Accuracy All on One Page](https://hyphentech.top/obsidian-assets/localbrain-flash-next-five-tasks/image-shot05-training-b1ca6f2e5b.png)
+![Problem 5 'Neuron Furnace' Training State: XOR Dataset, Two-Layer Network, Loss Curve, Decision Boundaries, and Accuracy All on One Page](https://hyphentech.top/obsidian-assets/localbrain-flash-next-five-tasks/image-shot05-training-b1ca6f2e5b.webp)
 
 Question 4 is the most illustrative question this time. The first time, after 120 minutes of writing to 129KB, it was time to write, and the file was missing the last three closed tags (script, body, html). The subsequent closing wheel filled in the closures, and the page could open, but exposed a runtime error: the container for the menu jump did not exist.
 
@@ -188,9 +188,9 @@ The second recovery took 30 minutes, the model spent 18 minutes thinking, and af
 
 For the third recovery, I changed the approach: the program folded the history of 129k lexems into 22k, and the model read through 2,480 lines of files in 12 rounds. In reasoning, I accurately pinpointed the root cause—the parameter order was reversed when drawing the close-up, causing NaN—but time was up. The fourth time, 60 minutes, it finished correcting and self-checked for 0 errors. In total, Problem 4 spent more than two hours recovering.
 
-![Topic 4 'The Lonely City in the Sea of Mist' in 'Star Raft Chronicles': Ink Parallax Background, Original Imitation Ancient Text, Modern Translation, Prompts, and Five Scrolls Navigation Appear on the Same Screen](https://hyphentech.top/obsidian-assets/localbrain-flash-next-five-tasks/image-shot04-fog-city-472572ff16.png)
+![Topic 4 'The Lonely City in the Sea of Mist' in 'Star Raft Chronicles': Ink Parallax Background, Original Imitation Ancient Text, Modern Translation, Prompts, and Five Scrolls Navigation Appear on the Same Screen](https://hyphentech.top/obsidian-assets/localbrain-flash-next-five-tasks/image-shot04-fog-city-472572ff16.webp)
 
-![After switching to the 'Wordless Stele Forest,' the distant view, mist layer, star points, and scroll content all change together, proving that the five scenes are not the same static base map.](https://hyphentech.top/obsidian-assets/localbrain-flash-next-five-tasks/image-shot04-stela-forest-8fc4cf52b8.png)
+![After switching to the 'Wordless Stele Forest,' the distant view, mist layer, star points, and scroll content all change together, proving that the five scenes are not the same static base map.](https://hyphentech.top/obsidian-assets/localbrain-flash-next-five-tasks/image-shot04-stela-forest-8fc4cf52b8.webp)
 
 ## 🎮 Just how rich is the final effect?
 
@@ -206,7 +206,7 @@ Question 2: I gave up. In 120 minutes, it wrote 84KB, but the file was not finis
 
 All recovery failure records are placed together, pointing to the same number. On this machine, Flash-Next decodes 23 syphetans per second within 20,000 characters, and 26.5 during warm-up; at 100,000–120,000 characters, the server-reported decoding speed drops to only 9.5 syphetaves per second; Plus, each new question and receipt must be pre-filled in advance, so the effective rate calculated by the bench for the entire wall clock is 5.2 syphetaves per second. Same model, same machine, same weight, just longer history.
 
-![For the same machine and model, decoding speed decreases with context length: each level is the median server-side decoding speed in the turn-by-round trajectory](https://hyphentech.top/obsidian-assets/localbrain-flash-next-five-tasks/image-speed-bc0e0d4945.png)
+![For the same machine and model, decoding speed decreases with context length: each level is the median server-side decoding speed in the turn-by-round trajectory](https://hyphentech.top/obsidian-assets/localbrain-flash-next-five-tasks/image-speed-bc0e0d4945.webp)
 
 This number explains everything. When recovering from a checkpoint, the cache is cold; 117k words need to be prefilled for 5–7 minutes first; After that, the model takes two to three minutes to think for every 1,000 words; Writing a 33KB addition takes an hour. A 30-minute recovery budget is enough to complete one round.
 
@@ -269,7 +269,7 @@ In the end, the smoke task went from three consecutive timeouts to eight rounds 
 
 The most crucial design is: by default, users no longer guess whether a tool wants based on keywords; the tool directory is always present, and the local model decides whether to answer directly or call it.
 
-![LocalBrain Current Q&A Main Chain: Default tool Q&A, normal dialogue bypass, and an additional test layer added by the five-question desktop](https://hyphentech.top/obsidian-assets/localbrain-flash-next-five-tasks/image-flow-a2488c48ef.png)
+![LocalBrain Current Q&A Main Chain: Default tool Q&A, normal dialogue bypass, and an additional test layer added by the five-question desktop](https://hyphentech.top/obsidian-assets/localbrain-flash-next-five-tasks/image-flow-a2488c48ef.webp)
 
 **Before sending, the program handles three things first. **First, lock which session the current generation belongs to; users cannot thread streaming content across other conversations; Second, compress old messages according to the safe input budget, turning text attachments into context, and images readable by the visual model go through the native image channel; Third, calculate how much output can be given this time based on unified memory or video memory, model window, and safety margin.
 

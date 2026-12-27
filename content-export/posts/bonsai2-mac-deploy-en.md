@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: bonsai2-mac-deploy
 translation_source: machine
-source_sha256: 1a18eaffbb809b77
+source_sha256: bc0bbf0a40eb459f
 date: 2026-09-19
 updated: 2026-11-13
 summary: "PrismML reduced 27B reasoning to 5.93 GB, M5 Pro ran 27.7 tok/s, still retaining 98.2% of Qwen 3.8's raw capability. Clearly wrote down the commands, pitfalls, and plans for testing in LocalBrain on two deployment paths all at once."
@@ -61,7 +61,7 @@ But this is not ordinary 1-bit / 2-bit quantization. Bonsai has three key differ
 
 The final two numbers: FP16 baseline 53.80 GB → Ternary Bonsai 2 27B of **5.93 GB (PTQ1_0) / 7.25 GB (PQ2_0)**.
 
-![Ternary Bonsai 2 27B System Specification Sheet: Parameters / Architecture / Context / Weight Format / Reasoning Effort / Backend / License](https://hyphentech.top/obsidian-assets/bonsai2-mac-deploy/bonsai2-system-spec.png)
+![Ternary Bonsai 2 27B System Specification Sheet: Parameters / Architecture / Context / Weight Format / Reasoning Effort / Backend / License](https://hyphentech.top/obsidian-assets/bonsai2-mac-deploy/bonsai2-system-spec.webp)
 
 The license is the **Apache License**, which can be used commercially, fine-tuned, and deployed privately, making it a clean choice for localization tool enthusiasts.
 
@@ -69,7 +69,7 @@ The license is the **Apache License**, which can be used commercially, fine-tune
 
 White paper Table 3/4 directly provides the official recommendation:
 
-![Storage footprint: PTQ1_0 5.93 GB (1.76 bpw) , PQ2_0 7.25 GB (2.16 bpw) , True Ternary 5.80 GB, FP16 53.80 GB; mmproj 0.63 / 0.93 GB](https://hyphentech.top/obsidian-assets/bonsai2-mac-deploy/bonsai2-storage-footprint.png)
+![Storage footprint: PTQ1_0 5.93 GB (1.76 bpw) , PQ2_0 7.25 GB (2.16 bpw) , True Ternary 5.80 GB, FP16 53.80 GB; mmproj 0.63 / 0.93 GB](https://hyphentech.top/obsidian-assets/bonsai2-mac-deploy/bonsai2-storage-footprint.webp)
 
 | Format | bpw | Volume (Language Model) | When to use it |
 |------|-----|------|---------|
@@ -88,7 +88,7 @@ The practical conclusion is straightforward:
 
 The official numbers for the llama.cpp Metal backend (PQ2_0 pack):
 
-![Apple Silicon laptop PQ2_0 throughput: M5 Max 46.8 tok/s, M5 Pro 27.7 tok/s, M4 Pro 18.0 tok/s; prompt-processing 765 / 397 / 125 tok/s](https://hyphentech.top/obsidian-assets/bonsai2-mac-deploy/bonsai2-apple-silicon-throughput.png)
+![Apple Silicon laptop PQ2_0 throughput: M5 Max 46.8 tok/s, M5 Pro 27.7 tok/s, M4 Pro 18.0 tok/s; prompt-processing 765 / 397 / 125 tok/s](https://hyphentech.top/obsidian-assets/bonsai2-mac-deploy/bonsai2-apple-silicon-throughput.webp)
 
 | Model | TG128 tok/s | PP512 tok/s | Memory threshold |
 |------|------------|------------|---------|
@@ -103,7 +103,7 @@ The Apple M5 Pro's 27.7 tok/s translates to a weight throughput of **~201 GB/s�
 
 Just looking at the size can be misleading. The Qwen 3.8-27B IQ2_XXS is also 7.3 GB, but the thinking-mode average is only 75.2 / 100. The Ternary Bonsai 2 27B is **83.9 / 100**, just 1.5 points lower than the FP16 baseline. **Compression 9.1× with only 1.8% performance loss. **
 
-![Ternary Bonsai 2 27B 20-benchmark comparison: vs Qwen 3.8 FP16 retains 98.2%, vs Qwen 3.6 FP16 slightly outperforms 83.9 vs 83.6, vs IQ2_XXS leads overall](https://hyphentech.top/obsidian-assets/bonsai2-mac-deploy/bonsai2-thinking-benchmarks.png)
+![Ternary Bonsai 2 27B 20-benchmark comparison: vs Qwen 3.8 FP16 retains 98.2%, vs Qwen 3.6 FP16 slightly outperforms 83.9 vs 83.6, vs IQ2_XXS leads overall](https://hyphentech.top/obsidian-assets/bonsai2-mac-deploy/bonsai2-thinking-benchmarks.webp)
 
 More noteworthy is **long context and encoding**:
 
@@ -120,7 +120,7 @@ To translate this sentence for local players: **A 64 GB M5 Pro can already run a
 
 Looking further, the official introduction of an indicator called **intelligence density(1/GB)** — converting the average benchmark score into "the ability to exchange per unit volume" yields an astonishing result:
 
-![Per-category benchmark + intelligence density: Ternary Bonsai 2 27B 0.444 1/GB, IQ2_XXS 0.276, FP16 0.051](https://hyphentech.top/obsidian-assets/bonsai2-mac-deploy/bonsai2-category-density.png)
+![Per-category benchmark + intelligence density: Ternary Bonsai 2 27B 0.444 1/GB, IQ2_XXS 0.276, FP16 0.051](https://hyphentech.top/obsidian-assets/bonsai2-mac-deploy/bonsai2-category-density.webp)
 
 | Model | Size | Average score | Intelligence density (1/GB) |
 |------|------|--------|------------------|
@@ -132,7 +132,7 @@ Compared to FP16, it increased by 8.7× and compared to IQ2_XXS, it increased by
 
 Looking at the size-capability curve of the previous generation Bonsai series and the similarly sized Qwen3:
 
-![Bonsai series vs. average size score compared to the Qwen3 of the same size: Bonsai 1.7B / 4B / 8B are all above the Pareto of the same size](https://hyphentech.top/obsidian-assets/bonsai2-mac-deploy/bonsai-frontier-size-vs-score.png)
+![Bonsai series vs. average size score compared to the Qwen3 of the same size: Bonsai 1.7B / 4B / 8B are all above the Pareto of the same size](https://hyphentech.top/obsidian-assets/bonsai2-mac-deploy/bonsai-frontier-size-vs-score.webp)
 
 This is the frontier chart of last year's Bonsai 1.7B / 4B / 8B — at the same size range, Bonsai always outperforms the Qwen3's Pareto. By the Bonsai 2 27B, the same curve continues: volume drops to ~6GB, and its capability catches up to 98.2% of the full-power FP16 at 27B.
 

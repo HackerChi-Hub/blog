@@ -31,7 +31,7 @@ legacy_paths: []
 
 　　整套方案一共跑通 **3 条通道**，其中前两条花的全是 [Google One AI 会员](https://one.google.com/about/google-ai-plans/)本来就白送的隐藏额度，Pro、Ultra 5x、Ultra 20x 都能直接用。下面所有配额、踩坑边界与扣费明细均按 Pro 会员实测核对，每一节末尾都附好了现成指令，复制给 Antigravity 就能直接跑。
 
-![Gemini 4 + Antigravity 全自动出片三通道闭环总览](/obsidian-assets/gemini-4-antigravity-auto-video-pipeline/fig01-closed-loop-architecture.png)
+![Gemini 4 + Antigravity 全自动出片三通道闭环总览](/obsidian-assets/gemini-4-antigravity-auto-video-pipeline/fig01-closed-loop-architecture.webp)
 
 ## 一、Antigravity 缺的那一块：看得懂，为什么必须接上自动出片？
 
@@ -82,7 +82,7 @@ legacy_paths: []
 2. **预充 5 美元激活预付款状态（最容易卡壳的一步）**：刚领完赠金直接调接口，结算页往往会弹黄条提示账号处于预付款模式、余额需大于 **0 美元** 才能恢复服务。实测先预充最低档 **5 美元** 即可解锁，恢复后所有 API 账单都会**优先抵扣免费赠金**。
 3. **安全存放密钥交由智能体读取**：在 AI Studio 左侧新建绑定该项目的密钥。切勿把密钥明文直接贴进聊天框——建议存入本机受保护的独立密钥配置文件（将文件读取权限设为仅当前系统用户可读，或者交由本机工具统一托管），再把配置文件说明告诉 Antigravity。
 
-![Gemini API 赠金激活与四条硬性防坑边界速查图](/obsidian-assets/gemini-4-antigravity-auto-video-pipeline/fig02-gemini-api-activation-guardrails.png)
+![Gemini API 赠金激活与四条硬性防坑边界速查图](/obsidian-assets/gemini-4-antigravity-auto-video-pipeline/fig02-gemini-api-activation-guardrails.webp)
 
 ### 2. 踩过才知道的 4 条 API 硬边界与换角写法
 
@@ -117,7 +117,7 @@ legacy_paths: []
 2. **Depth-Anything-V2 深度灰模破解真人审核拦截**：Flow 对真人参考视频审核极严。实测直接上传一段四人真人舞台视频，生成进度走到 **83%** 时任务直接静默蒸发，连报错都没有。解法是用开源单目深度估计模型 [DepthAnything/Depth-Anything-V2](https://github.com/DepthAnything/Depth-Anything-V2) 把原片转成**黑白深度灰模视频**——前景舞台亮灰、人物变成没有五官和衣纹的光滑剪影、远景舞台暗黑，既彻底抹掉真人面部敏感特征，又把四人的走位骨骼与空间景深完整保留下来。传深度灰模上去，**1 次**直接过审出片！（注：老款无独显 Mac 纯靠 CPU 跑一条 **15 秒** **720p** 深度视频大约要 **20 分钟**，带 Apple Silicon 或 RTX 独显的机器会快很多。）
 3. **提交前核验附件与 15 秒档位**：网页自动化上传视频偶尔会没挂进输入框，一旦漏挂，Flow 就会退化成纯看图生视频并默认只出 **8 秒**。务必在指令里要求智能体提交前检查输入框里「拼合角色图 + 静音深度灰模视频」两项附件齐全，且时长明确拨到 **15 秒**。
 
-![真人原片直传卡 83% 对比 Depth-Anything-V2 深度灰模一次过审三联实测](/obsidian-assets/gemini-4-antigravity-auto-video-pipeline/fig03-flow-depth-map-triad.png)
+![真人原片直传卡 83% 对比 Depth-Anything-V2 深度灰模一次过审三联实测](/obsidian-assets/gemini-4-antigravity-auto-video-pipeline/fig03-flow-depth-map-triad.webp)
 
 ![真人舞台转黑白深度灰模再驱动虚拟角色精准换角动态扫光对比](/obsidian-assets/gemini-4-antigravity-auto-video-pipeline/clip02-depth-map-ab-wipe.mp4)
 
@@ -158,7 +158,7 @@ legacy_paths: []
 
 　　很多朋友最关心：不升昂贵的 Ultra，每个月基础版 **Google AI Pro** 的额度到底经不经造？我拿这套流水线完整磨完了 **2 个项目**（**1 条**四人舞台换角长片 + **1 条**猫咪动作复刻短片），算上前期摸索踩坑一共跑了 **10 余次**生成，后台真实扣费如下：
 
-![Google AI Pro 会员两份隐藏额度实测消耗与产能换算总览](/obsidian-assets/gemini-4-antigravity-auto-video-pipeline/fig04-pro-vs-ultra-cost-ledger.png)
+![Google AI Pro 会员两份隐藏额度实测消耗与产能换算总览](/obsidian-assets/gemini-4-antigravity-auto-video-pipeline/fig04-pro-vs-ultra-cost-ledger.webp)
 
 - **Gemini API 美元赠金**：月度赠送 **10 美元**，跑完还剩 **3.95 美元**，共花掉 **6.05 美元**（其中有一半——**3.16 美元**——是第一次没设分辨率连出 **2 条** **9.5 秒** **720p** 交的学费；如果严格先跑 360p 小样，**10 美元** 足够稳稳交付约 **6 条** 高清成片外加一打测试样片）。
 - **Google Flow 月度点数**：初始 **1047 点**，跑完还剩 **779 点**，净耗 **268 点**。按 Pro 每月送 **1000 点** 折算，全出 **15 秒** **720p**（**60 点**/条）能出 **16 条**，全跑 **360p** 小样（**20 点**/条）能跑整整 **50 条**，挑中满意的再花 **5 点** 升 **1080p** 极其划算。

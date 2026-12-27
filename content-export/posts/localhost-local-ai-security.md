@@ -43,7 +43,7 @@ legacy_paths: []
 
 但“评级低”和“机制不值得警惕”不是一回事——AI 工具越来越爱把下载模型、读取文件、执行命令、打开浏览器都塞进同一个本地 API，权限一旦叠起来，后果就会放大。
 
-![三份官方安全公告：漏洞类型、受影响版本与修复边界](/obsidian-assets/localhost-local-ai-security/image-advisory-matrix-2ef62a5fb8.png)
+![三份官方安全公告：漏洞类型、受影响版本与修复边界](/obsidian-assets/localhost-local-ai-security/image-advisory-matrix-2ef62a5fb8.webp)
 
 公告写明 WinML CLI `<0.4.0` 受影响，0.4.0 修复。它在 8月28日公开、9月2日更新。这个例子最有价值的地方，不是某个产品“翻车”，而是把本地 AI 常见的误区照亮了：一个看似只服务自己的 Web API，也必须按照真正的网络服务来做权限设计。
 
@@ -51,7 +51,7 @@ legacy_paths: []
 
 为了不碰任何真实 AI 服务，我临时启动了三个隔离端口：18777 是故意允许跨域的假 API，18778 是移除跨域许可的假 API，18779 只负责显示测试网页。两边都只返回一段合成 JSON，不读文件、不执行命令、不接模型。
 
-![隔离实测：允许跨域时网页读到 200 JSON；去掉许可后，浏览器阻止页面读取响应](/obsidian-assets/localhost-local-ai-security/image-cors-test-90b8cc916c.png)
+![隔离实测：允许跨域时网页读到 200 JSON；去掉许可后，浏览器阻止页面读取响应](/obsidian-assets/localhost-local-ai-security/image-cors-test-90b8cc916c.webp)
 
 结果非常直观。测试网页访问 18777 时，浏览器拿到 HTTP 200，也能把 JSON 内容显示出来；同一个网页访问 18778 时，浏览器同源策略阻止了脚本读取响应。差别不是“一个端口在本机、一个端口在公网”，而是服务有没有对这个网页来源开放读取权限。
 

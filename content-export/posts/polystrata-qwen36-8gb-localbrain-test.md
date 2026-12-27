@@ -36,7 +36,7 @@ PolyStrata进一步把工作分给显卡、处理器和内存：经常用到的�
 
 本次实际运行窗口是8192token，模型的视觉输入没有接入。官方长上下文、视觉能力，以及别人在其他显卡上的速度，都不能顺手贴到这台机器上。MTP等加速机制也没有单独做开关对照，本文不把性能变化归功于某一个开关。
 
-![整机采样：显存峰值7850MiB，系统内存峰值26.39GiB。包含系统、其他应用和恢复间隔，不能当成模型进程单独占用，也不是独占性能实验。](/obsidian-assets/polystrata-qwen36-8gb-localbrain-test/image-hardware-602481e8fe.png)
+![整机采样：显存峰值7850MiB，系统内存峰值26.39GiB。包含系统、其他应用和恢复间隔，不能当成模型进程单独占用，也不是独占性能实验。](/obsidian-assets/polystrata-qwen36-8gb-localbrain-test/image-hardware-602481e8fe.webp)
 
 ## 先修连接，再看它到底有没有完成任务
 
@@ -46,7 +46,7 @@ PolyStrata进一步把工作分给显卡、处理器和内存：经常用到的�
 
 Windows1.9.8修复了这些连接与配置问题，大工具目录改为先查找、按需加载完整参数表。最终安装包通过了真实界面问候及倒计时工具往返，Rust回归355项通过、27项忽略，宿主回归36项通过。但这些证明的是连接链路和已覆盖的行为，不能替下面12道任务宣布全胜。[安装包与验收记录](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v1.9.8)。
 
-![最终安装包的真实增强聊天界面：助手回复及完成回执均已出现。此图证明基础聊天链路通过，不代表12题全部通过。](/obsidian-assets/polystrata-qwen36-8gb-localbrain-test/image-native-chat-85d8feb316.png)
+![最终安装包的真实增强聊天界面：助手回复及完成回执均已出现。此图证明基础聊天链路通过，不代表12题全部通过。](/obsidian-assets/polystrata-qwen36-8gb-localbrain-test/image-native-chat-85d8feb316.webp)
 
 题库在运行前冻结：编程4题、网安4题、数据2题、逻辑和中文各1题，覆盖基础、中等、困难三档。每题独立会话，温度0，配置输出上限4096，最多8轮、180秒，最多一次修复。检查由独立程序执行，页面实际点击和刷新；网安题只使用本地合成数据和内存练习库，不扫描外部目标。
 

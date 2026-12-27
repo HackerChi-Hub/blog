@@ -45,7 +45,7 @@ MiniMax H3 是 MiniMax 放出开放权重的音视频生成模型：画面和 32
 
 完整的 H3 其实分三段：H3-Context-IR 先把你的文字、图片、音视频读懂，改写成结构化描述；H3-Base 按描述生成 768p 视频；H3-Regenerate-2K 再把结果重生成到 2K。**本机能跑的只有中间这段 H3-Base。**Context-IR 是 MiniMax 托管的服务，不在开源范围里；2K 重生成官方说准备好了再放。
 
-![MiniMax 官方系统图：上下文理解（H3-Context-IR）→ 基础生成（H3-Base，768p）→ 高分辨率重生成（H3-Regenerate-2K）。本机能跑的只有中间的 H3-Base。图源：MiniMax-H3 GitHub](/obsidian-assets/localbrain-h3-multi-reference/image-official-overview-b32290cdab.png)
+![MiniMax 官方系统图：上下文理解（H3-Context-IR）→ 基础生成（H3-Base，768p）→ 高分辨率重生成（H3-Regenerate-2K）。本机能跑的只有中间的 H3-Base。图源：MiniMax-H3 GitHub](/obsidian-assets/localbrain-h3-multi-reference/image-official-overview-b32290cdab.webp)
 
 这带来一个直接后果：官方链路里替你把大白话改写成结构化描述的那一步，本地没有。REF2VA 吃的是六段式英文描述，得自己写，后面会讲 LocalBrain 怎么帮你起头。
 
@@ -82,7 +82,7 @@ MiniMax 为什么要开源这个模型，又图什么？看它的切法就明白
 
 为什么参考图越多越慢？官方架构图画得很清楚：参考图先过视觉编码，和文字一起排进同一条序列，再跟待生成的视频、音频一起送进 33B 的 Transformer。序列越长，每一步都更慢。
 
-![MiniMax 官方 H3-Base 架构图：文字、参考图、参考音频编码后排进同一条序列（第 02 层），和待生成的视频、音频潜变量一起进入 33B 的 H3 Omni Transformer。图源：MiniMax-H3 GitHub](/obsidian-assets/localbrain-h3-multi-reference/image-official-arch-5bd8e4077a.png)
+![MiniMax 官方 H3-Base 架构图：文字、参考图、参考音频编码后排进同一条序列（第 02 层），和待生成的视频、音频潜变量一起进入 33B 的 H3 Omni Transformer。图源：MiniMax-H3 GitHub](/obsidian-assets/localbrain-h3-multi-reference/image-official-arch-5bd8e4077a.webp)
 
 本机日志把这件事量化了：每张参考图在序列里多出 384～512 行，4 张合计 1908 行。30 步采样里，加速缓存直接复用了 13～14 步，这些步只要几毫秒；另有 7 步只复用注意力。要完整计算的一步，纯文字 31.6 秒，4 张图 47.6 秒，涨了 51%；复用的那十几步几乎不受影响，所以总耗时只涨 35%。
 
@@ -118,7 +118,7 @@ FL2VA 包里带着一个 Turbo LoRA，4 步就能出片，是首尾帧模型的�
 2. **打开工作台。**对话框里输入 `/工具` 打开「本地多媒体工具」，切到「视频生成」，模型选 REF2VA，「生成方式」选「多参考图（人物/风格/场景，最多 9 张）」。首尾帧模型那边原来的四种方式不受影响。
 3. **加参考图。**点「＋ 添加参考图」，可以一次多选 PNG 或 JPEG。缩略图角标就是 `<Picture N>`，← → 调顺序，✕ 删除；重复的、超过 9 张的会提示“已跳过 N 张”。
 
-![多参考图模式：4 张参考图按顺序编号为 Picture 1～4，可以左右调序、删除；下方按钮一键套用六段式模板](/obsidian-assets/localbrain-h3-multi-reference/image-ui-picker-fc34ab0903.png)
+![多参考图模式：4 张参考图按顺序编号为 Picture 1～4，可以左右调序、删除；下方按钮一键套用六段式模板](/obsidian-assets/localbrain-h3-multi-reference/image-ui-picker-fc34ab0903.webp)
 
 4. **写描述。**先用一句话写你要的画面，再点「套用参考图提示词模板」：LocalBrain 生成六段式骨架，每张图先占好一个 `<Subject N>`，你写的那句放进 `[Shot 1]`。剩下的就是给每个 Subject 补外观特征，官方建议全用英文。下面是 4 张图那组的原文，可以照着改：
 
@@ -157,7 +157,7 @@ npx skills add https://github.com/MiniMax-AI/MiniMax-H3 --skill h3-prompt-writin
 
 5. **看预估，再运行。**试描述时用 3～4 秒最省时间，定稿再拉长。官方标称 4～15 秒；LocalBrain 按本机内存和单次响应上限，算出这台机器在 960×544 下单次最长 20 秒。步数默认 30、上限 50，Turbo 灰掉并写明原因。
 
-![高级选项：步数默认 30，Turbo 在多参考图模型上不可用并注明原因；预估区给出首跑耗时区间和峰值内存（38.2 GB / 本机可用 51.2 GB）](/obsidian-assets/localbrain-h3-multi-reference/image-ui-advanced-7a6fc42730.png)
+![高级选项：步数默认 30，Turbo 在多参考图模型上不可用并注明原因；预估区给出首跑耗时区间和峰值内存（38.2 GB / 本机可用 51.2 GB）](/obsidian-assets/localbrain-h3-multi-reference/image-ui-advanced-7a6fc42730.webp)
 
 第一次跑，本机还没有这类样本，预估给的是宽区间：4 张图那组显示 3 分 29 秒～15 分 41 秒，实测 601.8 秒落在区间里；跑完一次就按本机实测收窄。1.2.64 在这里借用了 Turbo 的估算基准，会把 3 秒视频估成 41～187 分钟，1.2.65 已经改成按采样方式分别取基准。
 

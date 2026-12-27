@@ -30,7 +30,7 @@ cover_pipeline: "programmatic-wordmark-v1"
 
 按照项目文档，狗头军师覆盖心动、暧昧、邀约、冲突、投入失衡、分手、复合和婚姻家庭等关系场景。输出可以是一条可直接发送的话，也可以是行动方案、观察窗口、停止条件或对话演练；遇到多人选择时，它会先分别分析，再比较互惠、现实条件、风险和机会成本。
 
-![项目能力说明](/obsidian-assets/2026-10-08-skill-7ad7eec5fddf/source-evidence-1-184a5225.png)
+![项目能力说明](/obsidian-assets/2026-10-08-skill-7ad7eec5fddf/source-evidence-1-184a5225.webp)
 
 这套工作方式更像请朋友帮忙整理一长串微信消息：先标出哪些是对方明确说过的话，哪些只是自己的猜测，再决定回复、邀约、等待还是退出。区别在于，Skill 把这套顺序写成了固定流程，避免看到一个表情或一次冷淡回复就直接替对方“读心”。
 
@@ -51,13 +51,13 @@ cover_pipeline: "programmatic-wordmark-v1"
 
 首次使用时，Skill 会询问本人和目标对象的基本情况、关系经过、目标与当前情绪；不知道的项目可以留空。需要跨任务保存精简档案时，文档要求先取得一次明确同意，并提供查看、暂停、撤销或删除的能力。涉及真实姓名、聊天内容和亲密关系细节时，仍应先做匿名化，只提供会影响判断的必要信息。
 
-![聊天数据边界](/obsidian-assets/2026-10-08-skill-7ad7eec5fddf/source-evidence-2-fd675436.png)
+![聊天数据边界](/obsidian-assets/2026-10-08-skill-7ad7eec5fddf/source-evidence-2-fd675436.webp)
 
 ChatLab 是可选依赖，用于分析用户已经取得并准备好的聊天导出文件。狗头军师本身不会直接读取、解密或导出微信、QQ 等聊天软件数据库；没有 ChatLab 时，仍可粘贴文字或上传截图。换句话说，它能整理送到面前的“快递”，但不会替用户闯进仓库取件。
 
 ## 免费的是代码，不是已经包好的全流程
 
-![MIT 许可证](/obsidian-assets/2026-10-08-skill-7ad7eec5fddf/source-evidence-3-eb281d7b.png)
+![MIT 许可证](/obsidian-assets/2026-10-08-skill-7ad7eec5fddf/source-evidence-3-eb281d7b.webp)
 
 仓库采用 MIT License，允许使用、修改、分发和商业使用，但分发时须保留版权与许可声明。许可证同时明确软件按原样提供，不附带担保。仓库资料没有证明 Codex、模型调用、ChatLab 或其他运行环境全部免费，因此不能把“代码开源”写成“使用全程零成本”。实际费用和账号条件要以所选客户端及服务当时的规则为准。
 
@@ -65,7 +65,7 @@ ChatLab 是可选依赖，用于分析用户已经取得并准备好的聊天导
 
 ## 作者说明能做什么，不等于已经独立跑通
 
-![关系判断边界](/obsidian-assets/2026-10-08-skill-7ad7eec5fddf/source-evidence-4-3c2d9b3b.png)
+![关系判断边界](/obsidian-assets/2026-10-08-skill-7ad7eec5fddf/source-evidence-4-3c2d9b3b.webp)
 
 当前资料核验覆盖仓库 README、SKILL.md、许可证和代码树，运行验证尚未执行。因此，可以确认项目写出了安装入口、分析流程、可选依赖、记忆同意机制和安全边界；不能据此声称回复质量、跨客户端兼容性、隐私实现或长期记忆删除已经通过独立测试。作者展示的流程和说明也不能冒充用户自己的运行结果。
 

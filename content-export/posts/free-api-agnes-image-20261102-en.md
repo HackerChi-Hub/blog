@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: free-api-agnes-image-20261102
 translation_source: machine
-source_sha256: 02135f6fa75d0b3a
+source_sha256: eb99507b570f1cfa
 date: 2026-11-03
 updated: 2026-11-13
 summary: "Original image of robot watering, interface parameters, and free stage conditions."
@@ -28,7 +28,7 @@ article_type: "article"
 
 The most useful thing to connect raw images into your tools is a real image returned by the interface. I sent Agnes Image 2.5 Flash a task called "Robot Watering Seedlings," and it took 15.688 seconds to collect all images. Let's look at the original image first.
 
-![Actual test generates original image](https://hyphentech.top/obsidian-assets/free-api-agnes-image-20261102/image-agnes-result-c3704bc78f.png)
+![Actual test generates original image](https://hyphentech.top/obsidian-assets/free-api-agnes-image-20261102/image-agnes-result-c3704bc78f.webp)
 
 The images show a robot, a handheld water bottle, seedlings, and water flow—the main subjects and actions all match. This time, the request was made using agnes-image-2.5-flash, which requires 1K, 16:9, one photo at a time; The original file received was a PNG of 1312×736, not enlarged into a so-called 4K sample.
 
@@ -46,7 +46,7 @@ Enter from [Agnes official website](https://agnes-ai.com/), create your own acco
 
 ## How to connect the interface and fill in the parameters
 
-![Official Model Documentation](https://hyphentech.top/obsidian-assets/free-api-agnes-image-20261102/image-agnes-docs-055085b210.png)
+![Official Model Documentation](https://hyphentech.top/obsidian-assets/free-api-agnes-image-20261102/image-agnes-docs-055085b210.webp)
 
 Text-to-image use POST /v1/images/generations. The interface address is [https://apihub.agnes-ai.com/v1/images/generations](<https://apihub.agnes-ai.com/v1/images/generations>). Below is the actual request body used in this round. For direct connection, configure your own key according to the official website; This round is forwarded by HyphenBox, with no additional repeated direct connection requests.
 

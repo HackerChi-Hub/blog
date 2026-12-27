@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: wifi-finder-vibe-coding
 translation_source: machine
-source_sha256: 79aa4cba7d091a56
+source_sha256: 1a1bda5087fa12a0
 date: 2026-03-31
 updated: 2026-11-13
 summary: "Using Vibe Coding, I spent 30 minutes creating an offline public WiFi password querier covering 15+ countries and 150+ hotspots"
@@ -85,7 +85,7 @@ Let me show you how practical this database is:
 
 **Europe and America** — Starbucks, McDonald's, Walmart, major airport and airline lounge passwords (Delta Sky Club's password is "faster," British Airways Heathrow's is "vancouver"—AI dug up all these trivia facts for me).
 
-![Article Illustrations 3](https://hyphentech.top/obsidian-assets/wifi-finder-vibe-coding/image-03-cc660629ac.png)
+![Article Illustrations 3](https://hyphentech.top/obsidian-assets/wifi-finder-vibe-coding/image-03-cc660629ac.webp)
 
 ### Vibe Coding in Action: How I Do It
 

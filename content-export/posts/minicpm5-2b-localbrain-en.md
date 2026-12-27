@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: minicpm5-2b-localbrain
 translation_source: machine
-source_sha256: 0c2cb7b7a6768a12
+source_sha256: b9f11d007c486914
 date: 2026-09-09
 updated: 2026-11-13
 summary: "MiniCPM5-2B packs 130,000 contexts, agent training, and official GGUF/MLX into 2.52B parameters; The real highlight isn't the benchmark scores, but whether it qualifies as a resident actuator in local software."
@@ -35,7 +35,7 @@ Its total parameters are only **2.517 billion**, the official MLX 4bit warehouse
 
 > To conclude first: it is well-suited to be included as a lightweight candidate for LocalBrain, but this article does not do native reasoning nor preemptively announce that it is already supported.
 
-![MiniCPM5-2B Official Model Card: Model positioning, license, tool calls, and on-device labels can be directly verified](https://hyphentech.top/obsidian-assets/minicpm5-2b-localbrain/image-official-card-985403ad2f.png)
+![MiniCPM5-2B Official Model Card: Model positioning, license, tool calls, and on-device labels can be directly verified](https://hyphentech.top/obsidian-assets/minicpm5-2b-localbrain/image-official-card-985403ad2f.webp)
 
 ## 🎯 ▍Why Bet on 2B Now: Large Models in the Cloud, Small Models Compete for Device Entry
 
@@ -49,7 +49,7 @@ MiniCPM5-2B is a dense 42-layer model with a hidden size of 2048, 16 query heade
 
 The architecture is standard `LlamaForCausalLM`, and Apache-2.0 is open source. This combination doesn't have the impact of 512 experts or trillion-parameter launch events, but it offers another kind of engineering comfort: it's easier to understand when mature runtime.
 
-![Parameters, context, and official local format of MiniCPM5-2B; Volume from official warehouse files](https://hyphentech.top/obsidian-assets/minicpm5-2b-localbrain/image-facts-bad2493c95.png)
+![Parameters, context, and official local format of MiniCPM5-2B; Volume from official warehouse files](https://hyphentech.top/obsidian-assets/minicpm5-2b-localbrain/image-facts-bad2493c95.webp)
 
 More importantly, the delivery method. Back in the first wave of open-source large model enthusiasm, the common scenario was for the official team to just throw out a BF16 repository and let the community gradually fill in the format; This time, OpenBMB simultaneously provided GGUF, MLX 4bit, GPTQ, DSpark, and LiteRT-LM.
 
@@ -71,7 +71,7 @@ This is the most easily swept away by the title. The model weight is indeed smal
 
 Theoretically estimating with 42 layers, 2 KV heads, and 128 head dimensions, BF16 KV per token is about 43,008 bytes; If you really take the full 131,072 context, KV alone is about **5.25GiB**, q8 is about **2.63GiB**.
 
-![Weight and volume are just the ticket to entry; Chat templates, tool protocols, and long context caching determine whether you can stay on site](https://hyphentech.top/obsidian-assets/minicpm5-2b-localbrain/image-runtime-fit-49e3eb6020.png)
+![Weight and volume are just the ticket to entry; Chat templates, tool protocols, and long context caching determine whether you can stay on site](https://hyphentech.top/obsidian-assets/minicpm5-2b-localbrain/image-runtime-fit-49e3eb6020.webp)
 
 And that's just a paper estimate, excluding runtime buffering, system usage, input processing, and concurrent requests. The good news is, even after all this, it's still far below the memory threshold for 27B and 35B models; The bad news is, you can't promise "any machine can run 130,000 copies" with a download volume of 1.42GB.
 

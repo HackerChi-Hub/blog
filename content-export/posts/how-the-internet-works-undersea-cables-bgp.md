@@ -26,7 +26,7 @@ legacy_paths: []
 
 　　上世纪五十年代打长途电话靠的是话务员手工插铜线的“电路交换”，两头一接独占整根线，中间炸掉一座电话局就当场失联。冷战高峰期，兰德公司工程师保罗·巴兰画出了那张改变人类文明的**无中心分布式渔网**，提出把数据切碎成自带地址和序号的小包裹各自找空路狂奔——哪怕中间一半节点被毁，剩下的包照样绕路到终点拼回原样。
 
-![baran_mesh](/obsidian-assets/how-the-internet-works-undersea-cables-bgp/image-baran-mesh-4afcab0027.png)
+![baran_mesh](/obsidian-assets/how-the-internet-works-undersea-cables-bgp/image-baran-mesh-4afcab0027.webp)
 
 ![arpanet_lo](/obsidian-assets/how-the-internet-works-undersea-cables-bgp/image-arpanet-lo-4e45e12c77.jpg)
 
@@ -40,7 +40,7 @@ legacy_paths: []
 
 ![cable_map](/obsidian-assets/how-the-internet-works-undersea-cables-bgp/image-cable-map-ad960de07d.jpg)
 
-![cable_section](/obsidian-assets/how-the-internet-works-undersea-cables-bgp/image-cable-section-554b10c90f.png)
+![cable_section](/obsidian-assets/how-the-internet-works-undersea-cables-bgp/image-cable-section-554b10c90f.webp)
 
 　　切开这根 17 毫米软管，正中央扛起半个大洲通信的只是几对头发丝粗的超纯石英光纤，靠波分复用同时塞进上百种颜色的激光波长飙出数十 Tbps 吞吐；为了解决激光跑 70 公里衰减的死结，陆地登陆站直接顺着光缆铜管硬灌 **`10,000 ～ 15,000` 伏超高压直流电**，每隔 **50 到 80 公里**驱动一台海底钛合金掺铒光放大器原地给光脉冲续命。
 

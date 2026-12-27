@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: 2026-10-08-skill-bd9fe092bca4
 translation_source: machine
-source_sha256: dc742ef5a2ccfa04
+source_sha256: eb06b814f846d8b2
 date: 2026-10-08
 updated: 2026-11-18
 summary: "Career-ops entrusts job screening, resume rewriting, and application tracking to AI, but the final submission remains up to the applicant."
@@ -45,7 +45,7 @@ You can think of it as a job search workstation on your own computer: job descri
 
 > The scope of features comes from the project README and skill entry documentation, and has not yet been validated for local operation.
 
-![Project Process](https://hyphentech.top/obsidian-assets/2026-10-08-skill-bd9fe092bca4/source-evidence-1-9a050b7d.png)
+![Project Process](https://hyphentech.top/obsidian-assets/2026-10-08-skill-bd9fe092bca4/source-evidence-1-9a050b7d.webp)
 
 The focus of this process isn't "more overseas investment," but first judging whether a position is worth investing in. The project provides suggestions and allows users to override suggestions; Scoring only assists filtering and cannot turn recruitment results into precisely calculable answers.
 
@@ -53,7 +53,7 @@ The focus of this process isn't "more overseas investment," but first judging wh
 
 The project explicitly retains human confirmation: it can draft application fields and contact emails, but does not automatically submit job applications or send emails. Such limitations sacrifice some speed but prevent AI from delivering incorrect experiences, exaggerated abilities, or inappropriate wording directly to recruiters without human review.
 
-![Manually Confirm Boundaries](https://hyphentech.top/obsidian-assets/2026-10-08-skill-bd9fe092bca4/source-evidence-2-da68596d.png)
+![Manually Confirm Boundaries](https://hyphentech.top/obsidian-assets/2026-10-08-skill-bd9fe092bca4/source-evidence-2-da68596d.webp)
 
 > [!warning]
 > The author explains that the procedure blocks numbers or facts not present in some sources from entering the PDF, but currently it is not possible to fully determine each rewrite, nor does it cover all job title issues. Any generated resumes, cover letters, and application answers should be reviewed item by item; procedural checks cannot be taken as factual guarantees.
@@ -62,7 +62,7 @@ The project explicitly retains human confirmation: it can draft application fiel
 
 The author declares that career-ops uses a shared Agent Skill entry point, compatible with clients such as Claude Code, Codex, OpenCode, Qwen, Grok, Pi, etc. Codex's slash commands are not guaranteed; the project recommends specifying modes such as scan, pipeline, pdf, or tracker directly in natural language. This is the compatibility range provided by the project team and does not mean all clients and system combinations have been independently executed.
 
-![Codex Call Instructions](https://hyphentech.top/obsidian-assets/2026-10-08-skill-bd9fe092bca4/source-evidence-3-0dc7a7ba.png)
+![Codex Call Instructions](https://hyphentech.top/obsidian-assets/2026-10-08-skill-bd9fe092bca4/source-evidence-3-0dc7a7ba.webp)
 
 - Basic installations and most scripts rely on Node.js.
 - Generating PDFs requires Playwright and Chromium; Linux environments without Debian or Ubuntu may need to supplement the system libraries themselves.
@@ -84,25 +84,25 @@ The project's fixed submission README provides an NPX-based initialization entry
 
 The career-ops code is licensed by the MIT License, and the project team states that candidates can use it for free, providing both free and local model operation instructions. However, public code does not mean the entire process is cost-free: the selected AI client, model interface, search data service, and optional plugins may have fees, subscriptions, or call fees. Current materials do not provide a fixed cost set applicable to all combinations, so "open source" cannot be directly translated as "all features are permanently free and unlimited."
 
-![Project Free Statement](https://hyphentech.top/obsidian-assets/2026-10-08-skill-bd9fe092bca4/source-evidence-4-7f01dbc5.png)
+![Project Free Statement](https://hyphentech.top/obsidian-assets/2026-10-08-skill-bd9fe092bca4/source-evidence-4-7f01dbc5.webp)
 
 ## Running locally does not mean data never leaves the computer
 
 The project does not have its own telemetry or hosted backend; resumes, reports, and application tracking files are saved locally by default. However, the README also states that resume content is sent directly to the AI provider of the user's choice. Only by using verified local models and local processes can outsourcing be further reduced; The specific privacy boundaries still depend on the model, search service, and enabled plugins.
 
-![Resume Data Flow Direction](https://hyphentech.top/obsidian-assets/2026-10-08-skill-bd9fe092bca4/source-evidence-5-2b5b3aa2.png)
+![Resume Data Flow Direction](https://hyphentech.top/obsidian-assets/2026-10-08-skill-bd9fe092bca4/source-evidence-5-2b5b3aa2.webp)
 
 ## Beyond the MIT license, there are also names and material boundaries
 
 The MIT license allows the use, copying, modification, merging, distribution, and redistribution of the code, but copyright and license notices must be retained, and the software is provided "as is" without warranty. The project also separately states the trademark policy for the career-ops name and brand: the code license is more lenient and does not mean the project name can be used for commercial product naming or official endorsement of manufacturing.
 
-![MIT License Original Text](https://hyphentech.top/obsidian-assets/2026-10-08-skill-bd9fe092bca4/source-evidence-6-1093473e.png)
+![MIT License Original Text](https://hyphentech.top/obsidian-assets/2026-10-08-skill-bd9fe092bca4/source-evidence-6-1093473e.webp)
 
 ## What can the author's sample photos and warehouse popularity prove?
 
 The author documented their job search process in the README: evaluating 740 positions, applying for 68, receiving 12 interviews and 1 offer, and showing sample Spanish interfaces. This shows that the author designed projects around the real job search process but does not prove that the same results would be achieved in other industries, regions, or resume conditions; The samples are not independent test results.
 
-![Author's Instructions](https://hyphentech.top/obsidian-assets/2026-10-08-skill-bd9fe092bca4/source-evidence-7-bf056a27.png)
+![Author's Instructions](https://hyphentech.top/obsidian-assets/2026-10-08-skill-bd9fe092bca4/source-evidence-7-bf056a27.webp)
 
 The warehouse snapshot on October 8, 2026, recorded 73,769 stars and 13,858 forks; The baseline was 73,673 stars, an increase of 96 in 1.02 days, about 94.0 stars per day. The most recent push was on October 8, 2026, at 07:28:51 UTC, licensed as MIT. It indicates that the project still has maintenance activity and attention, but cannot replace security audits, cross-client compatibility testing, or actual job search validation.
 

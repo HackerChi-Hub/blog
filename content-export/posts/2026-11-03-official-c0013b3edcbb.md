@@ -29,7 +29,7 @@ cover_pipeline: "programmatic-wordmark-v1"
 
 官方仓库列出了端到端训练得到的 VAE，以及与其配合的生成模型权重。本次开放的是采用扩散生成路线的 EiT 实现；论文中的自回归 EAR 实现没有发布。不能把论文讨论过的全部方案，都当成当前可以下载的内容。
 
-![官方权重说明](/obsidian-assets/2026-11-03-official-c0013b3edcbb/source-evidence-1-57c55858.png)
+![官方权重说明](/obsidian-assets/2026-11-03-official-c0013b3edcbb/source-evidence-1-57c55858.webp)
 
 选择文件时，最容易混淆的是“按类别生图”和“按文字生图”。类别条件模型接收的是固定类别编号，没有文字输入；文生图模型才接收文字描述。想输入场景描述，应从官方模型卡的文生图部分找对应权重，而不是看到生图文件就下载。
 
@@ -47,11 +47,11 @@ GenFirst 研究的重点，是让 VAE 与生成模型一起训练，使内部表
 
 实际部署时，VAE 还必须带上对应的潜在表示归一化统计文件。沿用快递站的类比，这份文件像货架坐标的换算规则：生成模型训练时用了哪套规则，运行时就得继续用哪套。官方明确提醒，配错统计文件会生成噪声，而且程序可能照常输出，并不报错。
 
-![官方配对要求](/obsidian-assets/2026-11-03-official-c0013b3edcbb/source-evidence-3-5e4016cb.png)
+![官方配对要求](/obsidian-assets/2026-11-03-official-c0013b3edcbb/source-evidence-3-5e4016cb.webp)
 
 这意味着，验收不能只看命令有没有执行完。应先按官方文档确认生成模型、VAE、统计文件与模型架构的对应关系，再检查实际输出。模型卡提供了类别条件采样示例，文生图采样及复现成绩所需设置则指向代码仓库的文档目录；不能把类别采样示例直接当作文生图教程。
 
-![官方运行说明](/obsidian-assets/2026-11-03-official-c0013b3edcbb/source-evidence-4-bf07d411.png)
+![官方运行说明](/obsidian-assets/2026-11-03-official-c0013b3edcbb/source-evidence-4-bf07d411.webp)
 
 ## 官方成绩能帮助选方向，不能代替出图验收
 
@@ -63,13 +63,13 @@ GenFirst 研究的重点，是让 VAE 与生成模型一起训练，使内部表
 
 实际选择还要看官方列出的短板：长描述、复杂组合和计数要求可能降低遵循效果，图中文字、手部与精细结构仍不可靠。因此，如果目标是研究文生图方法，可以从对应变体开始；如果任务要求准确排字、复杂数量关系或稳定交付，应使用自己的目标内容验收，不能仅凭榜单成绩决定采用。
 
-![官方能力限制](/obsidian-assets/2026-11-03-official-c0013b3edcbb/source-evidence-6-84da7ff8.png)
+![官方能力限制](/obsidian-assets/2026-11-03-official-c0013b3edcbb/source-evidence-6-84da7ff8.webp)
 
 ## 下载之前，先过用途与安全这道门
 
 官方将权重标为 CC BY-NC 4.0，并明确限定为署名、非商业研究用途。代码自身采用 MIT 许可证，也不代表整个项目都能商用：模型卡说明，数据预处理及部分随附组件另有非商业条款，上游模型和训练数据的条款也分别适用。仅凭代码页上的 MIT 标签，不能给整套方案开商用绿灯。
 
-![官方用途条款](/obsidian-assets/2026-11-03-official-c0013b3edcbb/source-evidence-7-06e53859.png)
+![官方用途条款](/obsidian-assets/2026-11-03-official-c0013b3edcbb/source-evidence-7-06e53859.webp)
 
 安全方面，官方提醒这些 .pt 检查点涉及 pickle 加载，可执行任意 Python 代码；所发布文件还包含参数命名空间，需要采用允许加载这些对象的方式。应只从可信官方来源获取文件，并按项目安全说明处理，不要为了让陌生权重加载成功而随意放宽限制。
 
@@ -77,7 +77,7 @@ GenFirst 研究的重点，是让 VAE 与生成模型一起训练，使内部表
 
 如果目标是非商业研究，下一步可以从[官方使用说明](https://huggingface.co/ByteDance-Seed/GenFirst#usage)进入，选定任务和权重，核对配套文件，再验收目标图像是否正确生成。若需要商用授权、开箱即用的生图界面，或已确认的个人电脑运行方案，当前材料还不足以满足这些要求。模型页面也显示，尚无 Hugging Face 推理服务商部署该模型，不能把权重页面当作现成在线生图服务。
 
-![在线服务状态](/obsidian-assets/2026-11-03-official-c0013b3edcbb/source-evidence-8-355acd5a.png)
+![在线服务状态](/obsidian-assets/2026-11-03-official-c0013b3edcbb/source-evidence-8-355acd5a.webp)
 
 ## 官方资料
 

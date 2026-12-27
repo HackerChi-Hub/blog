@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: how-the-internet-works-undersea-cables-bgp
 translation_source: machine
-source_sha256: 373f136ebbe107ca
+source_sha256: f3c32e06ac0bfdda
 date: 2026-12-25
 updated: 2026-12-27
 summary: "99% of global transoceanic traffic is trapped in 7,000 meters of deep sea cables only 17 millimeters thick: from the first collapse news LO in 1969, the 10,000-volt high-voltage optical amplifier, to the debunking of 2,060 DNS root mirrors, to the removal of BGP routing black holes and hollow-core fiber."
@@ -33,7 +33,7 @@ article_type: "article"
 
 　　In the 1950s, long-distance calls relied on operators manually inserting copper wires into "circuit switching"—connecting both ends and monopolizing the entire line, deleting one telephone exchange in the middle and losing contact on the spot. At the height of the Cold War, RAND engineer Paul Baran drew the "centerless distributed fishing net" that changed human civilization, proposing to cut data into small packages with their own addresses and serial numbers, each running through the air—even if half the middle node was destroyed, the remaining packets would still be rerouted to the end and reassembled to their original state.
 
-![baran_mesh](https://hyphentech.top/obsidian-assets/how-the-internet-works-undersea-cables-bgp/image-baran-mesh-4afcab0027.png)
+![baran_mesh](https://hyphentech.top/obsidian-assets/how-the-internet-works-undersea-cables-bgp/image-baran-mesh-4afcab0027.webp)
 
 ![arpanet_lo](https://hyphentech.top/obsidian-assets/how-the-internet-works-undersea-cables-bgp/image-arpanet-lo-4e45e12c77.jpg)
 
@@ -47,7 +47,7 @@ article_type: "article"
 
 ![cable_map](https://hyphentech.top/obsidian-assets/how-the-internet-works-undersea-cables-bgp/image-cable-map-ad960de07d.jpg)
 
-![cable_section](https://hyphentech.top/obsidian-assets/how-the-internet-works-undersea-cables-bgp/image-cable-section-554b10c90f.png)
+![cable_section](https://hyphentech.top/obsidian-assets/how-the-internet-works-undersea-cables-bgp/image-cable-section-554b10c90f.webp)
 
 　　Cutting this 17mm hose, the center supports communication across half a continent with only a few pairs of ultra-pure quartz fibers as thick as hair, using wavelength division multiplexing to simultaneously insert hundreds of colored laser wavelengths, delivering tens of Tbps throughput; To solve the deadlock of laser attenuation after 70 kilometers, the land landing station directly injects **`10,000 ～ 15,000` volts of ultra-high voltage DC through the copper tubes of the optical cable, driving a subsea titanium alloy erbium-doped optical amplifier every **50 to 80 km** to sustain the light pulses on the spot.
 

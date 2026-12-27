@@ -36,7 +36,7 @@ legacy_paths: []
 
 ```
 
-![M5 Pro 64GB 六大推理后端解码吞吐与常驻物理内存实测对比](/obsidian-assets/mac-local-llm-8-free-speedup-commands/image-img02-aac0b1a9cc.png)
+![M5 Pro 64GB 六大推理后端解码吞吐与常驻物理内存实测对比](/obsidian-assets/mac-local-llm-8-free-speedup-commands/image-img02-aac0b1a9cc.webp)
 
 　　**第 2 条命令：优先开启 4-bit / 8-bit KV 缓存量化，别先拿主权重开刀。**很多人内存不够就去下 2-bit 极损权重，结果模型直接变傻；其实长会话真正的内存刺客是 KV 缓存！
 
@@ -62,7 +62,7 @@ legacy_paths: []
 | Strata v0.2.20 · SQ-15 原生循环核 | 12.21 GiB | 单流 102.40 tok/s | 冷启动 2.27s；edit_file 仅 3.09s；45.3K 暖首字 0.228s |
 | Qwen3.8-27B · Splash + DFlash2 | ~20.8 GiB | 30K 解码 76.32 tok/s | 对称欺骗逻辑难题满分通关 |
 
-![暖前缀 KV 缓存复用（首字 0.228 秒）与视觉高分切片配置差异](/obsidian-assets/mac-local-llm-8-free-speedup-commands/image-img04-f58d80aee6.png)
+![暖前缀 KV 缓存复用（首字 0.228 秒）与视觉高分切片配置差异](/obsidian-assets/mac-local-llm-8-free-speedup-commands/image-img04-f58d80aee6.webp)
 
 　　**第 4 条命令：切专用 Metal 融合内核并打开 MTP / DFlash2 块投机草稿。**同一台 M5 Pro 64GB 跑同一份模型，从通用后端切到专门重写了 Metal 核函数的 `Strata SQ-15` 或 `Locals NVFP4`，单流直接从 **35.80** 狂飙到 **102.40 tok/s**，修一个 Rust 除零崩溃调 `edit_file` 只要 **3.09 秒**（若引擎自己实现 MTP 草稿头，务必确认词嵌入过了双重 `RMSNorm`，漏一层会让猜词一致率从 **87%** 摔到 **58%**）。
 

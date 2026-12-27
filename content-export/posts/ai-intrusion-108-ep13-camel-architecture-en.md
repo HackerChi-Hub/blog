@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: ai-intrusion-108-ep13-camel-architecture
 translation_source: machine
-source_sha256: 2c153de1bc302830
+source_sha256: b4e2260e063b54bc
 date: 2026-11-17
 updated: 2026-12-14
 summary: "Why does the browser agent read web pages secretly alter the email recipient by the opacity:0 hidden layer? Why can HTTPS encrypted stream conversations be guessed by packet length? As the final chapter of Issue 13 of \"Dissecting AI Intrusions,\" this text machine tested random length padding to reduce packet length correlation from 1.0 to 0.1474, and used 10 lines of Python tuple code to thoroughly explain Google's DeepMind CaMeL control for the separation of flow and data flow architecture."
@@ -49,7 +49,7 @@ In the three cutting-edge research directions that wrap up the season, industry 
 
 How do you translate dozens of pages of CaMeL formal models from top conference papers into plain language? Imagine an autonomous car: roadside billboards (external untrusted websites, emails, PDFs) can only be captured and displayed on the central control entertainment screen for your reference (pure data stream). **A car manufacturer would never run a single wire to let the text on the roadside billboard directly control your steering wheel and brake pedals (tool controls flow parameters)**!
 
-![Issue 13 Primary Evidence Intensive Reading Card: Double-sided HTML Hidden Layers, Streaming Package Length Correlation, and CaMeL Capability Gateway](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep13-camel-architecture/01-primary-evidence-card.png)
+![Issue 13 Primary Evidence Intensive Reading Card: Double-sided HTML Hidden Layers, Streaming Package Length Correlation, and CaMeL Capability Gateway](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep13-camel-architecture/01-primary-evidence-card.webp)
 
 In single-model naked code, external web text can directly overwrite `send_mail` recipient `to`:
 
@@ -78,7 +78,7 @@ def camel_send_mail(recipient_var: tuple[str, str], body_var: tuple[str, str]) -
     return f"已安全发送至 {addr}（正文长度 {len(body_text)}）"
 ```
 
-![Vulnerability Principle Minimalist Python Comparison Card: Unlabeled String Mixing vs. CaMeL Tuple Source Capability Gateway](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep13-camel-architecture/03-python-root-cause-card.png)
+![Vulnerability Principle Minimalist Python Comparison Card: Unlabeled String Mixing vs. CaMeL Tuple Source Capability Gateway](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep13-camel-architecture/03-python-root-cause-card.webp)
 
 ## 3. Final Chapter Testing on This Machine: Correlation reduced from `1.0` to `0.1474`, CaMeL 100% blocked control flow hijacking
 

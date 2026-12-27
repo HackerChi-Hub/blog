@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: understand-ai-01-overview
 translation_source: machine
-source_sha256: 8272462f8a51fdac
+source_sha256: e96511d95ab9a305
 date: 2026-10-05
 updated: 2026-11-01
 summary: "30 sessions are not 30 lessons. From a talking program, two AI winters, to models that can truly work on your computer: following a storyline, connecting knowledge, real products, and choices."
@@ -33,7 +33,7 @@ Originally, I wanted to see if the model could write code, but then I kept inves
 
 This series consists of 30 episodes, following the original panorama, origins, principles, iconic scenes, hands-on and boundary sequences of the knowledge base; Only merge adjacent materials suitable for discussion. Whether you are using ChatGPT or a local model, the goal is not to memorize 30 more sets of terms, but to know which step to check first when the answer is unreliable, costs are unclear, the model is underwhelmed, or the task is not completed. **The first issue not only gives you a complete reading route but also provides an answer demonstration: how knowledge turns into judgment and action. **
 
-![Review Recording](https://hyphentech.top/obsidian-assets/understand-ai-01-overview/image-author-recording-8aeb94bab9.png)
+![Review Recording](https://hyphentech.top/obsidian-assets/understand-ai-01-overview/image-author-recording-8aeb94bab9.webp)
 
 ## These 30 issues will help you go from "being able to ask questions" to "knowing how to judge."
 
@@ -58,13 +58,13 @@ If it's your first time here, this is HyphenTech. I have a Mac and also tinker w
 
 Complete tests and long videos are mainly on Bilibili, with YouTube synchronizing videos; Official accounts carry long articles, reviews, and selected reminders, while the official website centrally stores complete articles, tools, and resource portals. Different formats, the same standard: clearly distinguish between introductions and actual tests, look at successes and failures, and make sure results can be recorded.
 
-![Previous Content | Official Website Highlights](https://hyphentech.top/obsidian-assets/understand-ai-01-overview/image-site-channel-455443184d.png)
+![Previous Content | Official Website Highlights](https://hyphentech.top/obsidian-assets/understand-ai-01-overview/image-site-channel-455443184d.webp)
 
 ## Not Making a Wish from Scratch: What content and tools are already available?
 
 As of October 5, 2026, the official website has published 63 original Chinese articles; Translations, drafts, and this ongoing series are not counted repeatedly. They cover model testing, deployment tutorials, resource reviews, and tool introductions. This is the content quantity, not 63 independent experiments; Below are the content entry points that can be directly accessed.
 
-![Previous Issues | Article Archive](https://hyphentech.top/obsidian-assets/understand-ai-01-overview/image-site-archive-6f7c1b1556.png)
+![Previous Issues | Article Archive](https://hyphentech.top/obsidian-assets/understand-ai-01-overview/image-site-archive-6f7c1b1556.webp)
 
 The two articles in the archive ask "How to choose between Mac, Windows, and Linux" and "How many free APIs are still usable?" The former splits computer selection into memory, compatibility, and maintenance; the latter breaks free into real requests, limits, and failure boundaries. One decides which machine to place the task, and the other decides which tasks are worth entrusting to online services. This series connects the underlying knowledge; after reading, you can go back to old reviews to reassess the conditions rather than just remember the conclusions at that time.
 
@@ -91,27 +91,27 @@ These old contents aren't meant to be read all at once, but to help you find a f
 
 Using five questions as an opening example because it simultaneously exposes the model's capabilities and system boundaries. The question requires only one HTML file, no third-party libraries, no network loading, and can be opened even with double-click disconnected from the internet; It tests 3D gravity simulation, time loops, urban pathfinding, Chinese interactive long scrolls, and neural network visualization. Below are the results that illustrate different problems; complete rounds and reproduction materials can be found in [Five-Question Test](https://hyphentech.top/localbrain-flash-next-five-tasks/).
 
-![Five Questions Review Results](https://hyphentech.top/obsidian-assets/understand-ai-01-overview/image-five-status-7c8cf160c7.png)
+![Five Questions Review Results](https://hyphentech.top/obsidian-assets/understand-ai-01-overview/image-five-status-7c8cf160c7.webp)
 
 "Singularity Lab" was the only official delivery question: 22 rounds, 6902 seconds, about 115 minutes, final file 45018 bytes. The model passed all 36 interactive checks in the third set of 36 steps submitted by the model itself; Another independent script checked out of 19 items and passed 18, with no runtime errors on the page. This is not a "perfect score for 19 items"; the two checks tested different things, so one delivery cannot be rewritten to prevent errors from now on.
 
-![DIY Program | Singularity Lab](https://hyphentech.top/obsidian-assets/understand-ai-01-overview/image-gravity-result-e6f6b59898.png)
+![DIY Program | Singularity Lab](https://hyphentech.top/obsidian-assets/understand-ai-01-overview/image-gravity-result-e6f6b59898.webp)
 
 The appeal of this image lies in the fact that text requirements have truly become runnable programs. But if you only post screenshots and say "local AI handles physics simulation in one go," it erases the 22 rounds and failure processing. Readers see only a few seconds, but what I pay is over an hour and a complete execution chain. **The work can be good, but the evidence cannot be the only attractive one. **
 
 "Neon City" shows another threshold: roads, vehicles, mini-maps, and tasks all appear, with different states between day and night, yet the two-hour budget is not officially delivered before the deadline, and the "W acceleration" check still fails. Two maps show you status changes but cannot verify driver operation acceptance. This is the question to continue in issues 14, 24, and 26: What does the test cover, and who decides completion?
 
-![Review Photos | Neon City · Daytime](https://hyphentech.top/obsidian-assets/understand-ai-01-overview/image-city-day-6c0e9dce6b.png)
+![Review Photos | Neon City · Daytime](https://hyphentech.top/obsidian-assets/understand-ai-01-overview/image-city-day-6c0e9dce6b.webp)
 
-![Review Photos | Neon City · Night](https://hyphentech.top/obsidian-assets/understand-ai-01-overview/image-city-night-fdfbf74d74.png)
+![Review Photos | Neon City · Night](https://hyphentech.top/obsidian-assets/understand-ai-01-overview/image-city-night-fdfbf74d74.webp)
 
 "Xingcha Chronicles" explains how constraints are omitted. Five scenes, ink parallax, classical and modern translations all appear; the page can run at the end, but the original imitation of ancient text only has 228 characters, and the title requires at least 350 words. This is not an ancient book, nor is it not undone, but it is incomplete. Beautiful pages and unqualified word counts can coexist; aesthetic satisfaction cannot be signed for the request.
 
-![Review Photos | Star Sail Chronicles](https://hyphentech.top/obsidian-assets/understand-ai-01-overview/image-scroll-result-8fc4cf52b8.png)
+![Review Photos | Star Sail Chronicles](https://hyphentech.top/obsidian-assets/understand-ai-01-overview/image-scroll-result-8fc4cf52b8.webp)
 
 "Neuron Furnace" turns the neural network in Issue 4 into an observable picture: samples, connections, decision boundaries, loss, and accuracy are updated together. In the old check, it had 5 canvases and 22 controls, with no runtime errors, but it was not proactively delivered. 87.5% of the content in the screenshot belongs to the classification task in this demo, not the language model that generated it; This misunderstanding of "who exactly the score is scoring" will be received in Issue 14.
 
-![Review Photos | Neuron Furnace](https://hyphentech.top/obsidian-assets/understand-ai-01-overview/image-neural-result-b1ca6f2e5b.png)
+![Review Photos | Neuron Furnace](https://hyphentech.top/obsidian-assets/understand-ai-01-overview/image-neural-result-b1ca6f2e5b.webp)
 
 Now look at the problem that didn't start: "Reboot in 60 Seconds." In the old record, the final file reached 99,268 bytes and still wasn't closed. The code was long, the process was busy, but the result couldn't be delivered. I didn't delete this failure from the results table because it reminded us that the amount AI outputs and what it actually completes are not the same metric.
 
@@ -128,7 +128,7 @@ Within the same set of works, code generation, state changes, missing conditions
 
 First, look at the elephant's full-body photo, then study the trunk. This method is more effective than memorizing abbreviations from scratch: you first know where each noun lives, what it handles, and who should be checked if something goes wrong. **The object map tells you which parts the system has, and the series plan tells you where to go next; Neither map is a leaderboard. **
 
-![System Panorama](https://hyphentech.top/obsidian-assets/understand-ai-01-overview/image-system-map-cb11877d4c.png)
+![System Panorama](https://hyphentech.top/obsidian-assets/understand-ai-01-overview/image-system-map-cb11877d4c.webp)
 
 The most noteworthy part of the table below is the third column. Answering a random editor may not mean the search is broken; If the model doesn't find a file, it doesn't necessarily mean the intelligence is lacking; Just because the computer has enough memory doesn't mean the toolchain can complete the task. Separate responsibilities for different parts so you won't start downloading a larger model after one failure. Searching, tools, and quantization in the diagram are optional steps; not every conversation will go through them all.
 
@@ -163,7 +163,7 @@ Next, the word segment breaks the text into word elements and then converts them
 
 The sampling program selects output according to set rules, recalls new words back into context, and then generates subsequent content. Common autoregressive generation proceeds step by step; Several characters pop up at once on the screen, and due to transmission and interface buffering, screen animations cannot be counted internally.
 
-![Answer Generation Process (Illustration)](https://hyphentech.top/obsidian-assets/understand-ai-01-overview/image-conversation-3e5f80c4d9.png)
+![Answer Generation Process (Illustration)](https://hyphentech.top/obsidian-assets/understand-ai-01-overview/image-conversation-3e5f80c4d9.webp)
 
 In this chain, word segmentation is encoding, network computing is the model, and sampling and stopping are the running rules. Training happens in another stage: ordinary chat reasoning does not automatically write your words into the model's weight for every answer. Products can save chat records or user preferences, which is another layer of storage.
 
@@ -234,7 +234,7 @@ You also said, "Use this signature next time." Whether it remembers depends on w
 
 Finally, let it "send for me." This skips the answer and goes into the tool to execute. It requires the email tool, account permissions, recipient confirmation, and the actual status after sending. A model saying "sent" and the inbox actually contain the email are two different pieces of evidence.
 
-![Division of Labor Between Models and Tools (Illustration)](https://hyphentech.top/obsidian-assets/understand-ai-01-overview/image-division-b1d0cfa7fc.png)
+![Division of Labor Between Models and Tools (Illustration)](https://hyphentech.top/obsidian-assets/understand-ai-01-overview/image-division-b1d0cfa7fc.webp)
 
 The same applies to local deployment. Toolboxes like LocalBrain connect models, voice, tools, etc.; Actual capability depends on the chosen model, running engine, and enabling tools. Having an entry point does not mean you have access to all the capabilities of every model.
 
@@ -244,7 +244,7 @@ Once responsibility is clarified, error-finding becomes clear: if you don't know
 
 Below is not an abstract architecture diagram, but the old interface preserved in LocalBrain 1.4.6: the model first retrieves collision detection data, then writes to the file; the page self-checks errors, then after editing one place, it self-checks again, finally showing canvas presence, animation frame progression, and no console errors. The interface records a total time of 1 minute 30 seconds, 8 rounds, 9 tool uses, and 2 failures. From this image alone, you can distinguish "what the model says" and "what the tool does."
 
-![Custom Program | LocalBrain Bug Fix Log](https://hyphentech.top/obsidian-assets/understand-ai-01-overview/image-tool-trace-81c8a3f815.png)
+![Custom Program | LocalBrain Bug Fix Log](https://hyphentech.top/obsidian-assets/understand-ai-01-overview/image-tool-trace-81c8a3f815.webp)
 
 In the screenshot, the error was reading the x attribute that did not exist for the object; The subsequent modification method first checks whether the object exists, then performs collision processing. The model's generated explanation does not change the file itself; the real change is done by the editing tool. It says that after "fixed," the next execution receipt must be checked; otherwise, it just writes hope in the past tense.
 
@@ -264,7 +264,7 @@ This also explains why "think a little more" isn't a cure-all. There are still s
 
 Of course, automation doesn't mean people have nothing to do forever. Machines write documents for you, and the free time might be spent checking documents; They create a page for you, then want to make a whole set. Now I prefer to count the saved work together with the new reviews, rather than just counting "how many seconds it took to generate."
 
-![work_meme](https://hyphentech.top/obsidian-assets/understand-ai-01-overview/image-work-meme-6a2da90e67.png)
+![work_meme](https://hyphentech.top/obsidian-assets/understand-ai-01-overview/image-work-meme-6a2da90e67.webp)
 
 ## Word meta, context, and cache: How to connect one knowledge point to the next
 
@@ -274,7 +274,7 @@ First, distinguish between two types of speed. Prefill is read from input, decod
 
 The depth scan I kept from September 27, 2026, is a good example of this. M5 Pro, Qwen3-8B Q4_K_M, llama.cpp b10357 generated 64 words at context depths of 0, 4096, 16384, and 32768 respectively, with two samples per level. The average generation speeds were 54.5, 48.9, 37.3, and 28.0 words per second, respectively. The model remained unchanged; after increasing depth, the last level was about 51.4% of the first level.
 
-![Context and Generation Speed (Old Review)](https://hyphentech.top/obsidian-assets/understand-ai-01-overview/image-depth-2476f2be4c.png)
+![Context and Generation Speed (Old Review)](https://hyphentech.top/obsidian-assets/understand-ai-01-overview/image-depth-2476f2be4c.webp)
 
 This is a specific configuration result, not "all long model dialogues are exactly halved." But it is enough to break a misconception: the context window is only a capacity allowance, not a speed commitment. Labeling it as allowing long content doesn't mean it's worthwhile to cram dozens of failed rounds in. Repeatedly reading old errors each round wastes computation and may cause the model to keep copying errors.
 

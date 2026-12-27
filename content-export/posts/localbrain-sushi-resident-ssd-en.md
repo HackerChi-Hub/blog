@@ -35,11 +35,11 @@ The prompt for startup failure is extracted from the current process log. Previo
 
 The final installer used temporary large context parameters to verify the true rejection path: the engine reported 67.17 GiB and 51.76 GiB was available at the time, with the homepage showing the specific reason and zero services running. Then the 32768 context was restored, SSD budget was 0, and the resident model was ready to reload. This was an error handling acceptance; temporary parameters were not retained as routine settings.
 
-![Review Photos | Specific Tips for Insufficient Startup Memory](https://hyphentech.top/obsidian-assets/localbrain-sushi-resident-ssd/memory-error.png)
+![Review Photos | Specific Tips for Insufficient Startup Memory](https://hyphentech.top/obsidian-assets/localbrain-sushi-resident-ssd/memory-error.webp)
 
 Neither of these fixes changed model weights, skipped memory prechecks, or altered system proxies or GPU memory limits.
 
-![Review Photos | Discovery page after download](https://hyphentech.top/obsidian-assets/localbrain-sushi-resident-ssd/download-complete.png)
+![Review Photos | Discovery page after download](https://hyphentech.top/obsidian-assets/localbrain-sushi-resident-ssd/download-complete.webp)
 
 ## How to choose between the two modes
 
@@ -85,7 +85,7 @@ Boot time also depends on conditions: Finally, starting full resident from the i
 
 A download volume of about 79 GB cannot be directly considered GPU resident requirements. The package also includes a phrase table used via disk mapping; disk file size, process resident set, engine registration resident, and total machine memory are different statistical items.
 
-![Review Photos | Full Permanent Feature Launched](https://hyphentech.top/obsidian-assets/localbrain-sushi-resident-ssd/resident-home.png)
+![Review Photos | Full Permanent Feature Launched](https://hyphentech.top/obsidian-assets/localbrain-sushi-resident-ssd/resident-home.webp)
 
 ## One functional difference that must be clarified: the visual tower
 
@@ -99,7 +99,7 @@ This supplementary test only confirmed that the visual tower was loaded, **witho
 
 Besides isolated timing, the installed version used 32 GiB SSD mode to complete Chinese short answers and a real local time tool call. The tool returned the actual time and the local time zone. Then, in the native settings, the budget was saved to 0, full resident was launched from the homepage, the actual readback model loaded, state ready, context 32768, and the process had no SSD budget parameters.
 
-![Review Photos | SSD Mode Chinese Dialogue and Time Tool](https://hyphentech.top/obsidian-assets/localbrain-sushi-resident-ssd/ssd-chat.png)
+![Review Photos | SSD Mode Chinese Dialogue and Time Tool](https://hyphentech.top/obsidian-assets/localbrain-sushi-resident-ssd/ssd-chat.webp)
 
 These two sets of evidence serve different purposes: isolated requests are used to compare speed on the same question, while native operations confirm the software can indeed save settings, launch models, and connect to conversation tools. Previously, the application task with about 7,300 input words and thinking enabled was not directly compared to this round of short questions.
 

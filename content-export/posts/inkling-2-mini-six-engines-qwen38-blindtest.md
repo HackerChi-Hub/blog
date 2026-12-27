@@ -44,13 +44,13 @@ legacy_paths: []
 
 > 实测硬件：Apple M5 Pro 64GB 统一内存（macOS arm64 Metal），测试软件：方寸智匣 LocalBrain v2.4.9。
 
-![M5 Pro 64GB 上 Inkling 2 Mini 各引擎解码速率与物理峰值内存实测](/obsidian-assets/inkling-2-mini-six-engines-qwen38-blindtest/image-six-engines-speed-rss-aac0b1a9cc.png)
+![M5 Pro 64GB 上 Inkling 2 Mini 各引擎解码速率与物理峰值内存实测](/obsidian-assets/inkling-2-mini-six-engines-qwen38-blindtest/image-six-engines-speed-rss-aac0b1a9cc.webp)
 
 　　这组实测结果里最让人眼前一亮的有两处突破。第一处是 **Strata v0.2.20（Uncensored SQ-15）**：冷启动只要 **2.27 秒**，单流代码重写直接冲上 **102.40 tok/s**，在以前跑 26B–30B 级模型时几乎不敢想；更难得的是它没有因为飙速度牺牲多模态精度，看图识别 8 款模型信息仅用 **6.82 秒**且零误差，45.3K 长上下文暖缓存首字响应更是快到 **0.228 秒**。
 
 　　第二处则是专门给小内存机型雪中送炭的 **Atomic Engine（AD-IQ2_M）**。过去 16GB 统一内存的入门款 Mac 一碰这个体量的模型就会疯狂交换内存甚至直接弹窗报错，而 Atomic Engine 把冷门专家权重留在 NVMe 固态硬盘上按需流式读取，硬生生把操作系统物理峰值内存锁死在 **6.34 GiB**，依然跑出 **41.67 tok/s** 的代码输出和 **7.68 秒**精准改文件调用；哪怕是占内存偏多的分支也普遍控制在 **16 GiB** 左右，手握 48GB 或 64GB 机型更是可以随便敞开跑。
 
-![各推理引擎在改文件、排错、看图与逻辑陷阱题上的逐项耗时对比](/obsidian-assets/inkling-2-mini-six-engines-qwen38-blindtest/image-probe-wallclock-m5pro-d928dd163b.png)
+![各推理引擎在改文件、排错、看图与逻辑陷阱题上的逐项耗时对比](/obsidian-assets/inkling-2-mini-six-engines-qwen38-blindtest/image-probe-wallclock-m5pro-d928dd163b.webp)
 
 ## 二、破百字/秒背后的隐藏猫腻：多 Agent 并发提速与“木桶效应”
 
@@ -58,7 +58,7 @@ legacy_paths: []
 
 　　答案藏在**多路并发（Multi-Agent）机制**里。当你在提示词里明确要求“开启多 Agent 模式协同完成任务”时，底层引擎会同时拉起 **4 路并发流**共享权重前缀，把四条流每秒生成的词元数叠加在一起，总吞吐轻轻松松就能冲过 **100 tok/s**（Windows 平台配合 Unbound v2.1 开启 **DSpark** 草稿投机解码后，草稿接受率同样能达到惊人的 **95.4%**）。
 
-![四路并发吞吐叠加效应与单子代理长考 278 秒引发的木桶效应实测](/obsidian-assets/inkling-2-mini-six-engines-qwen38-blindtest/image-multi-agent-barrel-effect-4948765ee1.png)
+![四路并发吞吐叠加效应与单子代理长考 278 秒引发的木桶效应实测](/obsidian-assets/inkling-2-mini-six-engines-qwen38-blindtest/image-multi-agent-barrel-effect-4948765ee1.webp)
 
 　　但实测下来，多 Agent 绝不是包治百病的银弹，里面藏着一个非常扎心的**“木桶效应”**：
 

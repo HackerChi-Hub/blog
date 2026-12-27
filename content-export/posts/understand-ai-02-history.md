@@ -102,7 +102,7 @@ legacy_paths: []
 
 把四种情况画成四个点，你会发现：两个“1”在一条对角线上，两个“0”在另一条对角线上。
 
-![异或示意](/obsidian-assets/understand-ai-02-history/image-xor-1e4088ead7.png)
+![异或示意](/obsidian-assets/understand-ai-02-history/image-xor-1e4088ead7.webp)
 
 一个采用线性加权与阈值判断的单层感知机，做出的分类边界相当于一条直线。你怎么移动、旋转这条线，都不能把两个“1”放在一边、两个“0”放在另一边。
 
@@ -196,7 +196,7 @@ AlexNet论文描述了约120万张训练图片、1000个类别的实验设置，
 
 ## 把三次热潮放在一起，重复的到底是什么？
 
-![三次浪潮示意](/obsidian-assets/understand-ai-02-history/image-original-2-b71992e2ff.png)
+![三次浪潮示意](/obsidian-assets/understand-ai-02-history/image-original-2-b71992e2ff.webp)
 
 曲线表示叙事中的热度起落，不是投资额、论文数或者人才数量的统计结果；各领域的兴衰也没有整齐到完全共用一条曲线。
 
@@ -220,7 +220,7 @@ AlexNet论文描述了约120万张训练图片、1000个类别的实验设置，
 
 反复出现的是一种推理跳跃：在一个任务上成功，于是推到所有任务；在演示里成功，于是推到稳定使用；技术有进步，于是推到交付成本已经合理。
 
-![history_meme](/obsidian-assets/understand-ai-02-history/image-history-meme-575997be8f.png)
+![history_meme](/obsidian-assets/understand-ai-02-history/image-history-meme-575997be8f.webp)
 
 看起来只差“再做好一点”，实际却可能缺一整组条件。
 

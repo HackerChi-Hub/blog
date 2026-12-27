@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: qwen-image-21-local
 translation_source: machine
-source_sha256: c3009a9c0520c465
+source_sha256: caf49e90ed6cd119
 date: 2026-09-21
 updated: 2026-11-13
 summary: "31 GiB weight, 20 steps and 69 seconds on the M5 Pro; Chinese calligraphy correctly writes four characters. Connected to LocalBrain and hit three traps; In the second round, retested the official three points with portrait swaps, discovering that \"product authenticity\" is actually a size problem."
@@ -32,7 +32,7 @@ After lowering the 31 GiB weight, I clicked "Generate" in my own LocalBrain and 
 
 To put the conclusion first: **This model is worth installing because it's in Chinese. **It can write the four large gold-lacquered regular script characters "LocalBrain" on a wooden plaque, and also write "Wishful Thinking" vertically in the upper left corner of the ink lotus pond. The speed is 1024×1024, 20 steps 69 seconds on the M5 Pro. But the three pitfalls between "weight reduction" and "first image" are more worth mentioning than speed.
 
-![The dark solid wood plaque of a Chinese teahouse features four large characters "LocalBrain" in gold lacquer regular script, with small characters reading "Local Deployment" in the lower right corner. The wood grain is clear under side lighting.](https://hyphentech.top/obsidian-assets/qwen-image-21-local/image-chinese-typography-d6eacb53a1.png)
+![The dark solid wood plaque of a Chinese teahouse features four large characters "LocalBrain" in gold lacquer regular script, with small characters reading "Local Deployment" in the lower right corner. The wood grain is clear under side lighting.](https://hyphentech.top/obsidian-assets/qwen-image-21-local/image-chinese-typography-d6eacb53a1.webp)
 
 ## Let's first talk about what was tested this time and what counted as passing
 
@@ -106,15 +106,15 @@ This pitfall made me note: **The clone script I wrote myself can never detect it
 
 All four maps are 1024×1024, 28 moves, with prompts formed in one go and no repeated card draws.
 
-![Baroque dance hall, a woman in a golden gown dances with a giant beast draped in a deep blue gown, crystal chandeliers casting warm light](https://hyphentech.top/obsidian-assets/qwen-image-21-local/image-beauty-and-beast-b2249a91fa.png)
+![Baroque dance hall, a woman in a golden gown dances with a giant beast draped in a deep blue gown, crystal chandeliers casting warm light](https://hyphentech.top/obsidian-assets/qwen-image-21-local/image-beauty-and-beast-b2249a91fa.webp)
 
 Beauty and the Beast is a pure visual skill: the curvature of the beast's horns, the layers of the mane, the reflection of the golden skirt's fabric, the blurred depth of field of the dancers in the background—none of these are slumped.
 
-![Ink-wash lotus pond, a toad crouches on a rock, gazing up at a white swan, with a brush in the upper left corner writing the four characters 'Foolish and Delusional'](https://hyphentech.top/obsidian-assets/qwen-image-21-local/image-toad-and-swan-2a4526fe3a.png)
+![Ink-wash lotus pond, a toad crouches on a rock, gazing up at a white swan, with a brush in the upper left corner writing the four characters 'Foolish and Delusional'](https://hyphentech.top/obsidian-assets/qwen-image-21-local/image-toad-and-swan-2a4526fe3a.webp)
 
 This is what really caught my eye. The four brush characters in the upper left corner—**' meaning 'Wishful Thinking'—are one of them, not bad, vertical layout, with both brush tips and flying white. I've used many text-to-image models, and it's rare to get four characters in Chinese perfectly correct, let alone calligraphy.
 
-![The orange cat in a white spacesuit floats by the porthole, its helmet visor reflecting the Earth's blue light](https://hyphentech.top/obsidian-assets/qwen-image-21-local/image-cat-astronaut-8896b9287a.png)
+![The orange cat in a white spacesuit floats by the porthole, its helmet visor reflecting the Earth's blue light](https://hyphentech.top/obsidian-assets/qwen-image-21-local/image-cat-astronaut-8896b9287a.webp)
 
 The Space Cat is used for texture: the Earth reflection on the mask, the orange-green glow on the cabin dashboard, and the cat's eye highlights—these three layers of light don't clash.
 
@@ -132,9 +132,9 @@ Another very useful point: **When no dimensions are specified, output follows th
 
 I used a pre-generated orange cat image as a reference and asked to swap it for the snow:
 
-![Reference image: An orange cat basking in the sun on the windowsill, with autumn ginkgo trees outside the window](https://hyphentech.top/obsidian-assets/qwen-image-21-local/image-ref-source-cat-0607231066.png)
+![Reference image: An orange cat basking in the sun on the windowsill, with autumn ginkgo trees outside the window](https://hyphentech.top/obsidian-assets/qwen-image-21-local/image-ref-source-cat-0607231066.webp)
 
-![Result: The same cat lies in the snow, with a snowy pine forest in the background, snow falling on its fur](https://hyphentech.top/obsidian-assets/qwen-image-21-local/image-ref-result-snow-fc221f883b.png)
+![Result: The same cat lies in the snow, with a snowy pine forest in the background, snow falling on its fur](https://hyphentech.top/obsidian-assets/qwen-image-21-local/image-ref-result-snow-fc221f883b.webp)
 
 82 seconds. Posture, body shape, tail movement, squinting expression—all of them were brought over. The scene was replaced according to the prompt, and snow had fallen on its fur. The color temperature was cooled by the snowy scene; the orange was no longer as obvious as before—the pattern was still recognizable, but the requirement to "keep the same cat" wasn't perfect.
 
@@ -153,15 +153,15 @@ This article originally only answered one question: **Can it output images on my
 
 The official sample looks like this—on the left is native transparent generation, on the right is a group portrait referenced from six portraits. **These two are official, not my own creation**. I'm here to show the stated upper limit:
 
-![Official example: Native transparent image generation (image taken from Qwen-Image-2.1 model card)](https://hyphentech.top/obsidian-assets/qwen-image-21-local/image-official-transparent-a3963aaccc.png)
+![Official example: Native transparent image generation (image taken from Qwen-Image-2.1 model card)](https://hyphentech.top/obsidian-assets/qwen-image-21-local/image-official-transparent-a3963aaccc.webp)
 
-![Official example: Six portrait reference composite group portraits (image from Qwen-Image-2.1 model card)](https://hyphentech.top/obsidian-assets/qwen-image-21-local/image-official-group-63e80eb9cd.png)
+![Official example: Six portrait reference composite group portraits (image from Qwen-Image-2.1 model card)](https://hyphentech.top/obsidian-assets/qwen-image-21-local/image-official-group-63e80eb9cd.webp)
 
 ## (1) No background: alpha is not 0, but 1
 
 The transparency thread has an officially recommended prompt format—copy it directly, don't overdo it yourself—the original text is: "This is an RGBA image with transparency. …… The image has alpha channel and the background is transparent." Just sandwich the subject you want to draw in the middle.
 
-![The checkerboard is my base; the areas where you can see the squares are truly transparent. 1024×1024 / 20 moves / about 80 seconds, straight out of RGBA](https://hyphentech.top/obsidian-assets/qwen-image-21-local/image-rgba-checkerboard-52fc87ad1c.png)
+![The checkerboard is my base; the areas where you can see the squares are truly transparent. 1024×1024 / 20 moves / about 80 seconds, straight out of RGBA](https://hyphentech.top/obsidian-assets/qwen-image-21-local/image-rgba-checkerboard-52fc87ad1c.webp)
 
 **This item was almost judged dead by my own criteria. **The first time I counted the pixels (alpha is strictly 0), I counted them as 'completely transparent pixels' (alpha is strictly 0), and the result was only 0.6%, which seemed like the function didn't work at all. Looking at the histogram, I found that 440,000 pixels fall under **alpha = 1**, not 0—the model gives it near-full transparency, not hard zero. If the criterion is changed to alpha ≤ 8, the transparency area immediately becomes **43.5%**.
 
@@ -172,7 +172,7 @@ The transparency thread has an officially recommended prompt format—copy it di
 
 Photo editing means inserting the original image into `image=`, with prompts only telling you what to change. I used the orange cat image created by Mr. Zao in this article as input, with the command "Change the background to a dusk cedar forest, keeping the cat unchanged":
 
-![Original image on the left, photo editing results on the right. 1024×1024 / 20 steps / 78.8 seconds](https://hyphentech.top/obsidian-assets/qwen-image-21-local/image-edit-before-after-27a48ccc7e.png)
+![Original image on the left, photo editing results on the right. 1024×1024 / 20 steps / 78.8 seconds](https://hyphentech.top/obsidian-assets/qwen-image-21-local/image-edit-before-after-27a48ccc7e.webp)
 
 **The cat's posture, paw position, and window frame perspective are all preserved**, but the background is changed to a cedar forest. But to be honest: **it's not just the background. **The lighting in the whole image turns to dusk, and the warm glow on the cat is gone. Judging by the word 'dusk,' this is correct, but if you want pure background replacement and a completely unchanged foreground, this version can't deliver—the official circles and masks are for that, and I can't take that path: the parameter table for the diffusers pipeline only includes `image`, `negative_prompt`, `true_cfg_scale`, `height`, `width`, **no mask-related references**.
 
@@ -180,7 +180,7 @@ Photo editing means inserting the original image into `image=`, with prompts onl
 
 The original text leaves a tail note in this section: "I only tested a single reference image. The documentation says multiple images are supported; I verified that parameter types accept lists, but didn't actually feed two images to check the effect." Now adding — `image=` Just send a list directly.
 
-![The two images on the left are reference images, the right side shows the results: the cat's pose, windowsill, and ginkgo background are from reference (1), the helmet is from reference (2), 86.5 seconds](https://hyphentech.top/obsidian-assets/qwen-image-21-local/image-two-refs-9a175df3fe.png)
+![The two images on the left are reference images, the right side shows the results: the cat's pose, windowsill, and ginkgo background are from reference (1), the helmet is from reference (2), 86.5 seconds](https://hyphentech.top/obsidian-assets/qwen-image-21-local/image-two-refs-9a175df3fe.webp)
 
 For the same image and 20 steps, giving only one reference image takes 71.7 seconds, giving two takes 86.5 seconds—adding one more reference image means paying 21% more time.
 
@@ -213,7 +213,7 @@ The previous round used cats and stickers. Only after running did I realize: the
 
 ### Transparent: This time it's the whole person, with the hem of the skirt trailing in the tail
 
-![The left side is the native transparent DPS grid pad, and the right side is the result after placing it into the marble atrium](https://hyphentech.top/obsidian-assets/qwen-image-21-local/v3-transparent-layer-edit.png)
+![The left side is the native transparent DPS grid pad, and the right side is the result after placing it into the marble atrium](https://hyphentech.top/obsidian-assets/qwen-image-21-local/v3-transparent-layer-edit.webp)
 
 The sticker is easy to pick, **not easy for people**; the difficulty lies in the hair strands and semi-transparent fabric. On the left is a straight-out RGBA pad checkerboard: alpha ≤ 31's transparent area accounts for 76.5%, the main body (alpha ≥ 224) accounts for 23.1%, and the middle transition zone is only 0.4%. Such a narrow transition strip means it provides a crisp mask, not a patchy soft edge.
 
@@ -221,11 +221,11 @@ On the right is the transparent image used as a reference, with the requirement 
 
 ### Portrait Fidelity: Earrings are the best witnesses
 
-![Original image / Only dress change / Only scene change, full photo comparison](https://hyphentech.top/obsidian-assets/qwen-image-21-local/v3-local-edit-compare.png)
+![Original image / Only dress change / Only scene change, full photo comparison](https://hyphentech.top/obsidian-assets/qwen-image-21-local/v3-local-edit-compare.webp)
 
 The two instructions were: "Only replace champagne silk with crimson velvet, nothing else" and "Only swap studio shots for blues city rooftop." Looking at the whole canvas, the changes were indeed made; To see the unchanged, you have to zoom in on the face:
 
-![Original image / Only dress change / Only scene change, close-up face comparison](https://hyphentech.top/obsidian-assets/qwen-image-21-local/v3-face-identity.png)
+![Original image / Only dress change / Only scene change, close-up face comparison](https://hyphentech.top/obsidian-assets/qwen-image-21-local/v3-face-identity.webp)
 
 Zooming in to the face: the facial features, bun, and stray hair direction all match. **The most illustrative example is the diamond earrings—all three are the same, not even the pendant's forks change. **These small, high-frequency details are easiest to lose in redrawing, but this one didn't.
 
@@ -233,7 +233,7 @@ Zooming in to the face: the facial features, bun, and stray hair direction all m
 
 I almost got this one wrong.
 
-![Reference original bottle / First round synthesis / Retry after enlarging and locking features](https://hyphentech.top/obsidian-assets/qwen-image-21-local/v3-product-fidelity.png)
+![Reference original bottle / First round synthesis / Retry after enlarging and locking features](https://hyphentech.top/obsidian-assets/qwen-image-21-local/v3-product-fidelity.webp)
 
 There are two identifying features of the reference bottle: **rose gold neck ring** and **large hexagonal crystal cap**. The first time, I had the model hold the bottle by the shoulder, and the bottle turned out to be noticeably smaller—the neck ring was gone, the cap turned into a silver-white small cap, and a label appeared out of thin air, both features were lost. Just looking at this time, the conclusion was: 'Portrait authenticity holds, product authenticity doesn't.'
 
@@ -244,7 +244,7 @@ But the bottle only takes up a small portion in the frame, so judging the model 
 
 ### Elegant Characters: Three layouts, not a single character in Chinese is distorted
 
-![Chinese posters / magazine covers / mixed Chinese-English product advertisements](https://hyphentech.top/obsidian-assets/qwen-image-21-local/v3-typography.png)
+![Chinese posters / magazine covers / mixed Chinese-English product advertisements](https://hyphentech.top/obsidian-assets/qwen-image-21-local/v3-typography.webp)
 
 The original text only tested the four characters on a plaque. This time, three different real layouts were used: the poster's main headline "Eastern Aesthetics" with the subtitle "Between Light and Shadow," the magazine title "Fashion" with the cover line "September Issue · Light and Shadow," the horizontal product advertisement "Muscle · Light" with the English subline "RADIANCE SERUM." **All nineteen Chinese characters are correct**; the character spacing, serif thickness, and the alignment of the mixed Chinese-English baseline are all at a level that can be used directly—the last one even added a thin separatoring line between Chinese and English.
 

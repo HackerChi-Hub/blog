@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: jev-system-one-model
 translation_source: machine
-source_sha256: 651847d1b6ef5741
+source_sha256: ab53f42d6954ac3b
 date: 2026-09-20
 updated: 2026-11-13
 summary: "Jev doesn't generate text, only makes probabilistic judgments based on status. The official multiplier is impressive, but they put the exaggeration in their own footnotes; Free access on Vercel until September 25."
@@ -34,7 +34,7 @@ Jev is a model released by TypeSafe AI on September 15. It posted on Hacker News
 
 You give it a "status" (a ticket, a dialogue, a JSON object), then a set of typed questions. It **parallels** answers all questions at once, each answer is predefined in type and includes a probability. The most intuitive way to play DOOM in the official demo is to have it play DOOM—about 10 decisions per second: forward, left, fire, or dodge. It reads the game state without looking at the screen, without saying a word.
 
-![Comparison table from the official blog: The left column shows the familiar language models, the right column shows the new category it claims to be. Screenshot taken from typesafe.ai official blog (2026-09-15)](https://hyphentech.top/obsidian-assets/jev-system-one-model/image-compare-f094a5f890.png)
+![Comparison table from the official blog: The left column shows the familiar language models, the right column shows the new category it claims to be. Screenshot taken from typesafe.ai official blog (2026-09-15)](https://hyphentech.top/obsidian-assets/jev-system-one-model/image-compare-f094a5f890.webp)
 
 It only answers three types of questions: **Choice** (choose one from a given option, return the selected item + probability of each option), **Score** (score according to an ordered scale, such as calm/impatient/angry, return probabilities for each tier and interpolate the score), **Noul** ("Is this true?", returns a probability of 0–1; In Vercel's SDK, it's called boolean). The three types can be mixed in the same request, evaluated in parallel for the same state, without interfering with each other.
 
@@ -62,7 +62,7 @@ The two numbers on the homepage of the post page are quite impressive: **193.6 t
 
 There's an even more important point: the official comparison table says "**Never produce type errors**" and "No hallucinations." The first half is true, and mathematically true—the output is constrained by the type you provide and can't run out. But the phrase "no hallucinations" needs to be broken down: **Type safety guarantees the interface, not the truth. **Back when function calling and JSON mode appeared, "structured output won't make mistakes" was also promised once, and that time it only guaranteed formatting—incorrect parameter filling, field fabrication, none of that was missing. It guarantees the answer is definitely one of the options you provide, not the correct choice.
 
-![The post on Hacker News has accumulated 1,917 points and 502 comments today. Screenshot taken from news.ycombinator.com](https://hyphentech.top/obsidian-assets/jev-system-one-model/image-hn-3f9efceb4b.png)
+![The post on Hacker News has accumulated 1,917 points and 502 comments today. Screenshot taken from news.ycombinator.com](https://hyphentech.top/obsidian-assets/jev-system-one-model/image-hn-3f9efceb4b.webp)
 
 And the core selling point of the entire product—**calibration** (when it says 80% accuracy, is there really an 80% accuracy rate)—is it precisely the hardest to verify right now: there is no publicly available calibration benchmark to verify. So this can only be summed up in a simple suggestion: **test with your own marked data. **
 
@@ -70,7 +70,7 @@ And the core selling point of the entire product—**calibration** (when it says
 
 The official API is still being queued for distribution, but there's no need to wait—**Vercel AI Gateway has already been accepted, and it's now free. **I checked its model page: the price section says Free directly, context 32K, and the page clearly states '**Promotional pricing ends on September 25, 2026**. Today, September 20th, means there are still 5 days left in the free purchase window.
 
-![Vercel AI Gateway Jev model page: Price Free, minimum call example on the right, blue bar below says promotion ends September 25. Screenshot taken from vercel.com](https://hyphentech.top/obsidian-assets/jev-system-one-model/image-vercel-d0432e9e53.png)
+![Vercel AI Gateway Jev model page: Price Free, minimum call example on the right, blue bar below says promotion ends September 25. Screenshot taken from vercel.com](https://hyphentech.top/obsidian-assets/jev-system-one-model/image-vercel-d0432e9e53.webp)
 
 There's a pitfall to mention first: **It can't go through OpenAI-compatible endpoints**; it must use the AI SDK's `experimental_evaluate`. The model ID is `typesafe-ai/jev`. The smallest call is like the official example: pass model, state, questions, and retrieve answers and usage.
 
@@ -87,7 +87,7 @@ The real habits to change in usage are these three points, which are the exact o
 
 If you plan to have a programming agent like Claude Code handle it for you, the official team has prepared a skill:repository `typesafe-ai/skills`. I checked the timeline—**this repository was built on August 24, three weeks before the model release**, now it has 813 stars; The skill itself has only one `SKILL.md`, **exactly 149 lines**.
 
-![Official skill SKILL.md, 149 lines. It's not an API manual, but a guide + teaching requirements + habit correction. Screenshot taken from github.com/typesafe-ai/skills](https://hyphentech.top/obsidian-assets/jev-system-one-model/image-skill-cf967b57a7.png)
+![Official skill SKILL.md, 149 lines. It's not an API manual, but a guide + teaching requirements + habit correction. Screenshot taken from github.com/typesafe-ai/skills](https://hyphentech.top/obsidian-assets/jev-system-one-model/image-skill-cf967b57a7.webp)
 
 Its writing style is worth copying: **not stuffing documents into context**, but instead creating a table of "what you want to read which page" for agents to read as needed (add `.md` after the document address to get the Markdown version); Then it teaches the agent how to break down requirements—deducting what needs to be made from "what the interface should display, what to choose, what to change"—**rule calculations, precise table lookups, and actions all left in the code**, only placing one question where semantic understanding is needed.
 

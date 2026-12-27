@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: splash-mac-local-inference
 translation_source: machine
-source_sha256: dfea00e2d6648320
+source_sha256: da3c18153bbe4ba1
 date: 2026-09-20
 updated: 2026-11-13
 summary: "Splash generated Qwen 3.8-27B code on my M5 Pro at 79.3 tok/s, 5.11 times faster than the naive MLX with the same weight; Switching to Chinese writing only reduced to 1.44 times. The difference isn't in the engine; it's in the draft model's acceptance rate—code 63.2%, Chinese 11.9%."
@@ -40,7 +40,7 @@ Below, we continue to retain the original Chinese and coding task test records a
 
 The day before yesterday, Inco AI open-sourced an inference engine designed exclusively for Apple chips, called Splash. The first part of the README slaps the numbers in the face: on a 48GB M5 Pro, the Qwen 3.8-27B decoding speed is twice that of the second-fastest engine, and the first token takes only 282 milliseconds when the 32K context cache hits. I installed it and tested it all day. Here's the conclusion: the engine is real, and that double speed is true, but when I wrote Chinese articles with it, the acceleration dropped to only 44%. Same machine, same model, same engine, code 79.3 tok/s, Chinese 25.6 tok/s, a difference of 3.1 times.
 
-![incoai/splash Repository page: Apache-2.0, labeled apple-silicon, llm-inference, metal, speculative-decoding, released in two days, 369 stars, 25 fork](https://hyphentech.top/obsidian-assets/splash-mac-local-inference/splash-github-repo.png)
+![incoai/splash Repository page: Apache-2.0, labeled apple-silicon, llm-inference, metal, speculative-decoding, released in two days, 369 stars, 25 fork](https://hyphentech.top/obsidian-assets/splash-mac-local-inference/splash-github-repo.webp)
 
 ## First, let's be clear: where does its speed come from?
 
@@ -54,7 +54,7 @@ So speculative decoding has a very strong premise: **What you write must be pred
 
 My machine is an M5 Pro, 20-core GPU, 64GB unified memory, macOS 26.7, which is a notch better than Inco's own test machine (16-core GPU, 48GB). `brew install incoai/tap/splash` After installing the 213MB main unit, I downloaded the 17.4GB model package (another 35B package was 20.9GB). There is a line in the boot log worth noting: `Kernel policy for GPU family 10 with 20 cores`—It recognized my GPU core count, selected the corresponding precompiled kernel preset, and loaded in 9 seconds. The memory ledger is also very clear: weight 14.12 GiB, draft 1.18 GiB, visual encoder 0.87 GiB, with fixed usage totaling 17.86 GiB, and the remaining KV cache dynamic budget cap is 32.94 GiB.
 
-![Memory planning returned by Splash's /status interface: Apple M5 Pro, macOS 26.7.0, GPU family 10, 20 cores, 64GB; Weight: 15159640064 bytes, Draft 1266040832, Visual 930250752, Fixed runtime 19175964672, Dynamic budget 35373568164](https://hyphentech.top/obsidian-assets/splash-mac-local-inference/splash-status-memory-plan.png)
+![Memory planning returned by Splash's /status interface: Apple M5 Pro, macOS 26.7.0, GPU family 10, 20 cores, 64GB; Weight: 15159640064 bytes, Draft 1266040832, Visual 930250752, Fixed runtime 19175964672, Dynamic budget 35373568164](https://hyphentech.top/obsidian-assets/splash-mac-local-inference/splash-status-memory-plan.webp)
 
 You don't need to guess these numbers—its `/status` interfaces are all laid out, and the one above is the machine's return as is (only indentation and formatting are done).
 
@@ -70,9 +70,9 @@ The attribution is very clean. From code to prose, acceptance dropped from 63.2%
 
 You don't need to check my table for this difference; Splash's built-in web interface will automatically output the speed. On the same machine, during the same session, I first asked a Chinese question, then had it write a Python segment:
 
-![Splash comes with a built-in web interface to answer Chinese questions, with a lower left corner showing 21.5 tok/s; The model explains that low draft hit rates cause computing power consumption during validation and rollback](https://hyphentech.top/obsidian-assets/splash-mac-local-inference/splash-webui-chinese-21tps.png)
+![Splash comes with a built-in web interface to answer Chinese questions, with a lower left corner showing 21.5 tok/s; The model explains that low draft hit rates cause computing power consumption during validation and rollback](https://hyphentech.top/obsidian-assets/splash-mac-local-inference/splash-webui-chinese-21tps.webp)
 
-![In the same session, I asked Splash to write a Python parsing function, and the interface showed 52.2 tok/s, which is 2.4 times faster than the Chinese version.](https://hyphentech.top/obsidian-assets/splash-mac-local-inference/splash-webui-code-52tps.png)
+![In the same session, I asked Splash to write a Python parsing function, and the interface showed 52.2 tok/s, which is 2.4 times faster than the Chinese version.](https://hyphentech.top/obsidian-assets/splash-mac-local-inference/splash-webui-code-52tps.webp)
 
 21.5 versus 52.2, so the interface is directly 2.4 times different. These two numbers are lower than the 25.6 and 79.3 in my benchmark table, because the interface readings are generated in a single run, the time spent waiting for the first token is also included, and the questions aren't the same batch — the standards differ, so you can't mix references with the table above. But the fact that code is faster than Chinese also holds true in the product's own reading. By the way, that Chinese answer was written by the model itself, and it explained the reason more accurately than I did: computing power is mainly spent on validation and rollback, not on effective generation.
 
@@ -94,7 +94,7 @@ The cache is a hard reproduction, 282 versus 300, and it does reuse 31,872 out o
 
 In the end, I set up the same upstream weight for comparison. Splash's list states that its 27B comes from a specific commit of `mlx-community/Qwen3.8-27B-4bit`, so I set a 14.98 GiB weight based on that commit number, checked SHA-256 file by file, and ran the same problem using the naive mlx-lm without speculative decoding: code 16.6 tok/s, Chinese 17.8 tok/s. So Splash's net acceleration relative to "completely non-speculation" is **5.11 times for code and 1.44 times for Chinese**.
 
-![Hugging Face incoai/Qwen3.8-27B-Splash model card: label speculative-decoding, dflash2, 4-bit precision, Apache-2.0, and specify the package content and upstream source](https://hyphentech.top/obsidian-assets/splash-mac-local-inference/splash-hf-model-card.png)
+![Hugging Face incoai/Qwen3.8-27B-Splash model card: label speculative-decoding, dflash2, 4-bit precision, Apache-2.0, and specify the package content and upstream source](https://hyphentech.top/obsidian-assets/splash-mac-local-inference/splash-hf-model-card.webp)
 
 The model card lists the upstream repository and specific commit numbers, so I get **exactly the same** weight, not another 4-bit conversion.
 
@@ -118,11 +118,11 @@ There's one more thing I haven't touched at all: the cost of quality. Its weight
 
 Inco is not a Mac software company; its main business is data center inference. On the Artificial Analysis provider list, Kimi K3, MiniMax-M3, GLM-5.3, and GLM-5.3-Flash all have the highest output speeds. Open-sourcing a Mac engine means turning the same technology into a brand—the end of its blog post says it is hiring.
 
-![Artificial Analysis incorporation page: In the Fastest section, GLM-5.3-Flash, GLM-5.3, MiniMax-M3, and Kimi K3 all rank first in output speed](https://hyphentech.top/obsidian-assets/splash-mac-local-inference/inco-artificial-analysis-providers.png)
+![Artificial Analysis incorporation page: In the Fastest section, GLM-5.3-Flash, GLM-5.3, MiniMax-M3, and Kimi K3 all rank first in output speed](https://hyphentech.top/obsidian-assets/splash-mac-local-inference/inco-artificial-analysis-providers.webp)
 
 LM Studio is the channel winner; Bionic 1.1.5 directly included Splash in the experimental backend, which is my strongest proof that it's not an empty shell: LM Studio won't give a fake engine a first-class citizen status.
 
-![LM Studio's official blog posted a separate post for Splash, explaining how to install the Splash (Metal) backend under Settings → Runtime in Bionic 1.1.5](https://hyphentech.top/obsidian-assets/splash-mac-local-inference/splash-lmstudio-backend.png)
+![LM Studio's official blog posted a separate post for Splash, explaining how to install the Splash (Metal) backend under Settings → Runtime in Bionic 1.1.5](https://hyphentech.top/obsidian-assets/splash-mac-local-inference/splash-lmstudio-backend.webp)
 
 Apple is also a beneficiary, with the recommended specs starting at 48GB, requiring M3 or later. M1 and M2 users can't get in with extra memory, and the chip gate has already filtered out people.
 

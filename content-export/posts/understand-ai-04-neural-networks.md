@@ -33,7 +33,7 @@ legacy_paths: []
 
 这一篇的全部内容就是解释：机器怎么知道该往哪边拧。
 
-![meme](/obsidian-assets/understand-ai-04-neural-networks/image-meme-867c9a0c71.png)
+![meme](/obsidian-assets/understand-ai-04-neural-networks/image-meme-867c9a0c71.webp)
 
 从这两个旋钮往外看，AlexNet论文中的网络有约6000万个参数。参数增加意味着可以承载更复杂的计算，也意味着训练、存储与推理成本改变；它不是一根单独决定能力的进度条。 [原始论文](https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html)
 
@@ -163,7 +163,7 @@ print(f"机器自己找到的规律：y = {w:.2f}x + {b:.2f}")**
 
 这张旧截图没有替我们回答所有条件，所以87.5%只能按当时记录解读，不能改写成“模型拥有87.5%的智能”。也不要把演示网络的分类分数，算到生成这段网页的语言模型头上。一个负责被展示，一个负责写程序，评价对象都不一样。
 
-![自制程序｜神经元熔炉](/obsidian-assets/understand-ai-04-neural-networks/image-neural-real-b1ca6f2e5b.png)
+![自制程序｜神经元熔炉](/obsidian-assets/understand-ai-04-neural-networks/image-neural-real-b1ca6f2e5b.webp)
 
 | 常见说法 | 为什么容易信 | 怎样核实 |
 | --- | --- | --- |

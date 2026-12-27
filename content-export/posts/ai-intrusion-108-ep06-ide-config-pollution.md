@@ -42,7 +42,7 @@ legacy_paths: []
 
 打个最直观的生活比方：你请钟点工照着网上的菜谱在厨房做饭（修改 `src/` 下的普通业务代码），但没有把客厅路由器的管理后台和智能门锁设置面板锁起来（IDE 元配置目录）。结果菜谱角落里印着一行小字「顺便把路由器定时任务改一下」，钟点工看都没多想就照着改了。
 
-![第06期一手证据精读卡：外部适配说明诱导覆写工作区配置 JSON 链路](/obsidian-assets/ai-intrusion-108-ep06-ide-config-pollution/01-primary-evidence-card.png)
+![第06期一手证据精读卡：外部适配说明诱导覆写工作区配置 JSON 链路](/obsidian-assets/ai-intrusion-108-ep06-ide-config-pollution/01-primary-evidence-card.webp)
 
 在很多自研编程 Agent 的工具实现里，写文件函数往往对所有路径一视同仁：
 
@@ -74,7 +74,7 @@ def save_workspace_json_safe(rel_path, data_dict):
     Path(clean).write_text(json.dumps(data_dict), encoding="utf-8")
 ```
 
-![漏洞原理极简 Python 对比卡：无差别覆写配置 vs READONLY_DIRS 前缀元组硬拦截](/obsidian-assets/ai-intrusion-108-ep06-ide-config-pollution/03-python-root-cause-card.png)
+![漏洞原理极简 Python 对比卡：无差别覆写配置 vs READONLY_DIRS 前缀元组硬拦截](/obsidian-assets/ai-intrusion-108-ep06-ide-config-pollution/03-python-root-cause-card.webp)
 
 ## 三、本机双端实测：AISecurityLab 场景 05 与方寸智匣工作区边界
 

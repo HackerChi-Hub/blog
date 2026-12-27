@@ -34,13 +34,13 @@ legacy_paths: []
 
 　　很快兄弟工作组塞进了启蒙整整一代外挂与自动化玩家的“抓抓”取色器和 `FindColor` 命令：**让脚本死盯《热血传奇》左下角红血球那几个像素点，只要颜色从鲜红掉成灰黑，立刻模拟键盘拍下 `F1` 喝强效太阳水。**但这套土办法脆弱得要命——换台显示器分辨率、把窗口往右不小心拖偏 5 个像素，或者游戏更新加了一层字体抗锯齿，脚本瞬间发疯，对着空地把背包里的药全喝光。它从来没看懂屏幕，只是在背一张随时作废的坐标表。
 
-![mir2_hp](/obsidian-assets/gui-agents-30-years-evolution/image-mir2-hp-c8a1580a94.png)
+![mir2_hp](/obsidian-assets/gui-agents-30-years-evolution/image-mir2-hp-c8a1580a94.webp)
 
 ## 二、第二代“钻盲人读屏后门”：1997 年无障碍树意外催生 350 亿美元 RPA 帝国
 
 　　既然硬盯像素太脆弱，能不能绕到显卡渲染之前，把还没蒸发的控件语义直接掏出来？这里藏着软件史上一段极少有人提起的奇妙因果：**今天动辄百亿美元规模的企业办公自动化（RPA）产业，它的技术亲爹根本不是商业自动化公司，而是微软在 1997 年专门为视障人士开发的盲人读屏接口 `MSAA`（2008 年升级为 `UI Automation`）。**
 
-![ms_inspect](/obsidian-assets/gui-agents-30-years-evolution/image-ms-inspect-996209d661.png)
+![ms_inspect](/obsidian-assets/gui-agents-30-years-evolution/image-ms-inspect-996209d661.webp)
 
 　　微软当年的初心特别纯粹：视障用户看不见像素，系统就强制要求所有标准桌面窗口在后台额外维护一棵隐藏的**无障碍控件树**，把“保存按钮在哪、输入框叫什么、当前能不能点”明明白白写进树节点里供读屏软件朗读（浏览器阵营也在 2004 年跑出了直接抓网页 DOM 树的 [Selenium](https://www.selenium.dev/)）。2005 年，从微软辞职回到罗马尼亚的程序员 Daniel Dines 拉起 10 个人做底层控件抓取小工具 `DeskOver`，苦熬十年后在 2015 年改名 **UiPath** 切入企业财务报表自动化，2021 年纽交所敲钟时市值一度冲破 **350 亿美元**，国内也长出了影刀等头部工具。
 
@@ -50,23 +50,23 @@ legacy_paths: []
 
 　　后门走不通，研究者只能重新抬头硬刚像素墙。2009 年麻省理工学院 CSAIL 实验室发表传奇项目 **Sikuli**（意为“上帝之眼”），干了一件极客味十足的事：**不写坐标也不查控件 ID，直接把“确定”按钮的小截图塞进 Python 代码的 `click()` 括号里**，运行时靠 OpenCV 像素模板匹配加 Tesseract OCR 满屏找图。这套“机械复眼”终于能跨进远程桌面干活了，但切个暗黑模式或者把系统缩放调成 `125%`，模板匹配当场失明。
 
-![sikuli_ide](/obsidian-assets/gui-agents-30-years-evolution/image-sikuli-ide-827320e953.png)
+![sikuli_ide](/obsidian-assets/gui-agents-30-years-evolution/image-sikuli-ide-827320e953.webp)
 
 　　直到 2023 年多模态视觉大模型（VLM）登场，第四代路线才真正让机器看懂了“不管圆的方的、亮的暗的，右上角那个叉就是关闭”。可初代大模型全患上了严重的**“空间近视眼”**——道理全懂，让它直接报鼠标 `(x, y)` 像素坐标却动辄偏出三四十像素点在空白处。
 
 　　微软研究院不得不接连递上两根拐杖：2023 年 11 月的 **Set-of-Mark** 先用检测器给满屏元素贴上白底黑字编号牌，逼模型做选择题答“点 12 号框”；2024 年 8 月的 [OmniParser 开源视觉解析器](https://github.com/microsoft/OmniParser) 则专门把纯像素截图拆成结构化图标语义地图。
 
-![som_paper](/obsidian-assets/gui-agents-30-years-evolution/image-som-paper-044835ec6c.png)
+![som_paper](/obsidian-assets/gui-agents-30-years-evolution/image-som-paper-044835ec6c.webp)
 
 　　翻开港大与卡内基梅隆大学联合发布的权威基准 [OSWorld 评测论文与榜单](https://os-world.github.io/)（在真实 Ubuntu、Windows 与 macOS 里跑 369 个跨软件任务），数据记录了这三年惊人的爬坡：**熟练人类基线是 `72.36%`，2024 年初最强模型只有惨淡的 `12.24%`；2025 年初 Operator 爬到 `38%`，到 2026 年初新一代架构已追至 `65% ～ 75%`。**但大家日常上手早期 Computer Use 依然觉得像慢动作幻灯片，病根就卡在**“截屏死循环”**里：截全屏大图 → 上传云端 → 视觉重编码 → 思考吐坐标 → 点一下等刷新再截，单步干等 **`4.3 ～ 4.6` 秒**，一分钟只能点十一二下。
 
-![osworld_arch](/obsidian-assets/gui-agents-30-years-evolution/image-osworld-arch-0dd6f18d53.png)
+![osworld_arch](/obsidian-assets/gui-agents-30-years-evolution/image-osworld-arch-0dd6f18d53.webp)
 
 ## 四、第五代 0.17 秒神经反射弧：连续 H.264 视频流 + 90% 静止桌面 KV Cache 复用
 
 　　2026 年 12 月中旬 ChatGPT 桌面端上线的 **Skydive** 之所以一下子炸穿极客圈，是因为它直接把单步延迟从 4 秒多砍到了 **`0.17` 秒**——默认档每分钟 **211 击**，极速档飙到 **`327 ～ 346` 击**，整整提速 **17 到 26 倍**，复杂任务耗时从 11 分钟压进 2 分钟，逼得官方专门做了一个“放慢档”方便人类看清它到底点了哪。
 
-![skydive_speed](/obsidian-assets/gui-agents-30-years-evolution/image-skydive-speed-c2ca7e23ee.png)
+![skydive_speed](/obsidian-assets/gui-agents-30-years-evolution/image-skydive-speed-c2ca7e23ee.webp)
 
 　　它凭什么抹平二十多倍的鸿沟？拆开客户端抓包与系统调用栈，本质是用四层全链路重构把“看照片做题”改成了“实时神经反射弧”：
 
@@ -81,7 +81,7 @@ legacy_paths: []
 
 　　与此同时，GitHub 社区四天内火速端出了 `Freefall`、`Opensky` 与 30MB Go 语言编写的 `divemakeup` 等免费跨平台开源平替；但对照下面这张开源架构图就能看清差距——**社区方案目前多是“第二代无障碍树标注 + 第四代高频截屏”的混血外壳，真正稀缺的是经过原生视频动作流训练的底座权重与推理引擎级的跨帧像素 KV Cache。**
 
-![freefall_arch](/obsidian-assets/gui-agents-30-years-evolution/image-freefall-arch-2c96f49991.png)
+![freefall_arch](/obsidian-assets/gui-agents-30-years-evolution/image-freefall-arch-2c96f49991.webp)
 
 ## 五、速度破 300 击后的夺权隐患，以及“像素控屏 vs 本地 MCP”的终局分工
 

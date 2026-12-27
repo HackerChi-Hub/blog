@@ -24,7 +24,7 @@ legacy_paths: []
 
 先把结论放前面：**这个模型值得装，理由是中文。**它能在一块木质牌匾上写对「方寸智匣」四个金漆楷书大字，也能在水墨荷塘的左上角竖写「痴心妄想」。速度是 M5 Pro 上 1024×1024、20 步 69 秒。但从「权重下完」到「第一张图」之间那三个坑，我觉得比速度更值得说。
 
-![中式茶馆的深色实木牌匾，金漆楷书横写「方寸智匣」四个大字，右下角小字「本地部署」，侧光下木纹清晰](/obsidian-assets/qwen-image-21-local/image-chinese-typography-d6eacb53a1.png)
+![中式茶馆的深色实木牌匾，金漆楷书横写「方寸智匣」四个大字，右下角小字「本地部署」，侧光下木纹清晰](/obsidian-assets/qwen-image-21-local/image-chinese-typography-d6eacb53a1.webp)
 
 ## 先说这次测什么、什么算通过
 
@@ -98,15 +98,15 @@ legacy_paths: []
 
 四张图都是 1024×1024、28 步，提示词一次成型，没有反复抽卡。
 
-![巴洛克舞厅，金色长裙女子与身披深蓝礼服的巨兽共舞，水晶吊灯洒下暖光](/obsidian-assets/qwen-image-21-local/image-beauty-and-beast-b2249a91fa.png)
+![巴洛克舞厅，金色长裙女子与身披深蓝礼服的巨兽共舞，水晶吊灯洒下暖光](/obsidian-assets/qwen-image-21-local/image-beauty-and-beast-b2249a91fa.webp)
 
 美女与野兽这张是纯粹的画面能力：兽角的弯度、鬃毛的层次、金裙的织物反光、背景舞者的景深虚化，都没有塌。
 
-![水墨风荷塘，一只癞蛤蟆蹲在石上仰望白天鹅，左上角毛笔竖写「痴心妄想」四字](/obsidian-assets/qwen-image-21-local/image-toad-and-swan-2a4526fe3a.png)
+![水墨风荷塘，一只癞蛤蟆蹲在石上仰望白天鹅，左上角毛笔竖写「痴心妄想」四字](/obsidian-assets/qwen-image-21-local/image-toad-and-swan-2a4526fe3a.webp)
 
 这张才是我眼睛一亮的地方。左上角那四个毛笔字——**「痴心妄想」，一个不错，竖排，笔锋和飞白都在**。我用过不少文生图模型，中文写到四个字还能全对的不多，更别说写成书法。
 
-![橘猫穿白色宇航服漂浮在舷窗前，头盔面罩映出地球的蓝光](/obsidian-assets/qwen-image-21-local/image-cat-astronaut-8896b9287a.png)
+![橘猫穿白色宇航服漂浮在舷窗前，头盔面罩映出地球的蓝光](/obsidian-assets/qwen-image-21-local/image-cat-astronaut-8896b9287a.webp)
 
 宇航猫用来看质感：面罩上地球的反光、舱内仪表盘的橙绿微光、猫瞳的高光，三层光源没有互相打架。
 
@@ -124,9 +124,9 @@ legacy_paths: []
 
 我拿一张已经生成的橘猫图当参考，要求换到雪地里：
 
-![参考图：橘猫趴在窗台上晒太阳，窗外是秋天的银杏](/obsidian-assets/qwen-image-21-local/image-ref-source-cat-0607231066.png)
+![参考图：橘猫趴在窗台上晒太阳，窗外是秋天的银杏](/obsidian-assets/qwen-image-21-local/image-ref-source-cat-0607231066.webp)
 
-![结果：同一只猫趴在雪地里，背景是下雪的松林，毛上落着雪](/obsidian-assets/qwen-image-21-local/image-ref-result-snow-fc221f883b.png)
+![结果：同一只猫趴在雪地里，背景是下雪的松林，毛上落着雪](/obsidian-assets/qwen-image-21-local/image-ref-result-snow-fc221f883b.webp)
 
 82 秒。姿态、身形、尾巴的摆法、眯着眼的神态都带过来了，场景按提示词换掉了，毛上还落了雪。色温被雪景拉冷了一档，橘色没有刚才那么明显——花纹还认得出，但「保持同一只猫」这个要求，它完成得不算满分。
 
@@ -145,15 +145,15 @@ legacy_paths: []
 
 官方自己的范例长这样——左边是原生透明生成，右边是用六张人像参考合成的群像。**这两张是官方的，不是我跑的**，放在这里是为了说明它宣称的上限在哪：
 
-![官方范例：原生透明图像生成（图取自 Qwen-Image-2.1 模型卡）](/obsidian-assets/qwen-image-21-local/image-official-transparent-a3963aaccc.png)
+![官方范例：原生透明图像生成（图取自 Qwen-Image-2.1 模型卡）](/obsidian-assets/qwen-image-21-local/image-official-transparent-a3963aaccc.webp)
 
-![官方范例：六张人像参考合成的群像（图取自 Qwen-Image-2.1 模型卡）](/obsidian-assets/qwen-image-21-local/image-official-group-63e80eb9cd.png)
+![官方范例：六张人像参考合成的群像（图取自 Qwen-Image-2.1 模型卡）](/obsidian-assets/qwen-image-21-local/image-official-group-63e80eb9cd.webp)
 
 ## ① 无背景：alpha 不是 0，是 1
 
 透明这条有个官方推荐的提示词格式，要照抄，别自己发挥——原文是：「This is an RGBA image with transparency. …… The image has alpha channel and the background is transparent.」把要画的东西夹在中间就行。
 
-![棋盘格是我垫的底，能看见格子的地方就是真透明。1024×1024 / 20 步 / 约 80 秒，直出 RGBA](/obsidian-assets/qwen-image-21-local/image-rgba-checkerboard-52fc87ad1c.png)
+![棋盘格是我垫的底，能看见格子的地方就是真透明。1024×1024 / 20 步 / 约 80 秒，直出 RGBA](/obsidian-assets/qwen-image-21-local/image-rgba-checkerboard-52fc87ad1c.webp)
 
 **这一项差点被我自己的判据判死。**第一次统计我数的是「完全透明的像素」（alpha 严格等于 0），结果只有 0.6%，看着像功能根本没生效。翻直方图才发现：44 万个像素落在 **alpha = 1**，不是 0——模型给的是近乎全透明，而不是硬零。判据改成 alpha ≤ 8，透明区立刻变成 **43.5%**。
 
@@ -164,7 +164,7 @@ legacy_paths: []
 
 修图就是把原图塞进 `image=`，提示词只说要改什么。我拿这篇文章早先生成的那张橘猫图当输入，指令是「把背景换成黄昏的雪松林，猫保持不变」：
 
-![左原图、右修图结果。1024×1024 / 20 步 / 78.8 秒](/obsidian-assets/qwen-image-21-local/image-edit-before-after-27a48ccc7e.png)
+![左原图、右修图结果。1024×1024 / 20 步 / 78.8 秒](/obsidian-assets/qwen-image-21-local/image-edit-before-after-27a48ccc7e.webp)
 
 **猫的姿势、爪子的位置、窗框的透视都保住了**，背景换成了雪松林。但要诚实说一句：**它不只换了背景。**整张图的光线跟着变成了暮色，猫身上的暖光没了。从「黄昏」这个词看这是对的，可如果你要的是纯粹的背景替换、前景一点不动，这一版给不了——官方说的画圈和蒙版才是干这个的，而那条路我走不通：这版 diffusers 管线的参数表里只有 `image`、`negative_prompt`、`true_cfg_scale`、`height`、`width`，**没有 mask 相关入参**。
 
@@ -172,7 +172,7 @@ legacy_paths: []
 
 原文在这一节留了个尾巴：「参考图我只测了单张。文档说支持多张，我核实了参数类型接受列表，但没有真的喂两张进去看效果。」现在补上——`image=` 直接传一个列表就行。
 
-![左两张是参考图，右边是结果：猫的姿势、窗台和银杏背景来自参考①，头盔来自参考②，86.5 秒](/obsidian-assets/qwen-image-21-local/image-two-refs-9a175df3fe.png)
+![左两张是参考图，右边是结果：猫的姿势、窗台和银杏背景来自参考①，头盔来自参考②，86.5 秒](/obsidian-assets/qwen-image-21-local/image-two-refs-9a175df3fe.webp)
 
 同样一张图、同样 20 步，只给一张参考图是 71.7 秒，给两张是 86.5 秒——多一张参考图要多付 21% 的时间。
 
@@ -205,7 +205,7 @@ legacy_paths: []
 
 ### 透明：这次是整个人，连裙摆拖尾
 
-![左边是原生透明输出垫棋盘格，右边是把它置入大理石中庭后的结果](/obsidian-assets/qwen-image-21-local/v3-transparent-layer-edit.png)
+![左边是原生透明输出垫棋盘格，右边是把它置入大理石中庭后的结果](/obsidian-assets/qwen-image-21-local/v3-transparent-layer-edit.webp)
 
 贴纸好抠，**人不好抠**，难点在发丝和半透明织物。左边是直出 RGBA 垫上棋盘格：alpha ≤ 31 的透明区占 76.5%，主体（alpha ≥ 224）占 23.1%，中间过渡带只有 0.4%。过渡带这么窄，说明它给的是一张干脆的蒙版，不是糊成一片的软边。
 
@@ -213,11 +213,11 @@ legacy_paths: []
 
 ### 人像保真：耳坠是最好的证人
 
-![原图 / 只换礼服 / 只换场景，全幅对照](/obsidian-assets/qwen-image-21-local/v3-local-edit-compare.png)
+![原图 / 只换礼服 / 只换场景，全幅对照](/obsidian-assets/qwen-image-21-local/v3-local-edit-compare.webp)
 
 两条指令分别是「只把香槟丝绸换成绯红丝绒，其余不动」和「只把棚拍换成蓝调城市天台」。全幅看，改的地方确实改了；要看没改的地方，得放大到脸：
 
-![原图 / 只换礼服 / 只换场景，脸部放大对照](/obsidian-assets/qwen-image-21-local/v3-face-identity.png)
+![原图 / 只换礼服 / 只换场景，脸部放大对照](/obsidian-assets/qwen-image-21-local/v3-face-identity.webp)
 
 放大到脸看：五官结构、发髻、碎发走向都对得上。**最能说明问题的是那副钻石耳坠——三张里是同一副，连坠子的分叉都没变。**这种小面积高频细节最容易在重绘里丢掉，它没丢。
 
@@ -225,7 +225,7 @@ legacy_paths: []
 
 这一条我差点写错。
 
-![参考原瓶 / 首轮合成 / 要求放大并锁定特征后的重试](/obsidian-assets/qwen-image-21-local/v3-product-fidelity.png)
+![参考原瓶 / 首轮合成 / 要求放大并锁定特征后的重试](/obsidian-assets/qwen-image-21-local/v3-product-fidelity.webp)
 
 参考瓶的辨识特征有两个：**玫瑰金颈环**和**大六角水晶盖**。第一次我让模特把瓶子拿在肩侧，出来的瓶子小了一圈——颈环没了，盖子变成银白小盖，还凭空多了张标签，两个特征全丢。只看这一次，结论就是「人像保真成立，商品保真不成立」。
 
@@ -236,7 +236,7 @@ legacy_paths: []
 
 ### 字雅人美：三种版式，中文一个字没崩
 
-![中文海报 / 杂志封面 / 中英混排产品广告](/obsidian-assets/qwen-image-21-local/v3-typography.png)
+![中文海报 / 杂志封面 / 中英混排产品广告](/obsidian-assets/qwen-image-21-local/v3-typography.webp)
 
 原文只验过一块牌匾四个字。这次换三种真实版式：海报大标题「东方美学」配副标「光影之间」，杂志刊名「时尚」配封面线「九月刊 · 光与影」，横版产品广告「肌 · 光」配英文副行「RADIANCE SERUM」。**十九个汉字全部正确**，字距、衬线粗细、中英混排的基线对齐都是能直接拿去用的水平——最后那张它甚至自己在中英文之间补了一条分隔细线。
 

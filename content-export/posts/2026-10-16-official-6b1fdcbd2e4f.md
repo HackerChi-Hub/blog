@@ -31,7 +31,7 @@ cover_pipeline: "programmatic-wordmark-v1"
 
 名称中的 30B 对应模型页面列出的参数规模，实际处理一次输入时约激活 3B 参数。它更像一座有很多货架、每次只调动相关区域的仓库；这能说明模型采用稀疏激活思路，但不能直接推出某台电脑的速度、内存占用或可运行性。
 
-![官方模型介绍](/obsidian-assets/2026-10-16-official-6b1fdcbd2e4f/source-evidence-1-9ff975e4.png)
+![官方模型介绍](/obsidian-assets/2026-10-16-official-6b1fdcbd2e4f/source-evidence-1-9ff975e4.webp)
 
 ## 官方成绩能说明什么
 
@@ -47,7 +47,7 @@ cover_pipeline: "programmatic-wordmark-v1"
 
 这些数字支持一个有限结论：在官方固定条件与抽样矩阵中，Hy-Memory-30B-A3B 的综合成绩为 55.49。它们不是独立复测，也不能证明换一套提示词、检索器、回答模型或真实用户数据后仍有相同结果。
 
-![官方评测条件](/obsidian-assets/2026-10-16-official-6b1fdcbd2e4f/source-evidence-2-f852ef54.png)
+![官方评测条件](/obsidian-assets/2026-10-16-official-6b1fdcbd2e4f/source-evidence-2-f852ef54.webp)
 
 ## 更值得看的，是它怎样学习更新记忆
 
@@ -68,7 +68,7 @@ cover_pipeline: "programmatic-wordmark-v1"
 > [!warning]
 > 权重可下载只解决了“文件能不能拿到”。许可证是否满足具体用途、运行时是否兼容、硬件是否装得下、真实任务能否稳定工作，仍要分别核实；官方资料没有给出普通消费级设备的内存、速度或成本结论。
 
-![托管服务状态](/obsidian-assets/2026-10-16-official-6b1fdcbd2e4f/source-evidence-4-39e8a1fd.png)
+![托管服务状态](/obsidian-assets/2026-10-16-official-6b1fdcbd2e4f/source-evidence-4-39e8a1fd.webp)
 
 ## 真正准备使用时，按一条完整链路验收
 

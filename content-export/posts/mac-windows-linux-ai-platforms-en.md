@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: mac-windows-linux-ai-platforms
 translation_source: machine
-source_sha256: da4eb2b032f346b2
+source_sha256: 509331502a26684f
 date: 2026-09-28
 updated: 2026-11-13
 summary: "For AI computers, Mac should buy shared memory and low maintenance, Windows should be compatible with graphics card options, Linux should be the production stack; After adding the official spot price on September 28, the answer becomes more specific."
@@ -104,7 +104,7 @@ Yes, and first, we need to fix the comparison criteria. Below is the tax-include
 
 [Apple Chinese mainland purchase page](https://www.apple.com.cn/shop/buy-mac/mac-mini)|[HP China official store in-stock page](https://www.hpstore.cn/omen-16l-gaming-desktop-tg03-120bcn-pc-d53w6pa.html)
 
-![September 28, 2026 10,000-yuan AI hardware spot configuration comparison](https://hyphentech.top/obsidian-assets/mac-windows-linux-ai-platforms/image-hardware-price-snapshot-b2c0c06ea7.png)
+![September 28, 2026 10,000-yuan AI hardware spot configuration comparison](https://hyphentech.top/obsidian-assets/mac-windows-linux-ai-platforms/image-hardware-price-snapshot-b2c0c06ea7.webp)
 
 The most interesting thing about this table isn't who is cheaper, but that around the 9299 yuan price range, two completely different resource allocations emerge: Windows systems spend money on scalable PCs, 1TB storage, and CUDA inputs; For another 700 yuan, Macs shift their focus to the 32GB shared memory pool. The former makes it easier to integrate with existing NVIDIA tools, while the latter allows quantization models larger than 8GB to enter accelerated memory. However, the bandwidth, usage patterns, and software backend of unified memory and discrete video memory are not the same, so you can't decide winners by GB alone.
 

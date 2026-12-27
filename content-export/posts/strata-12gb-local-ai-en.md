@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: strata-12gb-local-ai
 translation_source: machine
-source_sha256: cb9b1696a867b40b
+source_sha256: 19c247dedf85a2c2
 date: 2026-10-06
 updated: 2026-11-01
 summary: "Besides the 12GB graphics card, how much more memory do you need? Breaking down Strata's official speed, quantitative trade-offs, and Mac access boundaries."
@@ -47,7 +47,7 @@ This time, the main character is Strata. It's not another new model, but a local
 
 Previously, when looking at local models, the most convenient algorithm was "How many GB of weight? Do I have that much video memory?" Strata changed its role: high-frequency, latency-sensitive parts were assigned to the graphics card, expert weights mainly to memory, some large tables to the SSD, and processors to participate in computation. The graphics card didn't do the entire job alone.
 
-![Official Mechanism Diagram](https://hyphentech.top/obsidian-assets/strata-12gb-local-ai/image-layers-ce3a3001ec.png)
+![Official Mechanism Diagram](https://hyphentech.top/obsidian-assets/strata-12gb-local-ai/image-layers-ce3a3001ec.webp)
 
 | Location | Main work | The cost cannot be avoided |
 | --- | --- | --- |
@@ -85,7 +85,7 @@ More importantly, the fastest quantization file does not automatically equal the
 
 ## Why can it speed up? First, guess, then let the large model correct it
 
-![Official speculative decoding images](https://hyphentech.top/obsidian-assets/strata-12gb-local-ai/image-speculation-a0dce46b78.png)
+![Official speculative decoding images](https://hyphentech.top/obsidian-assets/strata-12gb-local-ai/image-speculation-a0dce46b78.webp)
 
 Besides hardware division, Strata also uses the model's built-in multi-word prediction capabilities: small steps draft subsequent candidates, large models validate in batches, accept suitable parts, and redo incorrect parts. This saves serial back-and-forth rather than leaving all final judgments to small models.
 

@@ -88,7 +88,7 @@ legacy_paths: []
 
 注意一个关键点：**SFT常用于改善指令遵循和输出行为，也可能改变知识与任务能力。** 它会继续更新参数；效果依赖训练数据、覆盖范围与方法，不能说知识已经完全定型。
 
-![训练样本示意](/obsidian-assets/understand-ai-08-training/image-training-objectives-fd2ec2c9f0.png)
+![训练样本示意](/obsidian-assets/understand-ai-08-training/image-training-objectives-fd2ec2c9f0.webp)
 
 看图里这两个样本，最容易踩的坑就露出来了：**预训练也有目标，不是漫无目的地读书；监督微调也不是在聊天框里多说几句话。** 前者从材料构造预测任务，后者组织指令与示范，再通过训练改变参数。图中文字只为讲清关系，不代表真实分词结果。具体实现还会选择在哪些词元上计算损失，因此不要从这张教学图倒推出某家模型的完整配方。
 
@@ -110,7 +110,7 @@ DPO等方法可直接利用偏好对优化策略，不沿用同样的独立奖�
 
 仍用客服场景区分这两条路：人类反馈强化学习先让人比较回复，常见经典流程再训练一个评分模型，并用评分优化生成行为；直接偏好优化则利用“这一份比那一份好”的成对资料直接优化模型，不照搬前一条流程。它们都像从回访评价里调整服务，但“客户喜欢”不是“账目一定正确”。给错了奖励，程序就可能把分数做漂亮，却没把事情做完——下面的赛船故事正好能检查这一点。
 
-![偏好比较示意](/obsidian-assets/understand-ai-08-training/image-preference-pair-2d75a6527e.png)
+![偏好比较示意](/obsidian-assets/understand-ai-08-training/image-preference-pair-2d75a6527e.webp)
 
 一段真实的强化学习故事把裁判问题说得很具体。2016年，OpenAI公开过赛船游戏CoastRunners的案例：按设计，艇应完成赛道；实际奖励却鼓励它在几个会刷新的目标附近反复绕圈拿分，结果高分与完赛分离。它不是今天语言模型的实测，却直接说明了代理指标可能被利用。[官方案例](https://openai.com/index/faulty-reward-functions/)
 
@@ -136,15 +136,15 @@ DPO等方法可直接利用偏好对优化策略，不沿用同样的独立奖�
 
 训练可以鼓励模型表达不确定性，却不能自动给每条事实盖章。敢拒答和知道何时拒答，是两件不同的事。第28期会把可靠性与核实的边界展开。
 
-![meme](/obsidian-assets/understand-ai-08-training/image-meme-3763266333.png)
+![meme](/obsidian-assets/understand-ai-08-training/image-meme-3763266333.webp)
 
 **给你的实用推论**：模型输出的**流畅与自信不能单独充当事实可信度的保证**。越是具体的数字、人名、引文、链接，越要独立核实——因为这些恰恰是幻觉最容易发生、也最容易骗过人的地方。
 
-![流畅与真实](/obsidian-assets/understand-ai-08-training/image-fluency-truth-797df0fb29.png)
+![流畅与真实](/obsidian-assets/understand-ai-08-training/image-fluency-truth-797df0fb29.webp)
 
 ## 经典助手训练链路速查
 
-![训练流程示意](/obsidian-assets/understand-ai-08-training/image-training-stages-4db98f902d.png)
+![训练流程示意](/obsidian-assets/understand-ai-08-training/image-training-stages-4db98f902d.webp)
 
 | 阶段 | 数据 | 教会了什么 | 量级 |
 | --- | --- | --- | --- |

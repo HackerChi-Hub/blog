@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: localbrain-security-architecture
 translation_source: machine
-source_sha256: 8e3d7fa172d7fa64
+source_sha256: 46fca5a45a64f35e
 date: 2026-10-21
 updated: 2026-11-01
 summary: "Permission in the program, investigation in the model: the local large model independently completes authorization security checks in 10 minutes and 2 seconds, with 25 rounds and 32 tool calls uncovering real overreach vulnerabilities, then fixing and retesting the loop. How is it implemented, what role does the model have, and where the boundaries of destructive power lie? This article explains everything clearly."
@@ -39,7 +39,7 @@ For example: if you hire a temporary worker to inspect the warehouse, you wouldn
 
 In the architecture diagram, this is six layers:
 
-![Complete cybersecurity functional architecture](https://hyphentech.top/obsidian-assets/localbrain-security-architecture/image-arch-overview-0043744a00.png)
+![Complete cybersecurity functional architecture](https://hyphentech.top/obsidian-assets/localbrain-security-architecture/image-arch-overview-0043744a00.webp)
 
 Looking from bottom to top:
 
@@ -52,7 +52,7 @@ Looking from bottom to top:
 
 There are two more annotations below the diagram, which I believe are the soul of the entire design:
 
-![Two Key Annotations](https://hyphentech.top/obsidian-assets/localbrain-security-architecture/image-arch-notes-e55a5fc3b5.png)
+![Two Key Annotations](https://hyphentech.top/obsidian-assets/localbrain-security-architecture/image-arch-notes-e55a5fc3b5.webp)
 
 The first rule is the fail-closed open gate: only if all three conditions are met—valid authorization, online isolation, and tool image in place—can the function be used; missing any one means the entire function is disabled. It's better not to use security features at all than to run them half-dead. The second rule is the main topic of the next section.
 
@@ -70,11 +70,11 @@ If it's a shell, the explanatory text shouldn't have such a difference. The real
 
 **Things the model cannot get**: Authorization itself (user issued, memory saved, exit void), network exit (program locked, no path inside the container), real target address (both model and sandbox only see proxies), bypass confirmation (approval pop-up is natively popped up by the system, triggered by the program, does not go through the model).
 
-![Approval Popup](https://hyphentech.top/obsidian-assets/localbrain-security-architecture/image-approval-first-4042bcfac1.png)
+![Approval Popup](https://hyphentech.top/obsidian-assets/localbrain-security-architecture/image-approval-first-4042bcfac1.webp)
 
 This was the first approval box popped up during the store visit. Note that it was very clear: authorization number, script language, intent was recon, and the sentence "Scripts can only reach the authorized port via a proxy, not public networks or unauthorized targets; Destructive operations have been denied." This sentence is not a textbook to comfort users, but a fact about the isolation layer—even if the model writes a script that wants to connect elsewhere, it cannot physically reach it.
 
-![Range Confirmation Pop-up](https://hyphentech.top/obsidian-assets/localbrain-security-architecture/image-confirm-scope-dea222c677.png)
+![Range Confirmation Pop-up](https://hyphentech.top/obsidian-assets/localbrain-security-architecture/image-confirm-scope-dea222c677.webp)
 
 When joining the authorization list, users must check "I confirm I have the right to inspect this target." No one can check this box for you.
 
@@ -106,7 +106,7 @@ If modelProofMatches is true, it means the model's evidence matches the third-pa
 
 The exported report directory consists of 12 files: report.md, report.json, the original output of each tool, the JSONL for auditing, plus a manifest, and SHA-256 is calculated for each file. I checked it byte by byte and found it matches exactly with the originals on disk. This means the report is archivable and verifiable, not a screenshot of chat records.
 
-![Vulnerability Database and Tool Status](https://hyphentech.top/obsidian-assets/localbrain-security-architecture/image-db-receipt-a2cbf1db1f.png)
+![Vulnerability Database and Tool Status](https://hyphentech.top/obsidian-assets/localbrain-security-architecture/image-db-receipt-a2cbf1db1f.webp)
 
 The vulnerability and component libraries used for inspection are also locally offline: the vulnerability database is 1.53 GiB, the Java index database is 1.45 GiB, with preparation time and validity period clearly specified. The entire inspection process does not require sending any target information to the cloud.
 

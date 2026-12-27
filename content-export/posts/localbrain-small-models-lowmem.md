@@ -40,7 +40,7 @@ legacy_paths: []
 
 缓存的差距比想象中大。同样 32K 上下文，Ling-3.0-tiny 只要 0.25 GB，Granite 4.2 8B 要 5.37 GB，差了 21 倍。**原因不在参数量，在注意力结构**。Granite 和 Qwen3-8B 每一层都存完整缓存；Qwen3.5-9B 的 32 层里有 24 层是线性注意力，只有 8 层要存。Gemma 4 12B 有 40 层只看最近 1024 个 token。
 
-![11 个模型从 8K 到 32K 上下文的估算内存：线段越长，缓存涨得越多；Ling-3.0-tiny 几乎不动，Granite 4.2 8B 涨得最多](/obsidian-assets/localbrain-small-models-lowmem/image-memory-dumbbell-49f63daff4.png)
+![11 个模型从 8K 到 32K 上下文的估算内存：线段越长，缓存涨得越多；Ling-3.0-tiny 几乎不动，Granite 4.2 8B 涨得最多](/obsidian-assets/localbrain-small-models-lowmem/image-memory-dumbbell-49f63daff4.webp)
 
 最直观的是新旧两代 Qwen。Qwen3.5-9B 参数更多，32K 下只占 7.08 GB；2025 年的 Qwen3-8B 要 10.12 GB。**差出来的 3.04 GB 几乎全在缓存上**：1.13 GB 对 4.83 GB。
 
@@ -93,7 +93,7 @@ Bonsai 27B 是 PrismML 把 Qwen3.6-27B 压到 1-bit 的版本，文件 3.80 GB�
 
 顺手测了件跟自己有关的事。我本机的看图工具一直用 Qwen3-VL-30B-A3B 8bit，Qwen 官方表里 Qwen3.5-9B 读图各项都比它高，比如 OCRBench 89.2 对 83.9。官方表我不想直接信，就按这个工具真实的调用方式出了 6 道题：中文软件界面、英文表格、柱状图带图注、架构图、中文实验对比图、英文文档页。标准答案我自己对着图定，一共 71 个事实点。
 
-![6 道题一共 71 个事实点：Qwen3.5-9B 4bit 全对，Qwen3-VL-30B-A3B 丢了 3 个；耗时约一半，内存约四分之一](/obsidian-assets/localbrain-small-models-lowmem/image-vision-compare-f41645ef1e.png)
+![6 道题一共 71 个事实点：Qwen3.5-9B 4bit 全对，Qwen3-VL-30B-A3B 丢了 3 个；耗时约一半，内存约四分之一](/obsidian-assets/localbrain-small-models-lowmem/image-vision-compare-f41645ef1e.webp)
 
 **9B 拿了 71 分，30B 是 68 分**，丢的 3 分都在柱状图的图注上：把 NVFP4 说成 int4，又把图注里 int4 的 1851 / 134 读成了柱子上的 1810 / 112。9B 也不是没毛病，它自己补了一句错误换算，把 40 Hz 说成每 40 毫秒一个 token，实际是 25 毫秒。耗时 74.9 秒对 152.2 秒，服务进程内存峰值 9.2 GB 对 36.5 GB。
 
@@ -125,7 +125,7 @@ Bonsai 27B 是 PrismML 把 Qwen3.6-27B 压到 1-bit 的版本，文件 3.80 GB�
 
 发现页多了一个「2026-09-13 加入 LocalBrain」分组，收了上面测过的 9 个，Ling-3.0-tiny 和 Qwen3-8B 之前就在目录里。每张卡片的技术说明直接写了这次的实测内存，比如 MiniCPM5 2B 在 8K 上下文下合计约 1.98 GB。
 
-![发现页新分组，按 8GB Mac 的硬件参数显示：卡片的技术说明里写着实测内存，MiniCPM5 2B 默认选 8bit，Qwen3.5 4B 默认选纯文本档](/obsidian-assets/localbrain-small-models-lowmem/image-discover-mac8-ced5eb5b34.png)
+![发现页新分组，按 8GB Mac 的硬件参数显示：卡片的技术说明里写着实测内存，MiniCPM5 2B 默认选 8bit，Qwen3.5 4B 默认选纯文本档](/obsidian-assets/localbrain-small-models-lowmem/image-discover-mac8-ced5eb5b34.webp)
 
 三处细节是边测边定下来的：
 

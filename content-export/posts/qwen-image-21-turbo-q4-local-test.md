@@ -58,9 +58,9 @@ Q4可以理解为把权重里的数字记得更精简：像一份记账表减少
 
 海报任务要求上方准确写“本地模型写论文”，下方准确写“方寸智匣”，只出现这两行文字。先看现有方案，再看 Turbo 的完整原图。
 
-![评测实图｜现有质量档](/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-baseline-chinese-ff81a52f32.png)
+![评测实图｜现有质量档](/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-baseline-chinese-ff81a52f32.webp)
 
-![评测实图｜普通 Turbo Q4](/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-turbo-chinese-8f7079202d.png)
+![评测实图｜普通 Turbo Q4](/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-turbo-chinese-8f7079202d.webp)
 
 两张图的指定文字都完整、没有裁字。使用本机文字识别复核，两套方案的这两行均逐字匹配。这说明本轮大字号中文标题可以直接读，也能作为后续封面或海报初稿。
 
@@ -76,11 +76,11 @@ Q4可以理解为把权重里的数字记得更精简：像一份记账表减少
 
 这里要做的是把背景改成明亮科技工作台，同时保留脸型、五官、短发、无框透明眼镜、表情、头部朝向、完整头颈和黑色上衣。下面是输入参考，以及两套方案各自的完整输出。
 
-![作者形象参考｜生成素材](/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-reference-654e9f00cf.png)
+![作者形象参考｜生成素材](/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-reference-654e9f00cf.webp)
 
-![评测实图｜现有质量档](/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-baseline-person-5a3a14eec4.png)
+![评测实图｜现有质量档](/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-baseline-person-5a3a14eec4.webp)
 
-![评测实图｜普通 Turbo Q4](/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-turbo-person-7ef4c14662.png)
+![评测实图｜普通 Turbo Q4](/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-turbo-person-7ef4c14662.webp)
 
 两张输出都保留了眼镜、短发、张嘴惊喜的表情和完整头颈，背景也都出现了工作台、电脑和小型主机。用眼睛对照，现有质量档的皮肤更平滑，人物略显年轻；Turbo 这一张保留了更多接近参考图的肤质和年龄感。对需要反复尝试背景的作者形象图，这个结果有实用价值：等待减少了，主要身份特征也没有随之明显丢失。
 
@@ -104,11 +104,11 @@ Q4可以理解为把权重里的数字记得更精简：像一份记账表减少
 
 我把这套接入编译成方寸智匣本机候选版。发现页能搜索到普通 Turbo Q4，模型被正确识别为图像类型，启动后进入“对话 → 工具 → 生图”，选择 Turbo，不启动语言模型也能直接生成图片。额外使用“红色陶瓷茶杯放在木桌上”的提示词，界面给出生成完成提示，实际文件也确实保存并能打开。下面保留软件入口和这张独立结果。
 
-![自制程序｜普通 Turbo 图像入口](/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-native-ui-4a79cd703e.png)
+![自制程序｜普通 Turbo 图像入口](/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-native-ui-4a79cd703e.webp)
 
 ![自制程序｜真实生成完成提示](/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-native-complete-20f2319cf4.png)
 
-![评测实图｜软件入口生成结果](/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-native-cup-de8a533779.png)
+![评测实图｜软件入口生成结果](/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-native-cup-de8a533779.webp)
 
 界面复核时，还发现旧模型的两条说明会显示在新模型下面：一次局部编辑的逐像素保留记录，以及透明背景的历史数字。这两条已改成依所选模型核对结果的提示。它们属于程序说明问题，不该变成 Turbo 的能力承诺；透明背景也没有纳入本轮专项测试。
 
@@ -129,21 +129,21 @@ Q4可以理解为把权重里的数字记得更精简：像一份记账表减少
 
 > 包含实际生成和文件保存；后端准备等待另记。每项一张，未测连续批量平均值。
 
-![评测实图｜成年美女与柯基玩球](/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-beauty-corgi-37ba40eec0.png)
+![评测实图｜成年美女与柯基玩球](/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-beauty-corgi-37ba40eec0.webp)
 
-![评测实图｜成年美女与幼猫玩羽毛](/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-beauty-kitten-5468fb2407.png)
+![评测实图｜成年美女与幼猫玩羽毛](/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-beauty-kitten-5468fb2407.webp)
 
-![评测实图｜三只萨摩耶玩球](/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-animal-puppies-28f716afb7.png)
+![评测实图｜三只萨摩耶玩球](/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-animal-puppies-28f716afb7.webp)
 
-![评测实图｜两只小猫看羽毛](/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-animal-kitten-4f1218bb25.png)
+![评测实图｜两只小猫看羽毛](/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-animal-kitten-4f1218bb25.webp)
 
 人物、毛发和柔和的室内光线比较自然。柯基互动、三只萨摩耶和两只小猫都能辨认各自轮廓，数量符合要求。美女与幼猫这张值得单独看：本轮希望小猫“跳扑羽毛”，输出却更接近站立抬爪看羽毛。画面可爱并不意味着每个动作要求都完成，成品选择仍要按用途检查。
 
 新华社10月6日的报道说明，“闪身步”来自安徽花鼓灯，“狗熊哆嗦毛”来自山东鼓子秧歌。近期重新走红的是旧舞蹈教学片段。这里借用错步闪身、提肩颤动的视觉趣味，让橘猫与棕熊做创意姿态；静态图无法证明完整舞步准确，也不作为教学示范。
 
-![评测实图｜橘猫演绎闪身步创意姿态](/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-meme-flash-step-7caff6f321.png)
+![评测实图｜橘猫演绎闪身步创意姿态](/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-meme-flash-step-7caff6f321.webp)
 
-![评测实图｜棕熊演绎狗熊哆嗦毛创意姿态](/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-meme-bear-shiver-9406171104.png)
+![评测实图｜棕熊演绎狗熊哆嗦毛创意姿态](/obsidian-assets/qwen-image-21-turbo-q4-local-test/image-meme-bear-shiver-9406171104.webp)
 
 这两张的文字结果不一样：橘猫图完全漏掉要求的“闪身步”标题；棕熊图的“狗熊哆嗦毛”五字经本机文字识别核对正确。棕熊姿态更接近沉肩站立，静态画面看不出连续颤动。原图全部展示，没有修字或换成别的模型图片。因此前面两行大字写对，只能代表那一项样例，不能推出所有中文提示都可靠。
 

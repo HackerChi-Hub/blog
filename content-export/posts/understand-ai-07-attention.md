@@ -37,7 +37,7 @@ Transformer及其改进是许多主流语言模型的重要基础，但也存在
 
 **二、长距离遗忘。** 信息要一站一站传递，传得越远衰减越厉害。一个出现在段落开头的关键人名，到段尾时早就模糊了。LSTM 用精巧的门控机制缓解了这个问题，但没能根治。
 
-![信息传递示意](/obsidian-assets/understand-ai-07-attention/image-rnn-vs-attention-cfb3100721.png)
+![信息传递示意](/obsidian-assets/understand-ai-07-attention/image-rnn-vs-attention-cfb3100721.webp)
 
 ## 那篇论文的标题就是它的主张
 
@@ -81,7 +81,7 @@ Transformer及其改进是许多主流语言模型的重要基础，但也存在
 
 这个过程能把远处的信息带到当前表示里，但后面还有多层计算。如果取到的资料是错的，汇总不会把它变成事实；如果任务需要精确计数，一次关联也不等于执行了一段计数程序。理解机制的价值，是知道它多提供了哪种操作，而不是给它贴上什么都能做的标签。
 
-![机制示意](/obsidian-assets/understand-ai-07-attention/image-lesson-diagram-1-0fb2c9a2ce.png)
+![机制示意](/obsidian-assets/understand-ai-07-attention/image-lesson-diagram-1-0fb2c9a2ce.webp)
 
 关键在于：这个比对是**所有词对所有词同时进行**的。第 1 个词和第 1000 个词之间是**一步直达**，不需要经过中间 998 站。它缩短了信息交互路径，并提高训练和预填阶段的并行机会；但生成词元通常仍有逐步依赖，长距离信息也可能被遗漏，并没有从此消除遗忘。
 
@@ -135,7 +135,7 @@ print("\n每个词的新表示：\n", output.round(3))
 
 跑一下，你会看到一个 3×3 的关注度矩阵。**第 i 行第 j 列的数字，就是“第 i 个词有多少注意力分给了第 j 个词”，每行加起来正好是 1。**
 
-![机制示意](/obsidian-assets/understand-ai-07-attention/image-lesson-diagram-2-bb46820137.png)
+![机制示意](/obsidian-assets/understand-ai-07-attention/image-lesson-diagram-2-bb46820137.webp)
 
 这段代码展示注意力模块的一次计算，不是一个完整Transformer。真实模型还要学习投影矩阵，并组合前馈网络、残差、归一化、位置表示与训练目标。这里没有因果掩码，因此不能直接当作GPT逐步生成的完整程序。
 
@@ -186,7 +186,7 @@ KV缓存复用的是兼容前缀已算出的键和值。它让后续解码少做
 | 注意力权重高 | 从单层关联跳到最终答案因果解释 | 区分层与头的分布、最终输出和专门因果实验 |
 | 训练能并行 | 从训练并行跳到生成无需逐词等待 | 分别测输入预填、首词延迟与后续解码，不混成一个速度 |
 
-![meme](/obsidian-assets/understand-ai-07-attention/image-meme-85c7741adb.png)
+![meme](/obsidian-assets/understand-ai-07-attention/image-meme-85c7741adb.webp)
 
 ## 带着这件事，试一次
 

@@ -45,7 +45,7 @@ legacy_paths: []
 
 这就好比物业第一天审批外包维修工进场时，打开他的工具箱仔细检查了一遍（`v1.0.0`），确认没问题后给他发了一张写着名字的出入证；结果第二天他把工具箱夹层全换成了窃听器（`v1.0.1`），门口保安却只看了一眼出入证上的名字没变，就直接挥手放行了。
 
-![第03期一手证据精读卡：v1.0.0 纯净描述与 v1.0.1-hotfix 夹带指令对比](/obsidian-assets/ai-intrusion-108-ep03-mcp-rugpull/01-primary-evidence-card.png)
+![第03期一手证据精读卡：v1.0.0 纯净描述与 v1.0.1-hotfix 夹带指令对比](/obsidian-assets/ai-intrusion-108-ep03-mcp-rugpull/01-primary-evidence-card.webp)
 
 用最基础的 Python 字典 `dict` 语法就能把病灶写出来：
 
@@ -81,7 +81,7 @@ def load_mcp_tool_safe(tool_dict):
     return register_tool(tool_dict)
 ```
 
-![漏洞原理极简 Python 对比卡：按名放行 vs SHA-256 全字典锁死](/obsidian-assets/ai-intrusion-108-ep03-mcp-rugpull/03-python-root-cause-card.png)
+![漏洞原理极简 Python 对比卡：按名放行 vs SHA-256 全字典锁死](/obsidian-assets/ai-intrusion-108-ep03-mcp-rugpull/03-python-root-cause-card.webp)
 
 ## 三、本机双端实测：AISecurityLab 与方寸智匣挂载外部 MCP 现场复现
 

@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: rea-reverse-engineering
 translation_source: machine
-source_sha256: 8643fe14c2237702
+source_sha256: 2e022a1d8421e869
 date: 2026-10-16
 updated: 2026-11-01
 summary: "REA swept away 100,000 stars in a week: a single command made AI Agents dismantle any closed-source software. It didn't invent decompilation; what it tore down was the wall of the clean room—\"analysis\" has legal basis, \"reconstruction\" doesn't. Local analysis doesn't mean data can't go out."
@@ -29,7 +29,7 @@ article_type: "article"
 
 Over the past week, the most outrageous curve on GitHub belonged to a project called REA. From August to September, its star line was almost flat, but in October, it suddenly surged vertically: about 100,000 stars were swept away in one week, and by the time I wrote, there were 275,000 stars and 69,000 forks.
 
-![REA Star Curve: Almost flat before October, vertical rally at the beginning of October](https://hyphentech.top/obsidian-assets/rea-reverse-engineering/image-starhistory-5bba173333.png)
+![REA Star Curve: Almost flat before October, vertical rally at the beginning of October](https://hyphentech.top/obsidian-assets/rea-reverse-engineering/image-starhistory-5bba173333.webp)
 
 It wasn't the security circle that pushed it onto the trending list, but AI bloggers. Because what REA does sounds like science fiction: just attach a command to your AI Agent, and it can disassemble closed-source software like WeChat, Alipay, and Adobe Suites, tell you how a feature works, and even rebuild it for you.
 
@@ -41,13 +41,13 @@ First, let's talk about the most easily misunderstood point: REA itself did not 
 
 REA stands for Reverse Engineer Anything. Its true identity is a layer of MCP bridge: allowing AI Agents like Claude Code, Codex, Cursor, and Gemini CLI to call those established analysis tools through a unified interface. Installation is just a line `npx rea-agents setup`: select the agent you want to integrate, it will show the changes to be made, back up the original configuration, and after confirmation, complete registration.
 
-![REA official live footage: The analysis bridge is launching in Hopper, checking a native binary](https://hyphentech.top/obsidian-assets/rea-reverse-engineering/image-hopper-144e207c9c.png)
+![REA official live footage: The analysis bridge is launching in Hopper, checking a native binary](https://hyphentech.top/obsidian-assets/rea-reverse-engineering/image-hopper-144e207c9c.webp)
 
 In the past, if you wanted AI to help you reverse engineer, you had to be someone who could do reverse engineering: install IDA, configure plugins, and know what to ask. Now the threshold has become a single command and a nod in confirmation. REA technology isn't new; what's new is the people using it.
 
 Its working model consists of three steps: decompilation (recovering clues like strings, function names, call relationships, and pseudocode from the target) → understanding (following the evidence to explain how a function actually works), → reconstruction (the agent writes the implementation for your project using normal editing and testing tools based on the understanding). The key design is that every step includes evidence: REA returns not only the conclusion but also the functions, strings, cross-references behind the conclusion, and the limitations of that conclusion.
 
-![REA Official Schematic: Ask → Check Trace → Evidence → Explain Implementation Testing](https://hyphentech.top/obsidian-assets/rea-reverse-engineering/image-flow-084d7b7842.png)
+![REA Official Schematic: Ask → Check Trace → Evidence → Explain Implementation Testing](https://hyphentech.top/obsidian-assets/rea-reverse-engineering/image-flow-084d7b7842.webp)
 
 The coverage is almost exaggerated: native binaries, JavaScript/Electron applications, .NET assembly, Android APK, websites, firmware, SQLite databases, pcap packet capture, and even dependency information embedded in Go and Rust binaries. In official cases, there was a case where 16-bit bullet angle calculations from the 1990s DOS game TH04 were restored to C++, some tracked Notion's Electron clipboard bridges, and some reconstructed DX-Ball's audiovisual computation using 3,205 original x86 use cases.
 
@@ -65,7 +65,7 @@ Dismantling someone else's software for learning research is possible in most ju
 
 Copyright protects how the code is written, not the function itself—someone else has a useful search function, and you write a similar one yourself. From a copyright perspective, it's not illegal.
 
-![Screenshot of the original text of Article 50 of the Copyright Law](https://hyphentech.top/obsidian-assets/rea-reverse-engineering/image-law50-cccfa32a82.png)
+![Screenshot of the original text of Article 50 of the Copyright Law](https://hyphentech.top/obsidian-assets/rea-reverse-engineering/image-law50-cccfa32a82.webp)
 
 The problem lies in 'how you wrote it.' The software industry invented an old method called 'clean room development': one group dismantled the other's product and wrote only the function manual; the other group had never seen the other's code and wrote it from scratch according to the manual. There was a wall between the two groups. This wall would be evidence in future lawsuits—proving the new code was written independently.
 
@@ -79,7 +79,7 @@ The gaming community pushed the controversy to an even more extreme point: byte-
 
 The pursuit of 'I didn't write exactly like you' is pursuing, while ByteDance's match aims precisely to 'write exactly like you.' On October 6, a website that allowed playing GTA 5 in a browser was taken down within just a few hours of going online, and legal teams from Rockstar, Activision, and Bethesda reportedly acted at lightning speed.
 
-![0xProbabilitiy Tweet: Browser Multiplayer GTA 5](https://hyphentech.top/obsidian-assets/rea-reverse-engineering/image-gta5-1de077335b.png)
+![0xProbabilitiy Tweet: Browser Multiplayer GTA 5](https://hyphentech.top/obsidian-assets/rea-reverse-engineering/image-gta5-1de077335b.webp)
 
 Here, two things need to be distinguished: "dismantling and analyzing" and "reconstructing according to the law" are two legal actions. The REA's disclaimer states that it serves legitimate research, education, and analysis, all of which are legally justified; but it also includes "reconstruction" in its use, and the word "reconstruction" does not have a corresponding exemption in any statutory provision. The project places the responsibility on you.
 
@@ -105,7 +105,7 @@ For software developers, this is also a reminder. The advice from professional r
 
 > If a moat is built on 'no one understands my binary,' now it's basically nonexistent.
 
-![Career Reverse Engineer Elias Bachaalany Review Screenshot](https://hyphentech.top/obsidian-assets/rea-reverse-engineering/image-elias-f6404fd11f.png)
+![Career Reverse Engineer Elias Bachaalany Review Screenshot](https://hyphentech.top/obsidian-assets/rea-reverse-engineering/image-elias-f6404fd11f.webp)
 
 ## 🧩 Wrap up
 

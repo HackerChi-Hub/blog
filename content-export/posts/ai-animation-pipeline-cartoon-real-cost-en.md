@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: ai-animation-pipeline-cartoon-real-cost
 translation_source: machine
-source_sha256: 33ed81d76945bf4a
+source_sha256: cf0c58cde9252cfc
 date: 2026-08-21
 updated: 2026-11-13
 summary: "From character assets and storyboard binding to generation, dubbing, and editing, recalculate the cash and time costs of a 4-minute cartoon; It also provides local open-source, free cloud quotas and hybrid routes, including tools, usage, effects, and boundaries."
@@ -48,7 +48,7 @@ Before filming, a film must select casting, set makeup, and scout locations; Gam
 
 The original video actually demonstrates ten actions. After merging them, you can see them as six steps, but it's best not to skip steps when actually starting work:
 
-![AI Animation Assembly Line Map](https://hyphentech.top/obsidian-assets/ai-animation-pipeline-cartoon-real-cost/image-02-8083166584.png)
+![AI Animation Assembly Line Map](https://hyphentech.top/obsidian-assets/ai-animation-pipeline-cartoon-real-cost/image-02-8083166584.webp)
 
 1. Collect artistic references, first deciding on the art style, color palette, and world texture.
 
@@ -149,7 +149,7 @@ From this, we get:
 | High-quality mode: Veo 3.1 silent | $120 | $12 | $1 | About ¥958 |
 | High-quality audio mode: Veo 3.1 with sound | $240 | $12 | $1 | About ¥1822 |
 
-![4-minute AI cartoon cash cost model](https://hyphentech.top/obsidian-assets/ai-animation-pipeline-cartoon-real-cost/image-07-0bb563bd8f.png)
+![4-minute AI cartoon cash cost model](https://hyphentech.top/obsidian-assets/ai-animation-pipeline-cartoon-real-cost/image-07-0bb563bd8f.webp)
 
 Sound is not the main factor. [ElevenLabs official API price list](https://elevenlabs.io/pricing/api)The reference price for Eleven v3 is $0.10 per 1000 characters, about $0.15 per minute for music, and $0.12 per minute for audio. Even with room for rework, it's still a small fraction compared to video.
 

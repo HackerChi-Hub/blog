@@ -28,7 +28,7 @@ legacy_paths: []
 
 这篇文章的完整版同步保存在[黑粉科技官网](https://hyphentech.top/useful-websites-35-work-life/)，网站入口可直接点击，方便随用随查。公众号正文的外部网页跳转受平台限制，若不能直接打开，请复制对应网址到浏览器；也可以收藏黑粉科技官网，随时查阅完整版。
 
-![选用导航](/obsidian-assets/useful-websites-35-work-life/image-guide-map-17d3ae51c4.png)
+![选用导航](/obsidian-assets/useful-websites-35-work-life/image-guide-map-17d3ae51c4.webp)
 
 | 你现在要做什么 | 先看这些 | 最先检查什么 |
 | --- | --- | --- |
@@ -65,7 +65,7 @@ legacy_paths: []
 
 [查看官方说明](https://tools.pdf24.org/en/)。
 
-![PDF工具](/obsidian-assets/useful-websites-35-work-life/image-pdf24-3a122ed57e.png)
+![PDF工具](/obsidian-assets/useful-websites-35-work-life/image-pdf24-3a122ed57e.webp)
 
 ### 10｜Photopea：临时改设计稿，保留图层继续交接
 
@@ -75,7 +75,7 @@ legacy_paths: []
 
 **用前留意：**官网说明常规编辑在本机浏览器运行，文件不需要上传。这个结论不要扩展到你主动使用的云盘、外部插件或在线AI服务。缺字体时版式可能变，导出前核对中文、换行和字体授权；支持PSD也不等于所有复杂特效完全复现。
 
-![图层编辑](/obsidian-assets/useful-websites-35-work-life/image-photopea-e72db0a1ec.png)
+![图层编辑](/obsidian-assets/useful-websites-35-work-life/image-photopea-e72db0a1ec.webp)
 
 ### 12｜Excalidraw：把报销、审批和操作流程讲清
 
@@ -115,7 +115,7 @@ legacy_paths: []
 
 **用前留意：**它会推测被挡住的内容，不能拿来“还原”证据、票据或产品缺陷。也不要用消除功能去掉别人作品的权利标记后冒充自己的；编辑自己的照片仍要检查处理后的真实含义。
 
-![图片消除](/obsidian-assets/useful-websites-35-work-life/image-cleanup-0bbbfb692a.png)
+![图片消除](/obsidian-assets/useful-websites-35-work-life/image-cleanup-0bbbfb692a.webp)
 
 ### 20｜RemovePhotos：快速给商品或人物去背景
 
@@ -135,7 +135,7 @@ legacy_paths: []
 
 [查看官方说明](https://letsenhance.io/pricing)。
 
-![增强额度](/obsidian-assets/useful-websites-35-work-life/image-letsenhance-0fef8c654e.png)
+![增强额度](/obsidian-assets/useful-websites-35-work-life/image-letsenhance-0fef8c654e.webp)
 
 ### 22｜Pixabay：给文章和视频找图片、视频、音乐
 
@@ -157,7 +157,7 @@ legacy_paths: []
 
 [查看官方说明](https://mixkit.co/license/)。
 
-![素材许可](/obsidian-assets/useful-websites-35-work-life/image-mixkit-720ccd8e53.png)
+![素材许可](/obsidian-assets/useful-websites-35-work-life/image-mixkit-720ccd8e53.webp)
 
 ![修图分工](/obsidian-assets/useful-websites-35-work-life/image-guide-image-68b11272a2.png)
 
@@ -183,7 +183,7 @@ legacy_paths: []
 
 [查看官方说明](https://otter.ai/pricing)。
 
-![会议额度](/obsidian-assets/useful-websites-35-work-life/image-otter-e2b9b00111.png)
+![会议额度](/obsidian-assets/useful-websites-35-work-life/image-otter-e2b9b00111.webp)
 
 ### 16｜Descript：通过改转写文字来剪口播
 
@@ -205,7 +205,7 @@ legacy_paths: []
 
 [查看官方说明](https://www.loom.com/pricing)。
 
-![录屏限制](/obsidian-assets/useful-websites-35-work-life/image-loom-2504e71a86.png)
+![录屏限制](/obsidian-assets/useful-websites-35-work-life/image-loom-2504e71a86.webp)
 
 ### 18｜Zapier：连接已有服务，处理简单重复动作
 
@@ -261,7 +261,7 @@ legacy_paths: []
 
 **用前留意：**框架负责帮助思考，不替你提供真实数据。给维度加权时说明依据，换一组合理权重看看结论会不会变；下载模板、邮件订阅和付费产品是不同入口。
 
-![决策框架](/obsidian-assets/useful-websites-35-work-life/image-unttools-b8204c3583.png)
+![决策框架](/obsidian-assets/useful-websites-35-work-life/image-unttools-b8204c3583.webp)
 
 ### 25｜roadmap.sh：知道学一项技能需要哪些前置知识
 
@@ -271,7 +271,7 @@ legacy_paths: []
 
 **用前留意：**路线是社区整理的建议，不是招聘单位统一考纲。地图很大不意味着每项都必须先学；AI、开发和安全方向更新快，具体库与版本仍回官方文档核实，付费学习入口不代表整站所有内容免费。
 
-![学习路线](/obsidian-assets/useful-websites-35-work-life/image-roadmap-c19428f5b3.png)
+![学习路线](/obsidian-assets/useful-websites-35-work-life/image-roadmap-c19428f5b3.webp)
 
 ### 26｜Learn X in Y Minutes：快速比较一门语言的基本写法
 
@@ -305,7 +305,7 @@ legacy_paths: []
 
 **用前留意：**它解释时间表达式，不替你安装任务，也不保证脚本成功。常规cron与某些带秒字段的调度器格式不同；电脑休眠、任务重叠、权限与失败通知，仍由运行环境处理。
 
-![定时表达式](/obsidian-assets/useful-websites-35-work-life/image-cron-042ad1e35a.png)
+![定时表达式](/obsidian-assets/useful-websites-35-work-life/image-cron-042ad1e35a.webp)
 
 ![学习与查证](/obsidian-assets/useful-websites-35-work-life/image-guide-research-6a4304c01d.png)
 
@@ -347,7 +347,7 @@ legacy_paths: []
 
 ![网页截图](/obsidian-assets/useful-websites-35-work-life/image-screenshot-296e1884ac.png)
 
-![资料去向](/obsidian-assets/useful-websites-35-work-life/image-guide-privacy-b72f9d796d.png)
+![资料去向](/obsidian-assets/useful-websites-35-work-life/image-guide-privacy-b72f9d796d.webp)
 
 ## 六、下班后也能用：电台、未来信、菜谱、价格与说明书
 
@@ -369,7 +369,7 @@ legacy_paths: []
 
 **用前留意：**私密与公开匿名要看清，学校或单位邮箱离开后可能失效。图片、视频和附件等增强功能有付费入口；第三方长期投递不能替代你自己的备份，更不要寄密码和重要身份信息。
 
-![未来来信](/obsidian-assets/useful-websites-35-work-life/image-futureme-9f06ae07ff.png)
+![未来来信](/obsidian-assets/useful-websites-35-work-life/image-futureme-9f06ae07ff.webp)
 
 ### 30｜CopyChar：找对箭头、数学符号和特殊字符
 
@@ -403,7 +403,7 @@ legacy_paths: []
 
 **用前留意：**本次官方页面资料抓取可读，直接浏览器访问遇到安全验证，未完成下载验收。海外型号与国行可能不同，优先厂家官网的对应版本；不要把广告中的安装包当说明书，也别凭相似型号做电气维修。
 
-![特殊字符](/obsidian-assets/useful-websites-35-work-life/image-copychar-e3a21d776c.png)
+![特殊字符](/obsidian-assets/useful-websites-35-work-life/image-copychar-e3a21d776c.webp)
 
 ![生活选用](/obsidian-assets/useful-websites-35-work-life/image-guide-life-9205426593.png)
 

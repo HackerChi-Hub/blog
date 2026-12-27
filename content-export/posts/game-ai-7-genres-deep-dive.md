@@ -32,9 +32,9 @@ legacy_paths: []
 
 　　最神来之笔的是 `P_DamageMobj` 里那几行仇恨覆盖代码——**谁打疼我，我就把目标改成谁，哪怕误伤我的是另一只怪**，小恶魔火球砸中地狱男爵当场掐成一团，“怪物内斗”就此成了经典玩法。到了 1998 年 Valve《半条命》公开源码，海军陆战队第一次有了小队日程表：一人目击全队共享仇恨，扔手雷前还会专门扫描落点 **`256` 单位**内有没有队友，程序员在旁边留了句大白话注释：`糟了，我可能会炸到自己人`。
 
-![doom_code](/obsidian-assets/game-ai-7-genres-deep-dive/image-doom-code-e1de9303c6.png)
+![doom_code](/obsidian-assets/game-ai-7-genres-deep-dive/image-doom-code-e1de9303c6.webp)
 
-![hl_grenade](/obsidian-assets/game-ai-7-genres-deep-dive/image-hl-grenade-281c6185e2.png)
+![hl_grenade](/obsidian-assets/game-ai-7-genres-deep-dive/image-hl-grenade-281c6185e2.webp)
 
 　　现代《CS2》底座换成了**凸多边形导航网格（NavMesh）+ 行为树**——对电脑来说，0 毫秒锁头最容易写，真正难的是故意加延迟和准星散布“装得像个会紧张的真人”。
 
@@ -66,11 +66,11 @@ legacy_paths: []
 
 　　2023 年斯坦福 [Generative Agents 小镇论文（arXiv:2304.03442）](https://arxiv.org/abs/2304.03442) 用**“记忆流 + 反思 + 规划”**踹开了大门：只往一个居民脑子里塞一句“想办情人节派对”，两天内消息自己从 1 人传到 13 人，5 名角色准点赴约咖啡馆。随后《逆水寒》手游与《燕云十六声》率先把自由抬杠搬进了千万级网游。
 
-![stanford_town](/obsidian-assets/game-ai-7-genres-deep-dive/image-stanford-town-ca67999fcf.png)
+![stanford_town](/obsidian-assets/game-ai-7-genres-deep-dive/image-stanford-town-ca67999fcf.webp)
 
 　　到了 2025～2026 年，行业真正跨过的分水岭是从“云端陪聊”转向**“端侧小模型混合大脑”**。英伟达 ACE 把轻量小语言模型直接塞进玩家本地显卡，驱动《PUBG》队友 `Ally` 听懂开麦战术指令自动搜物资报点、《inZOI》市民按记忆过日子——**看穿工程底牌就会发现，能落地的绝不是纯大模型一把梭，而是上层用端侧小模型听懂人话定意图，底层寻路、找掩体和开火依然交给确定性的导航网格与行为树兜底**，既防住了大模型幻觉拆毁主线任务，又躲开了百万玩家同时闲聊把云服务器账单烧穿的死穴。
 
-![nvidia_ace](/obsidian-assets/game-ai-7-genres-deep-dive/image-nvidia-ace-55a3a1b184.png)
+![nvidia_ace](/obsidian-assets/game-ai-7-genres-deep-dive/image-nvidia-ace-55a3a1b184.webp)
 
 | 游戏品类 | 核心算法底座 | 代表作品 | 最要命的工程取舍 |
 | --- | --- | --- | --- |

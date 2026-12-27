@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: localbrain-paper-delivery-179
 translation_source: machine
-source_sha256: aba9cb2e3a3777e6
+source_sha256: 5f33375b460bf286
 date: 2026-10-11
 updated: 2026-11-01
 summary: "Dual-format documents, time refresh, long task waiting, and itemized checks have been tested; Complete papers still require fact-checking and citation."
@@ -33,7 +33,7 @@ These changes address practical problems common when local models handle long ta
 
 I re-examined the existing papers and this round of optimization records. The most noteworthy effect is that we can now more clearly verify files, dates, sources, and task status. Next, we will release all six pages of the original PDF of the final round of the complete paper, with indented characters, tables, and references available for direct viewing; Specific issues of citations, statistical time, and source coverage are also explained. The original manuscript and process records are preserved, making it easier to compare the actual effects of each change.
 
-![Review Photos | Current Installed Version](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-installed-home-a576ec0e49.png)
+![Review Photos | Current Installed Version](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-installed-home-a576ec0e49.webp)
 
 ## 🎯 Let's look at the actual product: Word and PDF can already be delivered
 
@@ -49,9 +49,9 @@ Independent review was actually carried out, but only three main text fragments 
 
 The previous version 1.7.8 generated 5 pages of PDF and 7 pages of Word preview, but failed on the 18th model request after 55 minutes and 12 seconds; The main text lacks two-character indentation. The sources, networks, and actual output of both the new and old versions have changed, so it is not appropriate to promote time difference as a strict speed increase. The old draft and short installation examples will be retained, and the article will display the original PDF pages in full at the end of the article, allowing viewers to directly see the layout differences.
 
-![Review Images | Task Endpoint of the Complete Paper After Restoration](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-latest-task-result-462b80fa17.png)
+![Review Images | Task Endpoint of the Complete Paper After Restoration](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-latest-task-result-462b80fa17.webp)
 
-![Review Images | Installation Layout Sample](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-document-layout-130c32a5c4.png)
+![Review Images | Installation Layout Sample](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-document-layout-130c32a5c4.webp)
 
 ## 🔍 Ten drafts clearly distinguish between "being able to write" and "being able to communicate."
 
@@ -65,7 +65,7 @@ The real problems often lie in the documents. For example, one teaching scale li
 
 Therefore, later optimizations had a clear direction: to ensure the program manages execution, original records, and mechanical verification requirements, leaving the remaining judgments to content review. After testing, the formatted and organized documents were saved as a separate copy, with consistent text hash in the main text; these drafts cannot be counted as native model layout success.
 
-![Review Images | Ten Types of Draft Actual Pages](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-ten-paper-page-14f60fe24f.png)
+![Review Images | Ten Types of Draft Actual Pages](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-ten-paper-page-14f60fe24f.webp)
 
 ## ⚡ List of generated papers and actual results
 
@@ -192,7 +192,7 @@ The input and return formats for independent review were also standardized, with
 
 These changes make checks easier to verify and harder to overwrite with a single completion statement. The new complete task naturally finishes in 21 minutes and 34 seconds, with 35 tool calls and 8 tool failures, yet the interface still clearly reminds you that the delivery verification is incomplete. The following image also retains the failure and recovery prompts from the old 1.7.8 task: 55 minutes 12 seconds, 39 tool attempts, and 11 failures. Both new and old states are recorded accordingly, so that "file generated" does not override the acceptance conclusion.
 
-![Review Photos | Retention Failures and Recovery Prompts](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-task-failed-9e9cecc660.png)
+![Review Photos | Retention Failures and Recovery Prompts](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-task-failed-9e9cecc660.webp)
 
 ## 🎯 Chinese formatting has shifted from prompt requirements to document tools
 
@@ -210,31 +210,31 @@ This article is an early elementary science manuscript preserved on October 7, 2
 
 PDF originals retain the full text and original layout, allowing you to enlarge and view them on your computer; Articles are displayed by page, and images can be opened on mobile to view details.
 
-![Early Unsatisfactory Samples | Original PDF Page 1/14](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-01-612adb6f0d.png)
+![Early Unsatisfactory Samples | Original PDF Page 1/14](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-01-612adb6f0d.webp)
 
-![Early Unsatisfactory Samples | Original PDF Page 2/14](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-02-18fd30492f.png)
+![Early Unsatisfactory Samples | Original PDF Page 2/14](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-02-18fd30492f.webp)
 
-![Early Unsatisfactory Samples | Original PDF Page 3/14](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-03-60797a7781.png)
+![Early Unsatisfactory Samples | Original PDF Page 3/14](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-03-60797a7781.webp)
 
-![Early Unsatisfactory Samples | Original PDF Page 4/14](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-04-add1443a02.png)
+![Early Unsatisfactory Samples | Original PDF Page 4/14](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-04-add1443a02.webp)
 
-![Early Unsatisfactory Samples | Original PDF Page 5/14](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-05-313348569b.png)
+![Early Unsatisfactory Samples | Original PDF Page 5/14](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-05-313348569b.webp)
 
-![Early Unsatisfactory Samples | Original PDF Page 6/14](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-06-5f1806e0e5.png)
+![Early Unsatisfactory Samples | Original PDF Page 6/14](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-06-5f1806e0e5.webp)
 
-![Early Unsatisfactory Samples | Original PDF Page 7/14](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-07-71f8883bf1.png)
+![Early Unsatisfactory Samples | Original PDF Page 7/14](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-07-71f8883bf1.webp)
 
-![Early Unsatisfactory Samples | Original PDF Page 8/14](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-08-e60c2a0348.png)
+![Early Unsatisfactory Samples | Original PDF Page 8/14](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-08-e60c2a0348.webp)
 
-![Early Unsatisfactory Samples | Original PDF Page 9/14](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-09-9183a1ab47.png)
+![Early Unsatisfactory Samples | Original PDF Page 9/14](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-09-9183a1ab47.webp)
 
-![Early Unsatisfactory Samples | Original PDF Page 10/14](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-10-6ce1ce4de8.png)
+![Early Unsatisfactory Samples | Original PDF Page 10/14](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-10-6ce1ce4de8.webp)
 
-![Early Unsatisfactory Samples | Original PDF Page 11/14](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-11-d7ed054bcb.png)
+![Early Unsatisfactory Samples | Original PDF Page 11/14](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-11-d7ed054bcb.webp)
 
-![Early Unsatisfactory Samples | Original PDF Page 12/14](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-12-982246b413.png)
+![Early Unsatisfactory Samples | Original PDF Page 12/14](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-12-982246b413.webp)
 
-![Early Unsatisfactory Samples | Original PDF Page 13/14](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-13-06ed5f2915.png)
+![Early Unsatisfactory Samples | Original PDF Page 13/14](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-13-06ed5f2915.webp)
 
 ![Early Unsatisfactory Samples | Original PDF Page 14/14](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-early-14-29e3d40b23.png)
 
@@ -248,13 +248,13 @@ The original manuscript still had issues with citation order, source support, an
 
 PDF originals retain the full text and original layout, allowing you to enlarge and view them on your computer; Articles are displayed by page, and images can be opened on mobile to view details.
 
-![Previous Version 1.7.8 Sample | Original PDF Page 1/5](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-last-01-83454f79ff.png)
+![Previous Version 1.7.8 Sample | Original PDF Page 1/5](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-last-01-83454f79ff.webp)
 
-![Previous Version 1.7.8 Sample | Original PDF Page 2/5](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-last-02-aebf2b1cd1.png)
+![Previous Version 1.7.8 Sample | Original PDF Page 2/5](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-last-02-aebf2b1cd1.webp)
 
-![Previous Version 1.7.8 Sample | Original PDF Page 3/5](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-last-03-7b138b26e1.png)
+![Previous Version 1.7.8 Sample | Original PDF Page 3/5](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-last-03-7b138b26e1.webp)
 
-![Previous Version 1.7.8 Sample | Original PDF Page 4/5](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-last-04-931f6c1aa8.png)
+![Previous Version 1.7.8 Sample | Original PDF Page 4/5](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-last-04-931f6c1aa8.webp)
 
 ![Previous Version 1.7.8 Sample | Original PDF Page 5/5](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-last-05-1d784e5aa7.png)
 
@@ -268,17 +268,17 @@ The specific issues with this manuscript are: the first citation order is 1, 5, 
 
 Independent review has been performed, but returns missing finished product positioning, and only covers three main text fragments, not the entire paper. Below is the full 6 pages of the original manuscript, including the conclusion on page 5 and the references on page 6, preserving the original text and original layout.
 
-![Final Sample Display | Original PDF Page 1/6](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-fixed179-01-d9d0fa0054.png)
+![Final Sample Display | Original PDF Page 1/6](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-fixed179-01-d9d0fa0054.webp)
 
-![Final Sample Display | Original PDF Page 2/6](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-fixed179-02-74eea09a07.png)
+![Final Sample Display | Original PDF Page 2/6](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-fixed179-02-74eea09a07.webp)
 
-![Final Display Sample | Original PDF Page 3/6](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-fixed179-03-93e94a37e5.png)
+![Final Display Sample | Original PDF Page 3/6](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-fixed179-03-93e94a37e5.webp)
 
-![Final Sample Display | Original PDF Page 4/6](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-fixed179-04-3662d355da.png)
+![Final Sample Display | Original PDF Page 4/6](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-fixed179-04-3662d355da.webp)
 
-![Final Sample Display | Original PDF Page 5/6](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-fixed179-05-8a2ce7bab6.png)
+![Final Sample Display | Original PDF Page 5/6](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-fixed179-05-8a2ce7bab6.webp)
 
-![Final Sample Display | Original PDF Page 6/6](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-fixed179-06-4185765537.png)
+![Final Sample Display | Original PDF Page 6/6](https://hyphentech.top/obsidian-assets/localbrain-paper-delivery-179/image-pdf-original-fixed179-06-4185765537.webp)
 
 ## 🧩 Now is the right time to use it
 

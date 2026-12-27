@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: understand-ai-05-tokens
 translation_source: machine
-source_sha256: bbe0ef782290b9aa
+source_sha256: cf035e4595486a2f
 date: 2026-10-05
 updated: 2026-11-01
 summary: "The strawberry is still the same strawberry, with an extra space in front, but the machine sees a different number of blocks. An old method from data compression: how to enter the chat window and change your fees, speed, and context?"
@@ -76,7 +76,7 @@ Word segmentation usually encodes text according to fixed word lists, rules, and
 
 Let's look at the most ordinary sentence—**"The weather is great today, let's go for a walk in the park." **This article will follow it all the way. Four cutters cut four different shapes:
 
-![Principle Illustration](https://hyphentech.top/obsidian-assets/understand-ai-05-tokens/image-original-1-96738a1fb8.png)
+![Principle Illustration](https://hyphentech.top/obsidian-assets/understand-ai-05-tokens/image-original-1-96738a1fb8.webp)
 
 This sentence has 16 characters: 14 Chinese characters plus commas and periods. In the old records, Qwen3.6 was cut into 9 pieces, and the other three were cut into 12 to 13 pieces. o200k split "today's weather" into "jin|tiantian|qi", without following the word boundaries people would choose.
 
@@ -127,7 +127,7 @@ Output from the knowledge base retained in September 2026:
 ['low _', 'low e r _', 'ne w est_', 'w i d est_']
 ```
 
-![Principle Illustration](https://hyphentech.top/obsidian-assets/understand-ai-05-tokens/image-original-2-1668364942.png)
+![Principle Illustration](https://hyphentech.top/obsidian-assets/understand-ai-05-tokens/image-original-2-1668364942.webp)
 
 Newest appears 6 times, Widest 3 times, so "es" is placed together 9 times, with the first piece welded on. After six welds, newest becomes ne, w, est_.
 

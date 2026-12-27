@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: free-ai-api-radar-2026-11-27
 translation_source: machine
-source_sha256: 22112efe5b6849da
+source_sha256: 876c55a3e7a25a80
 date: 2026-11-27
 updated: 2026-12-19
 summary: "Review 18 mainstream entry points (including password-free interfaces and overseas/domestic platforms), use local dual telecom authentic requests to screen stable usage red lists, and clearly specify whether registration, real-name verification, card binding, and agency conditions are required."
@@ -99,7 +99,7 @@ article_type: "article"
 
 - Official source: [Document: console.groq.com · rate-limits](<https://console.groq.com/docs/rate-limits>)
 
-![Groq Official Rate Limit Rules Page](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-groq-1-662b8efc41.png)
+![Groq Official Rate Limit Rules Page](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-groq-1-662b8efc41.webp)
 
 ---
 
@@ -128,7 +128,7 @@ article_type: "article"
 
 - Official source: [Price details: ai.google.dev · pricing](<https://ai.google.dev/gemini-api/docs/pricing>)
 
-![Google Gemini API Official Pricing Page (Gemini 4 series and Free tier data training instructions are available on the right)](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-gemini-1-50221b8c6a.png)
+![Google Gemini API Official Pricing Page (Gemini 4 series and Free tier data training instructions are available on the right)](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-gemini-1-50221b8c6a.webp)
 
 ---
 
@@ -158,7 +158,7 @@ article_type: "article"
 - Official source: [View page: openrouter.ai · models](<https://openrouter.ai/models?max_price=0>)
 - Official source: [Document: openrouter.ai · limits](<https://openrouter.ai/docs/api-reference/limits>)
 
-![OpenRouter Zero-Price Model Page (only 10 Text models left, marked as removed November 28 by Recraft)](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-openrouter-1-651ed4e5ae.png)
+![OpenRouter Zero-Price Model Page (only 10 Text models left, marked as removed November 28 by Recraft)](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-openrouter-1-651ed4e5ae.webp)
 
 ---
 
@@ -187,7 +187,7 @@ article_type: "article"
 
 - Official source: [Document: docs.bigmodel.cn · glm-4.7-flash](<https://docs.bigmodel.cn/cn/guide/models/free/glm-4.7-flash>)
 
-![Zhipu Open Documentation: GLM-4.7-Flash (200K context, supports tool calls and thinking patterns)](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-zhipu-1-4b3f91b182.png)
+![Zhipu Open Documentation: GLM-4.7-Flash (200K context, supports tool calls and thinking patterns)](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-zhipu-1-4b3f91b182.webp)
 
 ---
 
@@ -216,7 +216,7 @@ article_type: "article"
 
 - Official source: [Document: modelscope.cn · intro](<https://modelscope.cn/docs/model-service/API-Inference/intro>)
 
-![Modai API-Inference Official Page: Log in to receive 200 Magic Particles and bind a real-name Alibaba Cloud account requirement](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-modelscope-1-8023031cad.png)
+![Modai API-Inference Official Page: Log in to receive 200 Magic Particles and bind a real-name Alibaba Cloud account requirement](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-modelscope-1-8023031cad.webp)
 
 ---
 
@@ -245,7 +245,7 @@ article_type: "article"
 
 - Official source: [View page: build.nvidia.com · models](<https://build.nvidia.com/models>)
 
-![NVIDIA Build Model Center (screens 36 models from Free Endpoint)](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-nvidia-1-9289d158d0.png)
+![NVIDIA Build Model Center (screens 36 models from Free Endpoint)](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-nvidia-1-9289d158d0.webp)
 
 ---
 
@@ -274,7 +274,7 @@ article_type: "article"
 
 - Official source: [View page: endpoints.ai.cloud.ovh.net](<https://endpoints.ai.cloud.ovh.net/>)
 
-![OVHcloud AI Endpoints Official Website (clearly marked as no sign-up required and free model card)](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-ovhcloud-1-ba906871f2.png)
+![OVHcloud AI Endpoints Official Website (clearly marked as no sign-up required and free model card)](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-ovhcloud-1-ba906871f2.webp)
 
 ---
 
@@ -304,7 +304,7 @@ article_type: "article"
 - Official source: [View page: pollinations.ai](<https://pollinations.ai/>)
 - Official source: [View page: enter.pollinations.ai](<https://enter.pollinations.ai/>)
 
-![Pollinations Official Homepage Entry](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-pollinations-1-cd029e81fe.png)
+![Pollinations Official Homepage Entry](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-pollinations-1-cd029e81fe.webp)
 
 ---
 
@@ -333,7 +333,7 @@ article_type: "article"
 
 - Official source: [Document: docs.siliconflow.cn · rate-limit-and-upgradation](<https://docs.siliconflow.cn/cn/userguide/faqs/rate-limit-and-upgradation>)
 
-![Official document on Silicon Mobile: After real-name authentication, the free model call bill consumption is 0](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-siliconflow-1-cbf0a2373f.png)
+![Official document on Silicon Mobile: After real-name authentication, the free model call bill consumption is 0](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-siliconflow-1-cbf0a2373f.webp)
 
 ---
 
@@ -362,7 +362,7 @@ article_type: "article"
 
 - Official source: [Price details: developers.cloudflare.com · pricing](<https://developers.cloudflare.com/workers-ai/platform/pricing/>)
 
-![Cloudflare Workers AI Official Pricing Page (10,000 Neurons Free Reset per Day)](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-cloudflare-1-88d47928ef.png)
+![Cloudflare Workers AI Official Pricing Page (10,000 Neurons Free Reset per Day)](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-cloudflare-1-88d47928ef.webp)
 
 ---
 
@@ -392,7 +392,7 @@ article_type: "article"
 - Official source: [Price details: www.cerebras.ai · pricing](<https://www.cerebras.ai/pricing>)
 - Official source: [Document: inference-docs.cerebras.ai · rate-limits](<https://inference-docs.cerebras.ai/support/rate-limits>)
 
-![Cerebras Official Rate Limits and Tiers Documentation](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-cerebras-1-6e36af8e4a.png)
+![Cerebras Official Rate Limits and Tiers Documentation](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-cerebras-1-6e36af8e4a.webp)
 
 ---
 
@@ -421,7 +421,7 @@ article_type: "article"
 
 - Official source: [Document: docs.mistral.ai · usage-limits](<https://docs.mistral.ai/admin/billing-usage/usage-limits>)
 
-![The official Mistral documentation clearly states: Free mode does not include API access permissions; creating a key requires activation and billing](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-mistral-1-24a872ebfc.png)
+![The official Mistral documentation clearly states: Free mode does not include API access permissions; creating a key requires activation and billing](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-mistral-1-24a872ebfc.webp)
 
 ---
 
@@ -450,7 +450,7 @@ article_type: "article"
 
 - Official source: [Price details: huggingface.co · pricing](<https://huggingface.co/docs/inference-providers/pricing>)
 
-![Hugging Face Official Pricing Page: Free Users monthly limit clearly set to None](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-huggingface-1-28dd00a429.png)
+![Hugging Face Official Pricing Page: Free Users monthly limit clearly set to None](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-huggingface-1-28dd00a429.webp)
 
 ---
 
@@ -480,7 +480,7 @@ article_type: "article"
 - Official source: [Document: docs.github.com · github-models](<https://docs.github.com/en/github-models>)
 - Official source: [View page: hyphentech.top · free-ai-api-radar-2026-09-23](<https://hyphentech.top/free-ai-api-radar-2026-09-23/>)
 
-![HyphenTech official website Radar archive from September 23](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-github-models-1-a6a04a3f54.png)
+![HyphenTech official website Radar archive from September 23](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-11-27/image-github-models-1-a6a04a3f54.webp)
 
 ---
 

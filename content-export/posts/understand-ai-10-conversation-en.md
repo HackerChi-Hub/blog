@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: understand-ai-10-conversation
 translation_source: machine
-source_sha256: b56d3da4c9b1ccc3
+source_sha256: 80e73139e8858a12
 date: 2026-10-05
 updated: 2026-11-01
 summary: "The parts have been disassembled, now put back together. Follow \"Today's Weather True\" into a translation agency that only recognizes numbers, see how a sentence becomes probability, and then into text on your screen."
@@ -98,7 +98,7 @@ At the end of the discussion, the model outputs not "a single word," but the pro
 
 So "AI typewriter-style outward jumping" isn't a special effect—it's the real way it works: **one loop, one token**.
 
-![Principle Illustration](https://hyphentech.top/obsidian-assets/understand-ai-10-conversation/image-original-2-2d859ba350.png)
+![Principle Illustration](https://hyphentech.top/obsidian-assets/understand-ai-10-conversation/image-original-2-2d859ba350.webp)
 
 The same small model takes six steps down, each taking the most probable one. Step 3 is the most worth watching: after the comma, the highest candidate only has 24.7%—where the model is unsure, the draw rules are the most important.
 
@@ -130,7 +130,7 @@ You'll see with your own eyes how far the "numbering" of the first station is fr
 
 Back to the old LocalBrain interface: the model makes a call, the tool returns an error, then modifies and checks. Here, the peripheral system intervenes in the response process, not hiding all actions inside the neural network. The receipt in the diagram only proves those few steps at that time, not that every task succeeded.
 
-![Self-made Program | Bug Fix Records](https://hyphentech.top/obsidian-assets/understand-ai-10-conversation/image-tool-trace-81c8a3f815.png)
+![Self-made Program | Bug Fix Records](https://hyphentech.top/obsidian-assets/understand-ai-10-conversation/image-tool-trace-81c8a3f815.webp)
 
 ## Return to your computer
 

@@ -34,7 +34,7 @@ OpenAI 给出的 OSWorld 2.0 数据是 72.6%，GPT-5.6 Sol 为 65.7%。同一组
 
 在 Terminal-Bench 4.0 上，Astra 为 57.9%，Sol 为 37.3%。这些数字说明它的优势主要出现在**多步执行和真实软件环境**，并不等于任何简单问答都值得换最贵模型。
 
-![OSWorld 2.0、Terminal-Bench 4.0、512K–1M 与 ExploitBench 官方数据；不是黑粉科技独立实测](/obsidian-assets/gpt-6-astra-computer-use/image-official-data-dfb87b5877.png)
+![OSWorld 2.0、Terminal-Bench 4.0、512K–1M 与 ExploitBench 官方数据；不是黑粉科技独立实测](/obsidian-assets/gpt-6-astra-computer-use/image-official-data-dfb87b5877.webp)
 
 > GPT-6 最值钱的地方，不是把答案写得更漂亮，而是把“建议—操作—检查—交付”接成一条线。
 
@@ -69,7 +69,7 @@ Plus 用户会在 ChatGPT Work 和 Codex 里逐步获得 Astra，但不包含普
 
 所以普通用户不必守着模型选择器刷新。你只是润色邮件、总结短文或问日常问题，GPT-5.6 仍然更合算；要让代理连续读代码、开软件、制作文档并做最终检查，Astra 才开始体现价值。没有清楚的任务闭环，买到的可能只是一个很贵的聊天框。
 
-![ChatGPT、Work、Codex 和 API 的 GPT-6 Astra 使用入口；上线期间以自己账号显示为准](/obsidian-assets/gpt-6-astra-computer-use/image-access-map-0e8e9a20bc.png)
+![ChatGPT、Work、Codex 和 API 的 GPT-6 Astra 使用入口；上线期间以自己账号显示为准](/obsidian-assets/gpt-6-astra-computer-use/image-access-map-0e8e9a20bc.webp)
 
 ## 🛡️ 最值得警惕的升级，藏在系统卡里
 

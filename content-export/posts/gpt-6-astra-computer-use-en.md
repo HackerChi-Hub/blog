@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: gpt-6-astra-computer-use
 translation_source: machine
-source_sha256: 72ca3502e58d1f70
+source_sha256: 5e7ca09dbbc3730d
 date: 2026-09-05
 updated: 2026-11-13
 summary: "The real change in GPT-6 Astra isn't just a slight increase in chat score, but the simultaneous integration of computer operation, long tasks, and high-risk capabilities into the product. This article breaks down the available range, API costs, security boundaries, and how ordinary people choose based on OpenAI's official materials."
@@ -43,7 +43,7 @@ OpenAI provides 72.6% for OSWorld 2.0 and 65.7% for GPT-5.6 Sol. In the same lat
 
 On Terminal-Bench 4.0, Astra is at 57.9%, and Sol is at 37.3%. These numbers show that its strengths mainly lie in **multi-step execution and real software environments**, and don't mean that any simple Q&A is worth switching to the most expensive model.
 
-![OSWorld 2.0, Terminal-Bench 4.0, 512K–1M, and official ExploitBench data; Not HyphenTech independent test](https://hyphentech.top/obsidian-assets/gpt-6-astra-computer-use/image-official-data-dfb87b5877.png)
+![OSWorld 2.0, Terminal-Bench 4.0, 512K–1M, and official ExploitBench data; Not HyphenTech independent test](https://hyphentech.top/obsidian-assets/gpt-6-astra-computer-use/image-official-data-dfb87b5877.webp)
 
 > The most valuable aspect of GPT-6 is not writing more beautiful answers, but connecting "suggestion—operation—check—delivery" into a single thread.
 
@@ -78,7 +78,7 @@ Plus users will gradually obtain Astra in ChatGPT Work and Codex, but GPT-6 Pro 
 
 So ordinary users don't have to rely on model selector refreshes. If you're just polishing emails, summarizing short texts, or asking everyday questions, GPT-5.6 is still more cost-effective; Astra only starts to show its value when agents continuously read code, open software, create documentation, and perform final checks. Without a clear task closed loop, what you might buy might just be an expensive chat box.
 
-![ChatGPT and Work, Codex, and API GPT-6 Astra usage portals; During the launch period, your account will be used as the subject of display](https://hyphentech.top/obsidian-assets/gpt-6-astra-computer-use/image-access-map-0e8e9a20bc.png)
+![ChatGPT and Work, Codex, and API GPT-6 Astra usage portals; During the launch period, your account will be used as the subject of display](https://hyphentech.top/obsidian-assets/gpt-6-astra-computer-use/image-access-map-0e8e9a20bc.webp)
 
 ## 🛡️ The most watchful upgrades are hidden in the system cards
 

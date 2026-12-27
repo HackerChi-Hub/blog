@@ -23,7 +23,7 @@ legacy_paths: []
 
 已经有完整生成结果的Groq、Gemini、OpenRouter，前面各有一篇实测。Agnes文字也完成了订单和改写，两次正确返回，分别用时4.264秒、3.446秒；其默认试用档阶段优惠和图片篇同一张官网计费说明。这里补齐其余目录，**未拿到本轮生成结果的条目会标明进度**。资料基准为2026年11月2日。
 
-![已有实测平台](/obsidian-assets/free-api-text-recurring-directory-20261102/image-groq-home-2d5bba25db.png)
+![已有实测平台](/obsidian-assets/free-api-text-recurring-directory-20261102/image-groq-home-2d5bba25db.webp)
 
 ## 补一条已经跑通的Agnes文字接口
 
@@ -97,7 +97,7 @@ https://api.siliconflow.cn/v1
 
 官方入口：[查看资料](https://docs.siliconflow.cn/docs/userguide/faqs/rate-limit-and-upgradation)。
 
-![硅基流动官方免费档](/obsidian-assets/free-api-text-recurring-directory-20261102/image-silicon-policy-07848642f1.png)
+![硅基流动官方免费档](/obsidian-assets/free-api-text-recurring-directory-20261102/image-silicon-policy-07848642f1.webp)
 
 ### 魔搭 API-Inference（待实测）
 

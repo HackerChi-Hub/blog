@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: hyphenbox-free-api-radar
 translation_source: machine
-source_sha256: 991e52fb5df50792
+source_sha256: 3863f1d423ecb6a3
 date: 2026-08-29
 updated: 2026-11-13
 summary: "Three platforms updated to 1.0.7, adding Harness media tools, image and video tasks, and recovery; Real photo output and platform acceptance scope are marked separately."
@@ -73,7 +73,7 @@ The problem isn't the lack of free resources, but that no one keeps verifying fo
 
 ### ▍What it does: Stores the free pool into a local interface
 
-![# Open it and you'll find the 'Today's Free Pool': The directory includes 103 companies, and the machine has verified 99 callable models. On the right is the local unified interface address.](https://hyphentech.top/obsidian-assets/hyphenbox-free-api-radar/image-01-0492aa1d58.png)
+![# Open it and you'll find the 'Today's Free Pool': The directory includes 103 companies, and the machine has verified 99 callable models. On the right is the local unified interface address.](https://hyphentech.top/obsidian-assets/hyphenbox-free-api-radar/image-01-0492aa1d58.webp)
 
 After installation, you'll see two numbers: 17 verified and 86 pending verification. The verified batch has official evidence and the final retest date, with the quota, application requirements, and interface address all clearly written, so you can apply directly.
 
@@ -81,7 +81,7 @@ After installation, you'll see two numbers: 17 verified and 86 pending verificat
 
 ### ▍Each company's credit limit, threshold, and address are all written out in detail
 
-![# Verified page: In addition to quota, application requirements, interface address, and retest date, a new expandable 'Free Model List'—16 models for silicon-based mobile L0 tier are listed one by one, verified against 2026-08-10.](https://hyphentech.top/obsidian-assets/hyphenbox-free-api-radar/image-02-c2da50512f.png)
+![# Verified page: In addition to quota, application requirements, interface address, and retest date, a new expandable 'Free Model List'—16 models for silicon-based mobile L0 tier are listed one by one, verified against 2026-08-10.](https://hyphentech.top/obsidian-assets/hyphenbox-free-api-radar/image-02-c2da50512f.webp)
 
 This page is the one I most want people to see first. It's not the vague phrase "a certain company has a free quota," but specifically: models with the :free suffix can do 20 times per minute, 50 times a day; Do you need a credit card; Do you need real-name realization? Does the limit reset daily or roll by minute? These are exactly the information that determines whether you should spend ten minutes registering.
 
@@ -101,7 +101,7 @@ There are still many platforms on the community list, and I can't apply for a Ke
 | but could not connect up | 6 companies | Timeout or domain name resolution failure |
 | It can connect but doesn't mention the OpenAI agreement | 1 | You need to write a dedicated adapter |
 
-![# Page to be verified: Each entry has a measured conclusion and a 'Direct Domestic Connection Available' mark, with those that can connect to the top of the list.](https://hyphentech.top/obsidian-assets/hyphenbox-free-api-radar/image-03-6721936dcb.png)
+![# Page to be verified: Each entry has a measured conclusion and a 'Direct Domestic Connection Available' mark, with those that can connect to the top of the list.](https://hyphentech.top/obsidian-assets/hyphenbox-free-api-radar/image-03-6721936dcb.webp)
 
 > [!note]
 > There's another piece of information that's especially useful for domestic users: this batch of tests is running every day on a Raspberry Pi, and it's already on the domestic network. So you get the 'proxy or not' issue—this round, 51 domestic direct connections are available, 30 require proxies; Of the 68 available, only 3 require proxies.
@@ -110,7 +110,7 @@ There are still many platforms on the community list, and I can't apply for a Ke
 
 ### ▍Your Key is only stored on your own computer
 
-![# Key Safe: Enter the Key into the macOS keychain, not the configuration file; You can add platforms outside the directory below.](https://hyphentech.top/obsidian-assets/hyphenbox-free-api-radar/image-04-ff3bccb412.png)
+![# Key Safe: Enter the Key into the macOS keychain, not the configuration file; You can add platforms outside the directory below.](https://hyphentech.top/obsidian-assets/hyphenbox-free-api-radar/image-04-ff3bccb412.webp)
 
 I want to make this clear: HyphenBox does not distribute, exchange, or upload anyone's Keys. The keys you request are written into the macOS keychain, and prompts and model answers do not go through my server—it's just a forwarding program running on your computer.
 
@@ -123,7 +123,7 @@ Platforms not included in the directory can also be used. At the bottom of the s
 
 ### ▍Only models that have passed the actual run once will appear in the list
 
-![# Models and Routing: The machine has 99 routeable models, each marked with delay, context length, and whether tool calls are supported.](https://hyphentech.top/obsidian-assets/hyphenbox-free-api-radar/image-05-4273435c57.png)
+![# Models and Routing: The machine has 99 routeable models, each marked with delay, context length, and whether tool calls are supported.](https://hyphentech.top/obsidian-assets/hyphenbox-free-api-radar/image-05-4273435c57.webp)
 
 Pulling to the model list doesn't mean it's usable. So each model needs to use your own Key to send a request once, and only after passing can you enter the local interface. At this step, note two things: how big the context is, and whether tool calls are supported.
 
@@ -133,7 +133,7 @@ The second item is especially important. Clients like Cursor, Cline, and OpenCod
 
 ### ▍One-click access to Cursor, Cline, OpenCode
 
-![# One-click connection: OpenCode can directly write configurations and revoke them at any time, with Cursor and Cline providing pastable guidance.](https://hyphentech.top/obsidian-assets/hyphenbox-free-api-radar/image-06-3afa82bb57.png)
+![# One-click connection: OpenCode can directly write configurations and revoke them at any time, with Cursor and Cline providing pastable guidance.](https://hyphentech.top/obsidian-assets/hyphenbox-free-api-radar/image-06-3afa82bb57.webp)
 
 The last step is the simplest: just fill in these two lines into the client. All platform models are under the same address, so switching models doesn't require changing the Base URL and Key.
 

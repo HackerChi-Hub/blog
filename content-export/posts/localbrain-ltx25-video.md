@@ -77,7 +77,7 @@ LocalBrain 里原本已经有 MiniMax H3。两个引擎现在共用同一个视�
 
 回到开头那个 54 GB。
 
-![同一段 4 秒视频的五种运行配置：运行时默认 54.0 GB，LocalBrain 桥接层 25.3 GB，耗时都在 121～128 秒](/obsidian-assets/localbrain-ltx25-video/image-memory-peaks-9430914a94.png)
+![同一段 4 秒视频的五种运行配置：运行时默认 54.0 GB，LocalBrain 桥接层 25.3 GB，耗时都在 121～128 秒](/obsidian-assets/localbrain-ltx25-video/image-memory-peaks-9430914a94.webp)
 
 我在运行时里每 0.25 秒采一次 MLX 的内存，按阶段对齐以后发现，真正在用的最多只有 21.5 GiB，剩下三十多 GB 是两件事攒出来的：
 
@@ -145,9 +145,9 @@ LocalBrain 用的运行时是固定提交的 ltx-2-mlx，它原本按另一种�
 
 上手四步：在「发现」找到 LTX-2.5 蒸馏版 · 8bit，测速后国内选 ModelScope，下载 43.4 GB。然后在设置里把它选成视频模型。第一次启动时，LocalBrain 会自动装好它的运行时，约 404 MB。最后在对话页「工具 → 视频生成」里写提示词，或者先点一个模板。
 
-![发现页：LTX-2.5 蒸馏版 · 8bit，下载约 43.4 GB，最低统一内存 32 GB、建议 48 GB；国内选 ModelScope 直连](/obsidian-assets/localbrain-ltx25-video/image-discover-ltx25-3fca2afffc.png)
+![发现页：LTX-2.5 蒸馏版 · 8bit，下载约 43.4 GB，最低统一内存 32 GB、建议 48 GB；国内选 ModelScope 直连](/obsidian-assets/localbrain-ltx25-video/image-discover-ltx25-3fca2afffc.webp)
 
-![视频生成面板：选中 LTX-2.5 后时长可拉到 30 秒，超过 10 秒自动接力；预估按段累加](/obsidian-assets/localbrain-ltx25-video/image-video-panel-ltx25-f1b8294539.png)
+![视频生成面板：选中 LTX-2.5 后时长可拉到 30 秒，超过 10 秒自动接力；预估按段累加](/obsidian-assets/localbrain-ltx25-video/image-video-panel-ltx25-f1b8294539.webp)
 
 有 64 GB 以上的 Apple Silicon、想让视频里的人按你写的台词开口、又不想把素材传上云的，值得装。只有 32 GB，或者要参考图一致性、要 2K 成片的，先别急着上头：前者我还没实测，后两样 LTX-2.5 这一版做不到。我的建议是先用模板跑一条 3 秒的，看速度和声音合不合意，再往长了拉。
 

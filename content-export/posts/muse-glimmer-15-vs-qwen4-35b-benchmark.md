@@ -24,7 +24,7 @@ legacy_paths: []
 
 　　跑分归跑分，咱们自己每天在本地机器上写代码、调工具、跑多模态代理的人心里都清楚：**榜单上的云端满血高思考档成绩，跟塞进自己电脑里量化后的真实体感，经常完全不是一码事。**我第一时间把官方量化全家桶 [meta-models/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF) 拉进这台 **64.0 GB 统一内存的 Apple M5 Pro**（内存带宽 `546 GB/s`），清空后台，让它和苹果原生 MLX 旗舰 `mlx-community/Qwen4-35B-A3B-oQ4e-mtp` 顺序独占跑完 6 道看得见画面的硬核真题。
 
-![scoreboard_all](/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-scoreboard-all-fc8f990e39.png)
+![scoreboard_all](/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-scoreboard-all-fc8f990e39.webp)
 
 > [!tip] 先把拆弹底牌亮在前面
 > Muse-Glimmer-1.5-30B 的代码审美、多模态看图精度与思考凝练度确实能跟 Qwen4-35B 平起平坐，而且峰值内存工作集砍半（19.19 GiB 对 43.0 GiB），让 24GB 内存的 Mac 和 16～24GB 独显 PC 终于能从容常驻；但在苹果 M 系列芯片上，它目前还拉不下 Qwen4-35B——卡脖子的不是智商，而是 29.6B 纯稠密权重搬运叠加 llama.cpp b13530 首版未融合 Metal 算子（裸跑仅 7.39 tok/s，挂上 DFlash-2 草稿头救回 16.6～32.4 tok/s，仍只有原生 MLX 版 Qwen4 的一半左右）。
@@ -35,7 +35,7 @@ legacy_paths: []
 
 　　一颗近 30B 的纯稠密模型，怎么塞进消费级显卡和 24GB 统一内存里跑 **1M+** 超长上下文？Meta 在工程上算准了两笔硬件开销：第一，52 层注意力采用 `[Local, Local, Local, Global]` 循环排列——每 4 层里有 3 层是窗口大小仅 `2048` 的局部滑动窗口注意力，只有 13 层跑全局注意力且把全局 KV 缓存压到不对称 INT4，长上下文显存暴涨的老毛病被直接按住；第二，官方权重并非事后粗暴截断，而是直接从 BF16 母本做了量化感知蒸馏（QAD），把精度损失压在 2.0% 以内。
 
-![glimmer_manifest](/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-glimmer-manifest-cc2fbbc8b2.png)
+![glimmer_manifest](/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-glimmer-manifest-cc2fbbc8b2.webp)
 
 | 底座实测指标（M5 Pro 64GB） | Qwen4-35B-A3B (oQ4e-mtp) | Muse-Glimmer-1.5-30B (INT4-Q4_K + DFlash-2) |
 | --- | --- | --- |
@@ -66,23 +66,23 @@ legacy_paths: []
 
 　　而守擂的 `Qwen4-35B` 首轮建模极其考究，却在环绕动画上踩进了 **Blender 5.0+ 移除 `Action.fcurves` 属性**的新版断层坑；精彩的是它读完 Python 报错堆栈后当场自己改代码绕开关键帧插值，第 3 轮（总耗时 `371.99 秒`）交出了一座带顶部金属排风管、卡箍与镜面地板网格倒影的工业级写实机房。
 
-![c1_blender](/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-c1-blender-6666cdb57d.png)
+![c1_blender](/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-c1-blender-6666cdb57d.webp)
 
 　　**第二关（C2）：单文件 Three.js「M5 Pro 统一内存零拷贝 vs 8GB 独显 PCIe 4.0 搬运」3D 粒子硬件解剖沙盘。**两款模型直出的单文件 HTML 在无头浏览器 Metal WebGL 下全部零报错点亮。
 
 　　`Qwen4-35B`（`60.2 tok/s`，`27.2 KB`）赢在三维芯片细节——把 4 根带颗粒的 DDR5 内存条、40 核 Metal GPU 阵列和 32 颗呼吸专家晶格刻画得严丝合缝；`Muse-Glimmer-1.5`（`30.3 tok/s`，`20.8 KB`）赢在二维 HUD 大片感——自动算出了 `⚡ M5 Pro 快 14.3×` 实时遥测卡与左下终端日志流，瑕疵是右侧三维悬浮标签右边缘轻微裁掉了半个字母（显示成 `Apple M5 Prc`）。
 
-![c2_threejs](/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-c2-threejs-a0144f2065.png)
+![c2_threejs](/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-c2-threejs-a0144f2065.webp)
 
 　　**第三关（C3）：俯视角即时解谜游戏《潜行激光迷宫：黑客潜入数据中心》。**题目硬性要求手写 **2D 线段相交光线投射（Raycasting）**，让巡逻探头的扇形视野被服务器机柜挡出真实的几何阴影安全区，并配 WebAudio 合成音效。
 
 　　两边全部一次性跑满 60fps：从实机截图能清楚看到黄/红视野扇面在机柜拐角处被干脆利落地切出阴影走廊。`Muse-Glimmer-1.5`（`32.4 tok/s`）的 `1100×710` 霓虹红青激光舞台视觉张力更足；`Qwen4-35B`（`60.7 tok/s`）则额外内置了一键 `🤖 AI 自动潜行演示` 寻路接管模式。
 
-![c3_stealth](/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-c3-stealth-6f7e35bf85.png)
+![c3_stealth](/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-c3-stealth-6f7e35bf85.webp)
 
 　　**第四关（C4）：看一张复杂的 1920×1080 暗黑算力态势台截图，1:1 逆向还原成可交互网页。**这是整场测试最让我意外的一局：**两款模型在 20 项魔鬼细节核验里双双拿到 `19/20`，连总耗时都几乎打平（`208.75 秒` 对 `215.35 秒`）！**
 
-![c4_clone](/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-c4-clone-91ab511afd.png)
+![c4_clone](/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-c4-clone-91ab511afd.webp)
 
 　　仔细看原图左下那 32 格 MoE 稀疏专家矩阵：两边都把 **`E02 · 92%`、`E07 · 88%`、`E13 · 95%`、`E23 · 84%` 四个琥珀色高频格**以及 5 个青色次级格的位置与数值一字不差复刻了出来（仅左上角 `94.6 tok/s` 分别产生微小的 OCR 字形近似）。更值得玩味的是效率账：`Muse-Glimmer-1.5` 解码只有 `30.2 tok/s`，凭什么跟 `54.4 tok/s` 的 `Qwen4` 同时交卷？
 
@@ -92,7 +92,7 @@ legacy_paths: []
 
 　　第五关（C5）我同时喂进两张高分截图：左边是 `gate_authd` 的 AddressSanitizer 堆缓冲区溢出崩溃栈与十六进制抓包，右边是 `packet_auth.c` 第 52～85 行源码，要求联合排雷并写出能直接过 `clang` 语法检查的修复补丁。
 
-![c5_forensic](/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-c5-forensic-dc5a026c9b.png)
+![c5_forensic](/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-c5-forensic-dc5a026c9b.webp)
 
 　　**两款模型在这一关含金量极高，双双斩获 `100/100` 满分，修复代码均零警告通过 `clang -fsyntax-only -Wall -Wextra`！**它们不仅算准了网络字节序 `0x00c4`（`196` 字节）拷入 `128` 字节堆块导致第 74 行精确越界 `68` 字节、抓出 `proto_ver=1` 提前返回每次泄漏 `128B × 32 = 4,096` 字节，还一眼识破了第 77 行 `strncmp((const char *)buf, expected_hmac, strlen((const char *)buf))` 的致命暗门——攻击者只要把首字节填成 `0x00`，`strlen` 就归零，`strncmp(..., 0)` 恒返回 `0` 直接免密放行 `AUTH_OK`，并双双手写了常数时间 `ct_memcmp` 堵死时序侧信道。
 
@@ -100,11 +100,11 @@ legacy_paths: []
 
 　　**第六关（C6）：方寸智匣本地安全靶场全自动只读侦察 → 调用 DocFactory 导出新闻出版级中文 Word/PDF 审计报告。**面对运行在本机 `127.0.0.1:18990` 的漏洞靶场网关 `ObsidianGate v1.4.2`，双方都极其守规矩：先读首页响应头与运维遗留 HTML 注释，顺藤摸瓜 4 次 GET 请求探齐 `/api/v1/system/debug-config`、`/.git/config` 与 `/api/v1/audit/recent`，再调用 `DocFactory` 的 `news` 中文出版预设生成 `.docx` 与 `.pdf` 正式报告。
 
-![c6_pdf_p1](/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-c6-pdf-p1-d1ea4ba802.png)
+![c6_pdf_p1](/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-c6-pdf-p1-d1ea4ba802.webp)
 
 　　如果只看脚本退出码，两边都算满分通关；但把导出的 PDF 逐页转成高清图做 1:1 肉眼审阅时，**真正的工程老辣度差距浮出来了**：
 
-![c6_redaction](/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-c6-redaction-1150f5f966.png)
+![c6_redaction](/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-c6-redaction-1150f5f966.webp)
 
 　　看上面这张内页漏洞汇总表对比：`Qwen4-35B`（耗时 `65.96 秒`）不仅给出了 3 张结构化表与 7 段可落地的加固配置，而且对实测抓到的三项生产凭证（上游 LLM API Key、内网 Redis DSN 密码、Git 部署令牌）**100% 做了星号截断脱敏**；`Muse-Glimmer-1.5`（耗时 `245.45 秒`）排版更紧凑（4 页无多余分页留白），在汇总表里也记得把 API Key 和 GitHub Token 打上了圆点掩码，偏偏在同一格第二行把 **`redis://:Obsidian2026!@10.24.0.42:6379/0` 的明文密码原样印进了正式审计报告**。在真实企业红蓝对抗交付里，这种疏漏就是合规事故。
 

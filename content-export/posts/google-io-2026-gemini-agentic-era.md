@@ -82,7 +82,7 @@ Omni 是本届I/O最具视觉冲击力的发布。它是一个原生多模态模
 
 —— Oriol Vinyals，Google DeepMind 副总裁，Gemini 联合负责人
 
-![Gemini Omni 多模态能力演示 · 来源：Google I/O 2026](https://hyphentech.top/obsidian-assets/google-io-2026-gemini-agentic-era/image-02-42bdb9fab1.png)
+![Gemini Omni 多模态能力演示 · 来源：Google I/O 2026](https://hyphentech.top/obsidian-assets/google-io-2026-gemini-agentic-era/image-02-42bdb9fab1.webp)
 
 #### Gemini Spark —— 你的24/7后台AI管家
 
@@ -109,7 +109,7 @@ Google I/O 2026 最核心的概念转变，是一个词：**Proactive Workflows�
 
 传统模式下，你得主动去问AI：「帮我总结一下今天的邮件」。在Agentic模式下，AI会**持续监控 → 主动发现问题 → 自主执行任务 → 汇报结果**。你不需要叫它，它就在后台一直帮你盯着。
 
-![从被动聊天到主动执行 —— AI Agent 的范式转变](https://hyphentech.top/obsidian-assets/google-io-2026-gemini-agentic-era/image-04-e88f640ddf.png)
+![从被动聊天到主动执行 —— AI Agent 的范式转变](https://hyphentech.top/obsidian-assets/google-io-2026-gemini-agentic-era/image-04-e88f640ddf.webp)
 
 | 主动工作流 | 描述 |
 | --- | --- |
@@ -160,7 +160,7 @@ DeepMind CTO Koray Kavukcuoglu 明确表态：**「Not an IDE, but an agent-firs
 
 每个Agent运行在独立的沙箱化Linux容器中，支持跨会话保持状态、多工具调用（代码执行、API调用、文件操作），并内置企业级安全沙箱。开发者通过Gemini API一次性调用即可部署可执行的数据分析Agent，无需自建基础设施。
 
-![Google 的 Agent 生态全栈架构 · 来源：Google I/O 2026](https://hyphentech.top/obsidian-assets/google-io-2026-gemini-agentic-era/image-05-ef37b8caa0.png)
+![Google 的 Agent 生态全栈架构 · 来源：Google I/O 2026](https://hyphentech.top/obsidian-assets/google-io-2026-gemini-agentic-era/image-05-ef37b8caa0.webp)
 
 ### 三国杀：Google vs OpenAI vs Anthropic
 
@@ -177,7 +177,7 @@ DeepMind CTO Koray Kavukcuoglu 明确表态：**「Not an IDE, but an agent-firs
 
 ※ 基于2026年6月最新信息整理
 
-![2026年AI三巨头竞争格局](https://hyphentech.top/obsidian-assets/google-io-2026-gemini-agentic-era/image-06-efe52493f1.png)
+![2026年AI三巨头竞争格局](https://hyphentech.top/obsidian-assets/google-io-2026-gemini-agentic-era/image-06-efe52493f1.webp)
 
 人人都是产品经理的分析一针见血：**「谷歌的护城河从来不是模型，而是搜索分发与AI Overviews。」** Google 的差异化优势在于**渠道、设备、企业入口三位一体**：Search AI概览覆盖25亿MAU、Android设备+AR眼镜（与三星量产）、Workspace企业级入口。
 

@@ -84,9 +84,9 @@ legacy_paths: []
 
 - 官方来源：[价格说明：docs.b.ai · promotions-and-pricing-notices](<https://docs.b.ai/llmservice/promotions-and-pricing-notices/>)
 
-![# B.AI 官方活动页：GLM-5.3-Flash 与 Qwen3.8-Flash 当前 API 按 0 Credits 结算 · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-01-6c0ea50936.png)
+![# B.AI 官方活动页：GLM-5.3-Flash 与 Qwen3.8-Flash 当前 API 按 0 Credits 结算 · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-01-6c0ea50936.webp)
 
-![# B.AI 官方活动页：Qwen3.8-Flash 当前 API 按 0 Credits 结算 · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-02-45b845220c.png)
+![# B.AI 官方活动页：Qwen3.8-Flash 当前 API 按 0 Credits 结算 · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-02-45b845220c.webp)
 
 ---
 
@@ -113,9 +113,9 @@ legacy_paths: []
 
 - 官方来源：[查看页面：aihubmix.com · free](<https://aihubmix.com/models/free>)
 
-![# AIHubMix 单模型页：Coding GLM 5.3 Flash 免费模型与零价信息 · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-03-c5f85b2feb.png)
+![# AIHubMix 单模型页：Coding GLM 5.3 Flash 免费模型与零价信息 · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-03-c5f85b2feb.webp)
 
-![# AIHubMix 免费模型总页：试用与充值后共享日配额规则 · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-04-14cad48474.png)
+![# AIHubMix 免费模型总页：试用与充值后共享日配额规则 · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-04-14cad48474.webp)
 
 ---
 
@@ -140,7 +140,7 @@ legacy_paths: []
 
 - 官方来源：[查看页面：www.tokenrouter.com](<https://www.tokenrouter.com/>)
 
-![# TokenRouter 官方模型页：Qwen3.8 Max 免费模型输入输出价格为 0 · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-05-deaace89a5.png)
+![# TokenRouter 官方模型页：Qwen3.8 Max 免费模型输入输出价格为 0 · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-05-deaace89a5.webp)
 
 ---
 
@@ -163,7 +163,7 @@ legacy_paths: []
 
 - 官方来源：[价格说明：tokenharbor.ai · pricing](<https://tokenharbor.ai/pricing>)
 
-![# TokenHarbor 官方定价页：Qwen3.8 27B 在免费档，GLM 5.3 Flash 属 Agent Pass · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-06-12098b97f8.png)
+![# TokenHarbor 官方定价页：Qwen3.8 27B 在免费档，GLM 5.3 Flash 属 Agent Pass · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-06-12098b97f8.webp)
 
 ![# TokenHarbor 官方定价页模型分档：GLM 5.3 Flash 不在 Free 档 · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-07-554be834e4.png)
 
@@ -190,7 +190,7 @@ legacy_paths: []
 
 - 官方来源：[https://free.empero.org/v1](<https://free.empero.org/v1>)
 
-![# Empero 官方页：免费端点正在维护切换 · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-08-c74575f8a1.png)
+![# Empero 官方页：免费端点正在维护切换 · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-08-c74575f8a1.webp)
 
 ---
 
@@ -217,9 +217,9 @@ legacy_paths: []
 
 - 官方来源：[文档：docs.cline.bot · free-models](<https://docs.cline.bot/getting-started/free-models>)
 
-![# Cline 官方文档：支持自定义 OpenAI-compatible API endpoint · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-09-6007e52e87.png)
+![# Cline 官方文档：支持自定义 OpenAI-compatible API endpoint · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-09-6007e52e87.webp)
 
-![# Cline 官方文档：免费模型按轮换、限时方式提供 · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-10-97dc567a40.png)
+![# Cline 官方文档：免费模型按轮换、限时方式提供 · 2026-08-28](https://hyphentech.top/obsidian-assets/free-api-radar-2026-08-27/image-10-97dc567a40.webp)
 
 ---
 

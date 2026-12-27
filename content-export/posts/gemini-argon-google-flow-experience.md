@@ -59,7 +59,7 @@ Google 官方使用的名称是 **Gemini 4 Argon**，介绍重点包括较长流
 
 夜色、雨线、路口、车辆、发光的任务区域和小地图，都在一个网页里。左边告诉你去仓库拿数据箱，右边显示通缉状态，下面还有耐久和碰撞次数。
 
-![评测实图｜霓虹城](/obsidian-assets/gemini-argon-google-flow-experience/game-city-actual.png)
+![评测实图｜霓虹城](/obsidian-assets/gemini-argon-google-flow-experience/game-city-actual.webp)
 
 这个项目的原题不满足于“能开一辆车”。它要求车辆有路径、行人活动、道路连通、任务阶段变化，还要把追逐、封路和路线选择放进同一座城市。
 
@@ -71,7 +71,7 @@ Google 官方使用的名称是 **Gemini 4 Argon**，介绍重点包括较长流
 
 如果车还没靠近仓库就显示装货成功，或者交完货任务依旧要求你去取货，画面再漂亮也救不了逻辑。截图能证明场景与界面已经出现，却不能替你证明整条任务都能走完。
 
-![评测实图｜操作指南](/obsidian-assets/gemini-argon-google-flow-experience/game-city-help-actual.png)
+![评测实图｜操作指南](/obsidian-assets/gemini-argon-google-flow-experience/game-city-help-actual.webp)
 
 实际打开帮助面板，可以看到接货、提交、复位、小地图和调试入口。它让我们知道该怎样检查这个项目，但面板上写了某项功能，仍要回到游戏里逐步验证。
 
@@ -87,7 +87,7 @@ Google 官方使用的名称是 **Gemini 4 Argon**，介绍重点包括较长流
 
 画面从暗色城市变成浅色浮岛，角色站在庭院里。目标是靠近共鸣台，用低鼓唤醒石柱。界面把三种声音列成进度：石鼓、琴音、风铃。
 
-![评测实图｜回声造物师](/obsidian-assets/gemini-argon-google-flow-experience/game-echo-actual.png)
+![评测实图｜回声造物师](/obsidian-assets/gemini-argon-google-flow-experience/game-echo-actual.webp)
 
 题目里的设计很讨巧：低鼓负责石柱，琴音负责光桥，风铃负责气流。声音不只是背景音乐，而是玩家与环境交互的方式。
 
@@ -115,9 +115,9 @@ Google 官方使用的名称是 **Gemini 4 Argon**，介绍重点包括较长流
 
 这次基础复查，实际确认了一步交互：开始游戏后按 `E`，界面从“地面待拾取”变成“背负配送中”，任务提示也改成了背着包裹向花园街区出发。
 
-![评测实图｜重力快递员](/obsidian-assets/gemini-argon-google-flow-experience/game-gravity-picked-actual.png)
+![评测实图｜重力快递员](/obsidian-assets/gemini-argon-google-flow-experience/game-gravity-picked-actual.webp)
 
-![评测实图｜拾取前](/obsidian-assets/gemini-argon-google-flow-experience/game-gravity-actual.png)
+![评测实图｜拾取前](/obsidian-assets/gemini-argon-google-flow-experience/game-gravity-actual.webp)
 
 两张图可以对照左上角的包裹状态和任务提示，判断按键之后是否真的发生变化。
 
@@ -157,7 +157,7 @@ Google 在 2026 年 5 月的更新中介绍了 Flow 的对话式创作代理、�
 
 这也解释了为什么创作者不只看第一次生成的惊艳程度，还会关心：修改时其他内容能不能保住，素材能不能找到，确定下来的角色和风格能不能继续用。
 
-![ ](/obsidian-assets/gemini-argon-google-flow-experience/meme-revision.png)
+![ ](/obsidian-assets/gemini-argon-google-flow-experience/meme-revision.webp)
 
 **Flow 对我更有参考价值的地方，是把这些重复劳动也当成产品问题，而不是让用户不停重写提示词。** 这是根据它的功能方向作出的判断，不是本次已经测出节省了多少分钟。
 
@@ -165,7 +165,7 @@ Google 在 2026 年 5 月的更新中介绍了 Flow 的对话式创作代理、�
 
 9 月 23 日，Google 又介绍了 6 个由创作者制作的 Flow 工具。把名单按用途整理，就能看出它试图覆盖哪些工作：[官方工具介绍](https://blog.google/innovation-and-ai/models-and-research/google-labs/six-new-tools-built-by-creatives/)
 
-![官方介绍｜Flow工具](/obsidian-assets/gemini-argon-google-flow-experience/flow-official-actual.png)
+![官方介绍｜Flow工具](/obsidian-assets/gemini-argon-google-flow-experience/flow-official-actual.webp)
 
 | 工具 | 官方介绍的用途 |
 | --- | --- |
@@ -180,13 +180,13 @@ Google 在 2026 年 5 月的更新中介绍了 Flow 的对话式创作代理、�
 
 先看两个与日常内容制作直接相关的动态例子。以下均为官方页面提供的演示，不是我账户里生成的结果；原演示没有音轨。
 
-![官方演示｜字幕](/obsidian-assets/gemini-argon-google-flow-experience/flow-caption-poster.png)
+![官方演示｜字幕](/obsidian-assets/gemini-argon-google-flow-experience/flow-caption-poster.webp)
 
 [播放官方字幕演示](/obsidian-assets/gemini-argon-google-flow-experience/flow-caption-official.mp4)
 
 看字幕工具，值得注意的不只是有没有识别出字，还包括文字怎样跟着画面出现、样式是否能持续一致。真正用于中文成片时，我仍会单独检查人名、模型名、标点和断句；官方这一段演示没有替我们完成这些检查。
 
-![官方演示｜动态拼贴](/obsidian-assets/gemini-argon-google-flow-experience/flow-collage-poster.png)
+![官方演示｜动态拼贴](/obsidian-assets/gemini-argon-google-flow-experience/flow-collage-poster.webp)
 
 [播放官方动态拼贴演示](/obsidian-assets/gemini-argon-google-flow-experience/flow-collage-official.mp4)
 
@@ -220,7 +220,7 @@ Google 在 2026 年 5 月的更新中介绍了 Flow 的对话式创作代理、�
 
 这不是某个产品独有的秘诀，而是把内容制作拆成能及时纠错的小步骤。游戏原型如此，视频创作也如此。
 
-![流程示意｜从想法到作品](/obsidian-assets/gemini-argon-google-flow-experience/flow-workflow.png)
+![流程示意｜从想法到作品](/obsidian-assets/gemini-argon-google-flow-experience/flow-workflow.webp)
 
 使用成本也应该按这条完整路径算。不是只问“生成一次多少”，还要看失败重试、反复修改、下载后返工，以及是否能真的进入成品。本次没有对应账户账单，所以不报一个看似精确、其实没有依据的“整期成本”。
 

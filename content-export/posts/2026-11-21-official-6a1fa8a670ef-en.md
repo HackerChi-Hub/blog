@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: 2026-11-21-official-6a1fa8a670ef
 translation_source: machine
-source_sha256: dba0b3b2e3cb2cf6
+source_sha256: 8762bc658ce758c7
 date: 2026-11-21
 updated: 2026-11-22
 summary: "Tencent WeMM-Video-4B can understand video by combining visuals and original audio. What should be confirmed before deployment?"
@@ -36,13 +36,13 @@ The model card already lists BF16 weights, with a file size of 10.45 GiB, and al
 
 WeMM-Video-4B receives text, images, audio, and video, generating text responses. It is suitable for comprehension and Q&A, not generating videos or voiceovers. The official list also lists silent video, standalone audio, images, and plain text input, with original audio video being just one processing path.
 
-![Official Ability Description](https://hyphentech.top/obsidian-assets/2026-11-21-official-6a1fa8a670ef/source-evidence-1-a8d3a7b9.png)
+![Official Ability Description](https://hyphentech.top/obsidian-assets/2026-11-21-official-6a1fa8a670ef/source-evidence-1-a8d3a7b9.webp)
 
 You can think of it as watching a WeChat group video: just by looking at the screen, you can tell who entered the room; By turning on the sound, you might know whether the other person is introducing a product or alerting you of a device malfunction. The information provided by the image and sound is different; putting the two together gives you a chance to answer questions about the relationship between audio and video. This corresponds to the official capability direction. Whether you can answer correctly in specific material still depends on the actual answer.
 
 This difference is implemented in the official example: in Python input, video only processes video frames, while video_audio contains the original audio track. The service interface also distinguishes whether to use audio, which is selected via video_url.use_audio. If the task requires understanding speech but only processes the image, then when asked about the audio content later, it will find the wrong entry point.
 
-![Official input instructions](https://hyphentech.top/obsidian-assets/2026-11-21-official-6a1fa8a670ef/source-evidence-2-e726d3b2.png)
+![Official input instructions](https://hyphentech.top/obsidian-assets/2026-11-21-official-6a1fa8a670ef/source-evidence-2-e726d3b2.webp)
 
 The model converts media content into word elements for the language model to process, and video frames also come with timestamps. Word elements can be understood as processing units handed over to the model after organization: like organizing text, images, and voice messages sent at different times in WeChat into comparable records. Timestamps help preserve the sequence of video frames, but the model card does not provide time positioning errors here, so it cannot guarantee precise location of each event.
 
@@ -52,7 +52,7 @@ The official model card lists the weights for BF16 Safetensors, as well as the e
 
 10.45 GiB is the volume of the weight file listed on the model card, not the VRAM requirement for the entire task. The official clearly reminds that video memory planning must consider full weights, media input, and generation cache. Just like the express shelf not only holds packages but also leaves room for sorting and temporary turnover; loading the model files only solves part of it.
 
-![Official memory reminder](https://hyphentech.top/obsidian-assets/2026-11-21-official-6a1fa8a670ef/source-evidence-3-75844254.png)
+![Official memory reminder](https://hyphentech.top/obsidian-assets/2026-11-21-official-6a1fa8a670ef/source-evidence-3-75844254.webp)
 
 The 4B in the name should not be taken directly as the total package parameters. The main text calls it dense 4B checkpoint, and the page file information also shows 6B params, but the provided explanation does not explain the difference between the two statistical ranges. Device selection should return to actual weights, runtime, and media load, without using names to estimate memory thresholds.
 

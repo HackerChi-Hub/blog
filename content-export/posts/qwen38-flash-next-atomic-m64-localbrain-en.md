@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: qwen38-flash-next-atomic-m64-localbrain
 translation_source: machine
-source_sha256: 65ab221950efdd2e
+source_sha256: c38925a706b3f40e
 date: 2026-08-31
 updated: 2026-11-13
 summary: "The 125B main model of Qwen3.8 Flash Next activates only about 6B parameters per token. With the help of Atomic M64 custom shards and LocalBrain, I completed text, tool calls, visual, and continuous generation tests on a 64GB M5 Pro Mac."
@@ -54,7 +54,7 @@ The most important thing here is not "many parameters," but that it places diffe
 
 The official raw model scores are impressive: GPQA Diamond 91.7, LiveCodeBench v6 91.9, SWE-bench Pro 62.5, SWE-bench Multilingual 81.0, Toolathlon Verified 73.5; on the visual side, RealWorldQA is 88.5, while MathVision scores 90.6 / 95.7 under two official test settings.
 
-![Qwen3.8 Flash Next Official Review Data: Covers scientific reasoning, programming, code agents, tool calls, instruction following, mobile operations, and visual understanding](https://hyphentech.top/obsidian-assets/qwen38-flash-next-atomic-m64-localbrain/qwen38-official-benchmarks.png)
+![Qwen3.8 Flash Next Official Review Data: Covers scientific reasoning, programming, code agents, tool calls, instruction following, mobile operations, and visual understanding](https://hyphentech.top/obsidian-assets/qwen38-flash-next-atomic-m64-localbrain/qwen38-official-benchmarks.webp)
 
 But these numbers must be accompanied by a bold note: **These are Qwen's published original model reference scores, not the scores I re-ran on Mac from my 3.84bpw quantization. **Quantization causes losses; running frameworks, prompt templates, context, and sampling parameters can also change the results. Directly writing the manufacturer's benchmark scores as the actual test results is the easiest way to create misleading results.
 
@@ -79,7 +79,7 @@ Back in 2020, when the M1 integrated the CPU, GPU, and unified memory into the s
 
 This is where the M64 suffix truly matters.
 
-![Atomic M64 memory and SSD split diagram: About 45.8GB in the 84.9GB model goes to unified memory, about 39.1GB n-gram lookup table remains on SSD](https://hyphentech.top/obsidian-assets/qwen38-flash-next-atomic-m64-localbrain/m64-memory-flow.png)
+![Atomic M64 memory and SSD split diagram: About 45.8GB in the 84.9GB model goes to unified memory, about 39.1GB n-gram lookup table remains on SSD](https://hyphentech.top/obsidian-assets/qwen38-flash-next-atomic-m64-localbrain/m64-memory-flow.webp)
 
 | Atomic quantification | Permanent memory | Stay on the SSD | Total volume | Mean KLD | Same as Top-1 | PPL ratio |
 |---|---:|---:|---:|---:|---:|---:|
@@ -122,11 +122,11 @@ LocalBrain's value goes beyond just providing a chat window. It's more like a **
 
 Historically, local model managers were mostly designed around "one model file, one backend, one chat window." After stacking multimodal models, sharded GGUF, thinking patterns, and tool calls, users continue to manually maintain each startup command, which only shifts deployment costs from hardware to error troubleshooting time. The reason LocalBrain wants to combine models, runtimes, and local tools is precisely this: it competes for a unified entry point for local capabilities, not just to create another chat client.
 
-![LocalBrain's Model Discovery and Download Interface](https://hyphentech.top/obsidian-assets/qwen38-flash-next-atomic-m64-localbrain/localbrain-model-discovery.png)
+![LocalBrain's Model Discovery and Download Interface](https://hyphentech.top/obsidian-assets/qwen38-flash-next-atomic-m64-localbrain/localbrain-model-discovery.webp)
 
 This Qwen 3.8 Flash Next test amplifies the value of this management layer. For special sharding models, the software needs to know that the "total file size" and the "actual resident memory size" are not the same number; For thinking models, the software should also know that the switch should be linked to a set of sampling parameters; For multimodal models, it should treat the main model and `mmproj` as a complete deliverable.
 
-![Local Dialogue Interface of LocalBrain](https://hyphentech.top/obsidian-assets/qwen38-flash-next-atomic-m64-localbrain/localbrain-chat-interface.png)
+![Local Dialogue Interface of LocalBrain](https://hyphentech.top/obsidian-assets/qwen38-flash-next-atomic-m64-localbrain/localbrain-chat-interface.webp)
 
 LocalBrain is still rapidly iterating. This time, I didn't blindly trust auto values; instead, I fixed 32K context, single concurrency, 512 batch, mmap, lazy load, and `fit off` for this special M64 quantization. This set of test results will continue to feed back into its automatic parameter logic. My goal is not for users to memorize these parameters, but to enable future language models to do as much as possible: recognize structures, estimate resident memory, provide safe context, and then run them directly.
 

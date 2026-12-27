@@ -37,11 +37,11 @@ legacy_paths: []
 
 一杯咖啡里，火箭从银河中升空；雨夜的老街上，蓝鲸从屋顶游过去；桌上的纸箱一打开，里面竟然是一片深海。
 
-![本机实测｜01-咖啡银河火箭](/obsidian-assets/pika-h3-flex-localbrain-mac/image-coffee-1c930a7003.gif)
+![本机实测｜01-咖啡银河火箭](/obsidian-assets/pika-h3-flex-localbrain-mac/image-coffee-1c930a7003.webp)
 
-![本机实测｜02-雨夜街道与巨鲸](/obsidian-assets/pika-h3-flex-localbrain-mac/image-whale-e118f0cbab.gif)
+![本机实测｜02-雨夜街道与巨鲸](/obsidian-assets/pika-h3-flex-localbrain-mac/image-whale-e118f0cbab.webp)
 
-![本机实测｜03-纸箱里的深海](/obsidian-assets/pika-h3-flex-localbrain-mac/image-jellyfish-650b9a6d78.gif)
+![本机实测｜03-纸箱里的深海](/obsidian-assets/pika-h3-flex-localbrain-mac/image-jellyfish-650b9a6d78.webp)
 
 这三段，是我这台 **M5 Pro、64GB 统一内存的 Mac** 生成的。用的是 Pika H3 Flex，通过我自己做的 **方寸智匣 LocalBrain** 调用。每个题材只生成一次，原片都有声音，分辨率是640×384，每段约5.17秒。真实等待时间约三分钟。
 
@@ -53,7 +53,7 @@ legacy_paths: []
 
 ## Pika这次更新，接在谁的肩膀上？
 
-![发布脉络](/obsidian-assets/pika-h3-flex-localbrain-mac/image-release-timeline-2de2c17250.png)
+![发布脉络](/obsidian-assets/pika-h3-flex-localbrain-mac/image-release-timeline-2de2c17250.webp)
 
 Pika在2026年10月29日发布H3 Flex。这里的“H3”有明确来历：它是在 **MiniMax H3底座上进行后训练** 的模型家族，并非把Pika 2.5换个名字，也不是从头训练一套全新的底座。底座提供基础音视频生成能力，Pika再围绕审美、速度和参考控制进行改造。
 
@@ -61,9 +61,9 @@ Pika在2026年10月29日发布H3 Flex。这里的“H3”有明确来历：它�
 
 它想解决的也很具体。生成第一条视频，通常只是创作的开始。下一次可能要保留人物换场景，再下一次要动作不动、把衣服换掉，最后才做高分辨率和混音。模型如果每改一下都得重新抽一整条片子，创作者很快就会把时间花在等待和返工上。
 
-![官方演示｜05-耳机产品广告](/obsidian-assets/pika-h3-flex-localbrain-mac/image-headphones-1d0017e802.gif)
+![官方演示｜05-耳机产品广告](/obsidian-assets/pika-h3-flex-localbrain-mac/image-headphones-1d0017e802.webp)
 
-![官方演示｜针织游戏世界](/obsidian-assets/pika-h3-flex-localbrain-mac/image-knit-world-39e7cac9e9.gif)
+![官方演示｜针织游戏世界](/obsidian-assets/pika-h3-flex-localbrain-mac/image-knit-world-39e7cac9e9.webp)
 
 耳机广告和针织游戏世界，是Pika给出的两种方向：前者围绕一个产品组织镜头，后者用角色、场景等参考建立连续的视觉世界。它们来自官方，不是我的Mac生成。看这些例子时，问题可以从“漂亮不漂亮”往前走一步：产品外形、角色身份、镜头之间的关系，到底能不能持续保住？
 
@@ -71,7 +71,7 @@ Pika在2026年10月29日发布H3 Flex。这里的“H3”有明确来历：它�
 
 ## 50步变6步，省掉的是什么？
 
-![机制示意｜后训练流程](/obsidian-assets/pika-h3-flex-localbrain-mac/image-posttraining-7b32bd9b86.png)
+![机制示意｜后训练流程](/obsidian-assets/pika-h3-flex-localbrain-mac/image-posttraining-7b32bd9b86.webp)
 
 先把“步”说清楚。音视频生成模型会在压缩表示中反复修正画面和声音，逐渐从噪声走向成片，这个过程常被称为去噪。就像画一幅草图，先确定整体，再反复改形状和细节。不过这里每一“步”是一次模型计算，不是一帧视频，也不是改一个像素。
 
@@ -91,9 +91,9 @@ Pika公开的方法分为三个训练阶段。先用内部精选音视频进行�
 
 这两部分以低秩适配器，也就是LoRA的形式训练后合并。LoRA像是在原有大机器上加一组较小的调校零件，不必把整台机器重造；但运行时仍需要底座，下载适配器本身不会凭空得到一个完整生成器。官方说合并后的偏好适配不增加生成步数。
 
-![官方演示｜炭笔钢丝表演](/obsidian-assets/pika-h3-flex-localbrain-mac/image-charcoal-9507b411f6.gif)
+![官方演示｜炭笔钢丝表演](/obsidian-assets/pika-h3-flex-localbrain-mac/image-charcoal-9507b411f6.webp)
 
-![官方演示｜04-动态图形字母](/obsidian-assets/pika-h3-flex-localbrain-mac/image-motion-type-fd22d5181a.gif)
+![官方演示｜04-动态图形字母](/obsidian-assets/pika-h3-flex-localbrain-mac/image-motion-type-fd22d5181a.webp)
 
 炭笔钢丝和动态图形适合用来观察快速模型的“风格＋动作”能力。看完整原片时，可以检查线条是否在运动中跳变、文字形状是否连续、镜头切换后主体是否还一致。漂亮的单帧回答不了这些问题。
 
@@ -103,7 +103,7 @@ Pika公开的方法分为三个训练阶段。先用内部精选音视频进行�
 
 ### 把参考的分工说清，比把提示词写长更有用
 
-![官方演示｜06-唱片店动作迁移](/obsidian-assets/pika-h3-flex-localbrain-mac/image-dance-input-0f94615a82.gif)
+![官方演示｜06-唱片店动作迁移](/obsidian-assets/pika-h3-flex-localbrain-mac/image-dance-input-0f94615a82.webp)
 
 ![官方演示｜06-唱片店动作迁移](/obsidian-assets/pika-h3-flex-localbrain-mac/image-dance-output-6d0e326ce5.gif)
 
@@ -115,11 +115,11 @@ Pika公开的方法分为三个训练阶段。先用内部精选音视频进行�
 
 ### 镜头可以有要求，故事也要有先后
 
-![官方演示｜01-青蛙乒乓对打](/obsidian-assets/pika-h3-flex-localbrain-mac/image-frog-2e08cc074c.gif)
+![官方演示｜01-青蛙乒乓对打](/obsidian-assets/pika-h3-flex-localbrain-mac/image-frog-2e08cc074c.webp)
 
-![官方演示｜02-阳台运镜](/obsidian-assets/pika-h3-flex-localbrain-mac/image-balcony-d8977264e9.gif)
+![官方演示｜02-阳台运镜](/obsidian-assets/pika-h3-flex-localbrain-mac/image-balcony-d8977264e9.webp)
 
-![官方演示｜03-生日蛋糕失窃记](/obsidian-assets/pika-h3-flex-localbrain-mac/image-cake-2aa63ff7b7.gif)
+![官方演示｜03-生日蛋糕失窃记](/obsidian-assets/pika-h3-flex-localbrain-mac/image-cake-2aa63ff7b7.webp)
 
 青蛙乒乓和阳台运镜，适合看镜头运动；蛋糕短剧则适合看事件怎样在多个镜头间发展。运镜要求的是摄影机的位置和运动关系，多镜头叙事还得照顾事件顺序、角色连续性、对白与动作。它们彼此有关，却是不同难题。
 
@@ -127,9 +127,9 @@ Pika公开的方法分为三个训练阶段。先用内部精选音视频进行�
 
 ### 只改衣服、保留动作，为什么更有实际价值？
 
-![官方演示｜服装与场景编辑原片](/obsidian-assets/pika-h3-flex-localbrain-mac/image-wardrobe-before-c9bc5086a4.gif)
+![官方演示｜服装与场景编辑原片](/obsidian-assets/pika-h3-flex-localbrain-mac/image-wardrobe-before-c9bc5086a4.webp)
 
-![官方演示｜服装与场景编辑结果](/obsidian-assets/pika-h3-flex-localbrain-mac/image-wardrobe-after-197748b11c.gif)
+![官方演示｜服装与场景编辑结果](/obsidian-assets/pika-h3-flex-localbrain-mac/image-wardrobe-after-197748b11c.webp)
 
 这组官方原片与编辑结果，要求保留人物表演和镜头，调整衣物等指定部分。它对应的是创作中最常见的一类返工：大部分都能用，只想改一处。能保留已有成果，往往比再生成一条完全不同的漂亮片子更省事。
 
@@ -145,17 +145,17 @@ Flex会生成同步立体声。Pika托管服务还允许取出对白、配乐、
 
 ## 为什么先生成草片，再做4K？
 
-![官方演示｜马匹走秀768p](/obsidian-assets/pika-h3-flex-localbrain-mac/image-horse-draft-7dc381252b.gif)
+![官方演示｜马匹走秀768p](/obsidian-assets/pika-h3-flex-localbrain-mac/image-horse-draft-7dc381252b.webp)
 
-![官方演示｜马匹走秀4K](/obsidian-assets/pika-h3-flex-localbrain-mac/image-horse-4k-9b9a28ded5.gif)
+![官方演示｜马匹走秀4K](/obsidian-assets/pika-h3-flex-localbrain-mac/image-horse-4k-9b9a28ded5.webp)
 
-![官方演示｜视频升采样对比一](/obsidian-assets/pika-h3-flex-localbrain-mac/image-upscale-sweep-b7d55a8420.gif)
+![官方演示｜视频升采样对比一](/obsidian-assets/pika-h3-flex-localbrain-mac/image-upscale-sweep-b7d55a8420.webp)
 
 官方的马匹例子，先有768p生成，再做2K或4K精修。这个流程很像装修前先看效果图：方向还没定，不必每改一个想法就先做最高规格。把角色、动作和镜头挑好，再把资源投入高分辨率，返工成本更容易控制。
 
 “升采样”就是把已有视频提升到更高分辨率，并补充细节。输出文件的像素变多了，但它仍然依赖原始生成的构图和动作。主体长错、镜头关系不合理时，单靠提高像素不会自动解决。适合比较的是毛发、布料、边缘与运动中的细节，而不只是看播放器标了一个4K。
 
-![功能对照](/obsidian-assets/pika-h3-flex-localbrain-mac/image-capability-map-870cde326a.png)
+![功能对照](/obsidian-assets/pika-h3-flex-localbrain-mac/image-capability-map-870cde326a.webp)
 
 开放包原生支持480p和768p；官方的1080p、2K、4K精修、独立音轨、提示词增强和专用加速服务栈属于托管扩展。**下载开放权重后，这些云端配套不会自动进入本地。** 方寸智匣本期640×384的片子也保持原始尺寸，没有放大成高清成绩。
 
@@ -199,7 +199,7 @@ Flex会生成同步立体声。Pika托管服务还允许取出对白、配乐、
 
 这里的提示词按本期中文原意整理，完整原始记录仍保留在录制资料里。三条都完成了视频与音轨解码、非静音检查，首中末帧已核对；本轮没有做系统的人耳听感打分，因此声音的贴合程度，请播放原声一起听。
 
-![本机实测｜耗时分解](/obsidian-assets/pika-h3-flex-localbrain-mac/image-runtime-d157120565.png)
+![本机实测｜耗时分解](/obsidian-assets/pika-h3-flex-localbrain-mac/image-runtime-d157120565.webp)
 
 咖啡这条，联合去噪约156.54秒，视频解码约27.43秒。也就是说，绝大多数时间仍然花在生成和还原画面上。六步省下的是主要生成轮次，没有把整条音视频流水线变成六个瞬间完成的小动作。
 
@@ -209,7 +209,7 @@ Flex会生成同步立体声。Pika托管服务还允许取出对白、配乐、
 
 我做这次接入，目的就是把模型、专用适配器和调用流程放进日常能用的软件。现在 **方寸智匣Mac 2.2.4已公开接入Pika H3 Flex**。这三条创意原片来自10月31日安装版2.2.4候选阶段的真实调用；正式版后来重新打包公开，本篇没有在正式包上重新跑一轮来充当新成绩。
 
-![处理流程示意](/obsidian-assets/pika-h3-flex-localbrain-mac/image-local-workflow-cbcb45fcc6.png)
+![处理流程示意](/obsidian-assets/pika-h3-flex-localbrain-mac/image-local-workflow-cbcb45fcc6.webp)
 
 | 准备项 | 当前要求 |
 | --- | --- |
@@ -228,11 +228,11 @@ Flex会生成同步立体声。Pika托管服务还允许取出对白、配乐、
 
 模型准备成功后，进入对话的**视频功能**，选择 **Pika H3 Flex**。先输入一个主体、一条动作、一种镜头运动的提示词，需要时附一张首帧。当前是固定6步和124帧，不要照搬官方15秒、多参考或尾帧示例的参数。
 
-![本机实测｜文字生成基础样片](/obsidian-assets/pika-h3-flex-localbrain-mac/image-text-basic-b590d2b4dc.gif)
+![本机实测｜文字生成基础样片](/obsidian-assets/pika-h3-flex-localbrain-mac/image-text-basic-b590d2b4dc.webp)
 
-![本机实测｜首帧生成基础样片](/obsidian-assets/pika-h3-flex-localbrain-mac/image-first-frame-a1f8db4065.gif)
+![本机实测｜首帧生成基础样片](/obsidian-assets/pika-h3-flex-localbrain-mac/image-first-frame-a1f8db4065.webp)
 
-![本机实测｜安装版横屏生成](/obsidian-assets/pika-h3-flex-localbrain-mac/image-installed-82049f5684.gif)
+![本机实测｜安装版横屏生成](/obsidian-assets/pika-h3-flex-localbrain-mac/image-installed-82049f5684.webp)
 
 这组基础记录补上了另一半：文字样片、以首帧为条件的样片，以及此前安装版MCP横屏生成。它们分别用于看输入方式和真实调用链，分辨率与耗时不同于上面的三条创意片，不能混在一起算一个“统一成绩”。首帧的作用像给画师先摆好第一张构图，后续动作仍要靠提示词和模型展开。
 

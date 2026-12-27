@@ -25,7 +25,7 @@ AI 最像职场新人的地方，不是犯错，而是它特别喜欢半路下�
 
 这期我做了一个小实验：让 AI 从一个模糊童年记忆出发，做一个“飞碟吸小兵”的网页小游戏。区别是，我不再一句一句催它，而是像管理一个员工一样，给它目标、边界、验收单、复盘要求和停机条件。
 
-![文章配图 2](https://hyphentech.top/obsidian-assets/ai-agent-ufo-game-prompt-template-2026/image-02-7cfb909cc5.png)
+![文章配图 2](https://hyphentech.top/obsidian-assets/ai-agent-ufo-game-prompt-template-2026/image-02-7cfb909cc5.webp)
 
 ### 核心结论
 
@@ -35,7 +35,7 @@ AI 最像职场新人的地方，不是犯错，而是它特别喜欢半路下�
 
 - 好的提示词不是一句命令，而是一张目标工单：目标、规则、验收、边界、复盘、停机条件都要写清楚。
 
-![文章配图 3](https://hyphentech.top/obsidian-assets/ai-agent-ufo-game-prompt-template-2026/image-03-9626de938d.png)
+![文章配图 3](https://hyphentech.top/obsidian-assets/ai-agent-ufo-game-prompt-template-2026/image-03-9626de938d.webp)
 
 ### 可复用提示词模板
 

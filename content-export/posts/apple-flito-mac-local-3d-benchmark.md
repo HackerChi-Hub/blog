@@ -103,7 +103,7 @@ legacy_paths: []
 - **产物**：**2.3 MB、24 帧自带完整骨骼（Armature）的动态 `.glb`**
 - **实观结论**：导入 Blender 播放后，机甲四条腿流畅迈步、机身装甲零变形；但因未提前清理 FLiTo 原始非流形碎块，腿部下方在大幅摆动时崩飞出几块碎体素。
 
-![Meta ActionMeshV2 ZeroGPU 11.1 秒接力实测截图](/obsidian-assets/apple-flito-mac-local-3d-benchmark/actionmeshv2-zerogpu-live.png)
+![Meta ActionMeshV2 ZeroGPU 11.1 秒接力实测截图](/obsidian-assets/apple-flito-mac-local-3d-benchmark/actionmeshv2-zerogpu-live.webp)
 
 ## 六、选型底线
 

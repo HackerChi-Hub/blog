@@ -44,7 +44,7 @@ legacy_paths: []
 
 所以，从编号到向量不是给编号加一点小数，也不是先把词翻译成“动物、宠物、可爱”几个人工标签。它是把一个离散索引接到一组可学习的连续数值上。第4期的旋钮没有消失，只是现在它们组织成了一张可供查取的表。
 
-![机制示意](/obsidian-assets/understand-ai-06-embeddings/image-lesson-diagram-1-3d99ba2ebc.png)
+![机制示意](/obsidian-assets/understand-ai-06-embeddings/image-lesson-diagram-1-3d99ba2ebc.webp)
 
 ## 那个朴素的洞察
 
@@ -151,7 +151,7 @@ word2vec 有个硬伤：**每个词只有一个固定向量。**
 
 以后看到某个评分用“回答与标准答案的向量相似度”，也要作同样区分。“允许”与“不允许”可能只差一个字，却改变整个结论；评测必须确定它是否真正识别了这类差别。找到相关话题，和判断事实成立，是两种任务。
 
-![meme](/obsidian-assets/understand-ai-06-embeddings/image-meme-5cba76b965.png)
+![meme](/obsidian-assets/understand-ai-06-embeddings/image-meme-5cba76b965.webp)
 
 | 相邻概念 | 解决什么 | 遗漏了什么 |
 | --- | --- | --- |

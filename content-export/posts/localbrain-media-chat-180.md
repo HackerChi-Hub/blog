@@ -25,7 +25,7 @@ legacy_paths: []
 
 机械鲸鱼从古建筑与未来高楼之间游过，雨夜街面映出青蓝和琥珀光。把这张图交给编辑模型，鲸鱼还在相近位置，屋顶和道路已经覆上积雪，夜景也变成了明亮白昼。画面变化和实际文件都能打开核对。
 
-![霓虹雨夜与机械鲸鱼](/obsidian-assets/localbrain-media-chat-180/image-01-cyber-whale-d3363ae175.png)
+![霓虹雨夜与机械鲸鱼](/obsidian-assets/localbrain-media-chat-180/image-01-cyber-whale-d3363ae175.webp)
 
 电脑里已经有配音、转写、图片和视频模型，能不能在同一个聊天窗口里安排它们干活，并把真实结果交回来？方寸智匣1.8.0这轮修复已把六类媒体调用接进安装版对话：语音合成、语音转写、图片生成、图片编辑、音乐生成和视频生成。随后，我又扩大了图片和视频任务，展示更丰富的画面、编辑保持效果和具体问题。
 
@@ -39,15 +39,15 @@ legacy_paths: []
 
 这次最直接的变化，是完整媒体请求能够进入共同代理流程。聊天模型可以先查能力和模型目录，按这次请求选择一个已登记的兼容模型，再执行任务。本次选择不会改掉软件的默认模型设置。需要换模型时，目录必须确实存在，名称也要匹配，不能只在回复里写个模型名就算切换完成。
 
-![安装版对话｜视频任务返回实际文件](/obsidian-assets/localbrain-media-chat-180/image-chat-video-27c2013e44.png)
+![安装版对话｜视频任务返回实际文件](/obsidian-assets/localbrain-media-chat-180/image-chat-video-27c2013e44.webp)
 
 ## 图片、编辑和视频，沿着实际文件看结果
 
 我给图片工具的任务很简单：蓝色背景上放一个红色茶杯，512×512，种子20261012，使用已登记的Qwen-Image-2.1-Turbo模型。种子可以理解为一次随机抽样的编号；记录它有助于对照实验，但同一编号的结果还会受模型、引擎和其他设置影响。
 
-![图片生成｜蓝底红杯](/obsidian-assets/localbrain-media-chat-180/image-red-cup-31101ff6a2.png)
+![图片生成｜蓝底红杯](/obsidian-assets/localbrain-media-chat-180/image-red-cup-31101ff6a2.webp)
 
-![图片编辑｜同一只杯子改成绿色](/obsidian-assets/localbrain-media-chat-180/image-green-cup-69e3603eb6.png)
+![图片编辑｜同一只杯子改成绿色](/obsidian-assets/localbrain-media-chat-180/image-green-cup-69e3603eb6.webp)
 
 聊天模型先查询目录和能力。第一次查询时，图片后端还在加载，记录保留了这个状态；随后模型自行再查，确认这条执行路线固定使用八步、引导1.0，再提交生成请求。后端纯生成用时25.911秒，实际图片是512×512，画面就是蓝底红杯。冷启动和聊天等待是另外的耗时，不能合并成“整个任务只要26秒”。
 
@@ -67,33 +67,33 @@ legacy_paths: []
 
 第一张把巨型机械鲸鱼、古建筑屋檐、未来高楼和雨夜放在一个场景里。建筑、车辆和小人物给主体提供了尺度参照，湿润街面又把光线带到前景。实际1024×576，后端纯生成49.905秒。第一次准备模型还用了额外时间，不能把所有等待都算进这个数字。
 
-![成年女子与柴犬、缅因猫](/obsidian-assets/localbrain-media-chat-180/image-02-woman-pets-64e1987bc5.png)
+![成年女子与柴犬、缅因猫](/obsidian-assets/localbrain-media-chat-180/image-02-woman-pets-64e1987bc5.webp)
 
 人物样例换到暖色生活摄影：一位成年女子、柴犬、缅因猫和逗猫羽毛。模型要同时处理皮肤、毛发、针织物和侧面阳光，还要安排手与宠物的位置。实际768×1024，纯生成67.526秒。狗的部分身体出画，猫的视线没有明确跟着羽毛，这些与提示词的差异保留。
 
-![小熊猫宇航员](/obsidian-assets/localbrain-media-chat-180/image-03-space-red-panda-987cd3db38.png)
+![小熊猫宇航员](/obsidian-assets/localbrain-media-chat-180/image-03-space-red-panda-987cd3db38.webp)
 
 小熊猫宇航员用了更明确的三维动画风格，白色宇航服、橙色背包和背后的巨大地球给画面建立主题。实际1024×1024，纯生成86.451秒。可爱形象能够撑起视频首帧，但耳朵穿出头盔边界，不能把这个想象化结构当严谨宇航服设计。
 
-![玻璃球里的冰火世界](/obsidian-assets/localbrain-media-chat-180/image-04-ice-fire-orb-f3c8214ef7.png)
+![玻璃球里的冰火世界](/obsidian-assets/localbrain-media-chat-180/image-04-ice-fire-orb-f3c8214ef7.webp)
 
 玻璃球样例把蓝色冰川与橙色火山放在同一颗透明球体里。玻璃的厚度、反射、冰火交界蒸汽和连接小桥都能在原图里放大看。实际1024×576，纯生成41.347秒，适合展示材质和冷暖关系，画面属于幻想微缩世界。
 
-![方寸智匣中文海报](/obsidian-assets/localbrain-media-chat-180/image-05-chinese-poster-1f2b77024b.png)
+![方寸智匣中文海报](/obsidian-assets/localbrain-media-chat-180/image-05-chinese-poster-1f2b77024b.webp)
 
 中文海报实际1024×1024，纯生成79.572秒。主标题“方寸智匣”和副标题“聊天就能创作”按各自位置裁框识别，逐字读回正确。整张图仍有设备面板伪文字，标题笔画也带有风格化变化。它是模型生成的概念海报，不能当成软件截图，更没有拿它替换已批准的正式封面。
 
-![云海中的悬浮茶园](/obsidian-assets/localbrain-media-chat-180/image-06-sunset-floating-island-c22f0775fe.png)
+![云海中的悬浮茶园](/obsidian-assets/localbrain-media-chat-180/image-06-sunset-floating-island-c22f0775fe.webp)
 
 悬浮茶园实际1024×576，纯生成47.094秒。梯田、石桥、瀑布、云海和夕阳把远近层次拉开，适合横版视频的环境补充画面。茶园悬空本身就是幻想设定，不把它说成实景摄影。
 
 ### 两组编辑，变化与保持一起展示
 
-![雨夜城市改成雪后白昼](/obsidian-assets/localbrain-media-chat-180/image-07-edit-snow-city-fc4b545a9d.png)
+![雨夜城市改成雪后白昼](/obsidian-assets/localbrain-media-chat-180/image-07-edit-snow-city-fc4b545a9d.webp)
 
 雪景编辑读取的是第一张鲸鱼原图，提交四步、指定种子、1024×576像素预算。工具请求约8.1秒，实际输出1024×576。鲸鱼、古建筑与大构图保持，天气和光线变化明显；车辆、行人、部分建筑和表面纹理也改变了。录屏时用滑块把这些变化一起展示，不能只看到主体还在就说全部元素保持。
 
-![人物与萌宠移到花园](/obsidian-assets/localbrain-media-chat-180/image-08-edit-pets-garden-8e4c64a3a3.png)
+![人物与萌宠移到花园](/obsidian-assets/localbrain-media-chat-180/image-08-edit-pets-garden-8e4c64a3a3.webp)
 
 花园编辑读取的是第二张人物与萌宠原图，提交四步、指定种子、768×1024像素预算。工具请求约8.9秒，实际输出768×1024。人物、服装、猫狗和主要动作肉眼保持较好，背景变成樱花、栅栏和草地。这个结果可以作为参考保持的直观样例，但不承诺人脸和物体零漂移。
 
@@ -119,7 +119,7 @@ legacy_paths: []
 
 语音请求是：“方寸智匣可以在对话中调用不同类型的本地模型。”语言设为中文，温度0.6，使用已经配置的参考声音。OmniVoice实际生成了24kHz、单声道WAV，文件时长2.52秒，工具执行约八秒。
 
-![安装版对话｜语音生成及参数](/obsidian-assets/localbrain-media-chat-180/image-chat-speech-5a6dcbd400.png)
+![安装版对话｜语音生成及参数](/obsidian-assets/localbrain-media-chat-180/image-chat-speech-5a6dcbd400.webp)
 
 接着，我让Whisper读取这份真实音频，指定中文、温度0，开启逐词时间戳。它返回的文本是“可以在对话中调用不同类型的本领过去”。开头品牌名没有出现在识别结果里，结尾也与原句有差异。这里保留原音频和原转写，语音生成与识别各自造成了多少偏差，本轮还没有确定。
 
@@ -137,7 +137,7 @@ legacy_paths: []
 
 视频任务用LTX-2.5生成黄色小鸭漂在平静水面，256×256、25帧、种子20261012，并关闭响度后处理。真实产物含H.264视频和AAC音频，25帧，1.041667秒，工具约33秒返回。
 
-![视频实测｜首帧、中间帧、末帧](/obsidian-assets/localbrain-media-chat-180/image-duck-contact-9b5150235e.png)
+![视频实测｜首帧、中间帧、末帧](/obsidian-assets/localbrain-media-chat-180/image-duck-contact-9b5150235e.webp)
 
 这是为验证聊天调用而做的最小短片。接触图里能看到水面小鸭；完整声音效果没有验收。要拿模型做正式长镜头，还需要按目标分辨率、时长和参考控制另测，这个一秒样例只覆盖当前任务。
 
@@ -186,7 +186,7 @@ Mac1.8.0已经公开，最终安装包从DMG安装并启动。六类实测包与
 
 同版还整理了Wuli MiniMax-H3-Turbo的Mac模型准备与下载页，提供四／六／八步和MLX四／八位六档选择。它与本轮视频样例使用的LTX-2.5是两条模型路线。此前Wuli四步出现色块、首尾条件样例出现灰帧，原因和效果修复继续搁置；下载入口接入完成，不能替代这些画面问题的解决。
 
-![模型下载｜Wuli六档选择](/obsidian-assets/localbrain-media-chat-180/image-wuli-download-2b90b782ed.png)
+![模型下载｜Wuli六档选择](/obsidian-assets/localbrain-media-chat-180/image-wuli-download-2b90b782ed.webp)
 
 我的判断是，这轮升级最有用的地方，在于已经准备了多种本地模型的人，可以从一个聊天入口安排任务，并把实际产物继续递给下一个工具。对做教程、字幕、配图和短片素材的人，这比来回切窗口、猜参数有没有送到更省事。设备内存、模型体积、冷启动和成品质量，仍要按自己的工作要求权衡；正式制作前，用自己的素材先做一次小任务，沿着回执把文件和效果核对清楚。
 

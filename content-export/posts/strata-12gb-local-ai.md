@@ -39,7 +39,7 @@ legacy_paths: []
 
 以前看本地模型，最顺手的算法是“权重多少GB，我有没有这么多显存”。Strata换了一种分工：高频、延迟敏感的部分放显卡，专家权重主要放内存，部分大表留在SSD，处理器也参与计算。显卡不是独自干完整份工作。
 
-![官方机制图](/obsidian-assets/strata-12gb-local-ai/image-layers-ce3a3001ec.png)
+![官方机制图](/obsidian-assets/strata-12gb-local-ai/image-layers-ce3a3001ec.webp)
 
 | 位置 | 主要工作 | 不能省掉的代价 |
 | --- | --- | --- |
@@ -77,7 +77,7 @@ legacy_paths: []
 
 ## 它为什么能加速？先猜，再让大模型批改
 
-![官方推测解码图](/obsidian-assets/strata-12gb-local-ai/image-speculation-a0dce46b78.png)
+![官方推测解码图](/obsidian-assets/strata-12gb-local-ai/image-speculation-a0dce46b78.webp)
 
 除了硬件分工，Strata还使用模型内置的多词元预测能力：小步草拟后续候选，大模型成批验证，接受合适的部分，不对的重新走。节省的是串行往返，而不是把最后的判断全部交给小模型。
 

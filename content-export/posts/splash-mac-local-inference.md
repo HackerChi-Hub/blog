@@ -32,7 +32,7 @@ legacy_paths: []
 
 前天 Inco AI 开源了一个只给 Apple 芯片用的推理引擎，叫 Splash。README 第一段就把数字甩在脸上：48GB 的 M5 Pro 上，Qwen3.8-27B 的解码速度是次快引擎的 2 倍，32K 上下文缓存命中时首个 token 只要 282 毫秒。我装上测了一整天，结论先给：引擎是真的，那个 2 倍也不假，但我用它写中文稿子的时候，加速只剩 44%。同一台机器，同一个模型，同一个引擎，代码 79.3 tok/s，中文 25.6 tok/s，差 3.1 倍。
 
-![incoai/splash 仓库页：Apache-2.0，标签写着 apple-silicon、llm-inference、metal、speculative-decoding，发布两天 369 星 25 fork](/obsidian-assets/splash-mac-local-inference/splash-github-repo.png)
+![incoai/splash 仓库页：Apache-2.0，标签写着 apple-silicon、llm-inference、metal、speculative-decoding，发布两天 369 星 25 fork](/obsidian-assets/splash-mac-local-inference/splash-github-repo.webp)
 
 ## 先说清楚：它的快是从哪来的
 
@@ -46,7 +46,7 @@ Splash 的快不是玄学，核心就一件事——投机解码。它给每个�
 
 我的机器是 M5 Pro、20 核 GPU、64GB 统一内存、macOS 26.7，比 Inco 自己那台测试机（16 核 GPU、48GB）还好一档。`brew install incoai/tap/splash` 装完 213MB 的本体，再下 17.4GB 的模型包（另一个 35B 的包是 20.9GB）。启动日志里有一行值得注意：`Kernel policy for GPU family 10 with 20 cores`——它认出了我的 GPU 核数，选了对应的预编译 kernel 预设，9 秒加载完毕。内存账也摊得很明白：权重 14.12 GiB、草稿 1.18 GiB、视觉编码器 0.87 GiB，固定占用合计 17.86 GiB，剩下的 KV 缓存动态预算上限 32.94 GiB。
 
-![Splash 的 /status 接口返回的内存规划：Apple M5 Pro、macOS 26.7.0、GPU family 10、20 核、64GB；权重 15159640064 字节、草稿 1266040832、视觉 930250752，固定运行时 19175964672，动态预算 35373568164](/obsidian-assets/splash-mac-local-inference/splash-status-memory-plan.png)
+![Splash 的 /status 接口返回的内存规划：Apple M5 Pro、macOS 26.7.0、GPU family 10、20 核、64GB；权重 15159640064 字节、草稿 1266040832、视觉 930250752，固定运行时 19175964672，动态预算 35373568164](/obsidian-assets/splash-mac-local-inference/splash-status-memory-plan.webp)
 
 这些数不用猜，它的 `/status` 接口全都摊开写着，上面那张就是本机的原样返回（只做了缩进格式化）。
 
@@ -62,9 +62,9 @@ Splash 的快不是玄学，核心就一件事——投机解码。它给每个�
 
 这个差距不用看我的表，Splash 自带的网页界面自己就会把速度打出来。同一台机器、同一次会话，我先问了一个中文问题，再让它写一段 Python：
 
-![Splash 自带网页界面回答中文问题，左下角显示 21.5 tok/s；模型自己解释了草稿命中率低导致算力消耗在验证与回退上](/obsidian-assets/splash-mac-local-inference/splash-webui-chinese-21tps.png)
+![Splash 自带网页界面回答中文问题，左下角显示 21.5 tok/s；模型自己解释了草稿命中率低导致算力消耗在验证与回退上](/obsidian-assets/splash-mac-local-inference/splash-webui-chinese-21tps.webp)
 
-![同一会话里让 Splash 写 Python 解析函数，界面显示 52.2 tok/s，是中文那次的 2.4 倍](/obsidian-assets/splash-mac-local-inference/splash-webui-code-52tps.png)
+![同一会话里让 Splash 写 Python 解析函数，界面显示 52.2 tok/s，是中文那次的 2.4 倍](/obsidian-assets/splash-mac-local-inference/splash-webui-code-52tps.webp)
 
 21.5 对 52.2，界面里直接差 2.4 倍。这两个数比我基准表里的 25.6 和 79.3 都低，因为界面读数是单次生成、把等首个 token 的时间也摊了进去，跑的也不是同一批题——口径不一样，不能和上面的表混着引用。但代码快过中文这件事，在产品自己的读数里同样成立。顺带一提，那段中文答案是模型自己写的，它把原因说得比我准确：算力主要消耗在验证和回退上，而不是有效生成。
 
@@ -86,7 +86,7 @@ Splash 的快不是玄学，核心就一件事——投机解码。它给每个�
 
 最后我下了同一份上游权重做对照。Splash 的清单里写明它的 27B 来自 `mlx-community/Qwen3.8-27B-4bit` 的某个具体提交，我就按那个提交号下了一份 14.98 GiB 的权重，逐文件校验 SHA-256 之后，用不做投机解码的朴素 mlx-lm 跑同样的题：代码 16.6 tok/s，中文 17.8 tok/s。所以 Splash 相对“完全不投机”的净加速是**代码 5.11 倍，中文 1.44 倍**。
 
-![Hugging Face 上 incoai/Qwen3.8-27B-Splash 模型卡：标注 speculative-decoding、dflash2、4-bit precision、Apache-2.0，并写明打包内容与上游来源](/obsidian-assets/splash-mac-local-inference/splash-hf-model-card.png)
+![Hugging Face 上 incoai/Qwen3.8-27B-Splash 模型卡：标注 speculative-decoding、dflash2、4-bit precision、Apache-2.0，并写明打包内容与上游来源](/obsidian-assets/splash-mac-local-inference/splash-hf-model-card.webp)
 
 模型卡把上游仓库和具体提交号都写了出来，所以我拿到的是**完全相同**的权重，不是另一个 4bit 转换。
 
@@ -110,11 +110,11 @@ Splash 的快不是玄学，核心就一件事——投机解码。它给每个�
 
 Inco 不是做 Mac 软件的公司，它的主业是数据中心推理。在 Artificial Analysis 的 provider 榜上，Kimi K3、MiniMax-M3、GLM-5.3、GLM-5.3-Flash 四项的输出速度第一都是它。开源一个 Mac 引擎，是把同一套技术做成招牌——它那篇发布博文的结尾自己写着在招人。
 
-![Artificial Analysis 的 Inco 厂商页：Fastest 一栏里 GLM-5.3-Flash、GLM-5.3、MiniMax-M3、Kimi K3 的输出速度均列第一](/obsidian-assets/splash-mac-local-inference/inco-artificial-analysis-providers.png)
+![Artificial Analysis 的 Inco 厂商页：Fastest 一栏里 GLM-5.3-Flash、GLM-5.3、MiniMax-M3、Kimi K3 的输出速度均列第一](/obsidian-assets/splash-mac-local-inference/inco-artificial-analysis-providers.webp)
 
 LM Studio 是渠道赢家，Bionic 1.1.5 把 Splash 直接列进了实验性后端，这也是我判断它不是空壳的最硬依据：LM Studio 不会给一个假引擎开一等公民的位置。
 
-![LM Studio 官方博客为 Splash 单独发文，说明在 Bionic 1.1.5 的 Settings → Runtime 下安装 Splash（Metal）后端](/obsidian-assets/splash-mac-local-inference/splash-lmstudio-backend.png)
+![LM Studio 官方博客为 Splash 单独发文，说明在 Bionic 1.1.5 的 Settings → Runtime 下安装 Splash（Metal）后端](/obsidian-assets/splash-mac-local-inference/splash-lmstudio-backend.webp)
 
 苹果也算受益方，推荐配置写的是 48GB 起步，要求 M3 或更新，M1、M2 用户加内存也进不来，芯片这道门先把人筛掉了。
 

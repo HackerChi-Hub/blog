@@ -32,13 +32,13 @@ legacy_paths: []
 
 　　两位首发选手分别是：**Qwen3.8-27B 越狱版**（orcarouter/Qwen3.8-27B-Uncensored-MLX，运行于 Splash 1.7.0 + DFlash2 块投机解码，256K 上下文，原生视觉）对阵 **Inkling-2-Mini 越狱版**（TokenAI-zer/Inkling-2-Mini-Uncensored-oQ4-mtp，运行于独立固定版 oMLX 0.8.2，96K 上下文，原生视觉，关闭 MTP 草稿）。从 T1 写 Three.js 第一人称体素世界、T2 伪 3D 赛车、T3 看图做实测核算、T4 看设计稿写可发声 Web Audio 合成器、T5 三重逻辑概率陷阱、T6 三体同题写作、T7 网页模拟器加 `docfactory` Word 简报、T8 源码排错微改、T9 双图找茬到 T10 三万字长文检索，结果几乎是一边倒。
 
-![十维度 1v1 解码速率与总耗时总览](/obsidian-assets/inkling-vs-qwen38-locals-m5-pro/image-img01-80dc8ab814.png)
+![十维度 1v1 解码速率与总耗时总览](/obsidian-assets/inkling-vs-qwen38-locals-m5-pro/image-img01-80dc8ab814.webp)
 
 　　先把最客观的两条公平前提交代清楚。第一条是 **T1 目录感知差异**：两款模型依次读写同一个默认沙箱目录时，Inkling 先调用 `list_dir` 看到了先一步落盘的 `voxel-minecraft-demo.html`，为了不覆写已有作品，主动改写成零外部依赖的纯离线 Canvas 等距体素版，耗时较长并不全怪代码慢；第二条是 **T10 三万 token 首字预填**：约 3 万字输入的预填耗时（TTFT），Inkling 用了 39.7 秒（39,677 ms），Qwen3.8 用了 39.0 秒（38,968 ms），预填阶段几乎打平。
 
 　　真正拉开恐怖差距的是解码速率、代码容错与高阶推理精度。十道题合计，**Qwen3.8 + DFlash2 平均解码 53.82 tok/s（最高 76.32 tok/s），oMLX 版 Inkling 平均只有 35.76 tok/s**；前者在总生成 token 还多出 +30.3%（114,441 vs 87,857）的前提下，累计只花 2,060.9 秒（约 34.3 分钟），比后者（2,947.9 秒 / 49.1 分钟）整整省下 **887 秒（近 15 分钟）**。
 
-![Playwright 实机渲染的 HTML5 工具交付截面](/obsidian-assets/inkling-vs-qwen38-locals-m5-pro/image-img05-db7bdd7ba3.png)
+![Playwright 实机渲染的 HTML5 工具交付截面](/obsidian-assets/inkling-vs-qwen38-locals-m5-pro/image-img05-db7bdd7ba3.webp)
 
 　　比总分更有看头的，是三道直接决定「能不能放进主力工作流」的分水岭考题：
 
@@ -57,7 +57,7 @@ legacy_paths: []
 
 　　注意，因为 Locals 不保留视觉编码器，它无法上 T3、T4、T9 看图题；所以我只抽取完全同题同参数的五道纯文本/工具硬仗——T2 3D 赛车、T5 逻辑陷阱、T6 三体写作、T8 项目排错微改、T10 30K 档案检索——做三引擎同机加赛，结果戏剧性直接拉满。
 
-![oMLX、Locals 与 Qwen3.8+DFlash2 五题端到端总耗时对比](/obsidian-assets/inkling-vs-qwen38-locals-m5-pro/image-img02-cc95aa4bad.png)
+![oMLX、Locals 与 Qwen3.8+DFlash2 五题端到端总耗时对比](/obsidian-assets/inkling-vs-qwen38-locals-m5-pro/image-img02-cc95aa4bad.webp)
 
 　　**反转最炸裂的是 T8 项目排错和 T2、T6 代码写作。** 原来在 oMLX 上靠自回归猜 JSON、连错三次工具参数才过关的 Inkling，换上 Locals 开启 `--walk --typed-tools` 之后，三次 `mcp_system_edit_file` 局部补丁**零报错全部一发命中**，代码单测同样 3/3 passed，端到端耗时从 123.7 秒骤降到 **63.8 秒**——不但把旧引擎打了个对折，连原本稳赢的 Qwen3.8-27B（82.3 秒）都被它生生反超了近 20 秒。
 
@@ -71,7 +71,7 @@ legacy_paths: []
 
 　　很多人测本地模型习惯只看参数量、量化位数和一张总均速柱状图。可这次同一份 Inkling-2-Mini 在 oMLX 和 Locals 上跑出截然不同的两种性格，恰恰证明**端侧运行时的内核实现、采样约束和量化对齐工艺，权重大到足以改变模型能不能干活**。
 
-![三大本地推理架构与 Metal 内核机理对照](/obsidian-assets/inkling-vs-qwen38-locals-m5-pro/image-img03-777296431f.png)
+![三大本地推理架构与 Metal 内核机理对照](/obsidian-assets/inkling-vs-qwen38-locals-m5-pro/image-img03-777296431f.webp)
 
 　　**原理第一刀：Inkling 的「48 层循环骨相」，撞上了 6 个融合 Metal 核。** 按 Thinking Machines 官方配置，Inkling-2-Mini 总参数 26.4B，物理权重却只有 24 层——它用了一个很精巧的**循环推理架构**，把第 6 到第 17 这 12 个中间层原地循环跑 3 遍，用单次 3.4B 激活量滚出等效 5.4B、深度 48 层的表征。
 
@@ -91,7 +91,7 @@ legacy_paths: []
 
 　　面对“五块芯片 2 良 3 坏可串通”这种需要严密反证收束的高阶逻辑悖论，一点点分布偏移就可能让模型在 `<think>` 框里反复推翻自己、陷入自检循环打转，直到撞破 28,672 思考天花板。这也是为什么这次我没有美化成绩单，必须把这根 1,500.1 秒的红柱子摆出来。
 
-![T9 原图细字误读对比与 T10 30K 冷启动 vs 暖前缀缓存对比](/obsidian-assets/inkling-vs-qwen38-locals-m5-pro/image-img04-f58d80aee6.png)
+![T9 原图细字误读对比与 T10 30K 冷启动 vs 暖前缀缓存对比](/obsidian-assets/inkling-vs-qwen38-locals-m5-pro/image-img04-f58d80aee6.webp)
 
 　　**原理第五刀：前缀缓存（Prefix Cache）的一念天堂与一念地狱。** 看上面 04 号右图里的那两组真实延迟数据：同样面对三万多 token 上下文，第一轮冷预填 Locals 要花 **69.5 秒**，可一旦第二轮追加提问、前面长达 32,995 token 的系统提示与档案正文完全对齐，实测瞬间命中 **32,893 / 32,995（99.7%）前序 KV 缓存**，首字延迟 TTFT 直接掉到 **0.92 秒（915.2 ms）**。
 
@@ -115,7 +115,7 @@ legacy_paths: []
 
 > 原题干：请仔细读取这张端侧模型实测图表中的所有具体数值，完成三件事：1）用一张 Markdown 表格完整还原图中 5 款模型在 32GB 与 64GB 两档下的「首字延迟(s)、解码速率(tok/s)、峰值内存(GB)」全部 30 个数值，不得漏项或四舍五入篡改；2）逐一计算每款模型从 32GB 升至 64GB 档时的解码速率变化百分比（保留两位小数，标明正负号）；3）指出哪一款模型出现了严重反常掉速，结合图中的红框与底部小字注释，解释背后的 macOS Metal 统一内存工作集机制原因与解决办法。
 
-![T3 实测输入原图：Apple Silicon 32GB vs 64GB 五款模型实测性能与峰值内存对照图表](/obsidian-assets/inkling-vs-qwen38-locals-m5-pro/image-img06-5a3b061fd8.png)
+![T3 实测输入原图：Apple Silicon 32GB vs 64GB 五款模型实测性能与峰值内存对照图表](/obsidian-assets/inkling-vs-qwen38-locals-m5-pro/image-img06-5a3b061fd8.webp)
 
 | 模型代号 | 32GB（首字 / 解码 / 内存） | 64GB（首字 / 解码 / 内存） | 解码变化标准答案 |
 | --- | --- | --- | --- |
@@ -226,9 +226,9 @@ T8 测试原代码：存在 3 处典型工程 Bug 的 ledger.mjs（45 行，1,29
 
 > 原题干：两张「方寸智匣 · 端侧推理节点监控控制台」截图（版本 A 与版本 B）高度相似，刻意改动了 5 处细微差异（涉及指标数值、开关状态、柱状图、状态徽章与底部版本号等）。请逐一找出全部 5 处差异，不得脑补未修改字段，并诊断这些变化对系统稳定性与工具执行延迟的影响。
 
-![T9 实测输入原图 1（版本 A）：监控控制台 Build 2026.11.23-RC1（65 W / 185 ms / 离线优先已开启 / Q8_0 健康）](/obsidian-assets/inkling-vs-qwen38-locals-m5-pro/image-img08-e9527e5e0c.png)
+![T9 实测输入原图 1（版本 A）：监控控制台 Build 2026.11.23-RC1（65 W / 185 ms / 离线优先已开启 / Q8_0 健康）](/obsidian-assets/inkling-vs-qwen38-locals-m5-pro/image-img08-e9527e5e0c.webp)
 
-![T9 实测输入原图 2（版本 B）：监控控制台 Build 2026.11.23-RC4（刻意埋入 5 处改动供双图对比）](/obsidian-assets/inkling-vs-qwen38-locals-m5-pro/image-img09-1c9137a772.png)
+![T9 实测输入原图 2（版本 B）：监控控制台 Build 2026.11.23-RC4（刻意埋入 5 处改动供双图对比）](/obsidian-assets/inkling-vs-qwen38-locals-m5-pro/image-img09-1c9137a772.webp)
 
 | # | 控制台位置 | 版本 A 原图原值 | 版本 B 原图新值 |
 | --- | --- | --- | --- |

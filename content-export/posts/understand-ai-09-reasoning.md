@@ -44,7 +44,7 @@ legacy_paths: []
 
 再看另一道题：“我 6 岁的时候，妹妹的年龄是我的一半。现在我 70 岁了，妹妹几岁？”这一次，两种模式都答对了（67）。可打开思考的那次，照样多花了 7 倍的时间、多写了 384 个 token 的草稿。
 
-![原理示意](/obsidian-assets/understand-ai-09-reasoning/image-original-1-e3f014def1.png)
+![原理示意](/obsidian-assets/understand-ai-09-reasoning/image-original-1-e3f014def1.webp)
 
 两道题、四次旧回答，展示了一种很直观的取舍：思考可能改变答案，也会改变等待与生成开销。四次记录不够估计可靠性，更不能推出“开关一开就会正确”。
 
@@ -109,7 +109,7 @@ o1怎样被训练，官方没有公开完整配方。四个月后的DeepSeek-R1�
 
 R1-Zero用可核验的正确性与格式等奖励训练。可以把它想成一种给结果与规则评分的反馈，不是老师只检查最后一行、其他全部不管。
 
-![原理示意](/obsidian-assets/understand-ai-09-reasoning/image-original-2-69605dfdfa.png)
+![原理示意](/obsidian-assets/understand-ai-09-reasoning/image-original-2-69605dfdfa.webp)
 
 如果某些检查、重算与分步行为更常得到奖励，训练就可能提高这些行为的出现概率。它需要大量候选、评估与参数优化，不是一次做对题以后马上凭空掌握通用思考。
 
@@ -152,7 +152,7 @@ R1-Zero用基于规则的正确性与格式等奖励训练。数学答案可以�
 
 所以我更愿意先问：哪一步最可能错，哪种证据能发现它？再决定预算。比较模型时，也把首词等待、思考长度、工具时间与最终正确性分开记。一次答对值得保留，但要让它成为稳定能力的证据，还需要重复与覆盖。
 
-![meme](/obsidian-assets/understand-ai-09-reasoning/image-meme-6a2da90e67.png)
+![meme](/obsidian-assets/understand-ai-09-reasoning/image-meme-6a2da90e67.webp)
 
 ## 亲手拨一次开关
 

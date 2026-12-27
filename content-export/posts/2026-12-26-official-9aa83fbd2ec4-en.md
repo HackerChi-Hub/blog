@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: 2026-12-26-official-9aa83fbd2ec4
 translation_source: machine
-source_sha256: e524f672231d868a
+source_sha256: e972a42dba746da4
 date: 2026-12-26
 updated: 2026-12-26
 summary: "Tencent launched the 14B parallel speculative draft model, breaking down its acceleration mechanism, official results, and SGLang deployment threshold."
@@ -32,7 +32,7 @@ model_url: "https://huggingface.co/tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8"
 
 　　Opening the model card, you'll find it's not a standalone conversational large model, but a **DSpine2 parallel speculative decoding draft model** specifically allocated to `DeepSeek-V4.1-Flash-1214`, with a single-step draft block size of `B = 8`. Break down the two weights: "small models that can work independently" and "acceleration plugins that must hang next to the main model" to judge whether they can really help you.
 
-![Official Model Card Positioning Instructions](https://hyphentech.top/obsidian-assets/2026-12-26-official-9aa83fbd2ec4/source-evidence-1-0dbe743c.png)
+![Official Model Card Positioning Instructions](https://hyphentech.top/obsidian-assets/2026-12-26-official-9aa83fbd2ec4/source-evidence-1-0dbe743c.webp)
 
 ## Labeled 14B but unable to run independently: how does it differ from independent small models?
 
@@ -50,7 +50,7 @@ model_url: "https://huggingface.co/tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8"
 - Token Spine: Before the upper-layer MoE feedforward computation, sparse token expectations are passed in the native embedding space of the target model, allowing the later draft positions to reference the word selection of previous positions in the same parallel computation.
 - Fused Readout: Reuse frozen word embeddings and output headers from the target model to perform parallel candidate initial screening and lightweight one-hop predecessor refinement within the same static CUDA Graph.
 
-![AI Mechanism Illustration](https://hyphentech.top/obsidian-assets/2026-12-26-official-9aa83fbd2ec4/official-release-mechanism-landscape.png)
+![AI Mechanism Illustration](https://hyphentech.top/obsidian-assets/2026-12-26-official-9aa83fbd2ec4/official-release-mechanism-landscape.webp)
 
 　　The effect comes down to the numbers: the official model card provides the mean accepted length across domains and multimodals on the SpecDiag evaluation set. Test conditions are fixed as `T = 0.6`, `top_p = 0.95`, `top_k = 20`, where `B` represents the number of proposed draft tokens per step (excluding anchor points):
 
@@ -58,7 +58,7 @@ model_url: "https://huggingface.co/tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8"
 - DSpine2 (B = 5) : Code & SWE 3.85, Agent & Struct. 3.89, Math & STEM 3.41, RAG & Chat 3.69, Multimodal VL 3.71, Balanced 3.69, Weighted 3.88.
 - DSpine2 (B = 8) : Code & SWE 4.37, Agent & Struct. 4.42, Math & STEM 3.72, RAG & Chat 4.13, Multimodal VL 4.15, Balanced 4.13, Weighted 4.42.
 
-![Official SpecDiag accepts length scores](https://hyphentech.top/obsidian-assets/2026-12-26-official-9aa83fbd2ec4/source-evidence-3-ae02878b.png)
+![Official SpecDiag accepts length scores](https://hyphentech.top/obsidian-assets/2026-12-26-official-9aa83fbd2ec4/source-evidence-3-ae02878b.webp)
 
 　　According to the official report results, under the same `B = 5` conditions, `DSpine2` outperformed the official `DSpark` in all text and multimodal subcategories; After extending the step size to `B = 8`, the workflow-weighted average acceptance length reached **4.42**, the official description text task improved by **+24%–29%** compared to native `DSpark`, and maintained a conditional acceptance rate of **82.3%** in the 8th slot.
 
@@ -88,7 +88,7 @@ sglang serve \
   --trust-remote-code
 ```
 
-![Official SGLang 1.0.0 Deployment Portal](https://hyphentech.top/obsidian-assets/2026-12-26-official-9aa83fbd2ec4/source-evidence-4-7ba1686b.png)
+![Official SGLang 1.0.0 Deployment Portal](https://hyphentech.top/obsidian-assets/2026-12-26-official-9aa83fbd2ec4/source-evidence-4-7ba1686b.webp)
 
 　　The startup parameters directly define the applicable boundaries: in SGLang, draft block `B = 8` corresponds to `--speculative-num-draft-tokens 9` (including anchor points). The example configuration is configured for 8 tensors and expert parallelism at **--tp-size 8** and **--ep-size 8**, **131072** context length, and a maximum of **32** concurrent decoding static graphs, and requires **--trust-remote-code** to be enabled. If the team already hosts `DeepSeek-V4.1-Flash-1214` on a multi-card `SGLang` cluster, this plugin and weights are worth bringing into the test environment for same-business replay verification; If you only have standalone or consumer-level devices and originally clicked in for the "14B local model," you can save time on downloads and tinkering.
 

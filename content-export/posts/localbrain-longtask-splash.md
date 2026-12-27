@@ -27,7 +27,7 @@ brand_slogan: 让AI成为你的超能力
 
 **这就是本地长任务的真实形态：能不能跑完，多数时候不取决于模型有多聪明， 取决于外面那圈循环有没有替它收敛。**而那圈循环，在应用里，不在权重里。
 
-![长任务处理流程（一轮的完整生命周期）](/obsidian-assets/localbrain-longtask-splash/image-agent-flow-cc72397a54.png)
+![长任务处理流程（一轮的完整生命周期）](/obsidian-assets/localbrain-longtask-splash/image-agent-flow-cc72397a54.webp)
 
 **先把骨架给你。**下面十几节是一次次撞出来的，但撞出来的东西可以排成一条链——从买得起的硬件，到最后能不能写完一个文件，一共五层。每一层都能单独把长任务卡死，而多数人只盯着第一层。
 
@@ -55,7 +55,7 @@ brand_slogan: 让AI成为你的超能力
 
 四道题由简到繁——倒计时钟表、弹跳小球、贪吃蛇、打砖块；三种配置： 现有全部闸门（严格）、只放宽数值阈值（适中）、再关掉两个开关（宽松）。 每格记轮数、墙钟秒、产物字节、最终自检。
 
-![四道题在三种配置下的轮数与耗时](/obsidian-assets/localbrain-longtask-splash/image-matrix-599e87ac3e.png)
+![四道题在三种配置下的轮数与耗时](/obsidian-assets/localbrain-longtask-splash/image-matrix-599e87ac3e.webp)
 
 十二组全部交付，最终自检十一组通过。看到这张表我第一反应是「适中最优」， 这个判断是错的，我收回——理由下一节讲。
 
@@ -69,7 +69,7 @@ brand_slogan: 让AI成为你的超能力
 
 宽松档省下的那点开场时间，账单开在别处：
 
-![关掉收敛开关的真实账单](/obsidian-assets/localbrain-longtask-splash/image-loose-real-cost-7c932e22e0.png)
+![关掉收敛开关的真实账单](/obsidian-assets/localbrain-longtask-splash/image-loose-real-cost-7c932e22e0.webp)
 
 贪吃蛇那一组，上下文峰值从 38,022 词元涨到 68,407，几乎翻倍。 打砖块从 18,899 涨到 61,640。而十二组里唯一自检没过的， 正是宽松档的弹跳球——`unverified`，五个错误。「都交付了」和「交付了同样的东西」 是两回事。
 
@@ -79,7 +79,7 @@ brand_slogan: 让AI成为你的超能力
 
 同一道题、同一台机器、同一套参数，Ling-3.0-tiny 跑三次：**5 / 12 / 39 轮， 88 / 270 / 1,346 秒**。什么都没改，轮数差 7.8 倍，耗时差 15.3 倍。
 
-![同配置重复的噪声，和换配置的效果，一样大](/obsidian-assets/localbrain-longtask-splash/image-noise-vs-effect-f62a551bec.png)
+![同配置重复的噪声，和换配置的效果，一样大](/obsidian-assets/localbrain-longtask-splash/image-noise-vs-effect-f62a551bec.webp)
 
 把这张图左边第一组（纯噪声）和右边第三组（真实效果）放在一起看，结论很刺眼： **在这个噪声水平上，跑一次就说「这个参数更好」，说的其实是运气。**
 
@@ -154,7 +154,7 @@ brand_slogan: 让AI成为你的超能力
 
 这个参数是真的，但我当时把它和另一件事接错了。界面上显示的窗口是 81,920， 我顺手用这条算式解释了它：10.85 GB 按每词元 139 KB 算，正好够开八万多。 **数字对得上，因果是错的。**
 
-![64 GB 的实际去向：真正能变成上下文的只有 10.85 GB](/obsidian-assets/localbrain-longtask-splash/image-memory-budget-d9b29bb327.png)
+![64 GB 的实际去向：真正能变成上下文的只有 10.85 GB](/obsidian-assets/localbrain-longtask-splash/image-memory-budget-d9b29bb327.webp)
 
 剩下那一半不是浪费：计算缓冲、常驻量估算误差、运行期波动都从它出。 但 0.50 是个保守默认，不是实测最优，源码里也没有任何注释说明为什么是 0.50。 所以 1.2.100 起把它开放成可调（30%–85%，默认不变）。按本机估算， 对走 llama.cpp 的 GGUF 模型，调到 65% 能把窗口推到十万出头—— **这个滑块管不到 Splash**，原因下一段说。
 
@@ -248,7 +248,7 @@ brand_slogan: 让AI成为你的超能力
 
 先说基本盘：**投机解码**。一个小的草稿模型先猜一串词元，目标模型把这一串**一次前向全部验证**。猜中就一次落袋好几个，猜错就丢掉重来。关键在于——最终吐出来的每个词元都经过目标模型验证，所以贪心解码的结果和不投机**逐字相同**，采样也保持原分布。这不是「用小模型换速度」，是**加速不换质量**。
 
-![同样吐 7 个词元，三种做法各要几次前向。方块代表一次完整前向；草稿便宜、目标贵，所以真正的指标是「一次验证能落袋几个」](/obsidian-assets/localbrain-longtask-splash/image-spec-decode-a92d4039bc.png)
+![同样吐 7 个词元，三种做法各要几次前向。方块代表一次完整前向；草稿便宜、目标贵，所以真正的指标是「一次验证能落袋几个」](/obsidian-assets/localbrain-longtask-splash/image-spec-decode-a92d4039bc.webp)
 
 三代的差别就在草稿那一头：
 
@@ -256,7 +256,7 @@ brand_slogan: 让AI成为你的超能力
 - **DFlash（2026 年 1 月）**：在此之前，草稿模型自己还是**自回归**的——一个词元一个词元地写。DFlash 把草稿也变成一次前向：整块所有位置并行预测出来。
 - **DFlash 2（2026 年 8 月）**：官方的说法很实在——每个位置各自独立预测，会在两处留下余量：**选对词元**和**把精度保持到块尾**。DFlash 2 用「每个位置留多个候选 + 一个轻量选择器挑出一条连贯路径」补第一处，用主干里的 two-tap 动态卷积补第二处。代价是约 1% 的周期延迟，收益是每次验证多出 20% 以上的输出。
 
-![官方 Evaluation 表：SGLang + 单张 H200、batch size 1、每次验证提 7 个草稿词元。DFlash 2 在五项里接受长度和吞吐都最高](/obsidian-assets/localbrain-longtask-splash/image-dflash-throughput-1ef2f4ae47.png)
+![官方 Evaluation 表：SGLang + 单张 H200、batch size 1、每次验证提 7 个草稿词元。DFlash 2 在五项里接受长度和吞吐都最高](/obsidian-assets/localbrain-longtask-splash/image-dflash-throughput-1ef2f4ae47.webp)
 
 把这两张表读薄一点：**接受长度是投机解码的命根子。**猜得再快，被目标模型否掉就等于白猜。DFlash 2 把接受长度从 MTP 的 3.74–5.02 推到 4.10–5.46，于是同样的硬件上，吞吐从自回归的 69 词元/秒变成 184–236，也就是官方说的 2.7–3.4 倍。
 
@@ -273,11 +273,11 @@ brand_slogan: 让AI成为你的超能力
 
 账本里那些数字，最后都变成了具体的东西。下面八张是**实际运行画面**——全部是单文件 HTML，双击就能在浏览器里打开：没有构建步骤，没有 npm，没有后端，也没有一次是我自己写的代码。
 
-![同一台笔记本上做出来的八个单文件 HTML，截图是实际运行画面。标了模型和代价的四个，能在本机请求账本里查到那一次的调用记录](/obsidian-assets/localbrain-longtask-splash/image-runs-wall-9ae8108503.png)
+![同一台笔记本上做出来的八个单文件 HTML，截图是实际运行画面。标了模型和代价的四个，能在本机请求账本里查到那一次的调用记录](/obsidian-assets/localbrain-longtask-splash/image-runs-wall-9ae8108503.webp)
 
 **归档目录里其实是九个文件，这里只有八张截图。**少的那一张不是我忘了拍——是它没有运行画面可拍。这一节的最后会回到它。
 
-![同一台机器、同一天，两个 Splash 模型的中位表现。数据来自本机请求账本的 187 次完成请求](/obsidian-assets/localbrain-longtask-splash/image-splash-two-models-29ddfbc36b.png)
+![同一台机器、同一天，两个 Splash 模型的中位表现。数据来自本机请求账本的 187 次完成请求](/obsidian-assets/localbrain-longtask-splash/image-splash-two-models-29ddfbc36b.webp)
 
 **同样是 Splash，两个模型是两种工作方式。**MoE 那个（35B 总参、约 3B 激活）解码 54 词元/秒、一轮只写 266 个词元、5.5 秒就交回工具，首字 1.7 秒就出来；稠密的 27B 解码 27 词元/秒、一轮写 1,611 个词元、要 55.7 秒，首字要等 13.8 秒。**两边总产出几乎一样**（19.7 万 vs 19.3 万词元），花掉的时间却是 29 分钟对 99 分钟。
 
@@ -298,7 +298,7 @@ brand_slogan: 让AI成为你的超能力
 
 **最后一行才是这篇文章的主题。**那次跑了 36 个请求、写了 1.2 万词元、花掉近 4 分钟，产出的 HTML 有 213 行：主菜单、世界种子输入框、操作说明、暂停界面、失败界面、受伤闪烁——外壳一样不缺。**而内联脚本里的有效代码是 0 行。**
 
-![第九个文件：36 次请求、3.9 分钟，换来一个渲染得很完整、但一行可执行代码都没有的主菜单](/obsidian-assets/localbrain-longtask-splash/image-runs-shell-84249e63a4.png)
+![第九个文件：36 次请求、3.9 分钟，换来一个渲染得很完整、但一行可执行代码都没有的主菜单](/obsidian-assets/localbrain-longtask-splash/image-runs-shell-84249e63a4.webp)
 
 这不是「模型写崩了」。模型在文件第 208 行留下了这句话——`// 由于代码量很大，将在后续部分继续`——把活**推迟**到了下一轮。然后那一轮循环就结束了，**没有任何人追问这个「后续」有没有兑现**。它不是没能力，是没人接住它这句话。
 
@@ -313,7 +313,7 @@ brand_slogan: 让AI成为你的超能力
 
 前面几节是一次次撞出来的。这一节把它们排成顺序——从买得起的硬件，到最后能不能 写完一个文件。全部数字来自本机（M5 Pro / 64 GB 统一内存）实测，样本是 180 条 真实请求，不是厂商标称也不是推算。
 
-![本地部署的五层约束：内存、速度、额度、参数、机制](/obsidian-assets/localbrain-longtask-splash/image-constraints-b1385ffc8e.png)
+![本地部署的五层约束：内存、速度、额度、参数、机制](/obsidian-assets/localbrain-longtask-splash/image-constraints-b1385ffc8e.webp)
 
 ### 第一层：内存决定你能装下什么
 

@@ -25,7 +25,7 @@ legacy_paths: []
 
 > 先说结论：**1/5 正式交付，4/5 可运行。** 这里的“4/5 可运行”包括那 1 题正式交付，不是四题全部验收通过。这个 4bit 模型已经能写出有物理模拟、寻路、叙事和反向传播的完整页面；真正把它拖垮的，是长上下文下从 26.5 掉到 5.2 词元/秒的整轮有效速度，以及代理循环在失败后能不能及时止损、收尾、恢复。
 
-![五道题的最终状态。绿色是模型自己通过验收并交付，黄色是到时未交付但独立实跑无错误，红色是放弃](/obsidian-assets/localbrain-flash-next-five-tasks/image-overview-7c8cf160c7.png)
+![五道题的最终状态。绿色是模型自己通过验收并交付，黄色是到时未交付但独立实跑无错误，红色是放弃](/obsidian-assets/localbrain-flash-next-five-tasks/image-overview-7c8cf160c7.webp)
 
 ## 🧩 先补一个概念：让模型「自己交付一个网页」到底在测什么
 
@@ -76,7 +76,7 @@ LocalBrain 里的代理循环把这件事交给程序：模型调用写文件工
 | 多模态 | 自带视觉编码器，支持图片和视频输入 | 五道题都是纯文本，没有用到 |
 | 许可 | Qwen Community License 1.0 | 同左 |
 
-![官方架构图：三层 Gated DeltaNet 配一层 Qwen Sparse Attention 组成一个混合块，重复 12 次；第 2 层额外接入 N-gram 嵌入，顶部是 MTP 多词元预测模块。图源：ModelScope Qwen/Qwen3.8-Flash-Next 模型卡](/obsidian-assets/localbrain-flash-next-five-tasks/image-qwen38-architecture-e896082fde.png)
+![官方架构图：三层 Gated DeltaNet 配一层 Qwen Sparse Attention 组成一个混合块，重复 12 次；第 2 层额外接入 N-gram 嵌入，顶部是 MTP 多词元预测模块。图源：ModelScope Qwen/Qwen3.8-Flash-Next 模型卡](/obsidian-assets/localbrain-flash-next-five-tasks/image-qwen38-architecture-e896082fde.webp)
 
 **模型卡列了四项新特性，前两项正好对上这次实测里的现象。**
 
@@ -91,7 +91,7 @@ LocalBrain 里的代理循环把这件事交给程序：模型调用写文件工
 
 **官方跑分里，Flash-Next 在我挑出的 8 项上全部高过稠密的 Qwen3.8-27B，差距最大的是智能体编程和职业任务。**
 
-![官方模型卡 8 项测试：Flash-Next 与 Qwen3.8-27B 的得分，按两者差距从大到小排列。数据来自 ModelScope 模型卡，是官方全精度评测，不是本文的 4bit 实测](/obsidian-assets/localbrain-flash-next-five-tasks/image-qwen38-benchmarks-de7e8ea4d6.png)
+![官方模型卡 8 项测试：Flash-Next 与 Qwen3.8-27B 的得分，按两者差距从大到小排列。数据来自 ModelScope 模型卡，是官方全精度评测，不是本文的 4bit 实测](/obsidian-assets/localbrain-flash-next-five-tasks/image-qwen38-benchmarks-de7e8ea4d6.webp)
 
 完整的五模型对比如下，全部是模型卡上的官方数字，加粗为该行最高：
 
@@ -162,17 +162,17 @@ LocalBrain 里的代理循环把这件事交给程序：模型调用写文件工
 
 我另外写了一个行为脚本按题面逐项查：粒子数是实时变化且不低于 700 的整数、按空格后状态文本真的变成「已暂停」、canvas 像素在变、自检面板有 18 条结论词——19 项过 18，唯一没过的是快照那一瞬间挑战状态文本没出现「成功/崩溃/进行」三个词。
 
-![题 1《奇点实验室》运行态：760 个粒子围绕双引力源运动，轨迹、控制台与逐项自检同时刷新](/obsidian-assets/localbrain-flash-next-five-tasks/image-shot01-active-e6f6b59898.png)
+![题 1《奇点实验室》运行态：760 个粒子围绕双引力源运动，轨迹、控制台与逐项自检同时刷新](/obsidian-assets/localbrain-flash-next-five-tasks/image-shot01-active-e6f6b59898.webp)
 
-![题 1《奇点实验室》暂停态：黑洞、发光吸积环和粒子尾迹保留在画面中，右侧仍显示数量、帧率与自检结果](/obsidian-assets/localbrain-flash-next-five-tasks/image-shot01-paused-185f646d27.png)
+![题 1《奇点实验室》暂停态：黑洞、发光吸积环和粒子尾迹保留在画面中，右侧仍显示数量、帧率与自检结果](/obsidian-assets/localbrain-flash-next-five-tasks/image-shot01-paused-185f646d27.webp)
 
 题 3 和题 5 属于同一类：两小时到时、模型没来得及调用交付，但产物本身是好的。题 5 三十轮写了 42KB，独立实跑 0 错误、5 个 canvas、22 个控件，反向传播和数值梯度检查在源码里都能找到；题 3 二十三轮写了 77KB，城市、红绿灯、寻路、通缉全部有据，只是模型自己的交互检查「按 W 加速车速变化」没过，这一项我没有替它改，留给试玩确认。
 
-![题 3《霓虹城：最后一单》白天画面：道路网络、车辆、任务目标、小地图和系统自检同时可见](/obsidian-assets/localbrain-flash-next-five-tasks/image-shot03-day-6c0e9dce6b.png)
+![题 3《霓虹城：最后一单》白天画面：道路网络、车辆、任务目标、小地图和系统自检同时可见](/obsidian-assets/localbrain-flash-next-five-tasks/image-shot03-day-6c0e9dce6b.webp)
 
-![同一座城市进入夜晚：楼宇轮廓与路灯亮起，可见度降到 60%，导航和送货任务继续运行](/obsidian-assets/localbrain-flash-next-five-tasks/image-shot03-night-fdfbf74d74.png)
+![同一座城市进入夜晚：楼宇轮廓与路灯亮起，可见度降到 60%，导航和送货任务继续运行](/obsidian-assets/localbrain-flash-next-five-tasks/image-shot03-night-fdfbf74d74.webp)
 
-![题 5《神经元熔炉》训练态：XOR 数据集、两层网络、损失曲线、决策边界与准确率集中在一个页面](/obsidian-assets/localbrain-flash-next-five-tasks/image-shot05-training-b1ca6f2e5b.png)
+![题 5《神经元熔炉》训练态：XOR 数据集、两层网络、损失曲线、决策边界与准确率集中在一个页面](/obsidian-assets/localbrain-flash-next-five-tasks/image-shot05-training-b1ca6f2e5b.webp)
 
 题 4 是这次最能说明问题的一题。第一次 120 分钟写到 129KB 就到时了，文件缺最后的三个闭合标签（script、body、html）。之后的收尾轮补齐了闭合，页面能打开，但暴露出一个运行时错误：跳转菜单的容器不存在。
 
@@ -180,9 +180,9 @@ LocalBrain 里的代理循环把这件事交给程序：模型调用写文件工
 
 第三次恢复我换了做法，让程序把 129k 词元的历史折叠成 22k，模型用 12 轮把 2,480 行文件定点读了一遍，在推理里准确定位到根因——绘制近景时参数顺序传反了，导致 NaN——但时间又到了。第四次 60 分钟，它改完、自检 0 错误。加起来，题 4 在恢复上又花了两个多小时。
 
-![题 4《星槎异闻录》的「雾海孤城」：水墨视差背景、原创仿古文、今译、提示和五卷导航同屏出现](/obsidian-assets/localbrain-flash-next-five-tasks/image-shot04-fog-city-472572ff16.png)
+![题 4《星槎异闻录》的「雾海孤城」：水墨视差背景、原创仿古文、今译、提示和五卷导航同屏出现](/obsidian-assets/localbrain-flash-next-five-tasks/image-shot04-fog-city-472572ff16.webp)
 
-![切到「无字碑林」后，远景、雾层、星点与卷文内容一起变化，证明五个场景不是同一张静态底图](/obsidian-assets/localbrain-flash-next-five-tasks/image-shot04-stela-forest-8fc4cf52b8.png)
+![切到「无字碑林」后，远景、雾层、星点与卷文内容一起变化，证明五个场景不是同一张静态底图](/obsidian-assets/localbrain-flash-next-five-tasks/image-shot04-stela-forest-8fc4cf52b8.webp)
 
 ## 🎮 最终效果到底丰富到什么程度
 
@@ -198,7 +198,7 @@ LocalBrain 里的代理循环把这件事交给程序：模型调用写文件工
 
 所有恢复失败的记录摆在一起，指向同一个数字。这台机器上，Flash-Next 在 2 万词元以内解码 23 词元/秒，热身时 26.5；到 10–12 万词元，服务端报出的解码速率只剩 9.5 词元/秒；再加上每一轮新增的题面、回执都要先预填，台架按整轮墙钟算出的有效速率是 5.2 词元/秒。同一个模型、同一台机器、同一份权重，只是历史变长了。
 
-![同一台机器、同一个模型，解码速度随上下文长度下降：各档是逐轮轨迹里服务端解码速率的中位数](/obsidian-assets/localbrain-flash-next-five-tasks/image-speed-bc0e0d4945.png)
+![同一台机器、同一个模型，解码速度随上下文长度下降：各档是逐轮轨迹里服务端解码速率的中位数](/obsidian-assets/localbrain-flash-next-five-tasks/image-speed-bc0e0d4945.webp)
 
 这个数字解释了一切。从检查点恢复时缓存是冷的，117k 词元要先预填 5–7 分钟；之后模型每思考 1,000 字要两三分钟；写一次 33KB 的追加要一个小时。30 分钟的恢复预算，够它做完一轮就不错了。
 
@@ -261,7 +261,7 @@ LocalBrain 里的代理循环把这件事交给程序：模型调用写文件工
 
 最关键的设计是：默认不再靠关键词猜用户要不要工具，工具目录始终在场，由本地模型决定直接回答还是调用。
 
-![LocalBrain 当前问答主链：默认工具问答、普通对话旁路，以及本次五题台架额外增加的实测层](/obsidian-assets/localbrain-flash-next-five-tasks/image-flow-a2488c48ef.png)
+![LocalBrain 当前问答主链：默认工具问答、普通对话旁路，以及本次五题台架额外增加的实测层](/obsidian-assets/localbrain-flash-next-five-tasks/image-flow-a2488c48ef.webp)
 
 **发送之前，程序先处理三件事。**第一，锁定这次生成属于哪个会话，用户切到别的对话也不能把流式内容串过去；第二，按安全输入预算压缩旧消息，文本附件变成上下文，视觉模型能读的图片走原生图片通道；第三，根据统一内存或显存、模型窗口和安全余量计算这次还能给多少输出。
 

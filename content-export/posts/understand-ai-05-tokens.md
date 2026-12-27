@@ -68,7 +68,7 @@ legacy_paths: []
 
 来看一句最普通的话——**“今天天气真好，我们去公园散步吧。”**这一篇会一直跟着它走。四个切块器，切出了四种样子：
 
-![原理示意](/obsidian-assets/understand-ai-05-tokens/image-original-1-96738a1fb8.png)
+![原理示意](/obsidian-assets/understand-ai-05-tokens/image-original-1-96738a1fb8.webp)
 
 这句中文有16个字符：14个汉字加逗号、句号。旧记录里，Qwen3.6切成9块，另外三个切成12到13块。o200k把“今天天气”切成“今｜天天｜气”，没有遵循人会选择的词边界。
 
@@ -119,7 +119,7 @@ print(list(vocab))
 ['low _', 'low e r _', 'ne w est_', 'w i d est_']
 ```
 
-![原理示意](/obsidian-assets/understand-ai-05-tokens/image-original-2-1668364942.png)
+![原理示意](/obsidian-assets/understand-ai-05-tokens/image-original-2-1668364942.webp)
 
 newest 出现 6 次、widest 出现 3 次，所以“e s”一共挨在一起 9 次，第一个被焊上。焊过六次之后，newest 变成了 ne、w、est_ 三块。
 

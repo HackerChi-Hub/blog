@@ -21,7 +21,7 @@ legacy_paths: []
 
 9 月 2 日，谷歌一口气发了两个模型：Gemini 3.8 Flash 和 Gemini 3.8 Flash Cyber。前者是那种“又快又便宜、什么活都能干”的主力模型，今天你就能用上；后者是个专门找漏洞、补漏洞的网络安全版，听着更猛，但它只发给一小撮“可信防御方”，绝大多数人连申请入口都够不着。
 
-![谷歌官方公告页：Gemini 3.8 Flash 与 3.8 Flash Cyber，2026 年 9 月 2 日，署名里有一位“Gemini 安全负责人”](/obsidian-assets/gemini-3-8-flash-cyber/image-blog-24f46ccbca.png)
+![谷歌官方公告页：Gemini 3.8 Flash 与 3.8 Flash Cyber，2026 年 9 月 2 日，署名里有一位“Gemini 安全负责人”](/obsidian-assets/gemini-3-8-flash-cyber/image-blog-24f46ccbca.webp)
 
 这已经是谷歌**六周里第三次发 Flash** 了——上一个 3.7 Flash 才发了三周。密集到这个程度，单看“又快了一点、又强了一点”其实没多大意思。我盯的是另一件事：**同样一个大脑，为什么要拆成两副面孔发出来，而且把更锋利的那副藏起来。**这条分界线画在哪、为什么这么画，比跑分有意思得多。
 
@@ -58,7 +58,7 @@ legacy_paths: []
 
 再说那个你多半摸不到的。Cyber 版的分数不是在演示环境里刷的，官方直接报了它在**谷歌自家生产代码**上的实战数据，这比跑分实在。
 
-![官方“真实战果”段落：Chrome 安全团队、云漏洞研究团队和外部安全公司 Wiz 的三组实测数字](/obsidian-assets/gemini-3-8-flash-cyber/image-impact-2de00d627c.png)
+![官方“真实战果”段落：Chrome 安全团队、云漏洞研究团队和外部安全公司 Wiz 的三组实测数字](/obsidian-assets/gemini-3-8-flash-cyber/image-impact-2de00d627c.webp)
 
 | 谁在用 | 实测结果 | 对照 |
 | --- | --- | --- |

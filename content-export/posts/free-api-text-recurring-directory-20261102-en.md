@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: free-api-text-recurring-directory-20261102
 translation_source: machine
-source_sha256: d7596cc0a09e70a7
+source_sha256: 68f591e6a117a8fd
 date: 2026-11-03
 updated: 2026-11-13
 summary: "Organize text interfaces by cycle quota, password-free, and development purpose."
@@ -30,7 +30,7 @@ If you want a gadget to be accessible daily, first find a restorable quota or sp
 
 Groq, Gemini, and OpenRouter, which already have complete generated results, each have a test article beforehand. Agnes text also completed the order and rewrite, returning correctly twice, taking 4.264 seconds and 3.446 seconds respectively; By default, the trial phase discount and the image section share the same official website billing instructions. Here are the remaining directories: **entries that did not receive this round of generated results will have their progress indicated**. Data reference date is November 2, 2026.
 
-![Tested platforms already available](https://hyphentech.top/obsidian-assets/free-api-text-recurring-directory-20261102/image-groq-home-2d5bba25db.png)
+![Tested platforms already available](https://hyphentech.top/obsidian-assets/free-api-text-recurring-directory-20261102/image-groq-home-2d5bba25db.webp)
 
 ## Adding a newly established Agnes text interface
 
@@ -104,7 +104,7 @@ https://api.siliconflow.cn/v1
 
 Official portal: [View Information](https://docs.siliconflow.cn/docs/userguide/faqs/rate-limit-and-upgradation).
 
-![Silicon-based mobile official free version](https://hyphentech.top/obsidian-assets/free-api-text-recurring-directory-20261102/image-silicon-policy-07848642f1.png)
+![Silicon-based mobile official free version](https://hyphentech.top/obsidian-assets/free-api-text-recurring-directory-20261102/image-silicon-policy-07848642f1.webp)
 
 ### Modai API-Inference (to be tested)
 

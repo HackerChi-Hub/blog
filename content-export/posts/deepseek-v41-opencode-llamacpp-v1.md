@@ -36,11 +36,11 @@ legacy_paths: []
 
 　　拿 OrcaRouter 公开页上的 **DeepSeek V4.1 Flash** 和高位旗舰 **Qwen3.8 Max** 对着看就能明白。两款都在 1M 上下文窗口这一档，可单价和响应速度完全在两条线上：Flash 输入每百万词元 **$0.15**、输出 **$0.60**，p50 首字延迟 **1228 毫秒**，流式吞吐 **181 token/s**；Qwen3.8 Max 输入 **$2.00**、输出 **$6.00**，p50 延迟 **4305 毫秒**，吞吐 **52 token/s**。
 
-![OrcaRouter 公开对比页里的价格、延迟与质量指数](/obsidian-assets/deepseek-v41-opencode-llamacpp-v1/image-fig-ev-orcarouter-e893b2c817.png)
+![OrcaRouter 公开对比页里的价格、延迟与质量指数](/obsidian-assets/deepseek-v41-opencode-llamacpp-v1/image-fig-ev-orcarouter-e893b2c817.webp)
 
 　　按照公开单价和吞吐做个直接算术推演：假设一次连续 40 轮的代码修改对话累计消耗 200 万输入词元、8 万输出词元，全走 **DeepSeek V4.1 Flash** 的总费用大约是 **$0.348**（约合人民币两块半），每输出 1000 个词元等待约 5.5 秒；换成 **Qwen3.8 Max**，同样这 40 轮要 **$4.480**，账单拉高将近 **12.9 倍**，每 1000 词元等待也拉长到约 19.2 秒。
 
-![Flash 路由与旗舰模型在 40 轮编程里的花费推演](/obsidian-assets/deepseek-v41-opencode-llamacpp-v1/image-fig01-f39fc404d2.png)
+![Flash 路由与旗舰模型在 40 轮编程里的花费推演](/obsidian-assets/deepseek-v41-opencode-llamacpp-v1/image-fig01-f39fc404d2.webp)
 
 　　这也不意味着高位大模型就被淘汰了。同一张 OrcaRouter 对照表里，**Qwen3.8 Max 的综合质量指数给到 9.0**，比 Flash 的 **8.0** 整整高出 **13%**。实际项目里常见的稳妥搭配，是让 Flash 扛住 90% 的读文件、跑测试、修语法循环，遇到跨模块重构或死活过不去的架构卡点，再切一两次 9.0 档的旗舰收口。省出来的真钱，靠的是按节点分级路由，不是靠一味降配。
 
@@ -48,19 +48,19 @@ legacy_paths: []
 
 　　云端用量这么猛，很多人顺手就搜「DeepSeek V4.1 本地部署」，结果把两类完全不同量级的硬件混进了一个筐里。这周本地推理圈确实出了硬核进展：11 月 13 日，ggml-org 在 Hugging Face 博客正式发了 **llama.cpp v1.0.0**。这个撑起开源端侧推理的底层项目跑了三年半，第一次把 libllama 和 ggml 的 C 接口推进语义化版本冻结，后面做客户端封装和升级依赖，总算不用三天两头跟着主干拆重构。
 
-![ggml-org 发布的 llama.cpp v1.0.0 稳定接口说明](/obsidian-assets/deepseek-v41-opencode-llamacpp-v1/image-fig-ev-llamacpp-a42b2a6c86.png)
+![ggml-org 发布的 llama.cpp v1.0.0 稳定接口说明](/obsidian-assets/deepseek-v41-opencode-llamacpp-v1/image-fig-ev-llamacpp-a42b2a6c86.webp)
 
 　　速度层面也有实打实的公开测试。Emergent 这几天基于 llama.cpp v1.0.0 做了单卡测试：在老牌 24GB 显存的 **RTX 3090** 上打开投机解码，生成速度最高拉出 **55%** 的涨幅。
 
 　　同时 Unsloth 发布的 **Dynamic V3.1** 量化方案在文档里给出对比，同体积下准确率能往上提 **10% 到 15%**，输出阶段少废话约 **30%** 词元；配合 Unsloth Desktop 跑 llama.cpp 的 CPU + 显存 + n-gram 卸载，推理效率比其它常规卸载工具快出大约 **3 倍**。
 
-![Unsloth DeepSeek-V4.1-Flash 本地体积与内存文档截图](/obsidian-assets/deepseek-v41-opencode-llamacpp-v1/image-fig-ev-unsloth-99e7ff145b.png)
+![Unsloth DeepSeek-V4.1-Flash 本地体积与内存文档截图](/obsidian-assets/deepseek-v41-opencode-llamacpp-v1/image-fig-ev-unsloth-99e7ff145b.webp)
 
 　　可你真按文档去拉 DeepSeek-V4.1-Flash-1017 的权重，马上就会撞上物理参数墙。它的本体是 **552B 主干外加 196B Engram 参数**，即使依托固态硬盘来做 Engram n-gram 卸载，UD-Q4_K_XL 依然要占用 **500.7 GB** 存储，完整一点的 UD-Q8_K_XL 到 **508.4 GB**。
 
 　　Unsloth 页面白纸黑字写着最低需要 **128GB 以上系统内存**，64GB 内存虽然能强行挂载但速度会明显往下掉。普通 8GB 显存或者 16GB～32GB 内存笔记本，现阶段压根接不住这尊大佛。
 
-![500.7GB 开源大参数模型、四机桌面集群与消费级单卡的分界](/obsidian-assets/deepseek-v41-opencode-llamacpp-v1/image-fig02-efeac02c80.png)
+![500.7GB 开源大参数模型、四机桌面集群与消费级单卡的分界](/obsidian-assets/deepseek-v41-opencode-llamacpp-v1/image-fig02-efeac02c80.webp)
 
 　　桌面想稳稳塞进 700B 级权重，行业里给出的方案也不是靠某一段魔法量化代码，而是堆硬件。NVIDIA 在 11 月 16 日 SC26 博客里刚秀过方案：把 **4 台 DGX Spark（GB10）用 ConnectX-7 高速网卡串成桌面环网**，合并出 **512GB 统一内存池和 16TB NVMe 硬盘**，才能在桌面上直接用 NVFP4 跑完 DeepSeek V4.1 这一档模型。
 
@@ -80,13 +80,13 @@ legacy_paths: []
 
 　　聊完模型和显卡，看第三个最容易踩坑的点：这几天在 GitHub 冲到 **121,053 颗星**、分叉破 7100 的网红仓库 JuliusBrussee/caveman。社交媒体流传最广的说法是「装上这个技能，Claude Code 和终端智能体立刻省下 65% 的 Token」。这套话术听着特解渴，因为谁都不嫌 API 费太少，而且仓库星标高到让人懒得再去点开说明文档。
 
-![GitHub 上 JuliusBrussee/caveman 的开源仓库主页实况](/obsidian-assets/deepseek-v41-opencode-llamacpp-v1/image-fig-ev-caveman-03cfbef7f5.png)
+![GitHub 上 JuliusBrussee/caveman 的开源仓库主页实况](/obsidian-assets/deepseek-v41-opencode-llamacpp-v1/image-fig-ev-caveman-03cfbef7f5.webp)
 
 　　但你把 caveman 文档里的 HONEST-NUMBERS.md 和 Zentor 团队的 54 轮 Claude Code 审计博客翻出来看，里面的账不是这么一刀切的。那个著名的 **65% 降幅，仅仅测的是 10 道样题里的「输出 Token」数量**——让模型学原始人说话，省掉寒暄、过渡词和解释长句，输出端确实变短了。
 
 　　问题出在每次调用都要带上的系统提示词税。HONEST-NUMBERS.md 自己写得很坦白：只要启用这套提示词技能，**每一轮请求都得额外往输入上下文里塞进大约 1,000 到 1,500 个词元**。如果你的问题本来只需要回复一两百词、或者你的提问本来就很简练，输出端就算帮你砍掉 65%，省下的百来个词元也根本补不回每轮多交上去的一千多输入词元——结果就是**净亏损**，总消耗不降反升。
 
-![caveman 隐藏输入税与 wrap 代理省输入大头的回本分界](/obsidian-assets/deepseek-v41-opencode-llamacpp-v1/image-fig03-5035261e56.png)
+![caveman 隐藏输入税与 wrap 代理省输入大头的回本分界](/obsidian-assets/deepseek-v41-opencode-llamacpp-v1/image-fig03-5035261e56.webp)
 
 　　什么时候它才真能帮你省到钱？Zentor 对 54 次真实 Claude Code 任务的对照组审计指出了条件：别只靠压缩输出的软提示，得配合仓库里的 **caveman wrap 本地代理** 去压缩终端命令输出和超长输入文件噪声。
 

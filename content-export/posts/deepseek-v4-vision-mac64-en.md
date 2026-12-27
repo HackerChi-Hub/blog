@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: deepseek-v4-vision-mac64
 translation_source: machine
-source_sha256: ae1dfc312ded0aa5
+source_sha256: 57c8e6d71bb3b6fc
 date: 2026-09-02
 updated: 2026-11-13
 summary: "DeepSeek turns vision into the Agent's perception entry point and opens up a 305B weight. The latest minimum visual GGUF is still about 67.8GiB: 64GB Mac is not suitable for stable deployment today. This article is based on official data and files, and does not use local running impersonation."
@@ -63,7 +63,7 @@ And don't rush to write it as "Comprehensive Surpass." This set of results was p
 
 In ApexBench and Agents' Last Exam, text Flash even ignores multimodal content. It proves that "having eyes is better than doing problems with eyes closed," but it cannot alone prove that the visual version has won in all real workflows.
 
-![Whether the real workflow wins depends on the complete Agent workflow after entering the V4 MoE visually; Configure Data Redrawing](https://hyphentech.top/obsidian-assets/deepseek-v4-vision-mac64/image-architecture-9634b49c50.png)
+![Whether the real workflow wins depends on the complete Agent workflow after entering the V4 MoE visually; Configure Data Redrawing](https://hyphentech.top/obsidian-assets/deepseek-v4-vision-mac64/image-architecture-9634b49c50.webp)
 
 The configuration file makes the direction more straightforward: about 305B parameters, 43 layers of text backbone, 256 routing experts, 6 activated per token, plus 1 shared expert; The vision encoder has 32 layers, 1024 dimensions, 16 heads, and can be compressed into up to 384 vision tokens per image. **Maximum position length of 1,048,576, leaving room for long workflows and extensive tool records. **
 
@@ -89,7 +89,7 @@ First, let's look at the official raw weight: 48 shards totaling 167,819,404,368
 
 The official reference deployment is a 4×GB300 node with Tensor Parallel 4, FP8 KV cache, and DSpark. **The official warranty is the server route, not Apple Silicon. **
 
-![Beyond the server route, the latest minimum vision combination is about 67.8GiB, already surpassing the overall 64GB](https://hyphentech.top/obsidian-assets/deepseek-v4-vision-mac64/image-local-wall-634a98974c.png)
+![Beyond the server route, the latest minimum vision combination is about 67.8GiB, already surpassing the overall 64GB](https://hyphentech.top/obsidian-assets/deepseek-v4-vision-mac64/image-local-wall-634a98974c.webp)
 
 Now let's look at community quantification. As of today, the smallest tier with a full visual tower is IQ1_M: weight 66.9GiB, visual tower about 890MiB, totaling about 67.8GiB. It already exceeds 64GB of physical memory; And the Mac's unified memory must also be used for macOS, resident software, KV cache, and compute buffer simultaneously. **Mistaking the "1" in a file name for a 64GB pass is the most dangerous misjudgment. **
 

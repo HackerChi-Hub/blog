@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: localbrain-media-chat-180
 translation_source: machine
-source_sha256: 62a78b114eff29aa
+source_sha256: 313d9b4e284a8e35
 date: 2026-10-13
 updated: 2026-11-01
 summary: "Six types of local models are connected to chat and ten additional visual samples are added; Images, edits, and actual problems are displayed as they are."
@@ -32,7 +32,7 @@ article_type: "article"
 
 The mechanical whale swims between ancient buildings and futuristic high-rises, and the rainy night streets reflect blue and amber light. Handing this image to the editing model, the whale is still nearby, the roofs and roads covered in snow, and the night scene has turned bright day. The changes in the visuals and the actual files can be opened and verified.
 
-![Neon Rainy Night and Mechanical Whale](https://hyphentech.top/obsidian-assets/localbrain-media-chat-180/image-01-cyber-whale-d3363ae175.png)
+![Neon Rainy Night and Mechanical Whale](https://hyphentech.top/obsidian-assets/localbrain-media-chat-180/image-01-cyber-whale-d3363ae175.webp)
 
 The computer already has voiceover, transcription, image, and video models. Can we arrange their work in the same chat window and return the real results? LocalBrain 1.8.0 This round of fixes has connected six types of media calls into the installation dialogue: speech synthesis, speech transcription, image generation, image editing, music generation, and video generation. Afterwards, I expanded image and video tasks to show richer visuals, maintain editing effects, and address specific issues.
 
@@ -46,15 +46,15 @@ Now, the chat model is responsible for breaking down requests, selecting integra
 
 The most direct change this time is that complete media requests can enter the common agent process. Chat models can first check capabilities and model directory, select a registered compatible model according to this request, and then execute the task. This selection does not change the software's default model settings. When changing models, the directory must indeed exist and the names must match; you cannot just write a model name in the reply to complete the switch.
 
-![Installation Dialogue | Video Task Returns Actual File](https://hyphentech.top/obsidian-assets/localbrain-media-chat-180/image-chat-video-27c2013e44.png)
+![Installation Dialogue | Video Task Returns Actual File](https://hyphentech.top/obsidian-assets/localbrain-media-chat-180/image-chat-video-27c2013e44.webp)
 
 ## Images, edits, and videos—follow the actual file to see the results
 
 My task for the image tool was simple: place a red teacup on a blue background, 512×512, seed 20261012, using a registered Qwen-Image-2.1-Turbo model. The seed can be understood as a random sampling number; recording it helps with controlled experiments, but results with the same number can also be affected by the model, engine, and other settings.
 
-![Image Generation | Blue Background Red Cup](https://hyphentech.top/obsidian-assets/localbrain-media-chat-180/image-red-cup-31101ff6a2.png)
+![Image Generation | Blue Background Red Cup](https://hyphentech.top/obsidian-assets/localbrain-media-chat-180/image-red-cup-31101ff6a2.webp)
 
-![Image Edit | Changing the Same Cup to Green](https://hyphentech.top/obsidian-assets/localbrain-media-chat-180/image-green-cup-69e3603eb6.png)
+![Image Edit | Changing the Same Cup to Green](https://hyphentech.top/obsidian-assets/localbrain-media-chat-180/image-green-cup-69e3603eb6.webp)
 
 The chat model first queries the directory and capabilities. During the first query, the image backend is still loading, and the record retains this state; Then the model checks again to confirm that this execution route uses fixed eight-step guide 1.0, then submits the generation request. The backend pure generation time is 25.911 seconds; the actual image is 512×512, and the screen is a blue background with a red cup. Cold start and chat waiting are separate time consumables and cannot be combined into "the entire task takes only 26 seconds."
 
@@ -74,33 +74,33 @@ Text-to-image generation continues using Qwen-Image-2.1-Turbo, fixed in eight st
 
 The first scene places giant mechanical whales, ancient building eaves, futuristic skyscrapers, and a rainy night all in one scene. Buildings, vehicles, and small figures provide scale references for the subject, moistening the street and bringing light to the foreground. Actual 1024×576, backend pure generation time 49.905 seconds. The first time preparing the model took extra time, so you can't count all the waiting into this number.
 
-![Adult woman with Shiba Inu and Maine](https://hyphentech.top/obsidian-assets/localbrain-media-chat-180/image-02-woman-pets-64e1987bc5.png)
+![Adult woman with Shiba Inu and Maine](https://hyphentech.top/obsidian-assets/localbrain-media-chat-180/image-02-woman-pets-64e1987bc5.webp)
 
 Sample subjects switched to warm-colored lifestyle photography: an adult woman, Shiba Inu, Maine, and playful cat feathers. The model had to handle skin, fur, knitwear, and side sunlight simultaneously, while also arranging the positions of hands and pets. Actual 768×1024, pure generation time 67.526 seconds. Part of the dog's body was out of the picture, but the cat's gaze did not clearly follow the feathers, preserving the differences from the prompt.
 
-![Little Panda Astronaut](https://hyphentech.top/obsidian-assets/localbrain-media-chat-180/image-03-space-red-panda-987cd3db38.png)
+![Little Panda Astronaut](https://hyphentech.top/obsidian-assets/localbrain-media-chat-180/image-03-space-red-panda-987cd3db38.webp)
 
 The red panda astronaut uses a clearer 3D animation style: a white spacesuit, an orange backpack, and a huge Earth behind set the theme for the visuals. Actual 1024×1024 seconds, pure generation time 86.451 seconds. The cute image can hold up the first frame of the video, but the ears pass beyond the helmet's boundary, so this imagined structure can't be used as a rigorous spacesuit design.
 
-![The world of ice and fire inside the glass ball](https://hyphentech.top/obsidian-assets/localbrain-media-chat-180/image-04-ice-fire-orb-f3c8214ef7.png)
+![The world of ice and fire inside the glass ball](https://hyphentech.top/obsidian-assets/localbrain-media-chat-180/image-04-ice-fire-orb-f3c8214ef7.webp)
 
 The glass sphere sample places a blue glacier and an orange volcano inside the same transparent sphere. The thickness of the glass, reflections, the steam at the edge of ice and fire, and the connecting bridge can all be zoomed in in in on the original image. Actual 1024×576 seconds, pure generation time 41.347 seconds, suitable for showcasing materials and the relationship between warm and cool, the image belongs to a fantasy miniature world.
 
-![LocalBrain Chinese poster](https://hyphentech.top/obsidian-assets/localbrain-media-chat-180/image-05-chinese-poster-1f2b77024b.png)
+![LocalBrain Chinese poster](https://hyphentech.top/obsidian-assets/localbrain-media-chat-180/image-05-chinese-poster-1f2b77024b.webp)
 
 The Chinese poster actually measured 1024×1024, with a pure generation time of 79.572 seconds. The main title "LocalBrain" and subtitle "Chat You Can Create" were identified by their respective positions and read word by word for accuracy. The entire image still had pseudo-text from the device panel, and the title strokes had stylized variations. It was a concept poster generated by the model and should not be taken as a software screenshot, nor was it used to replace the approved official cover.
 
-![Floating Tea Gardens in the Sea of Clouds](https://hyphentech.top/obsidian-assets/localbrain-media-chat-180/image-06-sunset-floating-island-c22f0775fe.png)
+![Floating Tea Gardens in the Sea of Clouds](https://hyphentech.top/obsidian-assets/localbrain-media-chat-180/image-06-sunset-floating-island-c22f0775fe.webp)
 
 The floating tea garden actually has 1024×576 seconds, with a pure generation time of 47.094 seconds. Terraced fields, stone bridges, waterfalls, sea of clouds, and sunset create layers of near and far, perfect for landscape video environments to supplement the image. The floating tea garden itself is a fantasy setting; don't call it a real scene photography.
 
 ### Two groups of editors, change and maintain, are presented together
 
-![Rainy night city turns into daytime after snow](https://hyphentech.top/obsidian-assets/localbrain-media-chat-180/image-07-edit-snow-city-fc4b545a9d.png)
+![Rainy night city turns into daytime after snow](https://hyphentech.top/obsidian-assets/localbrain-media-chat-180/image-07-edit-snow-city-fc4b545a9d.webp)
 
 The snow scene editor reads the first original whale image, submitting four steps, specifying seeds, and a budget of 1024×576 pixels. Tool request takes about 8.1 seconds, actual output is 1024×576. Whales, ancient buildings, and large composition remain intact, with obvious changes in weather and lighting; Vehicles, pedestrians, some buildings, and surface textures also change. When recording, sliders are used to show these changes together; you can't just say all elements remain as long as the main subject remains.
 
-![Characters and adorable pets moved to the garden](https://hyphentech.top/obsidian-assets/localbrain-media-chat-180/image-08-edit-pets-garden-8e4c64a3a3.png)
+![Characters and adorable pets moved to the garden](https://hyphentech.top/obsidian-assets/localbrain-media-chat-180/image-08-edit-pets-garden-8e4c64a3a3.webp)
 
 The garden editor read the second original image of the character and pet, submitting four steps, specified seeds, and a budget of 768×1024 pixels. The tool request took about 8.9 seconds, and the actual output was 768×1024. Figures, clothing, cats and dogs, and main actions all look good to the naked eye, with the background shifting to cherry blossoms, fences, and grass. This result can serve as a visual example of reference retention, but it doesn't promise zero drift for faces and objects.
 
@@ -126,7 +126,7 @@ Both original clips contain H.264 video and AAC audio; the first, middle, last, 
 
 The voice request is: "LocalBrain can call different types of local models in conversation." Set the language to Chinese, temperature 0.6, and use the preconfigured reference voice. OmniVoice actually generated a 24kHz, mono WAV with a file length of 2.52 seconds, and the tool executed it for about eight seconds.
 
-![Installable Version Dialogue | Voice Generation and Parameters](https://hyphentech.top/obsidian-assets/localbrain-media-chat-180/image-chat-speech-5a6dcbd400.png)
+![Installable Version Dialogue | Voice Generation and Parameters](https://hyphentech.top/obsidian-assets/localbrain-media-chat-180/image-chat-speech-5a6dcbd400.webp)
 
 Next, I had Whisper read this real audio, set Chinese to 0 temperature, and enabled word-by-word timestamps. The returned text was "You can call different types of skills in conversation." The brand name at the beginning did not appear in the recognition results, and the ending differed from the original sentence. The original audio and transcription are retained here; how much deviation caused by speech generation and recognition is still undecided in this round.
 
@@ -144,7 +144,7 @@ After the music is generated, the chat summary waits for a while. The record sho
 
 Video task generated with LTX-2.5 yellow duck floating on calm water, 256×256 frames, 25 frames, seed 20261012, and loudness post-processing disabled. The real product includes H.264 video and AAC audio, 25 frames, 1.041667 seconds, tool returns in about 33 seconds.
 
-![Video Testing | First Frame, Middle Frame, Last Frame](https://hyphentech.top/obsidian-assets/localbrain-media-chat-180/image-duck-contact-9b5150235e.png)
+![Video Testing | First Frame, Middle Frame, Last Frame](https://hyphentech.top/obsidian-assets/localbrain-media-chat-180/image-duck-contact-9b5150235e.webp)
 
 This is the smallest short video made to verify chat calls. In the contact image, you can see the duckling on the water; The full sound effect was not accepted. To use the model for a formal long take, you also need to test the target resolution, duration, and reference control separately; this one-second sample only covers the current task.
 
@@ -193,7 +193,7 @@ Screen recording can first play a mechanical whale video, then show night scenes
 
 The same edition also compiles the Mac model preparation and download page for the Wuli MiniMax-H3-Turbo, offering options for four/six/eight steps and MLX four/eight six settings. It follows two model routes from the LTX-2.5 used in this round of video samples. Previously, Wuli had color blocks in four steps and gray frames in the front-to-tail condition samples, so the cause and effect fixes were still on hold; The download portal is now integrated and cannot replace solving these visual issues.
 
-![Model Download | Wuli Six Levels to Choose](https://hyphentech.top/obsidian-assets/localbrain-media-chat-180/image-wuli-download-2b90b782ed.png)
+![Model Download | Wuli Six Levels to Choose](https://hyphentech.top/obsidian-assets/localbrain-media-chat-180/image-wuli-download-2b90b782ed.webp)
 
 My judgment is that the most useful aspect of this upgrade is that those who have prepared multiple local models can schedule tasks through a single chat entry and continue handing over the actual product to the next tool. For those making tutorials, subtitles, images, and video materials, this is much easier than switching windows and guessing whether parameters have been delivered. Device memory, model size, cold start, and finished product quality still need to be balanced according to your own work requirements; Before official production, do a small task with your own materials and carefully verify the files and effects along the receipts.
 

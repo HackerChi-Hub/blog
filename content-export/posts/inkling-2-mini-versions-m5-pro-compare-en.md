@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: inkling-2-mini-versions-m5-pro-compare
 translation_source: machine
-source_sha256: 6458b10be613a221
+source_sha256: 1faa387b371763ba
 date: 2026-11-23
 updated: 2026-11-24
 summary: "On the same Apple M5 Pro 64GB, we tested all LocalBrain v2.4.9 engines and eight model cards: Atomic Engine cold expert SSD streaming compressed physical memory to 6.34 GiB to save a 16GB Mac; Strata Uncensored SQ-15 code rewrite reached 102.4 tok/s and 6.82 seconds with all correct diagrams; oMLX 0.8.3 saved nearly 7 GiB of memory; Unbound v2.1 2-bit still fully loaded logic and visuals; Fully included are 7 original questions, original code, original images, and verbatim differences from each engine."
@@ -48,7 +48,7 @@ article_type: "article"
 
 　　Let's first look at the most advanced test results on the same machine—on the same **M5 Pro 64GB**, the code generation decoding speed (left image) and the operating system's measured peak resident physical memory `RSS` (right image) are placed on the same ruler:
 
-![LocalBrain v2.4.9 Code generation speed on the M5 Pro 64GB tested with peak physical memory RSS](https://hyphentech.top/obsidian-assets/inkling-2-mini-versions-m5-pro-compare/image-img06-aac0b1a9cc.png)
+![LocalBrain v2.4.9 Code generation speed on the M5 Pro 64GB tested with peak physical memory RSS](https://hyphentech.top/obsidian-assets/inkling-2-mini-versions-m5-pro-compare/image-img06-aac0b1a9cc.webp)
 
 　　This chart contains three highly valuable engineering breakthroughs:
 
@@ -56,13 +56,13 @@ article_type: "article"
 - **Breakthrough 2: After upgrading `oMLX` to `0.8.3` and enabling MTP + 4-bit TurboQuant KV, I got `6.95 GiB` memory back for free**. We performed strict switching comparisons on the same machine: when MTP and KV4 are off, `TokenAI-zer oQ4-mtp` peak `RSS` up to `16.34 GiB`, code rewrite `35.45 tok/s`; Once you press `v2.4.9` to enable Lightning MTP + 4-bit KV by default, peak physics `RSS` drops directly to **`9.39 GiB`**, and code rewrite increases to **`40.77 tok/s`** (MTP draft acceptance rate `76.6%`, `3.25` tokens produced per cycle), and image reading time is cut from the old `53.0s` to **`27.46s`**.
 - **Breakthrough Three: `Strata Uncensored SQ-15` Broke through the 100-word mark in structured code rewriting (`102.40 tok/s`)**. Thanks to `.strata` Native quantization and DSpark speculative drafts achieving extremely high code syntax hits, it managed to output the entire TypeScript generic cache class in **`5.33 秒`** under `12.21 GiB` peak memory; In the comparison of 4-channel concurrent throughput (see historical test references below), `Locals NVFP4` 4 concurrency reached **`100.84 tok/s`**, `Strata` 4 concurrency stabilized at **`75.1–76.3 tok/s`**.
 
-![Mac M5 Pro 64GB Single Socket vs 4 Concurrent Throughput vs. Windows RTX 4070 8GB GGUF+DSpark Standalone Comparison](https://hyphentech.top/obsidian-assets/inkling-2-mini-versions-m5-pro-compare/image-img01-1a298ad8fc.png)
+![Mac M5 Pro 64GB Single Socket vs 4 Concurrent Throughput vs. Windows RTX 4070 8GB GGUF+DSpark Standalone Comparison](https://hyphentech.top/obsidian-assets/inkling-2-mini-versions-m5-pro-compare/image-img01-1a298ad8fc.webp)
 
 ## 3. Full Engine Test Summary: Speed, memory, image viewing, and hidden weaknesses all in one form
 
 　　Taking speed, memory, visuals, tool calls, and logical stability into a comprehensive table, the strengths and weaknesses of each genius are immediately clearly distinguished:
 
-![LocalBrain v2.4.9 Comparison of End-to-End Complete Delivery Time and Capability Boundaries for Four Major Representative Probes](https://hyphentech.top/obsidian-assets/inkling-2-mini-versions-m5-pro-compare/image-img07-d928dd163b.png)
+![LocalBrain v2.4.9 Comparison of End-to-End Complete Delivery Time and Capability Boundaries for Four Major Representative Probes](https://hyphentech.top/obsidian-assets/inkling-2-mini-versions-m5-pro-compare/image-img07-d928dd163b.webp)
 
 | Tested dimensions (Apple M5 Pro 64GB) | Strata Uncensored SQ-15 (`v0.2.20`) | oMLX 0.8.3 (`oQ4-mtp` · MTP+KV4) | Unbound v2.1 `IQ2_M` (`Unsloth b12651`) | Atomic Engine `AD-IQ2_M` (`8GB / 14GB`) | Locals NVFP4 + LoRA |
 | --- | --- | --- | --- | --- | --- |
@@ -374,7 +374,7 @@ Rust 函数：
 
 　　Besides single-request metrics, when **LocalBrain** enabled DeepSeek Harness native multi-sub-agent (`subagents.mjs`) to run real warehouse audits (simultaneously reviewing four core modules: `strata_server.py`, `strata_runtime.rs`, `subagents.mjs`, `dshAgent.ts`), the following set of comparisons remains a must-see experience for all local agent users:
 
-![Same topic 4 file source code audit comparison: Strata 4 sub-agent outperforms single proxy, while Locals is extended by one cross-read dragging teammate](https://hyphentech.top/obsidian-assets/inkling-2-mini-versions-m5-pro-compare/image-img03-4948765ee1.png)
+![Same topic 4 file source code audit comparison: Strata 4 sub-agent outperforms single proxy, while Locals is extended by one cross-read dragging teammate](https://hyphentech.top/obsidian-assets/inkling-2-mini-versions-m5-pro-compare/image-img03-4948765ee1.webp)
 
 　　`Strata SQ-15` steadily shortened from single agent `357.1s` to **`324.5s`** (peak worker `61.91 tok/s`); The faster single-path `Locals` top three sub-agents quickly delivered at `151.7s–182.9s`, but only the fourth sub-agent casually crossed over two adjacent large files, rolling the context to `74,390` words and dragging it alone `274.8s`. **Remember: When running multiple sub-agents concurrently, assign each child agent a closed file range that does not overlap to reap the acceleration bonus of continuous batch processing for free. **
 

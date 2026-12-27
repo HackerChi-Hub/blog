@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: 2026-12-05-official-d3b8c8d1efcd
 translation_source: machine
-source_sha256: 581273b86b72d438
+source_sha256: 40c8e807cb55c4d8
 date: 2026-12-05
 updated: 2026-12-06
 summary: "Tencent Robot Model Opens Weights—Can You Start Working After Downloading?"
@@ -38,7 +38,7 @@ model_url: "https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-nano-umt5"
 
 　　The key lies in what the weights are learning. The official explanation states that it is trained from scratch on the **100-dimensional full-body states and motion spaces** shared by all pretrained robots, then trimmed to fit the target robot's body. It can be understood as first adopting a common body description, then connecting it to the specific machine's joints and movement definitions. Common description does not mean every machine has the same structure or model loading, nor does it mean the target machine's control interface is already connected.
 
-![Official Model Positioning](https://hyphentech.top/obsidian-assets/2026-12-05-official-d3b8c8d1efcd/source-evidence-1-c1ce6903.png)
+![Official Model Positioning](https://hyphentech.top/obsidian-assets/2026-12-05-official-d3b8c8d1efcd/source-evidence-1-c1ce6903.webp)
 
 ## With small parameters and low latency, why can't you just select the device directly?
 
@@ -46,11 +46,11 @@ model_url: "https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-nano-umt5"
 
 　　The nano-umt5's cognitive encoder remains frozen, with target tokens cached outside the control loop. Here, the word can be understood as the encoded instructions for the model: the instruction is first processed into target information and does not repeatedly run this part of the encoding in the control loop. **Using only the text recognition module does not mean the entire robot system only receives text. **The official statement also states that its vision encoder uses DINOv3.
 
-![Official Architecture Explanation](https://hyphentech.top/obsidian-assets/2026-12-05-official-d3b8c8d1efcd/source-evidence-2-53c9f184.png)
+![Official Architecture Explanation](https://hyphentech.top/obsidian-assets/2026-12-05-official-d3b8c8d1efcd/source-evidence-2-53c9f184.webp)
 
 　　The model family table lists the action latency of **7.8 ms** for this model. This is the official result; the instructions do not specify the corresponding test hardware or full measurement conditions, so it cannot be considered the total time your robot takes from receiving instructions to completing the action. The official loading example specifies the CUDA device and BF16 data type, but does not provide a suitable conclusion for a regular laptop or Mac. Before selecting a device, confirm the target runtime environment and training configuration, which is more useful than focusing solely on the name nano.
 
-![Official action delay](https://hyphentech.top/obsidian-assets/2026-12-05-official-d3b8c8d1efcd/source-evidence-3-23519567.png)
+![Official action delay](https://hyphentech.top/obsidian-assets/2026-12-05-official-d3b8c8d1efcd/source-evidence-3-23519567.webp)
 
 ## The real access work comes after downloading
 
@@ -61,11 +61,11 @@ model_url: "https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-nano-umt5"
 - Next, prepare demonstration data and training configuration: the official example includes a data directory, normalized statistics files, and initialization weight paths, so you can't just prepare the model files.
 - Choose a route based on your own robot: The model page shows a RoboTwin 2.0 example, and the post-training entry point for your own robot also points to the project documentation.
 
-![Dependent Access Condition](https://hyphentech.top/obsidian-assets/2026-12-05-official-d3b8c8d1efcd/source-evidence-4-7f38e667.png)
+![Dependent Access Condition](https://hyphentech.top/obsidian-assets/2026-12-05-official-d3b8c8d1efcd/source-evidence-4-7f38e667.webp)
 
 　　You can continue from [Official Project Entry](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0) and [Post-Training Document Entry](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/agent/post_train.md). Acceptance should follow this route: file download complete, model successfully loaded, machine initialization successful, training data readable, and only then the post-training results and target task actions are performed. **The previous steps are completed and do not replace the acceptance of subsequent tasks. **
 
-![Official Post-Training Process](https://hyphentech.top/obsidian-assets/2026-12-05-official-d3b8c8d1efcd/source-evidence-5-ea63f8a0.png)
+![Official Post-Training Process](https://hyphentech.top/obsidian-assets/2026-12-05-official-d3b8c8d1efcd/source-evidence-5-ea63f8a0.webp)
 
 ## Being able to download doesn't mean you only have one license to view
 

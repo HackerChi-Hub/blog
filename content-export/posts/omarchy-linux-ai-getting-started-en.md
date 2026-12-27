@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: omarchy-linux-ai-getting-started
 translation_source: machine
-source_sha256: dd3be9bda1995bc3
+source_sha256: 06ad178631475555
 date: 2026-09-07
 updated: 2026-11-13
 summary: "From installation and shortcuts to programming assistants and local models, it explains Omaly's features and getting started with it."
@@ -35,9 +35,9 @@ References: [Project Introduction and Current Downloads](https://omarchy.org/)
 
 ## 1. Check the desktop first: The main thing saved is the time spent on matching
 
-![Outdated schematic image preserved in the official manual (screen 3.x): Browser and terminal automatically side by side. Source: Omarchy Navigation, accessed 2026-09-07.](https://hyphentech.top/obsidian-assets/omarchy-linux-ai-getting-started/image-desktop-2b9edca2aa.png)
+![Outdated schematic image preserved in the official manual (screen 3.x): Browser and terminal automatically side by side. Source: Omarchy Navigation, accessed 2026-09-07.](https://hyphentech.top/obsidian-assets/omarchy-linux-ai-getting-started/image-desktop-2b9edca2aa.webp)
 
-![Official manual preserves the old version diagram (image 3.x): Super + J stacking windows. Source: Omarchy Navigation, accessed 2026-09-07.](https://hyphentech.top/obsidian-assets/omarchy-linux-ai-getting-started/image-stacked-ff3c780f98.png)
+![Official manual preserves the old version diagram (image 3.x): Super + J stacking windows. Source: Omarchy Navigation, accessed 2026-09-07.](https://hyphentech.top/obsidian-assets/omarchy-linux-ai-getting-started/image-stacked-ff3c780f98.webp)
 
 Open the terminal, then the browser, and the window will automatically assign positions. You can read documents on the left and execute commands on the right; Switch to another workspace and place the editor and projects. For those who frequently switch between web pages, terminals, and code, this is easier to form fixed actions than repeatedly dragging windows. The mouse is still usable, but the keyboard is the main entry point to this desktop setup.
 
@@ -47,7 +47,7 @@ Reference: [Window Navigation](https://omarchy.org/manual/navigation/)
 
 Reference: [Theme Settings](https://omarchy.org/manual/themes/)
 
-![Official Theme Preview: The theme will simultaneously change the desktop, terminal, and top bar. Source: Omarchy Themes, accessed 2026-09-07.](https://hyphentech.top/obsidian-assets/omarchy-linux-ai-getting-started/image-theme-c8f0eef494.png)
+![Official Theme Preview: The theme will simultaneously change the desktop, terminal, and top bar. Source: Omarchy Themes, accessed 2026-09-07.](https://hyphentech.top/obsidian-assets/omarchy-linux-ai-getting-started/image-theme-c8f0eef494.webp)
 
 Everyday software isn't just about coding: the official list includes Chromium, Obsidian, LibreOffice, Kdenlive, and OBS Studio. The default editor is Neovim, but you don't have to learn Vim just to use the system; You can also install other editors in the menu. The development language version is managed by Mise, so different projects can use their own environments.
 
@@ -67,7 +67,7 @@ Get-FileHash .\omarchy.iso -Algorithm SHA256
 
 Use balenaEtcher to write the image to the USB drive; writing will clear the USB drive's contents. Restart the computer and select the USB drive from the firmware boot menu. Before booting, read the Secure Boot requirements on the current installation page; For machines involving Windows encryption, save the recovery key and important data first; do not delete the TPM before you understand the impact.
 
-![Official manual installation diagram (interface may differ from current version): Install only after confirming the settings. Source: Omarchy Getting Started, accessed on 2026-09-07.](https://hyphentech.top/obsidian-assets/omarchy-linux-ai-getting-started/image-install-cb00b2f54e.png)
+![Official manual installation diagram (interface may differ from current version): Install only after confirming the settings. Source: Omarchy Getting Started, accessed on 2026-09-07.](https://hyphentech.top/obsidian-assets/omarchy-linux-ai-getting-started/image-install-cb00b2f54e.webp)
 
 Next, follow the installer to fill in the keyboard layout, user, password, and other information. **The real step to slow down is selecting the disk: Full-disk will clear the entire selected hard drive. ** Beginners can use a dedicated empty drive to judge better; verify the model and capacity before confirming. Encryption is enabled by default. To unlock on startup, prepare a wired or 2.4GHz receiver keyboard; do not expect a Bluetooth keyboard to enter the password at this stage.
 
@@ -113,9 +113,9 @@ Reference: [Update and Channel Instructions](https://omarchy.org/manual/updates/
 
 The current system provides delayed installation and startup portals for programming agents like Claude Code, Codex, OpenCode, and only downloads the corresponding tool on the first call. **Having an entry does not mean giving you model quotas**: Use the model provider, follow its login, subscription, or API rules. First, choose one tool to run smoothly; there's no need to install all the names once.
 
-![Omarchy feature demo thumbnail included on the official website: you can see the terminal, scripts, and system interface. It's a third-party video index, not a screenshot from my actual test test. Source: Omarchy official website, accessed on 2026-09-07.](https://hyphentech.top/obsidian-assets/omarchy-linux-ai-getting-started/image-agent-demo-7f0d237666.png)
+![Omarchy feature demo thumbnail included on the official website: you can see the terminal, scripts, and system interface. It's a third-party video index, not a screenshot from my actual test test. Source: Omarchy official website, accessed on 2026-09-07.](https://hyphentech.top/obsidian-assets/omarchy-linux-ai-getting-started/image-agent-demo-7f0d237666.webp)
 
-![Community Plugin Preview: Agent Usage puts Claude and Codex quotas, reset countdowns, and usage into the Omarchy top panel. It is an optional plugin and does not mean the system is installed by default. Source: Omarchy Plugins, accessed on 2026-09-07.](https://hyphentech.top/obsidian-assets/omarchy-linux-ai-getting-started/image-agent-usage-7d04cc7306.png)
+![Community Plugin Preview: Agent Usage puts Claude and Codex quotas, reset countdowns, and usage into the Omarchy top panel. It is an optional plugin and does not mean the system is installed by default. Source: Omarchy Plugins, accessed on 2026-09-07.](https://hyphentech.top/obsidian-assets/omarchy-linux-ai-getting-started/image-agent-usage-7d04cc7306.webp)
 
 You can start with OpenCode. Create a separate practice directory in the terminal, then launch the tool after entering; The first run follows its connection prompt to select a vendor and complete certification. Here, full commands are used, not shortcuts for automatic approval operations.
 
@@ -135,7 +135,7 @@ If you want the system to remember commonly used Agents, you can go to **Setup â
 
 The built-in Omarchy Skill helps the Agent understand system configuration, suitable for starting by explaining existing settings and proposing topic modification plans. Before making it work, back up the relevant files and only change one target. The official label is experimental and should not be interpreted as "readable configuration" as "inevitable correction."
 
-![Community plugin example: Omarchy Pets runs in the top bar and window. It shows that plugins can become part of the system; If Agent assists with customization, permissions and maintenance status must still be reviewed individually. Source: Omarchy Plugins, accessed 2026-09-07.](https://hyphentech.top/obsidian-assets/omarchy-linux-ai-getting-started/image-plugin-pets-894c2776ab.png)
+![Community plugin example: Omarchy Pets runs in the top bar and window. It shows that plugins can become part of the system; If Agent assists with customization, permissions and maintenance status must still be reviewed individually. Source: Omarchy Plugins, accessed 2026-09-07.](https://hyphentech.top/obsidian-assets/omarchy-linux-ai-getting-started/image-plugin-pets-894c2776ab.webp)
 
 ![Community Plugin Preview: Genesis delegates voice commands to coding agents like Claude Code, Codex, or Gemini. They require additional configuration and are unverified, suitable for understanding Omarchy's extended boundaries, and should not be treated as a default capability. Source: Omarchy Plugins, accessed 2026-09-07.](https://hyphentech.top/obsidian-assets/omarchy-linux-ai-getting-started/image-genesis-ea64100f40.png)
 
@@ -170,7 +170,7 @@ To determine whether offline usage is possible, disconnect from the internet aft
 
 Reference: [Ollama Memory, Context, and Local Operation Instructions](https://docs.ollama.com/faq)
 
-![Official manual text extraction diagram (interface may differ from current version): Text is recognized after selecting the screen area. Source: Omarchy Text Extraction & Dictation, accessed 2026-09-07.](https://hyphentech.top/obsidian-assets/omarchy-linux-ai-getting-started/image-ocr-0203ea0068.png)
+![Official manual text extraction diagram (interface may differ from current version): Text is recognized after selecting the screen area. Source: Omarchy Text Extraction & Dictation, accessed 2026-09-07.](https://hyphentech.top/obsidian-assets/omarchy-linux-ai-getting-started/image-ocr-0203ea0068.webp)
 
 The other two features are very practical: press **Super + Ctrl + PrtScr** to select the screen area, and the system uses Tesseract OCR to place the recognition results into the clipboard. It's suitable for extracting an address or text from a screenshot, and before pasting, you still need to check for typos, especially commands and numbers.
 
@@ -192,11 +192,11 @@ omarchy-snapshot create
 
 **Snapshot restoration is for the root file system, not /home. ** Your documents, projects, and ~/.config still need to be backed up separately. Therefore, if AI changes personal configurations, rolling back the system may not solve the problem. First, copy the file to be modified, note the restore location, then have the Agent modify it; For the project, use Git to record the differences before and after modifications.
 
-![Community Backup Plugin Example: Time Machine provides restic scheduled backup and snapshot browsing. It is not a default Omarchy feature and is suitable for understanding how plugins fill system workflows. Source: Omarchy Plugins, accessed 2026-09-07.](https://hyphentech.top/obsidian-assets/omarchy-linux-ai-getting-started/image-plugin-time-machine-c7cbbc7568.png)
+![Community Backup Plugin Example: Time Machine provides restic scheduled backup and snapshot browsing. It is not a default Omarchy feature and is suitable for understanding how plugins fill system workflows. Source: Omarchy Plugins, accessed 2026-09-07.](https://hyphentech.top/obsidian-assets/omarchy-linux-ai-getting-started/image-plugin-time-machine-c7cbbc7568.webp)
 
 Reference: [Snapshot coverage and recovery methods](https://omarchy.org/manual/system-snapshots/)
 
-![Official snapshot recovery interface: Select the date and version from Limine. Source: Omarchy System Snapshots, accessed 2026-09-07.](https://hyphentech.top/obsidian-assets/omarchy-linux-ai-getting-started/image-snapshot-47f455d20e.png)
+![Official snapshot recovery interface: Select the date and version from Limine. Source: Omarchy System Snapshots, accessed 2026-09-07.](https://hyphentech.top/obsidian-assets/omarchy-linux-ai-getting-started/image-snapshot-47f455d20e.webp)
 
 For first-time users, I recommend checking in this order: can connect to the internet and input normally; can use shortcut keys to manage windows; exercises project buttons and save functions are available; local small models can answer questions; finally, confirm where the backup is and how to restore it. After these steps, consider migrating real work into the system.
 

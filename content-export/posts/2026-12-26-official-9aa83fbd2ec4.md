@@ -25,7 +25,7 @@ cover_pipeline: "programmatic-wordmark-v1"
 
 　　翻开模型卡就会发现，它并不是独立运行的对话大模型，而是专门配给 `DeepSeek-V4.1-Flash-1214` 使用的 **DSpine2 并行投机解码草稿模型**（draft model），单步草稿块大小为 `B = 8`。把“能单独干活的小模型”和“必须挂在主模型身边的加速外挂”这两类权重拆开看，才能判断它到底能不能帮上你的忙。
 
-![官方模型卡定位说明](/obsidian-assets/2026-12-26-official-9aa83fbd2ec4/source-evidence-1-0dbe743c.png)
+![官方模型卡定位说明](/obsidian-assets/2026-12-26-official-9aa83fbd2ec4/source-evidence-1-0dbe743c.webp)
 
 ## 标着 14B 却不能单跑：它和独立小模型差在哪
 
@@ -43,7 +43,7 @@ cover_pipeline: "programmatic-wordmark-v1"
 - 词元主干传递（Token Spine）：在上层 MoE 前馈计算之前，在目标模型的原生嵌入空间中传递稀疏词元期望，让靠后的草稿位置能在同一次并行计算里参考前面位置的选词。
 - 融合输出（Fused Readout）：复用目标模型冻结的词元嵌入和输出头，在同一个静态 CUDA Graph 里完成并行候选初筛和轻量的一跳前驱精修（one-hop predecessor refinement）。
 
-![AI 机制示意](/obsidian-assets/2026-12-26-official-9aa83fbd2ec4/official-release-mechanism-landscape.png)
+![AI 机制示意](/obsidian-assets/2026-12-26-official-9aa83fbd2ec4/official-release-mechanism-landscape.webp)
 
 　　效果落到数字上，官方模型卡给出了在 SpecDiag 评测集上的跨领域与多模态平均接受长度（Mean accepted length）。测试条件固定为 `T = 0.6`、`top_p = 0.95`、`top_k = 20`，其中 `B` 表示每步提议的草稿词元数（不含锚点）：
 
@@ -51,7 +51,7 @@ cover_pipeline: "programmatic-wordmark-v1"
 - DSpine2（B = 5）：Code & SWE 3.85、Agent & Struct. 3.89、Math & STEM 3.41、RAG & Chat 3.69、Multimodal VL 3.71、Balanced 3.69、Weighted 3.88。
 - DSpine2（B = 8）：Code & SWE 4.37、Agent & Struct. 4.42、Math & STEM 3.72、RAG & Chat 4.13、Multimodal VL 4.15、Balanced 4.13、Weighted 4.42。
 
-![官方 SpecDiag 接受长度成绩](/obsidian-assets/2026-12-26-official-9aa83fbd2ec4/source-evidence-3-ae02878b.png)
+![官方 SpecDiag 接受长度成绩](/obsidian-assets/2026-12-26-official-9aa83fbd2ec4/source-evidence-3-ae02878b.webp)
 
 　　按官方报告列出的成绩，在相同 `B = 5` 的条件下，`DSpine2` 在全部文本和多模态分项上都高于官方 `DSpark`；把步长扩到 `B = 8` 后，工作流加权（Workflow-Weighted）平均接受长度达到 **4.42**，官方说明文本任务相比原生 `DSpark` 提升 **+24%–29%**，并且在第 8 个槽位仍维持 **82.3%** 的条件接受率。
 
@@ -81,7 +81,7 @@ sglang serve \
   --trust-remote-code
 ```
 
-![官方 SGLang 1.0.0 部署入口](/obsidian-assets/2026-12-26-official-9aa83fbd2ec4/source-evidence-4-7ba1686b.png)
+![官方 SGLang 1.0.0 部署入口](/obsidian-assets/2026-12-26-official-9aa83fbd2ec4/source-evidence-4-7ba1686b.webp)
 
 　　启动参数直接划出了适用边界：SGLang 里草稿块 `B = 8` 对应 `--speculative-num-draft-tokens 9`（含锚点），示例配置给到 **--tp-size 8** 与 **--ep-size 8** 的 8 路张量与专家并行、**131072** 上下文长度以及最大 **32** 并发解码静态图，并要求开启 **--trust-remote-code**。如果团队本来就在多卡 `SGLang` 集群上托管 `DeepSeek-V4.1-Flash-1214`，这套插件和权重值得拉进测试环境做同业务回放验证；如果手头只有单机或消费级设备、原本是冲着“14B 本地模型”点进来的，可以直接省下下载和折腾的时间。
 

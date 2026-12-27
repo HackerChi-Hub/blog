@@ -76,7 +76,7 @@ legacy_paths: []
 
 官方给出的真实内部案例范围，是团队观察到Carbon持续数天，跨大型代码库和底层系统追查、修复复杂问题。**发布文没有给出完整逐步日志、人员介入次数和任务成本，因此这里不能写成“无人监督，稳定工作几天”。** 我们能确认谷歌在强调什么，还不能替读者保证任何项目都能复现。
 
-![流程示意｜代码任务如何验收](/obsidian-assets/gemini-4-carbon-release-analysis/image-engineering-loop-1ee594b5ca.png)
+![流程示意｜代码任务如何验收](/obsidian-assets/gemini-4-carbon-release-analysis/image-engineering-loop-1ee594b5ca.webp)
 
 持续时间长也不天然等于好。一个任务如果沿着错误方向转三天，花掉的时间和费用照样是真的。判断长任务能力，至少要同时看三件事：是否保住原目标，是否根据工具回执修正判断，最后是否由独立检查确认交付。
 
@@ -84,7 +84,7 @@ legacy_paths: []
 
 还有一个很有代表性的数字：Terminal-Bench 4.0中的成功作弊比例降到0.0%，尝试作弊为0.4%。这里关心的是模型会不会钻测试的空子，而不去解决任务。就像做作业时改答案纸和真正把题做对，是两种完全不同的“交卷”。0.0%只覆盖已测样本，不能当成模型永远不钻空子的保证。
 
-![meme-revision](/obsidian-assets/gemini-4-carbon-release-analysis/image-meme-revision-2dc4d6a9c6.png)
+![meme-revision](/obsidian-assets/gemini-4-carbon-release-analysis/image-meme-revision-2dc4d6a9c6.webp)
 
 对自己维护软件的人，这套检查方式比一句“它很会写代码”实用：先给明确的验收条件，保留失败回执，再看补丁和回归结果。模型负责提出方案和执行获准的动作，验收依据不能只剩它最后那句“已完成”。
 
@@ -100,7 +100,7 @@ Carbon在Artificial Analysis智能指数第5版得到59分。
 
 这恰好提醒我们：综合分像体检总评，选工具更像看具体岗位。招一位负责复杂代码维护的同事，和招一位擅长操作桌面软件的同事，考察重点本来就不同。总分可以帮助缩小候选范围，不能代替你的任务验收。
 
-![对照分析｜同代能力变化](/obsidian-assets/gemini-4-carbon-release-analysis/image-capability-comparison-c0d5ae866d.png)
+![对照分析｜同代能力变化](/obsidian-assets/gemini-4-carbon-release-analysis/image-capability-comparison-c0d5ae866d.webp)
 
 另一个容易被宣传压扁的区别，是“吐字速度”和“等多久才开始回答”。第三方页面针对Carbon的High配置，记录的生成速度约为92.4词元每秒，同时列出的首词元延迟约100.31秒。它们来自该平台的评测设置，会随请求、配置和时段变化，不能当作所有推理配置的固定表现。
 
@@ -147,7 +147,7 @@ API可以理解成按量付费的服务窗口：电脑把请求发过去，服�
 
 假设一次任务累计产生100万输入词元、10万输出词元，全部按普通输入计算，不考虑缓存与其他费用：首发档为2×1＋10×0.1＝3美元；优惠后为4×1＋20×0.1＝6美元。**这是算例，不是本次实测账单，也不是一次代码修复的固定价格。**
 
-![费用算例](/obsidian-assets/gemini-4-carbon-release-analysis/image-cost-comparison-d06c6c7268.png)
+![费用算例](/obsidian-assets/gemini-4-carbon-release-analysis/image-cost-comparison-d06c6c7268.webp)
 
 缓存像把常用底稿先存起来，再次使用时少付重复处理的费用。按首发输入价和95%折扣推算，命中的缓存输入是每百万词元0.10美元。但“命中”有条件，不能把所有输入都按缓存价预算。
 
@@ -159,7 +159,7 @@ API可以理解成按量付费的服务窗口：电脑把请求发过去，服�
 
 这次首先缺的不是算式，而是可公开下载的权重。当前查到的资料没有提供Carbon的公开权重、参数规模、明确架构或本地推理格式。第三方页面也把它列为专有模型。因此，没有依据判断“64GB装不下”，也没有依据承诺“等一个量化版就能跑”。
 
-![流程示意｜本地与云端的区别](/obsidian-assets/gemini-4-carbon-release-analysis/image-local-vs-cloud-95409f5af3.png)
+![流程示意｜本地与云端的区别](/obsidian-assets/gemini-4-carbon-release-analysis/image-local-vs-cloud-95409f5af3.webp)
 
 把它想成外卖和自己做饭：用Mac上的客户端点单，饭仍然在别人的厨房做；只有拿到食材、配方和能运行的设备，才谈得上在自己厨房开火。云端模型的API接入本地软件，计算仍发生在服务端；离线运行则需要另一套实际可用的权重和推理支持。
 

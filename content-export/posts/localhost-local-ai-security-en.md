@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: localhost-local-ai-security
 translation_source: machine
-source_sha256: 52fe8c5787c1fdd8
+source_sha256: 2c8c19ebbdf901b5
 date: 2026-09-09
 updated: 2026-11-13
 summary: "Just listening to 127.0.0.1 doesn't mean browsers can't encounter it. Three recent official security announcements plus a set of completely isolated CORS tests break down the most easily misunderstood security boundaries of local AI."
@@ -51,7 +51,7 @@ Here, the severity must be written accurately: GitHub's official rating is **Low
 
 But "low ratings" and "mechanisms that aren't worth warning about" are not the same thing—AI tools increasingly cram downloading models, reading files, executing commands, and opening browsers into the same local API, and once permissions stack, the consequences are magnified.
 
-![Three official security bulletins: vulnerability types, affected versions, and remediation boundaries](https://hyphentech.top/obsidian-assets/localhost-local-ai-security/image-advisory-matrix-2ef62a5fb8.png)
+![Three official security bulletins: vulnerability types, affected versions, and remediation boundaries](https://hyphentech.top/obsidian-assets/localhost-local-ai-security/image-advisory-matrix-2ef62a5fb8.webp)
 
 The announcement states that WinML CLI `<0.4.0` is affected, and 0.4.0 has been fixed. It was released on August 28 and updated on September 2. The most valuable aspect of this example is not that a product "failed," but that it sheds light on a common local AI misconception: a web API that seems to only serve itself must be designed with permissions based on real network services.
 
@@ -59,7 +59,7 @@ The announcement states that WinML CLI `<0.4.0` is affected, and 0.4.0 has been 
 
 To avoid touching any real AI services, I temporarily activated three isolated ports: 18777 is a fake API that intentionally allows cross-origin permission, 18778 is a fake API that removes cross-origin permissions, and 18779 only displays test pages. Both sides only return a composite JSON, which does not read files, execute commands, or connect models.
 
-![Isolated Test: When cross-origin is allowed, the webpage reads 200 JSON; After removing permissions, the browser blocks the page from reading responses](https://hyphentech.top/obsidian-assets/localhost-local-ai-security/image-cors-test-90b8cc916c.png)
+![Isolated Test: When cross-origin is allowed, the webpage reads 200 JSON; After removing permissions, the browser blocks the page from reading responses](https://hyphentech.top/obsidian-assets/localhost-local-ai-security/image-cors-test-90b8cc916c.webp)
 
 The results are very intuitive. When testing a webpage accessing 18777, the browser can display JSON content even if it has HTTP 200; When the same webpage accesses 18778, the browser's same-origin policy prevents scripts from reading responses. The difference is not "one port is local, one port is on the public network," but whether the service has access to read the webpage source.
 

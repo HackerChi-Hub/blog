@@ -92,7 +92,7 @@ legacy_paths: []
 
 - 官方来源：[文档：console.groq.com · rate-limits](<https://console.groq.com/docs/rate-limits>)
 
-![Groq 官方速率限制规则页](/obsidian-assets/free-ai-api-radar-2026-12-19/image-groq-1-662b8efc41.png)
+![Groq 官方速率限制规则页](/obsidian-assets/free-ai-api-radar-2026-12-19/image-groq-1-662b8efc41.webp)
 
 ---
 
@@ -121,7 +121,7 @@ legacy_paths: []
 
 - 官方来源：[价格说明：ai.google.dev · pricing](<https://ai.google.dev/gemini-api/docs/pricing>)
 
-![Google Gemini API 官方定价页（右侧可见 Gemini 4 系列及 Free 层数据训练说明）](/obsidian-assets/free-ai-api-radar-2026-12-19/image-gemini-1-50221b8c6a.png)
+![Google Gemini API 官方定价页（右侧可见 Gemini 4 系列及 Free 层数据训练说明）](/obsidian-assets/free-ai-api-radar-2026-12-19/image-gemini-1-50221b8c6a.webp)
 
 ---
 
@@ -151,9 +151,9 @@ legacy_paths: []
 - 官方来源：[查看页面：openrouter.ai · models](<https://openrouter.ai/models?max_price=0>)
 - 官方来源：[文档：openrouter.ai · limits](<https://openrouter.ai/docs/api-reference/limits>)
 
-![2026-12-19 OpenRouter 零价端点可用率实测与 <75% 熔断排雷表](/obsidian-assets/free-ai-api-radar-2026-12-19/image-openrouter-1-c702624c91.png)
+![2026-12-19 OpenRouter 零价端点可用率实测与 <75% 熔断排雷表](/obsidian-assets/free-ai-api-radar-2026-12-19/image-openrouter-1-c702624c91.webp)
 
-![黑粉盒子连续 3 日（12.15–12.19）125 个候选接口巡检与直连延迟](/obsidian-assets/free-ai-api-radar-2026-12-19/image-openrouter-2-a8ce898eef.png)
+![黑粉盒子连续 3 日（12.15–12.19）125 个候选接口巡检与直连延迟](/obsidian-assets/free-ai-api-radar-2026-12-19/image-openrouter-2-a8ce898eef.webp)
 
 ---
 
@@ -182,7 +182,7 @@ legacy_paths: []
 
 - 官方来源：[文档：docs.bigmodel.cn · glm-4.7-flash](<https://docs.bigmodel.cn/cn/guide/models/free/glm-4.7-flash>)
 
-![智谱开放文档：GLM-4.7-Flash（200K 上下文、支持工具调用与思考模式）](/obsidian-assets/free-ai-api-radar-2026-12-19/image-zhipu-1-4b3f91b182.png)
+![智谱开放文档：GLM-4.7-Flash（200K 上下文、支持工具调用与思考模式）](/obsidian-assets/free-ai-api-radar-2026-12-19/image-zhipu-1-4b3f91b182.webp)
 
 ---
 
@@ -211,7 +211,7 @@ legacy_paths: []
 
 - 官方来源：[文档：modelscope.cn · intro](<https://modelscope.cn/docs/model-service/API-Inference/intro>)
 
-![魔搭 API-Inference 官方页：登录送 200 魔粒及绑定实名阿里云账号要求](/obsidian-assets/free-ai-api-radar-2026-12-19/image-modelscope-1-8023031cad.png)
+![魔搭 API-Inference 官方页：登录送 200 魔粒及绑定实名阿里云账号要求](/obsidian-assets/free-ai-api-radar-2026-12-19/image-modelscope-1-8023031cad.webp)
 
 ---
 
@@ -240,7 +240,7 @@ legacy_paths: []
 
 - 官方来源：[查看页面：build.nvidia.com · models](<https://build.nvidia.com/models>)
 
-![NVIDIA Build 模型中心（筛选 Free Endpoint 共 36 款模型）](/obsidian-assets/free-ai-api-radar-2026-12-19/image-nvidia-1-9289d158d0.png)
+![NVIDIA Build 模型中心（筛选 Free Endpoint 共 36 款模型）](/obsidian-assets/free-ai-api-radar-2026-12-19/image-nvidia-1-9289d158d0.webp)
 
 ---
 
@@ -269,7 +269,7 @@ legacy_paths: []
 
 - 官方来源：[查看页面：endpoints.ai.cloud.ovh.net](<https://endpoints.ai.cloud.ovh.net/>)
 
-![OVHcloud AI Endpoints 官网（明确标注 no sign-up required 与免费模型卡片）](/obsidian-assets/free-ai-api-radar-2026-12-19/image-ovhcloud-1-ba906871f2.png)
+![OVHcloud AI Endpoints 官网（明确标注 no sign-up required 与免费模型卡片）](/obsidian-assets/free-ai-api-radar-2026-12-19/image-ovhcloud-1-ba906871f2.webp)
 
 ---
 
@@ -299,7 +299,7 @@ legacy_paths: []
 - 官方来源：[查看页面：pollinations.ai](<https://pollinations.ai/>)
 - 官方来源：[查看页面：enter.pollinations.ai](<https://enter.pollinations.ai/>)
 
-![Pollinations 官方主页入口](/obsidian-assets/free-ai-api-radar-2026-12-19/image-pollinations-1-cd029e81fe.png)
+![Pollinations 官方主页入口](/obsidian-assets/free-ai-api-radar-2026-12-19/image-pollinations-1-cd029e81fe.webp)
 
 ---
 
@@ -328,7 +328,7 @@ legacy_paths: []
 
 - 官方来源：[文档：docs.siliconflow.cn · rate-limit-and-upgradation](<https://docs.siliconflow.cn/cn/userguide/faqs/rate-limit-and-upgradation>)
 
-![硅基流动官方文档：实名认证后免费模型调用账单消耗为 0](/obsidian-assets/free-ai-api-radar-2026-12-19/image-siliconflow-1-cbf0a2373f.png)
+![硅基流动官方文档：实名认证后免费模型调用账单消耗为 0](/obsidian-assets/free-ai-api-radar-2026-12-19/image-siliconflow-1-cbf0a2373f.webp)
 
 ---
 
@@ -357,7 +357,7 @@ legacy_paths: []
 
 - 官方来源：[价格说明：developers.cloudflare.com · pricing](<https://developers.cloudflare.com/workers-ai/platform/pricing/>)
 
-![Cloudflare Workers AI 官方定价页（每日 10,000 Neurons 免费重置）](/obsidian-assets/free-ai-api-radar-2026-12-19/image-cloudflare-1-88d47928ef.png)
+![Cloudflare Workers AI 官方定价页（每日 10,000 Neurons 免费重置）](/obsidian-assets/free-ai-api-radar-2026-12-19/image-cloudflare-1-88d47928ef.webp)
 
 ---
 
@@ -387,7 +387,7 @@ legacy_paths: []
 - 官方来源：[价格说明：www.cerebras.ai · pricing](<https://www.cerebras.ai/pricing>)
 - 官方来源：[文档：inference-docs.cerebras.ai · rate-limits](<https://inference-docs.cerebras.ai/support/rate-limits>)
 
-![Cerebras 官方速率限制与层级说明文档](/obsidian-assets/free-ai-api-radar-2026-12-19/image-cerebras-1-6e36af8e4a.png)
+![Cerebras 官方速率限制与层级说明文档](/obsidian-assets/free-ai-api-radar-2026-12-19/image-cerebras-1-6e36af8e4a.webp)
 
 ---
 
@@ -416,7 +416,7 @@ legacy_paths: []
 
 - 官方来源：[文档：docs.mistral.ai · usage-limits](<https://docs.mistral.ai/admin/billing-usage/usage-limits>)
 
-![Mistral 官方文档明确写明：Free mode 不包含 API 访问权限，建 Key 需激活计费](/obsidian-assets/free-ai-api-radar-2026-12-19/image-mistral-1-24a872ebfc.png)
+![Mistral 官方文档明确写明：Free mode 不包含 API 访问权限，建 Key 需激活计费](/obsidian-assets/free-ai-api-radar-2026-12-19/image-mistral-1-24a872ebfc.webp)
 
 ---
 
@@ -445,7 +445,7 @@ legacy_paths: []
 
 - 官方来源：[价格说明：huggingface.co · pricing](<https://huggingface.co/docs/inference-providers/pricing>)
 
-![Hugging Face 官方定价页：Free Users 月度额度明确为 None](/obsidian-assets/free-ai-api-radar-2026-12-19/image-huggingface-1-28dd00a429.png)
+![Hugging Face 官方定价页：Free Users 月度额度明确为 None](/obsidian-assets/free-ai-api-radar-2026-12-19/image-huggingface-1-28dd00a429.webp)
 
 ---
 
@@ -475,7 +475,7 @@ legacy_paths: []
 - 官方来源：[文档：docs.github.com · github-models](<https://docs.github.com/en/github-models>)
 - 官方来源：[查看页面：hyphentech.top · free-ai-api-radar-2026-09-23](<https://hyphentech.top/free-ai-api-radar-2026-09-23/>)
 
-![黑粉科技官网 9 月 23 日上期雷达存档对照](/obsidian-assets/free-ai-api-radar-2026-12-19/image-github-models-1-a6a04a3f54.png)
+![黑粉科技官网 9 月 23 日上期雷达存档对照](/obsidian-assets/free-ai-api-radar-2026-12-19/image-github-models-1-a6a04a3f54.webp)
 
 ---
 

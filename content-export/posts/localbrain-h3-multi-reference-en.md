@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: localbrain-h3-multi-reference
 translation_source: machine
-source_sha256: 7509f766de8723f7
+source_sha256: 3d8c0b7a77924fad
 date: 2026-09-11
 updated: 2026-11-13
 summary: "LocalBrain 1.2.65 can run MiniMax H3's multi-reference plates (REF2VA) locally, with up to 9 images at once. On a 64 GB M5 Pro, I used 0, 1, 2, and 4 reference images to generate a 3-second video of 960×544 each with 0, memory, copied details, and reasons why Turbo wouldn't open."
@@ -53,7 +53,7 @@ At the same quantization level, except for the middle 33B generation model (DiT)
 
 The complete H3 is actually divided into three parts: H3-Context-IR first reads your text, images, audio, and video and rewrites it into a structured description; H3-Base generates 768p video based on the description; H3-Regenerate-2K then regenerates the result back to 2K. **This device only runs the middle section of H3-Base. **Context-IR is a MiniMax-hosted service and is not part of open source; The official 2K regeneration is said to be ready before release.
 
-![Official MiniMax system diagram: Context Understanding (H3-Context-IR)→ Basic Generation (H3-Base, 768p)→ High-Resolution Regeneration (H3-Regenerate-2K). This device can only run the middle H3-Base. Image source: MiniMax-H3 GitHub](https://hyphentech.top/obsidian-assets/localbrain-h3-multi-reference/image-official-overview-b32290cdab.png)
+![Official MiniMax system diagram: Context Understanding (H3-Context-IR)→ Basic Generation (H3-Base, 768p)→ High-Resolution Regeneration (H3-Regenerate-2K). This device can only run the middle H3-Base. Image source: MiniMax-H3 GitHub](https://hyphentech.top/obsidian-assets/localbrain-h3-multi-reference/image-official-overview-b32290cdab.webp)
 
 This leads to a direct consequence: the step in the official link that rewrites the plain language into a structured description is not available locally. REF2VA relies on a six-paragraph English description, which you have to write yourself. Later, I'll explain how LocalBrain helps you get started.
 
@@ -90,7 +90,7 @@ One thing to clarify: according to the official format, the character definition
 
 Why do more reference images slow down? The official architecture diagram is very clear: the reference images first pass visual encoding, then are arranged into the same sequence along with the text, and then fed into the 33B Transformer along with the video and audio to be generated. The longer the sequence, the slower each step becomes.
 
-![MiniMax Official H3-Base Architecture Diagram: Text, reference image, reference audio encoding are arranged in the same sequence (Layer 02), and together with the video and audio latent variables to be generated, enter the 33B H3 Omni Transformer. Image source: MiniMax-H3 GitHub](https://hyphentech.top/obsidian-assets/localbrain-h3-multi-reference/image-official-arch-5bd8e4077a.png)
+![MiniMax Official H3-Base Architecture Diagram: Text, reference image, reference audio encoding are arranged in the same sequence (Layer 02), and together with the video and audio latent variables to be generated, enter the 33B H3 Omni Transformer. Image source: MiniMax-H3 GitHub](https://hyphentech.top/obsidian-assets/localbrain-h3-multi-reference/image-official-arch-5bd8e4077a.webp)
 
 Local logs quantified this: each reference image had an extra 384~512 rows in the sequence, totaling 1908 rows across 4 images. In the 30-step sampling, accelerated caching directly reused 13~14 steps, which only took a few milliseconds; Another 7 steps only reused attention. For the complete calculation step, plain text took 31.6 seconds, 4 images took 47.6 seconds, an increase of 51%; The multi-step multiplexed steps were almost unaffected, so the total time only increased by 35%.
 
@@ -126,7 +126,7 @@ This is your first time hearing about LocalBrain, so you can first check out the
 2. **Open the workbench. **In the dialog box, enter `/工具` Open 'Local Multimedia Tools', switch to 'Video Generation', select REF2VA for the model, and select 'Multiple Reference Images (People/Style/Scenes, up to 9 images)' for 'Generation Mode'. The original four methods for the first and last frame models are unaffected.
 3. **Add reference images. **Click "+ Add Reference Image" to select multiple PNG or JPEG images at once. The thumbnail angle marker is `<Picture N>`, ← → the order of adjustment, ✕ delete; duplicates or more than 9 images will prompt "N images skipped."
 
-![Multi-reference image mode: 4 reference images are numbered sequentially as Picture 1~4, with left/right order and deletion; The button below applies a six-section template with one click](https://hyphentech.top/obsidian-assets/localbrain-h3-multi-reference/image-ui-picker-fc34ab0903.png)
+![Multi-reference image mode: 4 reference images are numbered sequentially as Picture 1~4, with left/right order and deletion; The button below applies a six-section template with one click](https://hyphentech.top/obsidian-assets/localbrain-h3-multi-reference/image-ui-picker-fc34ab0903.webp)
 
 4. **Write a description. **First, write the image you want in one sentence, then click 'Apply Reference Image Prompt Template': LocalBrain Generate a six-section framework, with one image taken for each image first `<Subject N>` , put in the line you wrote `[Shot 1]` . The rest is to add appearance features to each Subject; the official recommendation is to use all English characters. Below is the original text for the group of four images; you can follow and modify accordingly:
 
@@ -165,7 +165,7 @@ npx skills add https://github.com/MiniMax-AI/MiniMax-H3 --skill h3-prompt-writin
 
 5. **Check the estimate before running. **Use 3~4 seconds for the most efficient description, then extend the final version. The official claim is 4~15 seconds; LocalBrain calculates the maximum single time for this machine at 960×544 based on local memory and the maximum response limit of 20 seconds. The default step count is 30, the maximum is 50, and the Turbo turns gray with the reason explained.
 
-![Advanced option: Step count defaults to 30, Turbo is unavailable on multi-reference graph models and reasons should be noted; The estimated section shows the initial run time interval and peak memory (38.2 GB / local machine usable 51.2 GB)](https://hyphentech.top/obsidian-assets/localbrain-h3-multi-reference/image-ui-advanced-7a6fc42730.png)
+![Advanced option: Step count defaults to 30, Turbo is unavailable on multi-reference graph models and reasons should be noted; The estimated section shows the initial run time interval and peak memory (38.2 GB / local machine usable 51.2 GB)](https://hyphentech.top/obsidian-assets/localbrain-h3-multi-reference/image-ui-advanced-7a6fc42730.webp)
 
 The first time I ran it, the machine didn't have such samples yet, so the estimated range was wide: the set of four images showed 3:29~15:41, but the actual measured time was 601.8 seconds within the range; After running once, I narrowed it according to the actual test on the machine. 1.2.64 borrowed Turbo's estimation benchmark here, estimating 3-second video as 41~187 minutes. 1.2.65 changed it to use sampling methods to separate benchmarks.
 

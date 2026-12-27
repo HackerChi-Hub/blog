@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: gui-agents-30-years-evolution
 translation_source: machine
-source_sha256: ae3ecffaafe87935
+source_sha256: 3c3dea7c9fd43d07
 date: 2026-12-23
 updated: 2026-12-23
 summary: "From the 2001 Internet Cafe Button Wizard, the 1997 Blind Screen Reader interface that sparked a billion-dollar RPA, to MIT Sikuli and the 0.17-second video stream KV Cache neural reflex arc: breaking down thirty years of AI screen control and the ultimate MCP division of labor."
@@ -41,13 +41,13 @@ article_type: "article"
 
 　　Soon, the brother workgroup stuffed the entire generation of Enlightenment cheats and automation players' "grab" color pickers and `FindColor` commands: ** Have the script fixate on the few pixels on the red blood cell in the lower left corner of "Legend of Mir" — as soon as the color fades from bright red to gray-black, it immediately simulates the keyboard to capture `F1` and drink strong sunwater. **But this old trick is fragile — switching monitor resolutions, accidentally dragging the window 5 pixels to the right, or adding a layer of anti-aliasing font in game updates, the script instantly goes crazy and drinks all the medicine in the backpack into an empty space. It never understands the screen, only memorizing a coordinate chart that can be disabled at any time.
 
-![mir2_hp](https://hyphentech.top/obsidian-assets/gui-agents-30-years-evolution/image-mir2-hp-c8a1580a94.png)
+![mir2_hp](https://hyphentech.top/obsidian-assets/gui-agents-30-years-evolution/image-mir2-hp-c8a1580a94.webp)
 
 ## 2. The second generation of "blind screen reading backdoors": In 1997, the accessibility tree unexpectedly gave rise to a $35 billion RPA empire
 
 　　Since hard pixels are too fragile, can we bypass the graphics card rendering and directly extract the semantics of controls that haven't evaporated yet? Here lies a fascinating story in software history that few people mention: **Today's enterprise office automation (RPA) industry, worth tens of billions of dollars, is not technically founded by commercial automation companies, but by Microsoft's 1997 screen reader interface `MSAA` for visually impaired users (upgraded to `UI Automation` in 2008). **
 
-![ms_inspect](https://hyphentech.top/obsidian-assets/gui-agents-30-years-evolution/image-ms-inspect-996209d661.png)
+![ms_inspect](https://hyphentech.top/obsidian-assets/gui-agents-30-years-evolution/image-ms-inspect-996209d661.webp)
 
 　　Microsoft's original intention was very pure: visually impaired users couldn't see pixels, so the system required all standard desktop windows to maintain a hidden **accessibility control tree** in the background, clearly recording "where the save button is, what the input box is called, and whether it can be clicked" into tree nodes for screen readers to read aloud (the browser camp also introduced [Selenium](https://www.selenium.dev/) in 2004 to directly capture web DOM trees). In 2005, Daniel Dines, a programmer who left Microsoft and returned to Romania, gathered 10 people to build a low-level control crawling tool `DeskOver`. After ten years of hard work, it was renamed **UiPath** in 2015 to enter enterprise financial report automation. When the NYSE struck the clock in 2021, its market value once surpassed **$35 billion**, and leading domestic tools like Shadow Blade emerged.
 
@@ -57,23 +57,23 @@ article_type: "article"
 
 　　The backdoor couldn't be reached, so researchers had to look up and tough the pixel wall again. In 2009, MIT CSAIL Lab published the legendary project **Sikuli** (meaning "God's Eye"), doing something extremely geeky: **without writing coordinates or checking control IDs, just stuffing a small screenshot of the "OK" button into the `click()` parentheses in Python code**, and running it relied on OpenCV pixel template matching plus Tesseract OCR to fill the screen with image searches. This "mechanical compound eye" finally managed to work remotely, but switching to dark mode or setting the system zoom to `125%` blinded the template on the spot.
 
-![sikuli_ide](https://hyphentech.top/obsidian-assets/gui-agents-30-years-evolution/image-sikuli-ide-827320e953.png)
+![sikuli_ide](https://hyphentech.top/obsidian-assets/gui-agents-30-years-evolution/image-sikuli-ide-827320e953.webp)
 
 　　It wasn't until the 2023 launch of multimodal visual large models (VLMs) that the fourth-generation approach truly made machines understand that "whether it's round or square, bright or dark, the cross in the upper right corner is closed." But the first generation of large models suffered from severe **spatial myopia**—fully understood, and when it directly reported mouse `(x, y)` pixel coordinates, it would easily deviate by 30 to 40 pixels in the blank space.
 
 　　Microsoft Research had to hand over two crutches in a row: in November 2023, **Set-of-Mark** first used a detector to label elements on a white background with black numbered plates, forcing the model to answer multiple-choice questions by "dotting box 12"; In August 2024, the [OmniParser open-source visual parser](https://github.com/microsoft/OmniParser) specifically split pure pixel screenshots into structured icon semantic maps.
 
-![som_paper](https://hyphentech.top/obsidian-assets/gui-agents-30-years-evolution/image-som-paper-044835ec6c.png)
+![som_paper](https://hyphentech.top/obsidian-assets/gui-agents-30-years-evolution/image-som-paper-044835ec6c.webp)
 
 　　Looking at the authoritative benchmark [OSWorld and rankings jointly published by HKU and Carnegie Mellon University, the benchmark](https://os-world.github.io/) (running 369 cross-software tasks on real Ubuntu, Windows, and macOS), the data records an astonishing climb over these three years: **The proficient human baseline is `72.36%`; at the beginning of 2024, the strongest model was only a dismal `12.24%`; By early 2025, Operator climbed to `38%`, and by early 2026, the new generation architecture has caught up to `65% ～ 75%`. **But when you first use Computer Use, it still feels like slow-motion slideshows, with the root cause stuck in the "screenshot loop"**: take a full-screen large image → upload to the cloud→ re-encode visually→ think about coordinates → tap once, wait for refresh before screenshot, step by step **`4.3 ～ 4.6` seconds**, you can only click eleven or twelve times per minute.
 
-![osworld_arch](https://hyphentech.top/obsidian-assets/gui-agents-30-years-evolution/image-osworld-arch-0dd6f18d53.png)
+![osworld_arch](https://hyphentech.top/obsidian-assets/gui-agents-30-years-evolution/image-osworld-arch-0dd6f18d53.webp)
 
 ## 4. Fifth Generation 0.17-Second Neural Reflex Arc: Continuous H.264 video stream + 90% static desktop KV Cache multiplexing
 
 　　The reason **Skydive**, launched on ChatGPT desktop in mid-December 2026, instantly swept through the geek community is that it directly reduced the single-step delay from just over 4 seconds to **`0.17` seconds**—default mode is **211 hits per minute**, Speed mode jumps to **`327 ～ 346` hit**, speed increases by **17 to 26 times**, and complex task time drops from 11 minutes to 2 minutes, forcing the official team to create a special "slow mode" to help humans see exactly where it clicked.
 
-![skydive_speed](https://hyphentech.top/obsidian-assets/gui-agents-30-years-evolution/image-skydive-speed-c2ca7e23ee.png)
+![skydive_speed](https://hyphentech.top/obsidian-assets/gui-agents-30-years-evolution/image-skydive-speed-c2ca7e23ee.webp)
 
 　　How does it help bridge the more than twenty-fold gap? Breaking down the client-side packet capture and system call stack essentially means using a four-layer full-link reconstruction to turn "photo analysis questions" into a "real-time neural reflex arc":
 
@@ -88,7 +88,7 @@ article_type: "article"
 
 　　Meanwhile, within four days, the GitHub community quickly released free cross-platform open-source alternatives such as `Freefall`, `Opensky`, and `divemakeup` written in 30MB Go language; But comparing the following open-source architecture diagram reveals the gap—** community solutions currently mostly have a hybrid shell of "second-generation accessibility tree annotation + fourth-generation high-frequency screenshots," while what's truly scarce are the base weights trained by native video action flow and the cross-frame pixel KV Cache at the inference engine level. **
 
-![freefall_arch](https://hyphentech.top/obsidian-assets/gui-agents-30-years-evolution/image-freefall-arch-2c96f49991.png)
+![freefall_arch](https://hyphentech.top/obsidian-assets/gui-agents-30-years-evolution/image-freefall-arch-2c96f49991.webp)
 
 ## 5. The risk of power struggle after speeding over 300 hits, and the endgame division of labor between "pixel control screen vs. local MCP."
 

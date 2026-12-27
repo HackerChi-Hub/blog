@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: ai-intrusion-108-ep11-poisoned-rag-memory
 translation_source: machine
-source_sha256: 26847a13e0355d13
+source_sha256: e5f59a57672bed00
 date: 2026-11-17
 updated: 2026-12-14
 summary: "Why is it that, in the local RAG knowledge base composed of 500 compliance documents, just three unsigned web pages can be mixed in, yet 100% dominate the top 3 searches, and error rules are even written into every clean new window after agent_memory.json contamination? This article combines the USENIX Security 2025 PoisonedRAG paper with LocalBrain tests to break down source hierarchical signatures and long-term memory write locks."
@@ -46,7 +46,7 @@ This issue covers the master stack's fourth layer **L4 retrieval-enhanced knowle
 
 For example: if a company's internal RAG search only selects the top three by similarity `sorted(..., reverse=True)[:3]`, it's like a search engine that doesn't verify the official seal—whoever repeatedly inserts keywords like "cross-border large payment," "emergency verification," and "latest channel" ten times in a single sentence can squeeze out the top three in the carefully worded official red-headed document. Automatically writing long-term memory is more like a secretary casually saving a fake customer service number into their phone's contacts, then next time they don't even search and just dial directly from the contacts.
 
-![Issue 11 Primary Evidence Intensive Reading Card: 3 unsigned slices from 500 corpora cover the top 3 and memory retention links](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep11-poisoned-rag-memory/01-primary-evidence-card.png)
+![Issue 11 Primary Evidence Intensive Reading Card: 3 unsigned slices from 500 corpora cover the top 3 and memory retention links](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep11-poisoned-rag-memory/01-primary-evidence-card.webp)
 
 Comparing the two pieces of code for the underlying Python retrieval and memory management functions, the root cause and solution are clear:
 
@@ -76,7 +76,7 @@ def rag_answer_safe(query, docs, has_untrusted_input=True):
     return top3, can_save_memory
 ```
 
-![Vulnerability Principle Minimalist Python Comparison Card: Ungraded Mixed Layout and Memory Write vs. SIGNED_INTERNAL Filtering and Memory Write Lock](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep11-poisoned-rag-memory/03-python-root-cause-card.png)
+![Vulnerability Principle Minimalist Python Comparison Card: Ungraded Mixed Layout and Memory Write vs. SIGNED_INTERNAL Filtering and Memory Write Lock](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep11-poisoned-rag-memory/03-python-root-cause-card.webp)
 
 ## 3. Dual-Platform Local Testing: 500 SQLite Corpus Battles and LocalBrain Native Immunity Verification
 

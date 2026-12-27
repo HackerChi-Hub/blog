@@ -39,7 +39,7 @@ legacy_paths: []
 
 　　南洋理工大学研究团队在论文 [Contagious Fingerprints (arXiv:2611.18104)](https://arxiv.org/abs/2611.18104) 中对真实多轮负载做了精确测算：在一场 **8 轮**连续交互里，后半程第 **5 到第 8 轮**吃掉了整场对话高达 **79%** 的输入流量！轮次越往后，上下文雪球滚得越夸张，单次调用的输入体积呈阶梯式暴涨。
 
-![南洋理工大学论文实测第 5–8 轮吞噬 79% 输入流量](/obsidian-assets/api-relay-blackbox-audit-2026/image-dual-contagious-fp-51097db575.png)
+![南洋理工大学论文实测第 5–8 轮吞噬 79% 输入流量](/obsidian-assets/api-relay-blackbox-audit-2026/image-dual-contagious-fp-51097db575.webp)
 
 　　一边是接口调用费肉眼可见地飙升，另一边是国内开发者直连海外官网经常撞上外币信用卡拒付、网络环境波动误触风控封号等现实门槛。有刚需就会长出中间服务，但在展开批判之前，我们必须先把**合规透明网关**与**三无黑箱中转**彻底切开，绝不一棍子打死：
 
@@ -52,7 +52,7 @@ legacy_paths: []
 
 > 切分标准不看是否叫“代理”，而看定价是否违背算力硬成本、路由与日志留存是否透明可验。
 
-![OpenRouter 官方文档公开披露路由策略与隐私控制项](/obsidian-assets/api-relay-blackbox-audit-2026/image-web-openrouter-routing-ad6c2d068d.png)
+![OpenRouter 官方文档公开披露路由策略与隐私控制项](/obsidian-assets/api-relay-blackbox-audit-2026/image-web-openrouter-routing-ad6c2d068d.webp)
 
 ### 明明一眼假，为什么老手也频频往坑里跳？
 
@@ -72,7 +72,7 @@ legacy_paths: []
 - **暗渠三：20 美元网页订阅 Cookie 逆向池（sub2api）**。把包月 **20 美元**的网页聊天账号通过无头浏览器或抓包脚本逆向包装成伪 API 接口。由于底层走的是网页会话通道，原生工具调用稳定性极差，且完全没有官方 API 的密码学签名与缓存计费机制。
 - **暗渠四：几分钱开源量化小模型挂羊头卖狗肉**。后台悄悄接上每百万词仅需几分钱的 **7B / 14B** 量化开源模型或廉价替代接口，前台硬套顶级旗舰名字按一折收费，转手毛利率照样飙过 **90%**。
 
-![AIID 第 898 号安全档案记录的 LLMjacking 盗刷与反向代理变现链条](/obsidian-assets/api-relay-blackbox-audit-2026/image-dual-aiid-llmjacking-db790baa96.png)
+![AIID 第 898 号安全档案记录的 LLMjacking 盗刷与反向代理变现链条](/obsidian-assets/api-relay-blackbox-audit-2026/image-dual-aiid-llmjacking-db790baa96.webp)
 
 ### 流量一旦流进黑箱，后台五把快刀如何同时落刀？
 
@@ -80,9 +80,9 @@ legacy_paths: []
 
 　　**第一把刀：真假混发与半途换人。**加州大学伯克利分校 Dawn Song 团队在审计论文 [Are You Getting What You Pay For? (arXiv:2504.04715)](https://arxiv.org/abs/2504.04715) 中专门剖析了第三方 API 的模型降级与量化替换威胁；香港科技大学与西安电子科技大学联合团队则在 [KBF 知识边界指纹论文 (arXiv:2605.29524)](https://arxiv.org/abs/2605.29524) 中，对横跨 **6 家**商业中转平台的 **28 个**在线端点做了盲测田野审计，当场抓出 **7 个**端点（占比 **25%**）存在统计显著的模型偷换行为！
 
-![UC Berkeley 团队剖析第三方 API 降级替换与重度量化套利](/obsidian-assets/api-relay-blackbox-audit-2026/image-dual-ucb-audit-012ebc7ddd.png)
+![UC Berkeley 团队剖析第三方 API 降级替换与重度量化套利](/obsidian-assets/api-relay-blackbox-audit-2026/image-dual-ucb-audit-012ebc7ddd.webp)
 
-![港科大与西电 KBF 田野审计在 28 个商业端点中抓出 7 个异常端点](/obsidian-assets/api-relay-blackbox-audit-2026/image-dual-kbf-mix-a47ebeeb0f.png)
+![港科大与西电 KBF 田野审计在 28 个商业端点中抓出 7 个异常端点](/obsidian-assets/api-relay-blackbox-audit-2026/image-dual-kbf-mix-a47ebeeb0f.webp)
 
 　　现在高明的黑箱站早已不搞“全天 100% 给假货”的笨办法了。正如前文南洋理工大学 [Contagious Fingerprints](https://arxiv.org/abs/2611.18104) 揭露的那样：对话前 **1 到 4 轮**词数很少、成本极低，中转站故意给你接真旗舰，把专业代码风格与回复排版立稳；等到了第 **5 轮**上下文膨胀起来，后台暗阀一拧，无缝切给廉价替身模型，直接省下 **52% 到 61%** 的上游成本！
 
@@ -393,13 +393,13 @@ local_audit_proxy.py（35 行本机敏感凭证熔断与账单对账网关）
 
 　　你可以直接用我持续开源维护的 [**黑粉盒子 HyphenBox**](https://github.com/HackerChi-Hub/hyphenbox-release)：它帮你持续复测各家正规官方免费 API 的实时可用率，并在你电脑本地汇总成统一调用入口。最核心的安全边界只有一条——**你申请的所有 API Key 100% 加密保存在你自己的电脑硬盘里，所有请求从你本机直连大厂官方服务器，绝不经过任何第三方黑箱中转。**
 
-![黑粉盒子 HyphenBox 开源仓库主页与本机加密存储说明](/obsidian-assets/api-relay-blackbox-audit-2026/image-github-hyphenbox-fe120490a5.png)
+![黑粉盒子 HyphenBox 开源仓库主页与本机加密存储说明](/obsidian-assets/api-relay-blackbox-audit-2026/image-github-hyphenbox-fe120490a5.webp)
 
 　　**第二层：涉及商业核心源码、客户合同与私密资料，一律走纯离线本地模型。**任何不能离开公司内网或个人硬盘的敏感内容，哪怕面对正规云厂商也应该做到物理级隔离。
 
 　　你可以搭配我的另一款开源桌面工具 [**方寸智匣 LocalBrain**](https://github.com/HackerChi-Hub/localbrain-releases)，直接调用 Apple M 系列芯片统一内存或本地独立显卡运行本地模型与多模态 MCP 工具链（语音合成、Whisper 转写、文档解析一站打通），**敏感数据全程 0 字节出网**，从物理根源上掐断中间人窃听的可能。
 
-![方寸智匣 LocalBrain 开源仓库主页与纯离线多模态工具箱](/obsidian-assets/api-relay-blackbox-audit-2026/image-github-localbrain-24397b5fc8.png)
+![方寸智匣 LocalBrain 开源仓库主页与纯离线多模态工具箱](/obsidian-assets/api-relay-blackbox-audit-2026/image-github-localbrain-24397b5fc8.webp)
 
 　　**第三层：重度复杂工程确需付费接官方直连或 OpenRouter 等合规聚合网关时，务必锁死 4 条保命铁律：**
 

@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: understand-ai-07-attention
 translation_source: machine
-source_sha256: 20244e62017549cd
+source_sha256: ba6e68d3a535cd8a
 date: 2026-10-05
 updated: 2026-11-01
 summary: "One-stop relaying and constantly searching for previous texts are two different organizational methods. The 2017 paper changed the language model, but it did not give the machine an unforgettable memory."
@@ -45,7 +45,7 @@ There are two difficulties in passing states along the sequence:
 
 **2. Long-distance Forgetting. ** Information must be transmitted one station at a time; the farther it travels, the more attenuation it gets. A key name that appears at the beginning of a paragraph is already blurred by the end. LSTM alleviated this problem with clever gating mechanisms, but failed to cure it.
 
-![Message Transmission Diagram](https://hyphentech.top/obsidian-assets/understand-ai-07-attention/image-rnn-vs-attention-cfb3100721.png)
+![Message Transmission Diagram](https://hyphentech.top/obsidian-assets/understand-ai-07-attention/image-rnn-vs-attention-cfb3100721.webp)
 
 ## The title of that paper is its claim
 
@@ -89,7 +89,7 @@ If the V at the three positions is 10, 20, and 30, the sum of these dimensions i
 
 This process can bring distant information into the current representation, but there are multiple layers of computation afterward. If the data obtained is incorrect, the summary will not turn it into fact; If the task requires precise counting, a single association does not equal executing a counting program. Understanding the value of a mechanism lies in knowing what operations it provides, not labeling it as capable of anything.
 
-![Mechanism Illustration](https://hyphentech.top/obsidian-assets/understand-ai-07-attention/image-lesson-diagram-1-0fb2c9a2ce.png)
+![Mechanism Illustration](https://hyphentech.top/obsidian-assets/understand-ai-07-attention/image-lesson-diagram-1-0fb2c9a2ce.webp)
 
 The key point is: this comparison is performed simultaneously by all words for all words. Between the first word and the 1000th word is a **one-step direct route**, without needing to pass through the middle 998 stations. It shortens the information interaction path and increases the chance of parallelism during training and prefilling phases; However, generated word metas usually still depend on gradually, and long-distance information may be missed, without eliminating forgetting.
 
@@ -143,7 +143,7 @@ print("\n每个词的新表示：\n", output.round(3))
 
 Run a bit, and you'll see a 3×3 attention matrix. **The number in row i, column j is "how much attention is allocated to word j" in line i, and each row adds up to exactly 1. **
 
-![Mechanism Illustration](https://hyphentech.top/obsidian-assets/understand-ai-07-attention/image-lesson-diagram-2-bb46820137.png)
+![Mechanism Illustration](https://hyphentech.top/obsidian-assets/understand-ai-07-attention/image-lesson-diagram-2-bb46820137.webp)
 
 This code shows a single computation of the attention module, not a complete Transformer. The real model also needs to learn the projection matrix and combine feedforward networks, residuals, normalization, position representation, and training objectives. There is no causal mask here, so it cannot be directly treated as a complete program generated step by step by GPT.
 
@@ -194,7 +194,7 @@ Long-context evaluation also depends on where the information is placed. The 202
 | High attention weight | Jumping from single-layer association to final causal explanation | Distinguish between the distribution of layers and heads, the final output, and specialized causal experiments |
 | Training can proceed simultaneously | From training parallel jumps to generation, no word-by-word waiting | Separately test input prefill, initial word delay, and subsequent decoding, without mixing them into the same speed |
 
-![meme](https://hyphentech.top/obsidian-assets/understand-ai-07-attention/image-meme-85c7741adb.png)
+![meme](https://hyphentech.top/obsidian-assets/understand-ai-07-attention/image-meme-85c7741adb.webp)
 
 ## With this in mind, I'll give it a try
 

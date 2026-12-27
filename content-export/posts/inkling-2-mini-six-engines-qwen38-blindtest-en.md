@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: inkling-2-mini-six-engines-qwen38-blindtest
 translation_source: machine
-source_sha256: 90f6be43ec3ebe20
+source_sha256: 3a6f9d016bdbc07c
 date: 2026-11-25
 updated: 2026-11-25
 summary: "M5 Pro 64GB tested six major local engines: Strata soared to 102.4 tok/s, Atomic pushed 6.34 GiB to revive a 16GB Mac; Four web blind tests tested with thousands of questions 3.8-27B, including memory selection table."
@@ -51,13 +51,13 @@ article_type: "article"
 
 > Tested hardware: Apple M5 Pro 64GB unified memory (macOS arm64 Metal), test software: LocalBrain v2.4.9.
 
-![Decoding speeds and physical peak memory tests for various engines on the M5 Pro 64GB Inkling 2 Mini](https://hyphentech.top/obsidian-assets/inkling-2-mini-six-engines-qwen38-blindtest/image-six-engines-speed-rss-aac0b1a9cc.png)
+![Decoding speeds and physical peak memory tests for various engines on the M5 Pro 64GB Inkling 2 Mini](https://hyphentech.top/obsidian-assets/inkling-2-mini-six-engines-qwen38-blindtest/image-six-engines-speed-rss-aac0b1a9cc.webp)
 
 　　Two of the most eye-catching breakthroughs in these test results are the most eye-catching. The first is **Strata v0.2.20 (Uncensored SQ-15)**: cold start in just **2.27 seconds**, single-stream code rewrite directly soars to **102.40 tok/s**, which was almost unimaginable when running 26B–30B models before; Even more impressive, it does not sacrifice multimodal accuracy due to rapid speed; it identifies information from 8 models in just **6.82 seconds** with zero error, and the first word response time of 45.3K long context warm cache is as fast as **0.228 seconds**.
 
 　　The second is the **Atomic Engine (AD-IQ2_M)**, which is dedicated to providing support for small-memory models. Previously, entry-level Macs with 16GB unified memory would frantically swap memory or even pop up errors whenever they touched models of this size. But Atomic Engine keeps the weight of niche experts on NVMe SSDs for on-demand stream read, locking the operating system's physical peak memory to **6.34 GiB**, yet still producing **41.67 tok/s** code output and **7.68 seconds** precise file modification calls; even branches with heavy memory usage are generally controlled at around **16 GiB**, and with 48GB or 64GB models, you can run them freely.
 
-![Item-by-item comparison of time spent on file editing, troubleshooting, diagram analysis, and logical trap problems by each reasoning engine](https://hyphentech.top/obsidian-assets/inkling-2-mini-six-engines-qwen38-blindtest/image-probe-wallclock-m5pro-d928dd163b.png)
+![Item-by-item comparison of time spent on file editing, troubleshooting, diagram analysis, and logical trap problems by each reasoning engine](https://hyphentech.top/obsidian-assets/inkling-2-mini-six-engines-qwen38-blindtest/image-probe-wallclock-m5pro-d928dd163b.webp)
 
 ## 2. The Hidden Trick Behind Breaking 100 Words per Second: Multi-Agent Concurrency Acceleration and the "Barrel Effect"
 
@@ -65,7 +65,7 @@ article_type: "article"
 
 　　The answer lies in the **Multi-Agent mechanism**. When you explicitly require "enable multi-agent mode to collaborate on task completion" in your prompt, the underlying engine simultaneously raises **4 concurrent streams** sharing weight prefixes, summing the number of words generated per second across the four streams, easily surpassing **100 tok/s** (on Windows, with Unbound v2.1 enabling **DSpark** draft speculative decoding, the draft acceptance rate also reaches an astonishing **95.4%**).
 
-![Quadruple concurrent throughput stacking effect and the barrel effect triggered by a 278-second long test for monad agents](https://hyphentech.top/obsidian-assets/inkling-2-mini-six-engines-qwen38-blindtest/image-multi-agent-barrel-effect-4948765ee1.png)
+![Quadruple concurrent throughput stacking effect and the barrel effect triggered by a 278-second long test for monad agents](https://hyphentech.top/obsidian-assets/inkling-2-mini-six-engines-qwen38-blindtest/image-multi-agent-barrel-effect-4948765ee1.webp)
 
 　　But in practice, multiple agents are definitely not a cure-all; inside lies a very painful **"barrel effect"**:
 

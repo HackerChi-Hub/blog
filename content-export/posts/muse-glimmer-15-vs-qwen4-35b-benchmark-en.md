@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: muse-glimmer-15-vs-qwen4-35b-benchmark
 translation_source: machine
-source_sha256: 384de85f32ed9890
+source_sha256: 1e6ed3177367594a
 date: 2026-12-20
 updated: 2026-12-23
 summary: "M5 Pro 64GB exclusive test: 17.91 GiB full package through Blender modeling, Three.js sandbox, stealth gameplay, 1:1 interface reverse, dual-image C mine clearance, and range audit—six levels—unveiling the truth behind 7.39 tok/s naked running and draft acceleration."
@@ -31,7 +31,7 @@ article_type: "article"
 
 　　Benchmark scores are benchmark scores, but those of us who write code, debug tools, and run multimodal proxies on local machines every day know clearly: the cloud full-power, high-thinking score on the leaderboard often feels completely different from the real experience after quantization on your own computer. **I immediately pulled the official quantization suite [meta-models/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF) into this **64.0 GB unified memory Apple M5 Pro** (memory bandwidth `546 GB/s`), cleared the background, and let it run 6 hard, visible real problems in order with Apple's native MLX flagship `mlx-community/Qwen4-35B-A3B-oQ4e-mtp`.
 
-![scoreboard_all](https://hyphentech.top/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-scoreboard-all-fc8f990e39.png)
+![scoreboard_all](https://hyphentech.top/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-scoreboard-all-fc8f990e39.webp)
 
 > [!tip] First, reveal the bomb disposal trump card in front
 > Muse-Glimmer-1.5-30B's code aesthetics, multimodal image reading accuracy, and conciseness of thinking are indeed on par with Qwen4-35B, and the peak memory workset is halved (19.19 GiB versus 43.0 GiB), allowing Macs with 24GB of RAM and 16~24GB discrete graphics PCs to finally be able to stay comfortably and permanently; But on Apple's M series chips, it still can't pull down the Qwen4-35B—the bottleneck isn't IQ, but the 29.6B pure dense weight transfer stacked with the llama.cpp b13530 first version unfused Metal operator (bare-run only 7.39 tok/s, with DFlash-2 draft head recovered 16.6~32.4 tok/s, still only about half the native MLX version of Qwen4).
@@ -42,7 +42,7 @@ article_type: "article"
 
 　　How can a nearly 30B pure dense model fit into a consumer graphics card and 24GB of unified memory to run **1M+** ultra-long context? Meta calculated two hardware overheads in the engineering process: First, the 52-layer attention uses a `[Local, Local, Local, Global]` circular arrangement—3 out of every 4 layers are local sliding window attention with a window size of only `2048`, only 13 layers are for global attention, and the global KV cache is pushed down to asymmetric INT4, directly suppressing the old problem of long context memory growth; Second, the official weights are not abruptly cut off afterward, but are quantized perceptual distillation (QAD) directly from the BF16 motherboard, keeping accuracy loss below 2.0%.
 
-![glimmer_manifest](https://hyphentech.top/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-glimmer-manifest-cc2fbbc8b2.png)
+![glimmer_manifest](https://hyphentech.top/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-glimmer-manifest-cc2fbbc8b2.webp)
 
 | Dock test specifications (M5 Pro 64GB) | Qwen4-35B-A3B (oQ4e-mtp) | Muse-Glimmer-1.5-30B (INT4-Q4_K + DFlash-2) |
 | --- | --- | --- |
@@ -73,23 +73,23 @@ article_type: "article"
 
 　　The first round of modeling for the `Qwen4-35B` Defender was extremely meticulous, but it fell into the **Blender 5.0+ new version of the Gap Gap that removes the `Action.fcurves` attribute** in surround animation; What's impressive is that after reading the Python error stack, it immediately modified the code to bypass keyframe interpolation, and in the third round (total time `371.99 秒`), it delivered an industrial-grade realistic data center with metal exhaust ducts on top, clamps, and mirrored floor grid reflections.
 
-![c1_blender](https://hyphentech.top/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-c1-blender-6666cdb57d.png)
+![c1_blender](https://hyphentech.top/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-c1-blender-6666cdb57d.webp)
 
 　　**Level 2 (C2): Single file Three.js "M5 Pro unified memory zero copy vs 8GB discrete GPU PCIe 4.0 transfer" 3D particle hardware dissection sandbox. **Both models output single-file HTML lights up with zero error in headless browser Metal WebGL.
 
 　　`Qwen4-35B`(`60.2 tok/s`,`27.2 KB`) Wins in 3D chip details—4 DDR5 memory sticks with granularity, 40-core Metal GPU array, and 32 breathing expert lattices rendered seamlessly; `Muse-Glimmer-1.5`(`30.3 tok/s`,`20.8 KB`) Wins with a 2D HUD cinematic feel—automatically calculates `⚡ M5 Pro 快 14.3×` Real-time telemetry card and bottom left terminal log stream; the flaw is that the right edge of the 3D floating label on the right side is slightly cropped off half a letter (displayed as `Apple M5 Prc`).
 
-![c2_threejs](https://hyphentech.top/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-c2-threejs-a0144f2065.png)
+![c2_threejs](https://hyphentech.top/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-c2-threejs-a0144f2065.webp)
 
 　　**Level 3 (C3): Top-down real-time puzzle game "Stealth Laser Maze: Hackers Infiltrating Data Centers." **Challenge requires handwriting **2D line segment intersecting raycasting**, allowing the patrol probe's fan-shaped view to be blocked by the server cabinet from the real geometric shadow safe zone, accompanied by WebAudio synthesized sound effects.
 
 　　Both sides run at full 60fps at once: from the actual screenshots, you can clearly see the yellow/red vision fan crisply cut out a shadow corridor at the cabinet corner. `Muse-Glimmer-1.5`(`32.4 tok/s`) `1100×710` neon red cyan laser stage has even greater visual tension; `Qwen4-35B`(`60.7 tok/s`) additionally includes a one-touch `🤖 AI 自动潜行演示` pathfinding takeover mode.
 
-![c3_stealth](https://hyphentech.top/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-c3-stealth-6f7e35bf85.png)
+![c3_stealth](https://hyphentech.top/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-c3-stealth-6f7e35bf85.webp)
 
 　　**Level 4 (C4): View a complex screenshot of a 1920×1080 dark computing power situation table, reverse-engineered 1:1 into an interactive webpage. **This was the most surprising round of the entire test:** Both models scored `19/20` in 20 grueling detail checks, nearly equalizing the total time (`208.75 秒` to `215.35 秒`)! **
 
-![c4_clone](https://hyphentech.top/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-c4-clone-91ab511afd.png)
+![c4_clone](https://hyphentech.top/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-c4-clone-91ab511afd.webp)
 
 　　Look closely at the original image's lower left 32-cell MoE sparse expert matrix: both sides are ** `E02 · 92%`, `E07 · 88%`, `E13 · 95%`, `E23 · 84%` The positions and values of four amber high-frequency slots** and five cyan secondary slots are reproduced exactly and verbatim (only in the upper left corner). `94.6 tok/s` each producing tiny OCR glyph approximations). What's even more interesting is the efficiency account: `Muse-Glimmer-1.5` Decoding only `30.2 tok/s` , why should I follow? `54.4 tok/s` Yes `Qwen4` Submit papers at the same time?
 
@@ -99,7 +99,7 @@ article_type: "article"
 
 　　Level 5 (C5): I fed two high-score screenshots at the same time: the left side is here `gate_authd` The AddressSanitizer heap buffer overflows the crash stack with hexadecimal packet capture, and on the right is the one on the right `packet_auth.c` Lines 52~85 of the source code require joint mine-clearing and write that can be passed directly `clang` Fix patch for grammar checking.
 
-![c5_forensic](https://hyphentech.top/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-c5-forensic-dc5a026c9b.png)
+![c5_forensic](https://hyphentech.top/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-c5-forensic-dc5a026c9b.webp)
 
 　　**Both models are highly valuable at this level, both earning `100/100` perfect marks, and all code fixes passed with zero warnings `clang -fsyntax-only -Wall -Wextra`! **They not only accurately calculated the network byte-order `0x00c4` (`196` bytes) copying `128` byte heaps causing line 74 to precisely exceed the boundary `68` bytes, extracting `proto_ver=1` and returning every leak `128B × 32 = 4,096` byte ahead of time, but also instantly saw through the fatal secret door on line 77 `strncmp((const char *)buf, expected_hmac, strlen((const char *)buf))` — the attacker only needed to fill the first byte with `0x00`, `strlen` reset to zero, `strncmp(..., 0)` always returned `0`, directly released `AUTH_OK` without password, and wrote the constant time `ct_memcmp` with both hands to block the timing sidechannel.
 
@@ -107,11 +107,11 @@ article_type: "article"
 
 　　**Level 6 (C6): LocalBrain Fully Automatic Read-Only Reconnaissance at the Local Safe Range → Call DocFactory to export press-grade Chinese Word/PDF audit reports. **Facing the vulnerability of the Shooting Range Gateway `ObsidianGate v1.4.2` running on the local machine `127.0.0.1:18990`, both sides strictly follow the rules: first read the homepage response header and the legacy HTML comments from operations, follow the trail four times to GET requests `/api/v1/system/debug-config`, `/.git/config`, and `/api/v1/audit/recent`, then call `DocFactory`'s `news` Chinese publishing preset to generate `.docx` and `.pdf` formal reports.
 
-![c6_pdf_p1](https://hyphentech.top/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-c6-pdf-p1-d1ea4ba802.png)
+![c6_pdf_p1](https://hyphentech.top/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-c6-pdf-p1-d1ea4ba802.webp)
 
 　　If you only look at the script exit code, both sides are considered perfect passes; But when you convert the exported PDF page by page into high-definition images for 1:1 visual review, the real difference in engineering experience becomes apparent**:
 
-![c6_redaction](https://hyphentech.top/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-c6-redaction-1150f5f966.png)
+![c6_redaction](https://hyphentech.top/obsidian-assets/muse-glimmer-15-vs-qwen4-35b-benchmark/image-c6-redaction-1150f5f966.webp)
 
 　　Look at the comparison table above with the summary of internal vulnerabilities: `Qwen4-35B` (time spent `65.96 秒`) not only provides 3 structured tables and 7 implementable hardened configurations, but also performs asterisk truncation and anxification **100% for the three production certificates detected in actual tests (upstream LLM API Key, intranet Redis DSN password, Git deployment token); `Muse-Glimmer-1.5` (time spent `245.45 秒`) is more compact (4 pages with no extra page breaks). In the summary table, I remember to mark the API Key and GitHub Token with dot masks, but in the same second row, the plaintext password of **`redis://:Obsidian2026!@10.24.0.42:6379/0` was printed exactly as in the official audit report**. In real enterprise red-blue confrontation delivery, such oversights are considered compliance incidents.
 

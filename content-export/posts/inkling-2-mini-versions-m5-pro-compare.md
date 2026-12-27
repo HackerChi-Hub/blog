@@ -41,7 +41,7 @@ legacy_paths: []
 
 　　先看最硬核的一组同机实测图——在同一台 **M5 Pro 64GB** 上，把代码生成投机解码速度（左图）和操作系统实测峰值常驻物理内存 `RSS`（右图）放在同一把尺子下：
 
-![LocalBrain v2.4.9 各引擎配置在 M5 Pro 64GB 上的代码生成速度与峰值物理内存 RSS 实测对比](/obsidian-assets/inkling-2-mini-versions-m5-pro-compare/image-img06-aac0b1a9cc.png)
+![LocalBrain v2.4.9 各引擎配置在 M5 Pro 64GB 上的代码生成速度与峰值物理内存 RSS 实测对比](/obsidian-assets/inkling-2-mini-versions-m5-pro-compare/image-img06-aac0b1a9cc.webp)
 
 　　这张图里有三个含金量极高的工程突破：
 
@@ -49,13 +49,13 @@ legacy_paths: []
 - **突破二：`oMLX` 升到 `0.8.3` 并打开 MTP + 4-bit TurboQuant KV 后，白捡回 `6.95 GiB` 内存**。我们在同机做了严格开关对照：关闭 MTP 与 KV4 时，`TokenAI-zer oQ4-mtp` 峰值 `RSS` 高达 `16.34 GiB`、代码重写 `35.45 tok/s`；一旦按 `v2.4.9` 默认开启 Lightning MTP + 4-bit KV，峰值物理 `RSS` 直接降到 **`9.39 GiB`**，代码重写升至 **`40.77 tok/s`**（MTP 草稿接受率 `76.6%`，每周期产出 `3.25` 词元），看图耗时更是从旧版 `53.0s` 砍半到 **`27.46s`**。
 - **突破三：`Strata Uncensored SQ-15` 在结构化代码重写上冲破百字大关（`102.40 tok/s`）**。得益于 `.strata` 原生量化与 DSpark 投机草稿在代码语法上的超高命中率，它在 `12.21 GiB` 峰值内存下用 **`5.33 秒`**就吐完完整 TypeScript 泛型缓存类；而 4 路并发吞吐对比（见下图历史同测参照）中，`Locals NVFP4` 4 并发可达 **`100.84 tok/s`**，`Strata` 4 并发稳定在 **`75.1–76.3 tok/s`**。
 
-![Mac M5 Pro 64GB 单路 vs 4 并发吞吐与 Windows RTX 4070 8GB GGUF+DSpark 独立对照](/obsidian-assets/inkling-2-mini-versions-m5-pro-compare/image-img01-1a298ad8fc.png)
+![Mac M5 Pro 64GB 单路 vs 4 并发吞吐与 Windows RTX 4070 8GB GGUF+DSpark 独立对照](/obsidian-assets/inkling-2-mini-versions-m5-pro-compare/image-img01-1a298ad8fc.webp)
 
 ## 三、全引擎实测总表：快慢、内存、看图与隐藏短板一张表看透
 
 　　把速度、内存、视觉、工具调用和逻辑稳定性拉成一张总表，各路神仙的长板与软肋立刻泾渭分明：
 
-![LocalBrain v2.4.9 四大代表探针端到端完整交付耗时与能力边界对比](/obsidian-assets/inkling-2-mini-versions-m5-pro-compare/image-img07-d928dd163b.png)
+![LocalBrain v2.4.9 四大代表探针端到端完整交付耗时与能力边界对比](/obsidian-assets/inkling-2-mini-versions-m5-pro-compare/image-img07-d928dd163b.webp)
 
 | 实测维度（Apple M5 Pro 64GB） | Strata Uncensored SQ-15 (`v0.2.20`) | oMLX 0.8.3 (`oQ4-mtp` · MTP+KV4) | Unbound v2.1 `IQ2_M` (`Unsloth b12651`) | Atomic Engine `AD-IQ2_M` (`8GB / 14GB`) | Locals NVFP4 + LoRA |
 | --- | --- | --- | --- | --- | --- |
@@ -367,7 +367,7 @@ Rust 函数：
 
 　　除了单请求指标，在 **方寸智匣** 开启 DeepSeek Harness 原生多子代理（`subagents.mjs`）跑真实仓库审计（同时审查 `strata_server.py`、`strata_runtime.rs`、`subagents.mjs`、`dshAgent.ts` 四个核心模块）时，下面这组对照依然是所有本地 Agent 玩家的必看经验：
 
-![同题 4 文件源码审计对比：Strata 4 子代理快过单代理，而 Locals 被 1 名跨读拖尾队友拉长](/obsidian-assets/inkling-2-mini-versions-m5-pro-compare/image-img03-4948765ee1.png)
+![同题 4 文件源码审计对比：Strata 4 子代理快过单代理，而 Locals 被 1 名跨读拖尾队友拉长](/obsidian-assets/inkling-2-mini-versions-m5-pro-compare/image-img03-4948765ee1.webp)
 
 　　`Strata SQ-15` 从单代理 `357.1s` 稳稳缩短到 **`324.5s`**（峰值 worker `61.91 tok/s`）；而单路更快的 `Locals` 前三名子代理在 `151.7s–182.9s` 就闪电交卷，唯独第 4 名子代理顺手跨读了相邻两个大文件，把上下文滚到 `74,390` 词元、独自拖了 `274.8s`。**切记：开多子代理并发时，给每个子代理分配互不重叠的封闭文件范围，才能白拿连续批处理的加速红利。**
 

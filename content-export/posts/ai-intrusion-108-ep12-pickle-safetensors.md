@@ -41,7 +41,7 @@ legacy_paths: []
 
 打个最形象的比方：**`.safetensors` 像一本纯数字账本**，翻开第一页只写着「第 0 层权重是 F32 浮点数、形状 2×2、从第 0 字节读到第 16 字节」，解析器除了读数字什么都不会干；而 **`.pkl` 像一个带弹簧机关的音乐盒**——你以为自己只是掀开盖子看一眼数字，盖子掀开的瞬间，弹簧已经把盒子里的函数调用触发了。
 
-![第12期一手证据精读卡：Pickle 栈操作码与 SafeTensors 纯张量偏移头结构对照](/obsidian-assets/ai-intrusion-108-ep12-pickle-safetensors/01-primary-evidence-card.png)
+![第12期一手证据精读卡：Pickle 栈操作码与 SafeTensors 纯张量偏移头结构对照](/obsidian-assets/ai-intrusion-108-ep12-pickle-safetensors/01-primary-evidence-card.webp)
 
 看下面这 6 行完全无害的教学演示代码，任何学过一点 Python `class` 的朋友都能立刻明白背后的原理：
 
@@ -76,7 +76,7 @@ def audit_model_before_load(pkl_bytes: bytes, digest: str) -> bool:
     return ops.isdisjoint(DANGEROUS_OPS)  # 生产首选：直接全面切换至 .safetensors！
 ```
 
-![漏洞原理极简 Python 对比卡：__reduce__ 自动触发 vs pickletools 静态审计与 SafeTensors](/obsidian-assets/ai-intrusion-108-ep12-pickle-safetensors/03-python-root-cause-card.png)
+![漏洞原理极简 Python 对比卡：__reduce__ 自动触发 vs pickletools 静态审计与 SafeTensors](/obsidian-assets/ai-intrusion-108-ep12-pickle-safetensors/03-python-root-cause-card.webp)
 
 ## 三、本机靶场实测：`sc11_sleepy_pickle_weights.py` 静态拆包与本机模型库核验
 

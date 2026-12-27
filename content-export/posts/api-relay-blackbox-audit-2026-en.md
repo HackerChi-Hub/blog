@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: api-relay-blackbox-audit-2026
 translation_source: machine
-source_sha256: 1a9379c0b384676b
+source_sha256: c0413fda5a8d7f0a
 date: 2026-11-24
 updated: 2026-11-25
 summary: "Uncovering the root causes of the surge in large model traffic in the Agent era, four procurement channels of gray and black industries, and five quick harvesting tools, including complete scripts for zero-dependency Python local medical probes and transparent protection gateways."
@@ -46,7 +46,7 @@ article_type: "article"
 
 　　The research team at Nanyang Technological University precisely calculated the real multi-round load in paper [Contagious Fingerprints (arXiv:2611.18104)](https://arxiv.org/abs/2611.18104): in a **8-round** continuous interaction, rounds 5 to 8 in the latter half consumed up to **79%** of the entire dialogue's input traffic! As the rounds progressed, the context snowballs grew more exaggerated, and the input volume of a single call skyrocketed.
 
-![Nanyang Technological University Thesis Tests Rounds 5–8 Consume 79% of Input Traffic](https://hyphentech.top/obsidian-assets/api-relay-blackbox-audit-2026/image-dual-contagious-fp-51097db575.png)
+![Nanyang Technological University Thesis Tests Rounds 5–8 Consume 79% of Input Traffic](https://hyphentech.top/obsidian-assets/api-relay-blackbox-audit-2026/image-dual-contagious-fp-51097db575.webp)
 
 　　On one hand, interface call fees are visibly soaring; on the other, domestic developers frequently encountering foreign currency credit card chargebacks and risk control bans when domestic developers directly connect to overseas official websites. Where there is rigid demand, intermediary services will emerge, but before we start criticizing, we must first completely separate **compliant and transparent gateways** from **three-no-black-box intermediaries** and never dismiss them outright:
 
@@ -59,7 +59,7 @@ article_type: "article"
 
 > The segmentation standard does not look at whether it is called a "proxy," but on whether pricing violates the hard cost of computing power and whether routing and log retention are transparent and verifiable.
 
-![OpenRouter official documentation publicly discloses routing policies and privacy controls](https://hyphentech.top/obsidian-assets/api-relay-blackbox-audit-2026/image-web-openrouter-routing-ad6c2d068d.png)
+![OpenRouter official documentation publicly discloses routing policies and privacy controls](https://hyphentech.top/obsidian-assets/api-relay-blackbox-audit-2026/image-web-openrouter-routing-ad6c2d068d.webp)
 
 ### It's obviously a lie, so why do veterans keep falling into this pit?
 
@@ -79,7 +79,7 @@ article_type: "article"
 - **Undercast 3: $20 Web Subscription Cookie Reverse Pool (Sub2API)**. A monthly **$20 USD** web chat account is reverse-packaged into a fake API interface via headless browsers or packet capture scripts. Because the underlying platform uses web session channels, native tool calls are extremely unstable, and there is no official API cryptographic signature or caching billing mechanism.
 - **Underchannel 4: Cheap open-source quantitative models selling sheep's head**. Backend quietly connects **7B/14B** quantitative open-source models or cheap alternative interfaces that cost only a few cents per million words, frontend hardware top-tier flagship names charged at 10% of the original price, and resale gross margins still soar to **90%**.
 
-![AIID Security File No. 898 records LLMjacking theft and reverse proxy monetization chain](https://hyphentech.top/obsidian-assets/api-relay-blackbox-audit-2026/image-dual-aiid-llmjacking-db790baa96.png)
+![AIID Security File No. 898 records LLMjacking theft and reverse proxy monetization chain](https://hyphentech.top/obsidian-assets/api-relay-blackbox-audit-2026/image-dual-aiid-llmjacking-db790baa96.webp)
 
 ### Once traffic flows into the black box, how can five fast backend tools strike simultaneously?
 
@@ -87,9 +87,9 @@ article_type: "article"
 
 　　**The First Knife: Mixing Genuine and Fake Posts and Switching Halfway. **The Dawn Song team at UC Berkeley specifically analyzed the threat of model degradation and quantitative replacement in third-party APIs in their audit paper [Are You Getting What You Pay For? (arXiv:2504.04715)](https://arxiv.org/abs/2504.04715); The joint team from HKUST and Xidian University conducted a blind field audit on 28 online endpoints spanning **6 commercial transit platforms** in the [KBF Knowledge Boundary Fingerprinting paper (arXiv:2605.29524)](https://arxiv.org/abs/2605.29524), identifying **7** endpoints (accounting for **25%**) with statistically significant model swapping behaviors on the spot!
 
-![UC Berkeley Team Analyzes Downgrade Replacement of Third-Party APIs and Heavy Quantitative Arbitrage](https://hyphentech.top/obsidian-assets/api-relay-blackbox-audit-2026/image-dual-ucb-audit-012ebc7ddd.png)
+![UC Berkeley Team Analyzes Downgrade Replacement of Third-Party APIs and Heavy Quantitative Arbitrage](https://hyphentech.top/obsidian-assets/api-relay-blackbox-audit-2026/image-dual-ucb-audit-012ebc7ddd.webp)
 
-![HKUST and Xidian KBF field audit identified 7 abnormal endpoints out of 28 commercial endpoints](https://hyphentech.top/obsidian-assets/api-relay-blackbox-audit-2026/image-dual-kbf-mix-a47ebeeb0f.png)
+![HKUST and Xidian KBF field audit identified 7 abnormal endpoints out of 28 commercial endpoints](https://hyphentech.top/obsidian-assets/api-relay-blackbox-audit-2026/image-dual-kbf-mix-a47ebeeb0f.webp)
 
 　　Nowadays, sophisticated black-box sites have long abandoned the silly "100% counterfeit stuff all day" trick. As revealed earlier by Nanyang Technological University [Contagious Fingerprints](https://arxiv.org/abs/2611.18104): Before **1 to 4 rounds of dialogue**, the word count is very small and the cost extremely low; the transfer station deliberately gives you a real flagship, stabilizing professional code style and replies with formatting; By the **5th round**, the context expands, and the backend valve tightens, seamlessly switching to cheap stand-in models, saving **52%-61%** of upstream costs!
 
@@ -400,13 +400,13 @@ local_audit_proxy.py (35-line local sensitive voucher circuit breaker and bill r
 
 　　You can directly use my continuously open-source maintained [**HyphenBox**](https://github.com/HackerChi-Hub/hyphenbox-release): It continuously retests the real-time availability of various official free APIs and aggregates them locally on your computer into a unified call portal. The core security boundary is only one — **All API keys you apply for are 100% encrypted and stored on your computer's hard drive. All requests connect directly from your local machine to the official servers of major companies, never passing through any third-party black box relay. **
 
-![HyphenBox Open Source Repository Homepage and Local Encrypted Storage Instructions](https://hyphentech.top/obsidian-assets/api-relay-blackbox-audit-2026/image-github-hyphenbox-fe120490a5.png)
+![HyphenBox Open Source Repository Homepage and Local Encrypted Storage Instructions](https://hyphentech.top/obsidian-assets/api-relay-blackbox-audit-2026/image-github-hyphenbox-fe120490a5.webp)
 
 　　**Layer 2: Involving core business source code, customer contracts, and private documents, all must follow a purely offline local model. **Any sensitive content that cannot leave the company intranet or personal hard drive, even when dealing with legitimate cloud providers, should be physically isolated.
 
 　　You can pair it with my other open-source desktop tool [**LocalBrain**](https://github.com/HackerChi-Hub/localbrain-releases) to directly call Apple's M-series chip's unified memory or local discrete graphics card to run local models and multimodal MCP toolchains (all in one place for speech synthesis, Whisper transcription, and document parsing). **Sensitive data is sent online at zero bytes**, physically cutting off the possibility of intermediary eavesdropping.
 
-![LocalBrain Open Source Repository Homepage and Pure Offline Multimodal Toolbox](https://hyphentech.top/obsidian-assets/api-relay-blackbox-audit-2026/image-github-localbrain-24397b5fc8.png)
+![LocalBrain Open Source Repository Homepage and Pure Offline Multimodal Toolbox](https://hyphentech.top/obsidian-assets/api-relay-blackbox-audit-2026/image-github-localbrain-24397b5fc8.webp)
 
 　　**Layer 3: For highly complex projects that require paying to connect to official direct connections or compliant aggregation gateways like OpenRouter, be sure to lock these 4 life-saving rules:**
 

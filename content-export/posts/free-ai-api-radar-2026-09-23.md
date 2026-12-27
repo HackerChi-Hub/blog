@@ -103,7 +103,7 @@ legacy_paths: []
 - 本期探测：openrouter/liquid/lfm-2.5-2.6b:free · chat · 有效 0/4 · probe-report.local.json
 - 本期探测：openrouter/nvidia/nemotron-3-super-120b-a12b:free · chat · 有效 3/4 · probe-report.recheck.json
 
-![OpenRouter 官方模型页：Nemotron 免费变体与数据记录提示 · 2026-09-23](/obsidian-assets/free-ai-api-radar-2026-09-23/image-openrouter-1-a1578efc0f.png)
+![OpenRouter 官方模型页：Nemotron 免费变体与数据记录提示 · 2026-09-23](/obsidian-assets/free-ai-api-radar-2026-09-23/image-openrouter-1-a1578efc0f.webp)
 
 ---
 
@@ -220,7 +220,7 @@ legacy_paths: []
 - 本期探测：groq/openai/gpt-oss-20b · chat · 有效 2/4 · probe-report.local.json
 - 本期探测：groq/qwen/qwen3.8-27b · chat · 有效 4/4 · probe-report.recheck.json
 
-![Groq 官方限额页：具体模型的免费层限额与账户控制台口径 · 2026-09-23](/obsidian-assets/free-ai-api-radar-2026-09-23/image-groq-1-bc31aa3171.png)
+![Groq 官方限额页：具体模型的免费层限额与账户控制台口径 · 2026-09-23](/obsidian-assets/free-ai-api-radar-2026-09-23/image-groq-1-bc31aa3171.webp)
 
 ---
 
@@ -249,7 +249,7 @@ legacy_paths: []
 
 - 官方来源：[价格说明：developers.cloudflare.com · pricing](<https://developers.cloudflare.com/workers-ai/platform/pricing/>)
 
-![Cloudflare 官方定价页：Workers AI 每日免费 Neurons 配额 · 2026-09-23](/obsidian-assets/free-ai-api-radar-2026-09-23/image-cloudflare-1-686624d9ef.png)
+![Cloudflare 官方定价页：Workers AI 每日免费 Neurons 配额 · 2026-09-23](/obsidian-assets/free-ai-api-radar-2026-09-23/image-cloudflare-1-686624d9ef.webp)
 
 ---
 
@@ -308,7 +308,7 @@ legacy_paths: []
 
 - 官方来源：[价格说明：huggingface.co · pricing](<https://huggingface.co/docs/inference-providers/pricing>)
 
-![Hugging Face 官方定价页：免费账户月度计算额度 · 2026-09-23](/obsidian-assets/free-ai-api-radar-2026-09-23/image-huggingface-1-db3987ce99.png)
+![Hugging Face 官方定价页：免费账户月度计算额度 · 2026-09-23](/obsidian-assets/free-ai-api-radar-2026-09-23/image-huggingface-1-db3987ce99.webp)
 
 ---
 
@@ -368,9 +368,9 @@ legacy_paths: []
 - 本期探测：gemini/gemini-3.1-flash-lite · chat · 有效 4/4 · probe-report.local.json
 - 本期探测：gemini/gemini-embedding-001 · embedding · 有效 4/4 · probe-report.local.json
 
-![Gemini 官方限额页：按模型及项目的免费层限制 · 2026-09-23](/obsidian-assets/free-ai-api-radar-2026-09-23/image-gemini-1-b8b4b0c6fe.png)
+![Gemini 官方限额页：按模型及项目的免费层限制 · 2026-09-23](/obsidian-assets/free-ai-api-radar-2026-09-23/image-gemini-1-b8b4b0c6fe.webp)
 
-![Gemini 官方定价页：Flash-Lite 免费层与数据使用口径 · 2026-09-23](/obsidian-assets/free-ai-api-radar-2026-09-23/image-gemini-2-5b0805cf7d.png)
+![Gemini 官方定价页：Flash-Lite 免费层与数据使用口径 · 2026-09-23](/obsidian-assets/free-ai-api-radar-2026-09-23/image-gemini-2-5b0805cf7d.webp)
 
 ---
 

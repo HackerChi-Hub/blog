@@ -26,11 +26,11 @@ legacy_paths: []
 
 　　反常的地方在于，他压根没有提交传统的数学期刊长论文。原因他在声明里写得毫不遮掩：如果把 AI 推演过程中的草稿展开成自然语言英文文章，足足有 **25 万页**，连他自己都吐槽那是一堆谁都啃不动的啰嗦废话。于是他干脆只交出了 **1,700 万行**、超过 **17.5 万个**文件的 Lean 4 程序代码。
 
-![Levent Alpöge 个人主页声明与分卷源码入口](/obsidian-assets/claude-lean4-riemann-hypothesis-2026/image-alpo-home-63340448ff.png)
+![Levent Alpöge 个人主页声明与分卷源码入口](/obsidian-assets/claude-lean4-riemann-hypothesis-2026/image-alpo-home-63340448ff.webp)
 
 　　仅仅隔了一天，11 月 21 日，最权威的形式化数学组织 Lean 社区与 Mathlib 团队就发布了[官方联合认证声明](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/)。全球几十个独立研究组连夜在各自电脑上从头编译了全套源码，最终以**零报错**全部通过：这 **1,700 万行**代码没有偷换命题，也没有夹带私货外挂，锁定的确实就是标准版黎曼猜想。
 
-![Lean 与 Mathlib 社区联合认证原文](/obsidian-assets/claude-lean4-riemann-hypothesis-2026/image-lean-joint-96a0c630b5.png)
+![Lean 与 Mathlib 社区联合认证原文](/obsidian-assets/claude-lean4-riemann-hypothesis-2026/image-lean-joint-96a0c630b5.webp)
 
 > [!important]
 > 先按下刷屏的热闹，解决三个最实际的问题：第一，黎曼猜想本来什么意思，明天网银和手机密码会集体崩盘吗？第二，平时写几十行脚本都能胡编接口的 AI，凭什么啃下 167 年难题还不翻车？第三，这件事和普通人明天上班用 AI 有什么直接关系？
@@ -39,7 +39,7 @@ legacy_paths: []
 
 　　把高冷的学术术语剥掉，黎曼猜想真正的主角其实是小学算术里就见过的**素数**——也就是 **2、3、5、7、11、13** 这些只能被 **1** 和它自己整除的自然数。你可以把素数看作数字世界里的底层乐高积木，任何一个大于 1 的整数，都能唯一拆解成几块素数相乘（比如 **12** 拆成 **2 × 2 × 3**，**30** 拆成 **2 × 3 × 5**，**2026** 拆成 **2 × 1013**）。
 
-![整数拆解为底层素数积木示意](/obsidian-assets/claude-lean4-riemann-hypothesis-2026/image-stage-lego-4424d101f4.png)
+![整数拆解为底层素数积木示意](/obsidian-assets/claude-lean4-riemann-hypothesis-2026/image-stage-lego-4424d101f4.webp)
 
 　　真正让数学家抓狂了 **2,000 多年**的难题是：这些素数积木在数轴上冒出来的节奏，表面看去像喝醉了酒一样毫无章法。有时候两块积木紧挨着出现，比如 **11** 和 **13**、**17** 和 **19**；可有时候往后走很远一段荒漠，才冷不丁蹦出下一块。两千年来数论学者死磕的核心追问只有一句：**表面乱蹦的素数背后，到底藏没藏着一套严格的暗线秩序？**
 
@@ -49,11 +49,11 @@ legacy_paths: []
 
 　　翻译成画面，黎曼猜想其实只有极其干脆的一句话：**在这张数学调音台的正中央，立着一条写着 0.5（即 1/2）的竖直中轴线，所有关键音符必须一个不落、老老实实排在这条 0.5 中轴线上，半步都不许跑偏。**
 
-![所有非平凡零点锁定在 0.5 中轴线示意](/obsidian-assets/claude-lean4-riemann-hypothesis-2026/image-stage-line-2a397ec646.png)
+![所有非平凡零点锁定在 0.5 中轴线示意](/obsidian-assets/claude-lean4-riemann-hypothesis-2026/image-stage-line-2a397ec646.webp)
 
 　　只要所有零点全部锁死在 **0.5** 这条线上，就意味着素数分布的起伏误差被死死按在自然界允许的最均匀极限之内，永远不会失控乱飞。过去 **167 年**里，数学界实在等不及它被证出来，干脆把“假设黎曼猜想成立”当成临时地基，在上面硬生生盖起了 **1,000 多座**现代数学定理高楼。如今机器编译宣布地基被彻底浇实，整个学术圈自然像经历了一场大地震。
 
-![建立在 0.5 猜想地基上的上千座定理高楼示意](/obsidian-assets/claude-lean4-riemann-hypothesis-2026/image-stage-tower-eacc9e9b27.png)
+![建立在 0.5 猜想地基上的上千座定理高楼示意](/obsidian-assets/claude-lean4-riemann-hypothesis-2026/image-stage-tower-eacc9e9b27.webp)
 
 ### 误区一：素数摸透了，网银、HTTPS 和比特币明天要崩盘？
 
@@ -67,17 +67,17 @@ legacy_paths: []
 
 　　另一个传得很广的说法是恭喜作者喜提 **100 万美元**奖金。去克雷数学研究所（Clay Mathematics Institute）[千禧年大奖官方页面](https://www.claymath.org/millennium/riemann-hypothesis/)核对一眼就能看到，黎曼猜想词条旁至今依然清清楚楚挂着未解决状态。
 
-![克雷数学研究所官网黎曼猜想状态页](/obsidian-assets/claude-lean4-riemann-hypothesis-2026/image-clay-unsolved-b99c4ef3b1.png)
+![克雷数学研究所官网黎曼猜想状态页](/obsidian-assets/claude-lean4-riemann-hypothesis-2026/image-clay-unsolved-b99c4ef3b1.webp)
 
 　　克雷研究所的发奖章程写得很死：光往个人网页扔一堆源码压缩包不算数，成果必须先在合格的传统数学期刊通过同行评议正式发表，随后还得扛住全球数学界足足 **2 年**的公开检验与挑刺期，才有资格启动授奖程序。想端走这 **100 万美元**，流程还长得很。
 
-![meme_algo](/obsidian-assets/claude-lean4-riemann-hypothesis-2026/image-meme-algo-769735e364.png)
+![meme_algo](/obsidian-assets/claude-lean4-riemann-hypothesis-2026/image-meme-algo-769735e364.webp)
 
 ## 二、全人类都没读完 1,700 万行代码，凭啥一天就敢亮绿灯？
 
 　　紧接着就是更深一层的疑问：Alpöge 在声明第 **2** 页自己都坦白，连他本人目前也还没把周边那么多数学枝节完全消化透。既然全世界几乎没人从头读完过这套代码，权威社区凭什么只隔了 **1 天**就敢拍胸脯背书？
 
-![Levent Alpöge 4 页声明原文节选](/obsidian-assets/claude-lean4-riemann-hypothesis-2026/image-remark-p1-cf9467f31b.png)
+![Levent Alpöge 4 页声明原文节选](/obsidian-assets/claude-lean4-riemann-hypothesis-2026/image-remark-p1-cf9467f31b.webp)
 
 　　答案就藏在 **25 万页自然语言论文**与 **1,700 万行形式化代码**的物理结构差异里。如果让大模型用英语写出 **25 万页**证明长文，那就像徒手糊起一座摇摇欲坠的废纸塔——审稿教授看前 **50 页**就已经眼花了，只要 AI 在第 **12 万页**悄悄混进一句“此处同理可得”，或者暗中偷改了一个边界条件，整座纸塔逻辑早就塌了，人类审稿人也根本抓不到现行。
 
@@ -96,7 +96,7 @@ legacy_paths: []
 
 > 查验记录整理自 Lean 社区与 Mathlib 2026 年 11 月 21 日联合认证声明
 
-![定理定义逐字比对与三条基础公理审计示意](/obsidian-assets/claude-lean4-riemann-hypothesis-2026/image-stage-gates-6bffed0d08.png)
+![定理定义逐字比对与三条基础公理审计示意](/obsidian-assets/claude-lean4-riemann-hypothesis-2026/image-stage-gates-6bffed0d08.webp)
 
 　　过去人工审一篇顶级数论突破往往要熬上 **3 到 5 年**，而这四位冷面机器考官只花了 **1 天多**，就把 **1,700 万颗**逻辑铆钉逐颗拧紧核验完毕。
 
@@ -108,7 +108,7 @@ legacy_paths: []
 
 　　但在 **Claude + Lean 4** 的工程流水线里，狂飙突进的速写手身旁，寸步不离地坐着一位铁面无私的机械质检员。这位质检员手里攥着游标卡尺，根本听不懂任何漂亮客套话：Claude 负责高频试探各种数论变换与跨领域组合；每吐出几行推导步骤，Lean 4 编译器就在几毫秒内卡尺一卡，一旦发现类型或条件接不上，当场亮红灯打回重写，直到每一颗齿轮严丝合缝咬合才放行下一段。
 
-![速写手高频试探与机械质检员毫秒级打回闭环示意](/obsidian-assets/claude-lean4-riemann-hypothesis-2026/image-stage-loop-a63e429907.png)
+![速写手高频试探与机械质检员毫秒级打回闭环示意](/obsidian-assets/claude-lean4-riemann-hypothesis-2026/image-stage-loop-a63e429907.webp)
 
 　　这套组合拳吃透了逻辑世界里最丰厚的一份**不对称红利**：在黑暗中凭空想出一条正确证明路径难如登天，但拿到现成步骤之后，让机器逐行检查合不合法却便宜得惊人。大模型补上了高速试错与跨界联想的火力，形式化编译器兜住了零容忍校验的铁底，两边一咬合，困扰行业多年的幻觉直接被死死锁在了大门之外。
 
@@ -118,7 +118,7 @@ legacy_paths: []
 - **第二阶梯（三维纳维-斯托克斯方程奇点）**：同属千禧年大奖级别，人类还能看清总体策略背影，但大量繁琐段落已经必须靠机器形式化兜底，传统论文还得慢慢打磨；
 - **第三阶梯（广义黎曼猜想）**：AI 在终点线前直接把人类选手套圈甩出视野之外，率先交出纯机器可验的 1,700 万行代码。
 
-![陶哲轩博客对比近期三项 AI 形式化数学突破](/obsidian-assets/claude-lean4-riemann-hypothesis-2026/image-tao-blog-89060f0e15.png)
+![陶哲轩博客对比近期三项 AI 形式化数学突破](/obsidian-assets/claude-lean4-riemann-hypothesis-2026/image-tao-blog-89060f0e15.webp)
 
 　　在 **11 月 15 日**那个决定性的周日深夜，Alpöge 在声明第 **1** 页留下了一段极具画面感的自白：临近终点线时，Claude 彻底脱离了他的掌控节奏，像飞起来、跳起舞、闪着光一路冲过终点，把他远远甩在身后。激动之余，他半夜小心翼翼发消息试探 Anthropic 掌门人 Dario Amodei：“假设我真的摸到了点大东西，能不能往外公布？”
 
@@ -126,9 +126,9 @@ legacy_paths: []
 
 　　学术圈的震动与纠结也随之推向高潮。量子计算学者 Scott Aaronson 写下了那篇刷屏评论[《随机鹦鹉显然证明了黎曼猜想》](https://scottaaronson.blog/?p=10344)，用最辛辣的反讽回敬了过去几年把大模型贬为“随机鹦鹉”的论调；而陶哲轩也清醒地点破了眼下的新尴尬：**计算机只花 1.5 天就把逻辑全验通了，可全人类要想真正读懂这 1,700 万行代码背后到底动用了什么精妙数学直觉、再把它消化成能教给下一代学生的教材，少说还得啃上好几年。**
 
-![Scott Aaronson 评论博文标题与开篇节选](/obsidian-assets/claude-lean4-riemann-hypothesis-2026/image-aaronson-blog-7ff13019f6.png)
+![Scott Aaronson 评论博文标题与开篇节选](/obsidian-assets/claude-lean4-riemann-hypothesis-2026/image-aaronson-blog-7ff13019f6.webp)
 
-![meme_math](/obsidian-assets/claude-lean4-riemann-hypothesis-2026/image-meme-math-867c9a0c71.png)
+![meme_math](/obsidian-assets/claude-lean4-riemann-hypothesis-2026/image-meme-math-867c9a0c71.webp)
 
 ## 四、落回普通人桌面：别把提示词写成散文，给 AI 装上机械裁判
 
@@ -142,7 +142,7 @@ legacy_paths: []
 - **第二关（红线自动单测）**：给核心函数配上固定输入输出的自动测试脚本，跑不过红线不让人肉擦屁股，直接把报错日志塞回给模型自动重写；
 - **第三关（结果边界抽检）**：批量改表格或跑脚本后，挂一段几十行的小核对脚本专门清点文件行数、空缺字段与极值范围。
 
-![日常开发与办公的三道自动打回检查关卡示意](/obsidian-assets/claude-lean4-riemann-hypothesis-2026/image-stage-judges-89b4a8f441.png)
+![日常开发与办公的三道自动打回检查关卡示意](/obsidian-assets/claude-lean4-riemann-hypothesis-2026/image-stage-judges-89b4a8f441.webp)
 
 　　只要把“报错自动打回重修”的小闭环搭起来，哪怕是跑在你自己本地电脑上的轻量开源模型，实际交付稳健度也能立刻蹿升一大截。
 

@@ -76,7 +76,7 @@ legacy_paths: []
 
 **欧美**——Starbucks、McDonald's、Walmart、各大机场及航空公司贵宾室密码（Delta Sky Club 的密码是 "faster"，British Airways 希思罗的是 "vancouver"，这些冷知识 AI 都帮我挖出来了）。
 
-![文章配图 3](https://hyphentech.top/obsidian-assets/wifi-finder-vibe-coding/image-03-cc660629ac.png)
+![文章配图 3](https://hyphentech.top/obsidian-assets/wifi-finder-vibe-coding/image-03-cc660629ac.webp)
 
 ### Vibe Coding 实战：我是怎么做的
 

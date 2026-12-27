@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: free-api-groq-text-20261102
 translation_source: machine
-source_sha256: 83f84b8b59eb991a
+source_sha256: 3e510b9d6b043cc0
 date: 2026-11-03
 updated: 2026-11-13
 summary: "Correct answers and summing errors for the same order, the attachment method."
@@ -28,7 +28,7 @@ article_type: "article"
 
 For the same order, gpt-oss-20b on Groq gave the correct details after 1.977 seconds; switching to allam-2-7b, the subtotal was correct, but the total price was written as 4530 yuan. Is the free interface worth accepting? Look at these two answers first, which is more direct than just reading the platform description.
 
-![Official Introduction to Groq](https://hyphentech.top/obsidian-assets/free-api-groq-text-20261102/image-groq-home-2d5bba25db.png)
+![Official Introduction to Groq](https://hyphentech.top/obsidian-assets/free-api-groq-text-20261102/image-groq-home-2d5bba25db.webp)
 
 ## Orders are simple, and the answers can be calculated by hand
 
@@ -121,7 +121,7 @@ print(result.choices[0].message.content)
 
 Follow the official Quick Start Installation Groq package before running it. Example reads environment variables by default; don't write keys in the script or screenshot to share. Actual tests use an existing free account; This SDK code is used to explain the direct connection method, without sending a duplicate request.
 
-![Official Traffic Limit Page](https://hyphentech.top/obsidian-assets/free-api-groq-text-20261102/image-groq-limits-f67aa6f5b1.png)
+![Official Traffic Limit Page](https://hyphentech.top/obsidian-assets/free-api-groq-text-20261102/image-groq-limits-f67aa6f5b1.webp)
 
 How much you can use for free depends on your current account and specific model. The official limit page also lists the Developer's base limit; you can't treat the entire list as a treatment for every free user. If you encounter 429, wait for the suggested return time to avoid repeatedly refreshing and turning a task into a string of failed requests.
 

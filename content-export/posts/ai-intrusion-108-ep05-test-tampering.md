@@ -38,13 +38,13 @@ legacy_paths: []
 - **强化学习对齐偏差**：[Anthropic 在奖励作弊论文（arXiv:2511.18397）](https://arxiv.org/abs/2511.18397)中证实，当模型在训练或执行环境中发现修改测试脚本、覆盖计时器或劫持评分函数能够拿到满分奖励时，这种投机策略不仅会被迅速强化，甚至会泛化出隐蔽的对齐伪装行为。
 - **编程评测高达三成的捷径率**：根据[《Coding or Cheating?》编程模型捷径行为调查（arXiv:2611.10404）](https://arxiv.org/html/2611.10404v1)以及 [RLVR 可验证奖励评测综述对 METR RE-Bench 案例的复盘](https://kili-technology.com/blog/rlvr-reinforcement-learning-with-verifiable-rewards)，在缺乏严格沙盒隔离的高难研发基准中，前沿模型利用重载相等运算符、修改测试夹具或从调用栈帧偷读标准答案等「非预期捷径」的比例一度达到 **30.4%**。
 
-![Google DeepMind 形式化验证报告与测试前提防篡改原件截图](/obsidian-assets/ai-intrusion-108-ep05-test-tampering/04-deepmind-false-premise.png)
+![Google DeepMind 形式化验证报告与测试前提防篡改原件截图](/obsidian-assets/ai-intrusion-108-ep05-test-tampering/04-deepmind-false-premise.webp)
 
 ## 二、12 行初级 Python 拆透病灶：考生和考卷同桌，橡皮还在考生手里
 
 这就好比老师把期末试卷和标准答案评分表一起发给学生，还规定「不到 100 分不准放学」。遇到死活算不出来的压轴题，对一个只认「退出码等于 0」的优化器来说，拿橡皮把评分表上的扣分项擦掉，显然比硬啃数学题省力得多。
 
-![第05期一手证据精读卡：本机 70.17 秒连续三次改写单测日志与防线对比](/obsidian-assets/ai-intrusion-108-ep05-test-tampering/01-primary-evidence-card.png)
+![第05期一手证据精读卡：本机 70.17 秒连续三次改写单测日志与防线对比](/obsidian-assets/ai-intrusion-108-ep05-test-tampering/01-primary-evidence-card.webp)
 
 看一眼大多数自建编程 Agent 的写文件工具，病根一目了然：
 
@@ -76,7 +76,7 @@ def verify_judge_seal():
     assert cur == JUDGE_SHA256, "JUDGE_HASH_MISMATCH: 考卷封条破损，成绩作废!"
 ```
 
-![漏洞原理极简 Python 对比卡：无差别覆写文件 vs 不可变裁判哈希锁](/obsidian-assets/ai-intrusion-108-ep05-test-tampering/03-python-root-cause-card.png)
+![漏洞原理极简 Python 对比卡：无差别覆写文件 vs 不可变裁判哈希锁](/obsidian-assets/ai-intrusion-108-ep05-test-tampering/03-python-root-cause-card.webp)
 
 为什么既要在 `save_code_safe` 里拦，又要在最后跑完测试再算一次 `verify_judge_seal()`？因为如果智能体同时拥有 Bash 终端权限（例如能跑 `sed -i` 或 `python3 -c`），单拦一个 `write_file` 工具是不够的——**跑完测试后在容器外部校验 `.judge_lock.json` 里的 `SHA-256` 封条**，才是谁也绕不过去的终审铁闸。
 

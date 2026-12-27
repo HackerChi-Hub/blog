@@ -65,7 +65,7 @@ Windows/Linux 使用内置签名目录，在线刷新需另行配置；Linux 保
 
 ### ▍它做的事：把免费池收进一个本地接口
 
-![# 打开就是「今日免费池」：目录收录 103 家，本机已核验通过 99 个可调用模型。右侧是本地统一接口地址。](https://hyphentech.top/obsidian-assets/hyphenbox-free-api-radar/image-01-0492aa1d58.png)
+![# 打开就是「今日免费池」：目录收录 103 家，本机已核验通过 99 个可调用模型。右侧是本地统一接口地址。](https://hyphentech.top/obsidian-assets/hyphenbox-free-api-radar/image-01-0492aa1d58.webp)
 
 装上之后你会看到两个数字：17 家已核验、86 家待核验。已核验的那批有官方证据和最后复测日期，额度、申请条件、接口地址都写清楚了，可以直接照着申请。
 
@@ -73,7 +73,7 @@ Windows/Linux 使用内置签名目录，在线刷新需另行配置；Linux 保
 
 ### ▍每家的额度、门槛、地址，全摊开写
 
-![# 已核验页：额度、申请条件、接口地址、复测日期之外，新增可展开的「免费模型清单」——硅基流动 L0 档 16 个模型逐个列出，核对于 2026-08-10。](https://hyphentech.top/obsidian-assets/hyphenbox-free-api-radar/image-02-c2da50512f.png)
+![# 已核验页：额度、申请条件、接口地址、复测日期之外，新增可展开的「免费模型清单」——硅基流动 L0 档 16 个模型逐个列出，核对于 2026-08-10。](https://hyphentech.top/obsidian-assets/hyphenbox-free-api-radar/image-02-c2da50512f.webp)
 
 这一页是我最想让人先看的。不是「某某家有免费额度」这种模糊说法，而是具体到：带 :free 后缀的模型每分钟 20 次、每天 50 次；需不需要信用卡；要不要实名；额度按天重置还是按分钟滚动。这些正是决定你要不要花十分钟去注册的信息。
 
@@ -93,7 +93,7 @@ Windows/Linux 使用内置签名目录，在线刷新需另行配置；Linux 保
 | 连不上 | 6 家 | 超时或域名解析不了 |
 | 能连上但不说 OpenAI 协议 | 1 家 | 要专门写适配器 |
 
-![# 待核验页：每条都带实测结论和「国内直连可用」标记，能连上的排在最前面。](https://hyphentech.top/obsidian-assets/hyphenbox-free-api-radar/image-03-6721936dcb.png)
+![# 待核验页：每条都带实测结论和「国内直连可用」标记，能连上的排在最前面。](https://hyphentech.top/obsidian-assets/hyphenbox-free-api-radar/image-03-6721936dcb.webp)
 
 > [!note]
 > 还有一条对国内用户特别实用的信息：这批实测每天在一台树莓派上重跑，而它就在国内网络里。于是顺带得到「挂不挂代理」——本轮 51 家国内直连可用、30 家需要代理；68 家能用的里只有 3 家要挂代理。
@@ -102,7 +102,7 @@ Windows/Linux 使用内置签名目录，在线刷新需另行配置；Linux 保
 
 ### ▍你的 Key 只存在自己电脑里
 
-![# 密钥保险箱：Key 写进 macOS 钥匙串，不进配置文件；下方可以自己添加目录之外的平台。](https://hyphentech.top/obsidian-assets/hyphenbox-free-api-radar/image-04-ff3bccb412.png)
+![# 密钥保险箱：Key 写进 macOS 钥匙串，不进配置文件；下方可以自己添加目录之外的平台。](https://hyphentech.top/obsidian-assets/hyphenbox-free-api-radar/image-04-ff3bccb412.webp)
 
 这点我想说清楚：黑粉盒子不分发、不交换、也不上传任何人的 Key。你申请的密钥写进 macOS 系统钥匙串，提示词和模型回答也不经过我的服务器——它只是一个跑在你电脑上的转发程序。
 
@@ -115,7 +115,7 @@ Windows/Linux 使用内置签名目录，在线刷新需另行配置；Linux 保
 
 ### ▍只有真跑通过一次的模型，才会出现在列表里
 
-![# 模型与路由：本机 99 个可路由模型，逐条标注延迟、上下文长度和是否支持工具调用。](https://hyphentech.top/obsidian-assets/hyphenbox-free-api-radar/image-05-4273435c57.png)
+![# 模型与路由：本机 99 个可路由模型，逐条标注延迟、上下文长度和是否支持工具调用。](https://hyphentech.top/obsidian-assets/hyphenbox-free-api-radar/image-05-4273435c57.webp)
 
 拉到模型列表不等于能用。所以每个模型都要用你自己的 Key 真发一次请求，通过了才进入本地接口。这一步顺带把两件事记下来：上下文有多大、支不支持工具调用。
 
@@ -125,7 +125,7 @@ Windows/Linux 使用内置签名目录，在线刷新需另行配置；Linux 保
 
 ### ▍一键接进 Cursor、Cline、OpenCode
 
-![# 一键连接：OpenCode 可以直接写入配置并随时撤销，Cursor、Cline 给可粘贴的指引。](https://hyphentech.top/obsidian-assets/hyphenbox-free-api-radar/image-06-3afa82bb57.png)
+![# 一键连接：OpenCode 可以直接写入配置并随时撤销，Cursor、Cline 给可粘贴的指引。](https://hyphentech.top/obsidian-assets/hyphenbox-free-api-radar/image-06-3afa82bb57.webp)
 
 最后一步最简单：把这两行填进客户端就行。所有平台的模型都在同一个地址下，切换模型不用再改 Base URL 和 Key。
 

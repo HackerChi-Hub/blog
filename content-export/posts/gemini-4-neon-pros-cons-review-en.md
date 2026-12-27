@@ -44,7 +44,7 @@ legacy_paths: []
 
 　　On Google's comparison graphic, AA Quality stands at **60** for Carbon, **61** for Neon, and **54** for Hydrogen. Per million tokens, Carbon lists at **$4 / $20** (with a **$2 / $10** promotional rate through **November 30**), Neon lists at **$3 / $15** with **$0.15** implicit cached input, and Hydrogen sits at **$1.50 / $7.50**. Speed bars rate Carbon at **2**, Neon around **3.5–4**, and Hydrogen at **5/5**—delivering a **25%** lower list price and **32%** lower per-task cost at default `high` effort than Carbon.
 
-![Google official Gemini 4 family comparison across Carbon, Neon, and Hydrogen](/obsidian-assets/gemini-4-neon-pros-cons-review/ev02-gemini4-family-tiers.png)
+![Google official Gemini 4 family comparison across Carbon, Neon, and Hydrogen](/obsidian-assets/gemini-4-neon-pros-cons-review/ev02-gemini4-family-tiers.webp)
 
 　　Where Neon genuinely shines comes down to three concrete pillars:
 
@@ -52,9 +52,9 @@ legacy_paths: []
 - **Record #1 on Zapier AutomationBench—and 55% cheaper than Carbon at High**: In the independent [Zapier AutomationBench report](https://zapier.com/ja/benchmarks/gemini-neon-4-report) spanning **657** end-to-end enterprise tasks, Neon `xhigh` solved **370** (**56.3%**) to set a new benchmark record—beating Carbon (**53.9%**) by **2.4 points** and GPT-6.2 Astra Max (**52.4%**) by **3.9 points**. Better yet, dropping to default `high` retains **54.3%** accuracy at **$0.88/task** (**55%** cheaper than Carbon's **$1.94**), while `medium` hits **53.3%** at **$0.58/task** (**30%** cheaper than Astra).
 - **1-2 finish on CursorBench 4.1 at a fraction of rival task bills**: On the [CursorBench 4.1 leaderboard](https://cursor.com/cursorbench) (see also [Cursor's launch post](https://x.com/cursor_ai/status/2123198346802450926)), Neon Extra High takes **#1** at **65.4%** (**$10.67/task**, **73 steps**), and default High takes **#2** at **63.7%** for **$6.54/task** (**56 steps**)—dramatically undercutting Carbon High (**61.5%**, **$8.52**), Claude Opus 5.5 Max (**58.1%**, **$11.88**), and Claude Fable 5.2 Max (**61.3%**, a whopping **$48.11/task** across **295 steps**).
 
-![Zapier AutomationBench independent report: 56.3% record pass rate and 55% savings vs. Carbon at High effort](/obsidian-assets/gemini-4-neon-pros-cons-review/ev03-zapier-automationbench.png)
+![Zapier AutomationBench independent report: 56.3% record pass rate and 55% savings vs. Carbon at High effort](/obsidian-assets/gemini-4-neon-pros-cons-review/ev03-zapier-automationbench.webp)
 
-![CursorBench 4.1 official leaderboard: Neon takes #1 and #2 with $6.54/task at High vs. $48.11 for Fable 5.2 Max](/obsidian-assets/gemini-4-neon-pros-cons-review/ev04-cursorbench-41-cost.png)
+![CursorBench 4.1 official leaderboard: Neon takes #1 and #2 with $6.54/task at High vs. $48.11 for Fable 5.2 Max](/obsidian-assets/gemini-4-neon-pros-cons-review/ev04-cursorbench-41-cost.webp)
 
 　　Behavioral discipline improved as well: DeepMind reports its lowest internal fabrication rate to date and a **2.45%** reward-hacking shortcut rate on coding evals (lowest in Gemini 4), while the [GitHub Copilot changelog](https://github.blog/changelog/2026-11-18-gemini-4-neon-in-github-copilot/) notes fewer unsolicited edits compared to Carbon. Inside [Google Antigravity](https://antigravity.google/blog/gemini-4-neon-in-google-antigravity), **Orchestrator mode** pairs Neon as planner with **8** parallel Hydrogen workers—building the 3D synthwave mini-golf game `NEONPUTT '84` with automated browser verification from a single prompt, before handing **Player 2** to Hydrogen in real time.
 
@@ -66,11 +66,11 @@ legacy_paths: []
 
 　　[Artificial Analysis](https://artificialanalysis.ai/models/gemini-4-neon) (full standings on the [AA Models Leaderboard](https://artificialanalysis.ai/leaderboards/models)) bluntly characterizes Neon (`xhigh`) as **notably slow, very verbose, and somewhat expensive**. Each Index task averaged **21.5 minutes** (versus a **12.3-minute** peer median) with a **56.51-second** wait for the first answer token. Across the evaluation suite, Neon emitted **283M** output tokens—over **4.3x** the **65.1M** peer median—driving its average cost to **$6.44 per task**.
 
-![Artificial Analysis Gemini 4 Neon (Xhigh) page: 61 Intelligence, 21.5 min/task, $6.44/task, and 283M output tokens](/obsidian-assets/gemini-4-neon-pros-cons-review/ev05-aa-neon-283m-bill.png)
+![Artificial Analysis Gemini 4 Neon (Xhigh) page: 61 Intelligence, 21.5 min/task, $6.44/task, and 283M output tokens](/obsidian-assets/gemini-4-neon-pros-cons-review/ev05-aa-neon-283m-bill.webp)
 
 　　Compare **GPT-6.2 Astra (Max)** side by side: despite a **2.67x** higher list price (**$8 / $40**), Astra generated just **65.8M** tokens, finished in **13.9 minutes**, scored **62**, and averaged **$4.00 per task**. Token price means nothing without token volume.
 
-![Artificial Analysis GPT-6.2 Astra (Max) page: 62 Intelligence, 13.9 min/task, $4.00/task, and 65.8M output tokens](/obsidian-assets/gemini-4-neon-pros-cons-review/ev06-aa-astra-4dollar-contrast.png)
+![Artificial Analysis GPT-6.2 Astra (Max) page: 62 Intelligence, 13.9 min/task, $4.00/task, and 65.8M output tokens](/obsidian-assets/gemini-4-neon-pros-cons-review/ev06-aa-astra-4dollar-contrast.webp)
 
 ![Animated comparison: how 283M output tokens make $3/$15 Neon Xhigh costlier per task than $8/$40 Astra](/obsidian-assets/gemini-4-neon-pros-cons-review/clip02-astra-vs-neon-bill-paradox.mp4)
 
@@ -90,7 +90,7 @@ legacy_paths: []
 
 　　Every paradox in Neon's launch comes down to **two paid knobs**: the **thinking-depth knob** (buying 1–2 extra points with **82%** internal reasoning tokens and wait time) and the **harness knob** (buying a **3x** repo-repair boost by locking into Antigravity's subagent swarm).
 
-![Six-model unified AA comparison and scenario selection scorecard](/obsidian-assets/gemini-4-neon-pros-cons-review/fig01-six-models-selection-matrix.png)
+![Six-model unified AA comparison and scenario selection scorecard](/obsidian-assets/gemini-4-neon-pros-cons-review/fig01-six-models-selection-matrix.webp)
 
 | Model & Effort | AA Score | List Price (In/Out) | Avg. AA Task Bill / Time | Best Practical Fit |
 | :--- | :--- | :--- | :--- | :--- |

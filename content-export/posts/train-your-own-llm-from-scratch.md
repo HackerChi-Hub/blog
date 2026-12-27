@@ -28,9 +28,9 @@ legacy_paths: []
 
 　　把大模型脱掉神秘外衣，文字进显卡只有三步：先过约 20 行核心逻辑的 `BPE` 子词切分器变成整数编号——在终端实测 OpenAI `o200k` 分词器就会看到，英文 `strawberry` 直接被切成 `st`、`raw`、`berry` 三个整数块（压根不是 10 个独立字母，这正是大模型老数错有几个 `r` 的病根）；接着查词向量表变成高维坐标，最后送进 2017 年 Transformer 自注意力层用 `Query / Key / Value` 点积算出下一个词的概率分布。
 
-![tiktoken_bpe](/obsidian-assets/train-your-own-llm-from-scratch/image-tiktoken-bpe-bc708aea43.png)
+![tiktoken_bpe](/obsidian-assets/train-your-own-llm-from-scratch/image-tiktoken-bpe-bc708aea43.webp)
 
-![attn_vis](/obsidian-assets/train-your-own-llm-from-scratch/image-attn-vis-6fcf06f37f.png)
+![attn_vis](/obsidian-assets/train-your-own-llm-from-scratch/image-attn-vis-6fcf06f37f.webp)
 
 　　这套数学到底有多精简？我先在单核 CPU 上跑了第一组实验——Karpathy 仅 **199 行纯 Python**（不装 PyTorch 甚至不用 NumPy）手写的 `microgpt`：`4,192` 个参数喂进 3.2 万个人名，跑 1,000 步只花了 **`97` 秒**，误差 Loss 从随机乱猜的 `3.36` 降到 `2.06`，自己造出了 `karia`、`alerin` 等顺口新名字。
 
@@ -50,7 +50,7 @@ legacy_paths: []
 
 　　把本机实测的 `1.79 TFLOPS` 吞吐代入 DeepMind 著名的 **Chinchilla `1:20` 黄金缩放定律**（训练词元数至少是参数量的 20 倍）一算就清醒了：从零训一颗入门 7B 模型得喂 1400 亿词元，这台笔记本昼夜不停要跑 **104 年**（压榨到 FP16 极限也要 13 年）；想复刻 405B 的 Llama 3（15 万亿词元），得从 **67 万年前的旧石器时代**插电跑到今天。而且一上规模，马上会撞死在单卡看不见的三堵物理高墙上：
 
-![chinchilla_law](/obsidian-assets/train-your-own-llm-from-scratch/image-chinchilla-law-c02df27679.png)
+![chinchilla_law](/obsidian-assets/train-your-own-llm-from-scratch/image-chinchilla-law-c02df27679.webp)
 
 | 亿元级三堵硬墙 | 核心物理/工程瓶颈 | 权威论文一手实测数据 |
 | --- | --- | --- |
@@ -58,7 +58,7 @@ legacy_paths: []
 | ② 显存 8 倍膨胀墙 | 反向传播需存梯度 + FP32 主权重与 Adam 一二阶动量 | 7.5B FP16 模型权重仅 15GB，全参数训练显存直接暴涨 8 倍至 120GB |
 | ③ 万卡连环故障墙 | 每几小时坏卡 + 脏字符诱发梯度爆炸 + 静默算错数 | Llama 3 在 1.6 万张 H100 跑 54 天意外中断 419 次（平均每 3 小时崩一次） |
 
-![llama3_faults](/obsidian-assets/train-your-own-llm-from-scratch/image-llama3-faults-377012663c.png)
+![llama3_faults](/obsidian-assets/train-your-own-llm-from-scratch/image-llama3-faults-377012663c.webp)
 
 　　翻开 Llama 3 论文第 13 页的运维血泪表：1.6 万张 H100 连跑 54 天，光是 GPU 本体就坏了 **148 次**、HBM3 高带宽显存炸了 **72 次**，甚至还抓到 **6 次**算错了浮点数却不报错的“静默数据损坏”；AllenAI 全开源的 `OLMo 2` 更曾因为语料里混进一串重复的 `255` 乱码直接引发梯度心电图爆表。Epoch AI 拆解前沿账单发现，电费其实只占总成本的 **2%～6%**，真正吞掉上亿美元的是 **47%～67% 的万卡硬件折旧**和 **29%～49% 的顶尖排障团队**。
 

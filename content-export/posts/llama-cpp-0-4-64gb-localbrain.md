@@ -25,7 +25,7 @@ llama.cpp v0.4.0 于北京时间 9 月 5 日发布。最值得 64GB Mac 用户�
 
 > 先给结论：**64GB 的硬墙松了，但没有消失。** “模型文件大于内存”从必然失败变成了可能启动；“能启动”与“能长时间高速使用”之间，却多出了一道更复杂的工程题。
 
-![llama.cpp 0.4 把懒加载、流式量化、新架构与 Apple RDMA 放进同一个里程碑](/obsidian-assets/llama-cpp-0-4-64gb-localbrain/image-release-map-6beba31c12.png)
+![llama.cpp 0.4 把懒加载、流式量化、新架构与 Apple RDMA 放进同一个里程碑](/obsidian-assets/llama-cpp-0-4-64gb-localbrain/image-release-map-6beba31c12.webp)
 
 ## 🧠 它不是省内存魔法，而是改了“哪些必须常驻”
 
@@ -62,7 +62,7 @@ Qwen4exp 正好是这种方法的典型受益者。它的 PLE n-gram 哈希表�
 
 历史上，操作系统引入分页与虚拟内存时，也曾把“整个程序必须放进内存”改成“当前工作集必须放进内存”。今天看大模型，同样不能只问仓库里有多少箱货，还要问生产线上同时要打开多少箱。
 
-![LocalBrain 现有实测：84.93GB 模型通过懒加载进入 64GB Mac，但上下文仍有明确上限](/obsidian-assets/llama-cpp-0-4-64gb-localbrain/image-working-set-fe0f0b6b47.png)
+![LocalBrain 现有实测：84.93GB 模型通过懒加载进入 64GB Mac，但上下文仍有明确上限](/obsidian-assets/llama-cpp-0-4-64gb-localbrain/image-working-set-fe0f0b6b47.webp)
 
 可是把上下文开到 131K 时，服务常驻已经到约 47.7GiB，其中权重约 42.7GiB、KV 缓存约 3.2GiB，系统只剩约 10GiB 缓冲。
 
@@ -78,7 +78,7 @@ Qwen4exp 正好是这种方法的典型受益者。它的 PLE n-gram 哈希表�
 
 历史上，机房里的模型并行早就在用 InfiniBand 与 RDMA 压低节点间通信税。现在的特别之处，是这条路线第一次以 Thunderbolt 5 的方式靠近个人桌面。模式变小了，通信物理定律却没有变。
 
-![上游数据显示 RDMA 明显减少两机 TCP 损耗，但两机解码仍没有超过对照的单机成绩](/obsidian-assets/llama-cpp-0-4-64gb-localbrain/image-rdma-benchmark-e2fd0825dd.png)
+![上游数据显示 RDMA 明显减少两机 TCP 损耗，但两机解码仍没有超过对照的单机成绩](/obsidian-assets/llama-cpp-0-4-64gb-localbrain/image-rdma-benchmark-e2fd0825dd.webp)
 
 上游 Qwen3.6 27B Q4 测试中，单机解码为 24.4 token/s，两机 TCP 只有 18，改用 RDMA 后回到 22.5，相对 TCP 提升 25%，但仍比单机慢。
 
@@ -92,7 +92,7 @@ DeepSeek V4 的两机解码从 TCP 的 14.7 回到 RDMA 的 22.37，增幅 52.18
 
 这里必须把三个状态分开。对外公开的最新版仍然是 v1.2.58；我的本地源码已到 1.2.61；在 1.2.61 之后，又有 4 个修复提交进入主线验证。所以我不会在这里虚构一个“v1.2.62”；下一个公开版的最终号码，只能以发行页为准。
 
-![LocalBrain 目前处于验证收口阶段：公开版、本地版与未发布修复严格分层](/obsidian-assets/llama-cpp-0-4-64gb-localbrain/image-localbrain-progress-fbe1f1b44c.png)
+![LocalBrain 目前处于验证收口阶段：公开版、本地版与未发布修复严格分层](/obsidian-assets/llama-cpp-0-4-64gb-localbrain/image-localbrain-progress-fbe1f1b44c.webp)
 
 1.2.61 已加入第四道验证停滞闸，同时清理工具日志、记录真实生成时间，并处理 Windows 分发端点。后续四个修复则直击长任务最难收口的四个点：在交付不完整时强制给一轮无思考收尾；精简收尾请求；续跑长任务时自动折叠旧历史；把被拒绝的 `localbrain_deliver` 也纳入语义循环检测。
 

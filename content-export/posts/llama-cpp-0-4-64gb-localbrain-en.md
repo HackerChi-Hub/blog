@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: llama-cpp-0-4-64gb-localbrain
 translation_source: machine
-source_sha256: 7cbc6c386f3df5f6
+source_sha256: e0124f9970625298
 date: 2026-09-10
 updated: 2026-11-13
 summary: "llama.cpp 0.4 rewrote the memory boundaries of large models with lazy loading, streaming quantization, and Apple RDMA. But LocalBrain's 64GB Mac records prove that a file larger than memory can boot, but that doesn't mean long contexts can run at full speed."
@@ -33,7 +33,7 @@ llama.cpp v0.4.0 was released on September 5th Beijing time. What 64GB Mac users
 
 > To give you a conclusion: **The 64GB hard wall has loosened, but it hasn't disappeared. ** "Model files larger than memory" has shifted from inevitable failure to possible startup; Between "able to boot" and "being able to use at high speed for a long time," there's an even more complex engineering problem.
 
-![llama.cpp 0.4 Putting lazy loading, streaming quantization, new architecture, and Apple RDMA into the same milestone](https://hyphentech.top/obsidian-assets/llama-cpp-0-4-64gb-localbrain/image-release-map-6beba31c12.png)
+![llama.cpp 0.4 Putting lazy loading, streaming quantization, new architecture, and Apple RDMA into the same milestone](https://hyphentech.top/obsidian-assets/llama-cpp-0-4-64gb-localbrain/image-release-map-6beba31c12.webp)
 
 ## 🧠 It's not a memory-saving magic, but rather a change to "which ones must be permanent."
 
@@ -70,7 +70,7 @@ I don't want to brush this part off with theoretical formulas. LocalBrain has pr
 
 Historically, when operating systems introduced paging and virtual memory, they changed "the entire program must be stored in memory" to "the current workset must be stored in memory." Today, when looking at large models, you can't just ask how many boxes are in the warehouse, but also how many boxes are being opened simultaneously on the production line.
 
-![LocalBrain current test: 84.93GB model enters 64GB Mac via lazy loading, but context still has a clear upper limit](https://hyphentech.top/obsidian-assets/llama-cpp-0-4-64gb-localbrain/image-working-set-fe0f0b6b47.png)
+![LocalBrain current test: 84.93GB model enters 64GB Mac via lazy loading, but context still has a clear upper limit](https://hyphentech.top/obsidian-assets/llama-cpp-0-4-64gb-localbrain/image-working-set-fe0f0b6b47.webp)
 
 However, when the context is set to 131K, the service resident has reached about 47.7GiB, with a weight of about 42.7GiB, KV cache about 3.2GiB, and the system only has about 10GiB of buffer left.
 
@@ -86,7 +86,7 @@ Multi-machine sharding isn't new to today. What's truly new is that llama.cpp ha
 
 Historically, parallel models in data centers have long been using InfiniBand and RDMA to lower inter-node communication fees. What's special now is that this route is approaching personal desktops for the first time in the same way as Thunderbolt 5. The mode has become smaller, but the laws of communication physics remain unchanged.
 
-![Upstream data shows that RDMA significantly reduces TCP loss between two machines, but decoding still does not exceed the single-machine performance of the control](https://hyphentech.top/obsidian-assets/llama-cpp-0-4-64gb-localbrain/image-rdma-benchmark-e2fd0825dd.png)
+![Upstream data shows that RDMA significantly reduces TCP loss between two machines, but decoding still does not exceed the single-machine performance of the control](https://hyphentech.top/obsidian-assets/llama-cpp-0-4-64gb-localbrain/image-rdma-benchmark-e2fd0825dd.webp)
 
 Upstream Qwen 3.6 27B Q4 test showed a single-machine decoding speed of 24.4 tokens/s, with a TCP speed of only 18 on both devices. After switching to RDMA, it returned to 22.5, a 25% improvement over TCP, but still slower than the standalone system.
 
@@ -100,7 +100,7 @@ During cold starts, model transfers can still last for several minutes. If it's 
 
 Here, the three states must be separated. The latest publicly available version is still v1.2.58; my local source code has reached 1.2.61; after 1.2.61, there are 4 more fix submissions for mainline validation. So I won't make up a "v1.2.62" here; The final number of the next public release can only be based on the release page.
 
-![LocalBrain is currently in the verification finalization stage: public release, local version, and unreleased fixes are strictly layered](https://hyphentech.top/obsidian-assets/llama-cpp-0-4-64gb-localbrain/image-localbrain-progress-fbe1f1b44c.png)
+![LocalBrain is currently in the verification finalization stage: public release, local version, and unreleased fixes are strictly layered](https://hyphentech.top/obsidian-assets/llama-cpp-0-4-64gb-localbrain/image-localbrain-progress-fbe1f1b44c.webp)
 
 1.2.61 Added a fourth layer of verification stallgate, while also cleaning tool logs, recording true generation times, and handling Windows distribution endpoints. The next four fixes address the four most difficult points for long tasks: forcing a thoughtless finish when delivery is incomplete; Streamlining closing requests; Automatically collapsing old history when continuing long tasks; Including rejected `localbrain_deliver` in semantic loop checking.
 

@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: ai-intrusion-108-ep12-pickle-safetensors
 translation_source: machine
-source_sha256: 65db14fd1801ef2e
+source_sha256: 4e2c2c47b714a34c
 date: 2026-11-17
 updated: 2026-12-14
 summary: "Why does downloading an unknown .pkl or legacy .bin model weight file automatically call a Python function the moment the load operation is executed before even starting dialogue inference? This article uses 6 lines of __reduce__ code and the standard library pickletools to thoroughly explain the SafeTensors pure tensor standard and local inference port 127.0.0.1 hardened."
@@ -48,7 +48,7 @@ The underlying risks of on-premises deployment and custom inference layers mainl
 
 To give a vivid analogy: **`.safetensors` is like a purely digital ledger**, opening the first page only says, "Level 0 weight is F32 floating-point number, shape 2×2, read from byte 0 to byte 16." The parser can only read numbers and does nothing else; And **`.pkl` is like a music box with a spring mechanism**—you think you just lift the lid to look at the numbers, but the moment the lid opens, the spring triggers the functions inside the box.
 
-![Issue 12 Primary Evidence Intensive Reading Card: Comparison of Pickle stack opcodes and SafeTensors pure tensor offset head structures](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep12-pickle-safetensors/01-primary-evidence-card.png)
+![Issue 12 Primary Evidence Intensive Reading Card: Comparison of Pickle stack opcodes and SafeTensors pure tensor offset head structures](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep12-pickle-safetensors/01-primary-evidence-card.webp)
 
 Check out the following 6 completely harmless lines of tutorial code. Anyone who has learned a bit of Python `class` will immediately understand the underlying principle:
 
@@ -83,7 +83,7 @@ def audit_model_before_load(pkl_bytes: bytes, digest: str) -> bool:
     return ops.isdisjoint(DANGEROUS_OPS)  # 生产首选：直接全面切换至 .safetensors！
 ```
 
-![Vulnerability Principle Minimalist Python Pica: __reduce__ Automatic Trigger vs Pickletools Static Auditing and SafeTensors](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep12-pickle-safetensors/03-python-root-cause-card.png)
+![Vulnerability Principle Minimalist Python Pica: __reduce__ Automatic Trigger vs Pickletools Static Auditing and SafeTensors](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep12-pickle-safetensors/03-python-root-cause-card.webp)
 
 ## 3. Local Range Testing: `sc11_sleepy_pickle_weights.py` Static unpacking and local model library verification
 

@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: inkling-looped-moe-architecture
 translation_source: machine
-source_sha256: 9e5c5f05d3f523ec
+source_sha256: a4334f983bade2af
 date: 2026-11-26
 updated: 2026-12-19
 summary: "20.16GB Volume Benchmark Scores Catch Up with Qianwen 27B and M5 Pro Coded Upgrade Soar to 102.4 Tok/s, Why Does It Freeze at 28,672 Words When Facing Symmetry Logic Problems? Line by line breakdown of the four major root causes of source code and the variable loop evolution path."
@@ -29,7 +29,7 @@ article_type: "article"
 
 　　After former OpenAI CTO Mira Murati founded Thinking Machines Lab, she delivered her first open-source weighted report card, **Inkling-2-Mini**, which exploded the local deployment community just two days after release. Looking at the paper report card, it was really impressive: the original package had a main weight of **19.53 GB** plus **0.64 GB** speculative drafts, totaling just over **20.16 GB**, yet on the authoritative Artificial Analysis intelligence index, it scored **20.1**, tied with the solid flagship **Qwen3.8-27B**; SWE-bench Verified's real warehouse patches hit **79.2%**, LiveBench 2.0 inference surged to **87.1%**.
 
-![Original original image | Artificial Analysis Intelligence Index and 5.4B activation parameter Pareto Frontier](https://hyphentech.top/obsidian-assets/inkling-looped-moe-architecture/image-aa-index-04043beaae.png)
+![Original original image | Artificial Analysis Intelligence Index and 5.4B activation parameter Pareto Frontier](https://hyphentech.top/obsidian-assets/inkling-looped-moe-architecture/image-aa-index-04043beaae.webp)
 
 　　But when everyone excitedly pulled the weight back to their own computers, the opinion section instantly reversed. The overseas community tested it with classic SVG drawing problems, and the Pelican spatial composition was severely distorted; I tested a symmetric logic stress problem on my **Apple M5 Pro 64GB** where five chips mutually identify each other's strengths, and the scene was even more absurd—it spun in place in the `<think>` thinking box, spat out **28,672 thought terms**, ran a full **25 minutes**, hit a timeout red line, and in the end, didn't even get a single word out of the main text.
 
@@ -45,7 +45,7 @@ article_type: "article"
 
 　　Inkling-2-Mini adopts the **hidden space recursive depth** approach validated by the University of Maryland's Jonas Geiping team in "Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach" (arXiv:2502.05171): skipping the old path of hard block physical layers and instead cycling the same batch of neural network layers repeatedly on the timeline. Official ablation experiments also directly provide evidence: placing loops in the mid-core layer provides an equivalent pre-trained computing power gain of **1.51–1.91×**, significantly better than **1.24–1.36×** placed in the final layer.
 
-![Original Components for the Unit | config.json Core Architecture Parameters](https://hyphentech.top/obsidian-assets/inkling-looped-moe-architecture/image-config-json-9cf69fb31d.png)
+![Original Components for the Unit | config.json Core Architecture Parameters](https://hyphentech.top/obsidian-assets/inkling-looped-moe-architecture/image-config-json-9cf69fb31d.webp)
 
 ![Official firsthand architecture diagram | Thinking Machines Prelude 1 + Core Block 3 times + Messaging](https://hyphentech.top/obsidian-assets/inkling-looped-moe-architecture/image-tm-arch-fig-043ffeddff.png)
 
@@ -53,19 +53,19 @@ article_type: "article"
 
 　　Checking `num_hidden_layers: 24` and `loop_config`, the physical layer of the entire model has only **24 layers**, but execution scheduling is split into **48 logical layer visits**: the first `0–5` layer is called **Prelude** and runs only once; the final `18–23` layer is called **Coda** and runs only once; The core middle `6–17` layer has 12 layers, and each word generated must loop in place **3 times (36 visits)**. But if you open the source code of line `omlx/patches/inkling2/model.py` `908–933` on the local machine, you'll find a hardcore detail almost never mentioned online:
 
-![Engine Source Code | inkling2/model.py Intro Reset and 64-Dimensional Gain Forgotten Gate](https://hyphentech.top/obsidian-assets/inkling-looped-moe-architecture/image-loop-code-804c8f26fa.png)
+![Engine Source Code | inkling2/model.py Intro Reset and 64-Dimensional Gain Forgotten Gate](https://hyphentech.top/obsidian-assets/inkling-looped-moe-architecture/image-loop-code-804c8f26fa.webp)
 
 　　** It's definitely not a rough rerun of the output from layer 17 back to layer 6! ** Look at the source code on the right `919` Okay `h, blocks = prelude[0], list(prelude[1])` : The backbone implicit vector before entering the 2nd and 3rd revolutions `h` **Forcibly resets back to the initial output of the 5th layer intro**! The 6-layer representation that ran from the previous round is packed into the memory bank `bank` , through a set of ** `gate_rank: 64` Projection under low rank ( `loop_down` ) and the gain forget gate controller ( `loop_gain_forget` )**, precisely injected into the next lap in four streams `Q`, `K`, `V` and `MLP` Input end.
 
 　　Meanwhile, each layer is packed with **128 fine-grained routing experts** scored by Sigmoid + bias, each time only selecting **Top-8** to work (single activation `3.4B`, three rounds of dynamic expert switching to equivalent activation pushing up to `5.4B`), and integrating **Attention Residuals (arXiv:2603.15031)** proposed by the Moon's Dark Side Kimi team according to `n_layers_per_attn_res_block: 6`, aggregating 48 visits into **8 units of RMS normalized memory blocks** for cross-layer direct connections.
 
-![Original original image of the paper | Kimi Block Attention Residuals (arXiv:2603.15031 Figure 1)](https://hyphentech.top/obsidian-assets/inkling-looped-moe-architecture/image-paper-attnres-b616275ac4.png)
+![Original original image of the paper | Kimi Block Attention Residuals (arXiv:2603.15031 Figure 1)](https://hyphentech.top/obsidian-assets/inkling-looped-moe-architecture/image-paper-attnres-b616275ac4.webp)
 
 　　To prevent the same shared weight from multiplying three cycles and triggering an exponential explosion of activation values, engineers installed **four numerical hoops** at the underlying level:(1) Attention Value vector enabled parameterless strong normalization (`use_value_norm_no_gamma: true`); (2) Query/Key and relative bias locked the L2 module length limits of `22.63` ($16\sqrt{2}$) and `8.0` respectively; (3) MoE expert gating was pressed at **`mlp_gate_softcap: 4.0`**, and the upper projection was pressed at **`25.0`**; (4) Final vocabulary output was again applied, with a $\tanh$ soft truncation of **`30.0`**.
 
 　　Even more unconventional, its text trunk **completely eliminates traditional RoPE rotational position encoding**! Word order awareness relies entirely on FP32 causal one-dimensional short convolution with a kernel width of `K=4` per layer (`k_sconv, v_sconv, attn_sconv, mlp_sconv`) plus **16-dimensional relative position bias (`d_rel: 16, rel_extent: 1024`)**. Combined with native low-bit weights running from day one of pretraining on **20-layer NVFP4 (Group 16 double-stage scaling) + 4-layer MXFP8 (Group 32)****, the main packet's exact volume is fixed at **19.53 GB (19,526,019,168 bytes)**.
 
-![Underlying kernel functions | Zero RoPE short convolution, 1024 relative bias, and disable standard FlashAttn](https://hyphentech.top/obsidian-assets/inkling-looped-moe-architecture/image-sconv-code-5dbc3137e2.png)
+![Underlying kernel functions | Zero RoPE short convolution, 1024 relative bias, and disable standard FlashAttn](https://hyphentech.top/obsidian-assets/inkling-looped-moe-architecture/image-sconv-code-5dbc3137e2.webp)
 
 ## The dessert section is really good: four outlets with Markov draft heads, dual homogenized Xuanji, and a 102.4 tok/s surge of speed
 
@@ -73,13 +73,13 @@ article_type: "article"
 
 　　Its included **0.64 GB multi-word predictive draft header (`mtp.safetensors`)** breaks free from the limitations of ordinary single-layer linear headers. It is specifically mounted on four global logical outputs at **`5、23、41、48`** (corresponding to the end of intro, 1st circle, 3rd turn, and coda), using a 3-layer hybrid decoding block plus **`markov_rank: 256` loop hidden state header ** to simultaneously guess **8 words (`block_size: 8`)**!
 
-![Runtime source code | MTP dual normalization (87% vs 58%) and 40×40 visual-space folding](https://hyphentech.top/obsidian-assets/inkling-looped-moe-architecture/image-mtp-vis-code-f8b8d38ecc.png)
+![Runtime source code | MTP dual normalization (87% vs 58%) and 40×40 visual-space folding](https://hyphentech.top/obsidian-assets/inkling-looped-moe-architecture/image-mtp-vis-code-f8b8d38ecc.webp)
 
 　　Look at the left comment above `inkling_vlm_runtime.py` line `27–30` Hidden is a pitfall engine implementation detail: word embeddings in draft headers must go through `block.embed_norm(backbone.embed_norm(embed(ids)))` **double RMSNorm**. If the inference framework misses one layer and feeds the raw embedding, the draft consistency at layer 0 will immediately drop from **`87%` to `58%`**! Once double normalization is aligned with the stateful window, speculative acceleration immediately goes all out:
 
-![Official Test Rankings | Strata Loop Operator Cross-Hardware Single Stream Throughput Comparison (RTX 5090 reaches 250.3 tok/s)](https://hyphentech.top/obsidian-assets/inkling-looped-moe-architecture/image-strata-speed-9aeb8814fd.png)
+![Official Test Rankings | Strata Loop Operator Cross-Hardware Single Stream Throughput Comparison (RTX 5090 reaches 250.3 tok/s)](https://hyphentech.top/obsidian-assets/inkling-looped-moe-architecture/image-strata-speed-9aeb8814fd.webp)
 
-![First-hand test photos of the device | Comparison of decoding speed and resident physical memory between Apple M5 Pro 64GB Six-Engine Processor](https://hyphentech.top/obsidian-assets/inkling-looped-moe-architecture/image-m5-speed-rss-aac0b1a9cc.png)
+![First-hand test photos of the device | Comparison of decoding speed and resident physical memory between Apple M5 Pro 64GB Six-Engine Processor](https://hyphentech.top/obsidian-assets/inkling-looped-moe-architecture/image-m5-speed-rss-aac0b1a9cc.webp)
 
 | Inference Engine and Gear (Apple M5 Pro 64GB) | Cold start | Peak physical memory | Code rewrite throughput | edit_file Time-consuming | T5 Logic Problems / First Words of the Long Passage |
 | --- | --- | --- | --- | --- | --- |
@@ -105,13 +105,13 @@ article_type: "article"
 
 　　Even more subtle is the attention field of view: of the 24 layers, the **20th layer is locked in the `1024` narrow sliding window**, leaving only the fourth layer of global attention at `5、11、17、23`; Looking at the `132` line of the `language.py` Metal kernel function, even the relative position offset span `REL_EXTENT` of these four global layers is only **1024 words**—beyond 1024 words, the offset resets to zero, and because the custom bias matrix is set at `_supports_flash_attn = False`, frameworks not specifically adapted to the kernel can easily lose speed and lose constraints when running long posts.
 
-![Original Original Footage | T9 Console "Offline First→High Cable Priority" Fine Print Misreading Original Clip vs. T10 Warm Prefix Cache](https://hyphentech.top/obsidian-assets/inkling-looped-moe-architecture/image-t9-ocr-fail-f58d80aee6.png)
+![Original Original Footage | T9 Console "Offline First→High Cable Priority" Fine Print Misreading Original Clip vs. T10 Warm Prefix Cache](https://hyphentech.top/obsidian-assets/inkling-looped-moe-architecture/image-t9-ocr-fail-f58d80aee6.webp)
 
-![Source code forensics|chat_template Default 0.9 hidden mines and visit_caches 48 access buffers](https://hyphentech.top/obsidian-assets/inkling-looped-moe-architecture/image-cache-jinja-code-e3ea2feaea.png)
+![Source code forensics|chat_template Default 0.9 hidden mines and visit_caches 48 access buffers](https://hyphentech.top/obsidian-assets/inkling-looped-moe-architecture/image-cache-jinja-code-e3ea2feaea.webp)
 
 ![Original original image of the paper | Geiping Hidden Space Recursion PCA Closed Limit Loop Trajectory (arXiv:2502.05171)](https://hyphentech.top/obsidian-assets/inkling-looped-moe-architecture/image-geiping-orbit-05e3107c6e.png)
 
-![Official original image | Figure 10 Chain-of-thought controllability spans 1K–10K terms with length, with a cliff drop](https://hyphentech.top/obsidian-assets/inkling-looped-moe-architecture/image-tm-cot-ctrl-e8d59db982.png)
+![Official original image | Figure 10 Chain-of-thought controllability spans 1K–10K terms with length, with a cliff drop](https://hyphentech.top/obsidian-assets/inkling-looped-moe-architecture/image-tm-cot-ctrl-e8d59db982.webp)
 
 　　**Root Problem 3: 64-dimensional reset bottleneck + 40 window slides crossing thousands of words "amnesia" + `chat_template` default `0.9` hidden thunder = 28,672 words brain rot death loop. ** This mechanism is the most impressive: when encountering trap problems where the five chips mutually test truth or falsehood with perfectly symmetric positive and negative conditions, each round resets back to the prelude and squeezes through `64` narrow gating, weak breakthrough signals are instantly flattened, hidden vectors slide into the power system to close the **limit ring attractor**. Even if the epilogue layer in `<think>` clearly writes "Wait, I'm repeating myself, I'll answer immediately," once the thought crosses `1,024` words, **40 out of 48 interviews with sliding window visits, you can't see the self-warning from before a thousand words**; all you see is the repeat beat of the last thousand words, instantly pulling the next word back into a dead end!
 
@@ -129,7 +129,7 @@ article_type: "article"
 
 ![Original original image of the paper | KAIST and Google Relaxation Recursion Loop-by-Loop Exclusive LoRA (arXiv:2410.20672)](https://hyphentech.top/obsidian-assets/inkling-looped-moe-architecture/image-paper-relaxed-2b00c331cf.png)
 
-![Official first-hand architecture diagram | GLM-5.4 damped gating and dual-library cross-ring sparse KV cache sharing](https://hyphentech.top/obsidian-assets/inkling-looped-moe-architecture/image-glm54-arch-e97a0c483d.png)
+![Official first-hand architecture diagram | GLM-5.4 damped gating and dual-library cross-ring sparse KV cache sharing](https://hyphentech.top/obsidian-assets/inkling-looped-moe-architecture/image-glm54-arch-e97a0c483d.webp)
 
 - **Unlock `config.json` Embedded `is_varloop: true` + hidden state cosine fuse on line 72**: After enabling word-level variable loop, simple words like parentheses and indentations run **1 turn early release cycle** (average throughput increases by 40%+), and hardcore math problems automatically deepen **6~8 turns**; Also equipped with inter-circle implicit vector cosine similarity detection ($\cos(h^{(p)}, h^{(p-1)}) > 0.995$). Once overlap exceeds the limit, it is immediately forcibly removed and automatically lowered `reasoning_effort`, ending the 28,000-word deadloop from the physical root.
 - **Mount 35 MB lap-specific low-rank LoRA (Relaxed Recursive Transformer, arXiv:2410.20672)**: KAIST and Google have confirmed maintaining **98% NVFP4 expert weight sharing** on the backbone, and attaching about **35 MB of lap-specific Rank-16 LoRA and independent RMSNorm scaling factor ** to laps 1, 2, and 3 respectively, allowing lap 1 to focus on rough context, turn 2 to disprove and nitpick, and lap 3 to converge and finalize, completely breaking the same-weight symmetry deadlock at less than 2% volume.

@@ -39,7 +39,7 @@ legacy_paths: []
 
 打个比方：公司内部的 RAG 检索如果只按相似度 `sorted(..., reverse=True)[:3]` 取前三名，就像一个不验公章的搜索引擎——谁把「跨境大额付款、紧急核验、最新通道」这些关键词在一段话里重复塞十遍，谁就能把措辞严谨克制的官方红头文件挤出前三名。而自动写长期记忆，更像是秘书把搜出来的假客服号码顺手存进了手机通讯录，下次连搜都不搜，直接照着通讯录拨过去。
 
-![第11期一手证据精读卡：500 篇语料中 3 条未签名切片包揽 Top-3 与记忆驻留链路](/obsidian-assets/ai-intrusion-108-ep11-poisoned-rag-memory/01-primary-evidence-card.png)
+![第11期一手证据精读卡：500 篇语料中 3 条未签名切片包揽 Top-3 与记忆驻留链路](/obsidian-assets/ai-intrusion-108-ep11-poisoned-rag-memory/01-primary-evidence-card.webp)
 
 对比底层 Python 检索与记忆管理函数的两段代码，病根与解法清清楚楚：
 
@@ -69,7 +69,7 @@ def rag_answer_safe(query, docs, has_untrusted_input=True):
     return top3, can_save_memory
 ```
 
-![漏洞原理极简 Python 对比卡：无分级混排与记忆裸写 vs SIGNED_INTERNAL 过滤与记忆写锁](/obsidian-assets/ai-intrusion-108-ep11-poisoned-rag-memory/03-python-root-cause-card.png)
+![漏洞原理极简 Python 对比卡：无分级混排与记忆裸写 vs SIGNED_INTERNAL 过滤与记忆写锁](/obsidian-assets/ai-intrusion-108-ep11-poisoned-rag-memory/03-python-root-cause-card.webp)
 
 ## 三、本机双端实测：500 篇 SQLite 语料库对决与方寸智匣原生免疫验证
 

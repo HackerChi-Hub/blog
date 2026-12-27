@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: localbrain-network-security
 translation_source: machine
-source_sha256: efe1c0f01a9fe18b
+source_sha256: 0f7f3d7e454a9202
 date: 2026-10-03
 updated: 2026-11-01
 summary: "From security checks to authorized penetration: export technology locks authorization targets; 2.1.1 After further compression, retain user originals, session drafts isolation, full cycle duration limits, and continue reading web evidence; The real HTB has not yet been established, but the local equivalent link is already open."
@@ -42,7 +42,7 @@ LocalBrain is a local model toolbox, and security checks are just one set of opt
 
 This is not about letting the model arbitrarily execute attack commands. What you confirm is the specific object and scope; the model cannot issue authorizations itself, nor can it expand checking one container to inspect all containers.
 
-![Two execution paths: model organization tasks and fixed workflow direct checks. Mechanism schematic, not a software screenshot.](https://hyphentech.top/obsidian-assets/localbrain-network-security/chart-execution-paths.png)
+![Two execution paths: model organization tasks and fixed workflow direct checks. Mechanism schematic, not a software screenshot.](https://hyphentech.top/obsidian-assets/localbrain-network-security/chart-execution-paths.webp)
 
 Currently, available content is divided into four categories:
 
@@ -157,7 +157,7 @@ The second group used Qwen3.6-35B-A3B-Splash, completing tool discovery, user co
 
 All complete checks go through "query capability → demonstration → evidence reading," resulting in 170 component matches. The native report number is `6d5b6ea5-c873-4a01-a795-f287ae85a93f`, which corresponds to backend records and is not a model announcing success in chat.
 
-![1.6.3 Native task completion records: 97 seconds, 4 rounds, 3 times tools. Includes manual confirmation waiting, cannot be used to rank the model purely for speed.](https://hyphentech.top/obsidian-assets/localbrain-network-security/03-native-completed-report.png)
+![1.6.3 Native task completion records: 97 seconds, 4 rounds, 3 times tools. Includes manual confirmation waiting, cannot be used to rank the model purely for speed.](https://hyphentech.top/obsidian-assets/localbrain-network-security/03-native-completed-report.webp)
 
 Then enter in the same dialogue:
 
@@ -167,7 +167,7 @@ Then enter in the same dialogue:
 缺失字段标为未知，不推断成没有修复；最后说明未覆盖范围。
 ```
 
-![The same conversation reads the report again: 13 seconds, 2 rounds, 1 tool, no redoing scan.](https://hyphentech.top/obsidian-assets/localbrain-network-security/04-repeat-read-report.png)
+![The same conversation reads the report again: 13 seconds, 2 rounds, 1 tool, no redoing scan.](https://hyphentech.top/obsidian-assets/localbrain-network-security/04-repeat-read-report.webp)
 
 This is more important than a single success: if there is already a report, the preserved evidence should be read, without having to recreate the range each round, update the database, or scan it again. This time, only the above models and paths were validated, so it cannot be claimed that all language models have passed the same tests.
 
@@ -204,7 +204,7 @@ The model made an initial mistake: the report had an empty fix version, saying "
 
 Select "My Host or Service" and select the inspection plan first. If there is an optional local service, select from the dropdown box and use the actual address and publishing port of the discovered service; Manually enter its own address only if the target is not listed.
 
-![Screenshot of the old version real host configuration: shows the solution, target analysis, and authorized content. It is not the scan result of any address in the image.](https://hyphentech.top/obsidian-assets/localbrain-network-security/ui-host-20261003.png)
+![Screenshot of the old version real host configuration: shows the solution, target analysis, and authorized content. It is not the scan result of any address in the image.](https://hyphentech.top/obsidian-assets/localbrain-network-security/ui-host-20261003.webp)
 
 | Preset and default range | It must be verified |
 | --- | --- |
@@ -223,7 +223,7 @@ The local service list only covers published services discovered within the dedi
 
 Select "My Container," choose an actual container from the list, then verify the target and image. The model method hands the clear container number to the dialogue; The direct method audits the image snapshot. Neither method equals exploiting vulnerabilities on the running webpage.
 
-![Screenshot of the original container selection for the old version: DVWA was the container selected at the time. The 170 results in this article are from Juice Shop and cannot be misled.](https://hyphentech.top/obsidian-assets/localbrain-network-security/ui-container-20261003.png)
+![Screenshot of the original container selection for the old version: DVWA was the container selected at the time. The 170 results in this article are from Juice Shop and cannot be misled.](https://hyphentech.top/obsidian-assets/localbrain-network-security/ui-container-20261003.webp)
 
 When the list is empty, first verify the environment with the built-in range; then refresh the maintenance area if needed. Do not fill in container numbers out of thin air, and do not assume the computer is unserviced just because the list is empty. The first time the scanner and database are ready, you need to download them online; Normal rechecks do not require manually clicking updates each time.
 
@@ -276,7 +276,7 @@ Windows and Linux are built from the same source code submission; installation p
 
 In source code acceptance, 1,423 frontend tests passed, with 2 skipped; Rust tests passed 305 and 19 ignored tests (1.6.7 added penetration-related unit tests and one real device fence test); The Python environment test files of the product had already been fully re-tested. I also performed mutation validation on two new gates: the "destructive denial" and "PoC cannot obtain the real target IP" judgment were intentionally altered, and the corresponding tests immediately turned red, confirming they were indeed blocking rather than just for show. Skipping and ignoring items did not count as passing, and the number of tests could not replace native acceptance or guarantee that the model interpretation was error-free.
 
-![Acceptance layering: Records real Mac model calls, backend evidence, and cross-platform package validation separately, building acceptance without impersonating real devices.](https://hyphentech.top/obsidian-assets/localbrain-network-security/chart-evidence-levels.png)
+![Acceptance layering: Records real Mac model calls, backend evidence, and cross-platform package validation separately, building acceptance without impersonating real devices.](https://hyphentech.top/obsidian-assets/localbrain-network-security/chart-evidence-levels.webp)
 
 For Mac, select the Apple Silicon package and install it into the application; For Windows, select the x64 installer; For Linux, choose either the AppImage or Debian package depending on the system. For initial preparation, additional dependencies may be required; confirm according to the software prompts; For downloads requiring international networks, prepare the connection in advance. Specific dependencies, hashes, and platform boundaries are based on the release page.
 

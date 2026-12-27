@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: local-model-blender-mcp-localbrain
 translation_source: machine
-source_sha256: f3c9bac549dbc841
+source_sha256: e959a92c96c5a7c1
 date: 2026-09-15
 updated: 2026-11-13
 summary: "Using local Qwen3.8-27B modeling with blender-mcp, then testing it in LocalBrain for five rounds: the model can be done step by step, but slowly; The delivered black map is just one checkbox short; if it's not visible, it counts as complete, and only after viewing the final render can you use the correct modification."
@@ -82,7 +82,7 @@ The reason for the first round failure is quite typical. This Mac system languag
 
 The second round continued from the checkpoint. The video was full of context and needed to start a new conversation. LocalBrain saved the complete task log and plan, and when continuing the run, it directly connected with the history of 20,896 tokens. After 19 minutes, it delivered: saved the .blend, rendered the image, checked the PNG file header, and confirmed the size was 1280×720.
 
-![Delivery image rendered by myself after model continuation: the entire vending machine is a black silhouette](https://hyphentech.top/obsidian-assets/local-model-blender-mcp-localbrain/image-blender-delivered-black-11161f5cf5.png)
+![Delivery image rendered by myself after model continuation: the entire vending machine is a black silhouette](https://hyphentech.top/obsidian-assets/local-model-blender-mcp-localbrain/image-blender-delivered-black-11161f5cf5.webp)
 
 It can't see this image, so it can only state in the reply that the visual effects weren't pixel-checked. To be honest, **regular users reading 'Completed' and two file paths will most likely think the work is done**.
 
@@ -94,7 +94,7 @@ A common way to outline cartoon models is to attach a black shell that is a size
 
 I opened the delivered file in the Blender backend and checked item by item: all 11 stroke shell normals face inward. I checked three different reading methods and found the conclusion consistent: the model was correct at this step; **The only missing item is the "Back Rejection" checkmark on the casing material**. Without removal, the entire black shell will be rendered, wrapping around the body, making it completely black.
 
-![Diagnostic rendering by the tester in the Blender backend: only opening the back and removing it works normally; After hiding the body, you can see the jar always inside.](https://hyphentech.top/obsidian-assets/local-model-blender-mcp-localbrain/image-blender-diagnosis-3up-b012102afa.png)
+![Diagnostic rendering by the tester in the Blender backend: only opening the back and removing it works normally; After hiding the body, you can see the jar always inside.](https://hyphentech.top/obsidian-assets/local-model-blender-mcp-localbrain/image-blender-diagnosis-3up-b012102afa.webp)
 
 The cans are invisible is another issue. The body is a solid box with no modifiers, with no window holes at all; The glass is placed 5 centimeters inward on the front surface of the body, while the shelves and six cans of drinks are further inside, all sealed inside the box. The "Brechet window" and "rear removal" mentioned in the model's reply are also absent in the scene.
 
@@ -108,7 +108,7 @@ In the fifth round, I clearly wrote Blender 5.2.1 and the Chinese interface on t
 
 It even wrote a script to compare normal directions, and the flip reads "150 faces in the same direction," so the comparison method itself is wrong, so it detours around the normal direction. Fortunately, at 38 minutes, it opens the back for removal. After re-rendering, looking at the image for 13.6 seconds, it shows a blue-green vending machine with dark outline lines, fully in the frame, except the drink can is not visible through the glass window.
 
-![Two check images rendered by the model in the fifth round before and after](https://hyphentech.top/obsidian-assets/local-model-blender-mcp-localbrain/image-blender-round5-before-after-412136d2fa.png)
+![Two check images rendered by the model in the fifth round before and after](https://hyphentech.top/obsidian-assets/local-model-blender-mcp-localbrain/image-blender-round5-before-after-412136d2fa.webp)
 
 In the last few minutes, it checked the window frame area and concluded that the front wall of the device had sealed the window opening, which was the second root cause. The budget was just used up, so there was no time to fix it or deliver the final documents.
 

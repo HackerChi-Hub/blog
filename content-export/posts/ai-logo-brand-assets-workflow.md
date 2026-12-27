@@ -44,7 +44,7 @@ legacy_paths: []
 
 #### B站空间
 
-![B站空间页](https://hyphentech.top/obsidian-assets/ai-logo-brand-assets-workflow/image-03-c934946690.png)
+![B站空间页](https://hyphentech.top/obsidian-assets/ai-logo-brand-assets-workflow/image-03-c934946690.webp)
 
 #### 最终素材文件
 

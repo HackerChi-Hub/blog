@@ -31,7 +31,7 @@ cover_pipeline: "programmatic-wordmark-v1"
 
 　　关键在权重学的是什么。官方说明，它从头训练于各预训练机器人共用的 **100 维全身状态与动作空间**，随后再裁切适配目标机器人的身体。可以把它理解为先采用一套共同的身体描述，再对接具体机器的关节与动作定义。共同描述不等于每台机器拥有相同结构，模型能加载，也不等于已经接好了目标机器的控制接口。
 
-![官方模型定位](/obsidian-assets/2026-12-05-official-d3b8c8d1efcd/source-evidence-1-c1ce6903.png)
+![官方模型定位](/obsidian-assets/2026-12-05-official-d3b8c8d1efcd/source-evidence-1-c1ce6903.webp)
 
 ## 参数小、延迟短，为什么仍不能直接选设备？
 
@@ -39,11 +39,11 @@ cover_pipeline: "programmatic-wordmark-v1"
 
 　　这款 nano-umt5 的认知编码器保持冻结，目标词元缓存在控制循环之外。这里的词元可以理解为指令经过编码后供模型使用的表示：指令先处理成目标信息，不在控制循环里反复运行这部分编码。**仅使用文本认知模块，也不等于整个机器人系统只接收文本。**官方同时说明，其视觉编码器使用 DINOv3。
 
-![官方架构说明](/obsidian-assets/2026-12-05-official-d3b8c8d1efcd/source-evidence-2-53c9f184.png)
+![官方架构说明](/obsidian-assets/2026-12-05-official-d3b8c8d1efcd/source-evidence-2-53c9f184.webp)
 
 　　模型家族表为这款模型列出的动作延迟是 **7.8 ms**。这是官方列出的成绩，所给说明没有交代对应测试硬件与完整测量条件，不能当成你的机器人从接收指令到完成动作的总耗时。官方加载示例指定 CUDA 设备与 BF16 数据类型，也没有据此给出普通笔记本或 Mac 的适配结论。选设备前，先确认目标运行环境和训练配置，比只盯着 nano 这个名字更有用。
 
-![官方动作延迟](/obsidian-assets/2026-12-05-official-d3b8c8d1efcd/source-evidence-3-23519567.png)
+![官方动作延迟](/obsidian-assets/2026-12-05-official-d3b8c8d1efcd/source-evidence-3-23519567.webp)
 
 ## 真正的接入工作，在下载之后
 
@@ -54,11 +54,11 @@ cover_pipeline: "programmatic-wordmark-v1"
 - 随后准备演示数据与训练配置：官方示例包含数据目录、归一化统计文件和初始化权重路径，不能只准备模型文件。
 - 按自己的机器人选择路线：模型页展示的是 RoboTwin 2.0 示例，自有机器人的后训练入口另指向项目文档。
 
-![依赖访问条件](/obsidian-assets/2026-12-05-official-d3b8c8d1efcd/source-evidence-4-7f38e667.png)
+![依赖访问条件](/obsidian-assets/2026-12-05-official-d3b8c8d1efcd/source-evidence-4-7f38e667.webp)
 
 　　具体操作可以从[官方项目入口](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0)和[后训练文档入口](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/agent/post_train.md)继续。验收也应顺着这条路线往下走：文件下载完整、模型成功加载、机体初始化成功、训练数据能够读取，然后才是后训练结果与目标任务的动作表现。**前面的步骤通过，不替代后面的任务验收。**
 
-![官方后训练流程](/obsidian-assets/2026-12-05-official-d3b8c8d1efcd/source-evidence-5-ea63f8a0.png)
+![官方后训练流程](/obsidian-assets/2026-12-05-official-d3b8c8d1efcd/source-evidence-5-ea63f8a0.webp)
 
 ## 能下载，不等于只有一份许可要看
 

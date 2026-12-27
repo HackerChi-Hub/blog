@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: gemini-3-8-flash-cyber
 translation_source: machine
-source_sha256: 65dd38bda426374b
+source_sha256: 4b2e47afd25998cf
 date: 2026-09-03
 updated: 2026-11-13
 summary: "On September 2, Google released 3.8 Flash and 3.8 Flash Cyber all at once. Same core, two faces: one cheap and easy to use, accessible to everyone, the other specialized in fixing vulnerabilities but only for trusted defenders. What's interesting isn't who is stronger, but where this dividing line lies."
@@ -30,7 +30,7 @@ legacy_paths: []
 
 On September 2, Google released two models at once: Gemini 3.8 Flash and Gemini 3.8 Flash Cyber. The former is the mainstream model that is "fast, cheap, and can do anything," and you can use it today; The latter is a cybersecurity version dedicated to finding and patching vulnerabilities, sounding even more aggressive, but it only sends to a small group of "trusted defenders," and the vast majority can't even get into the application portal.
 
-![Google official announcement page: Gemini 3.8 Flash and 3.8 Flash Cyber, September 2, 2026, with a "Gemini Security Officer" listed under the title](https://hyphentech.top/obsidian-assets/gemini-3-8-flash-cyber/image-blog-24f46ccbca.png)
+![Google official announcement page: Gemini 3.8 Flash and 3.8 Flash Cyber, September 2, 2026, with a "Gemini Security Officer" listed under the title](https://hyphentech.top/obsidian-assets/gemini-3-8-flash-cyber/image-blog-24f46ccbca.webp)
 
 This is already the third time Google has released Flash in six weeks—the previous 3.7 Flash was released in just three weeks. With such density, just looking at it as "a bit faster and a bit stronger" isn't that meaningful. What I focus on is another thing: **The same brain, why split it into two faces and hide the sharper one? **Where is this dividing line, and why is it drawn this way? That's much more interesting than benchmarking.
 
@@ -67,7 +67,7 @@ But there's one thing you have to mention separately, because it affects your bi
 
 Besides, there's something you probably can't even touch. The Cyber version's scores aren't farmed in demo environments; the official team directly reports its actual data from **Google's own code**, which is more practical than benchmark scores.
 
-![Official "Real Results" section: Three sets of real-world test data from the Chrome security team, cloud vulnerability research team, and external security company Wiz](https://hyphentech.top/obsidian-assets/gemini-3-8-flash-cyber/image-impact-2de00d627c.png)
+![Official "Real Results" section: Three sets of real-world test data from the Chrome security team, cloud vulnerability research team, and external security company Wiz](https://hyphentech.top/obsidian-assets/gemini-3-8-flash-cyber/image-impact-2de00d627c.webp)
 
 | Who is in use? | Test results | Comparison |
 | --- | --- | --- |

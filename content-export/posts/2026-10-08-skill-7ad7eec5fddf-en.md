@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: 2026-10-08-skill-7ad7eec5fddf
 translation_source: machine
-source_sha256: d66d4779e4e3b77f
+source_sha256: 675e2cb5d6ca3035
 date: 2026-10-08
 updated: 2026-11-18
 summary: "It separates emotions, facts, and actions, but open-source code does not mean the entire process is free or tested."
@@ -34,7 +34,7 @@ When receiving a baffling message, the real challenge is often not "how to respo
 
 According to project documentation, Doghead Military Advisor covers scenarios such as heartbeat, ambiguity, invitations, conflict, investment imbalance, breakups, reconciliation, and marriage and family. The output can be a message that can be sent directly, an action plan, an observation window, a stop condition, or a dialogue drill; When multiple people make choices, it first analyzes separately, then compares reciprocity, real-world conditions, risks, and opportunity costs.
 
-![Project Ability Description](https://hyphentech.top/obsidian-assets/2026-10-08-skill-7ad7eec5fddf/source-evidence-1-184a5225.png)
+![Project Ability Description](https://hyphentech.top/obsidian-assets/2026-10-08-skill-7ad7eec5fddf/source-evidence-1-184a5225.webp)
 
 This approach is more like asking a friend to help organize a long string of WeChat messages: first mark what the other person clearly said and which are just your own guesses, then decide whether to reply, invite someone, wait, or withdraw. The difference is that Skill writes this sequence as a fixed process, avoiding reading someone's mind immediately after seeing an emoji or a cold reply.
 
@@ -55,13 +55,13 @@ The project is designed for the Codex Skill scenario. The author suggested start
 
 When first used, Skill will ask about the basic situation of the user and the target, the relationship history, the target, and current emotions; Items unknown can be left blank. When saving a concise file across tasks, the document requires explicit consent first and the ability to view, pause, undo, or delete. When involving real names, chat content, and intimate relationship details, anonymization should still be done first, providing only necessary information that may affect judgment.
 
-![Chat Data Boundaries](https://hyphentech.top/obsidian-assets/2026-10-08-skill-7ad7eec5fddf/source-evidence-2-fd675436.png)
+![Chat Data Boundaries](https://hyphentech.top/obsidian-assets/2026-10-08-skill-7ad7eec5fddf/source-evidence-2-fd675436.webp)
 
 ChatLab is an optional dependency used to analyze chat export files that users have already obtained and prepared. The dog head strategist itself does not directly read, decrypt, or export chat software databases like WeChat or QQ; Without ChatLab, it can still paste text or upload screenshots. In other words, it can organize the "packages" delivered to the user, but it will not break into the warehouse to pick up the items on behalf of the user.
 
 ## The free part is the code, not the entire process that is already packaged
 
-![MIT License](https://hyphentech.top/obsidian-assets/2026-10-08-skill-7ad7eec5fddf/source-evidence-3-eb281d7b.png)
+![MIT License](https://hyphentech.top/obsidian-assets/2026-10-08-skill-7ad7eec5fddf/source-evidence-3-eb281d7b.webp)
 
 The repository uses the MIT License, allowing use, modification, distribution, and commercial use, but copyright and license notices must be retained upon distribution. The license also specifies that the software is provided as-is without warranty. The repository does not prove that Codex, model calls, ChatLab, or other runtime environments are all free, so "code open source" cannot be written as "zero-cost throughout use." Actual fees and account conditions are subject to the rules of the selected client and service at the time.
 
@@ -69,7 +69,7 @@ The documentation does not list which standalone cloud services must be purchase
 
 ## The author's explanation of what can be done does not mean it has already been independently mastered
 
-![Relationship Judgment Boundaries](https://hyphentech.top/obsidian-assets/2026-10-08-skill-7ad7eec5fddf/source-evidence-4-3c2d9b3b.png)
+![Relationship Judgment Boundaries](https://hyphentech.top/obsidian-assets/2026-10-08-skill-7ad7eec5fddf/source-evidence-4-3c2d9b3b.webp)
 
 Current data verification covers the repository README, SKILL.md, licenses, and code tree, and runtime validation has not yet been performed. Therefore, it can be confirmed that the project has written the installation entry point, analysis flow, optional dependencies, memory consent mechanism, and security boundaries; It cannot be claimed that response quality, cross-client compatibility, privacy implementation, or long-term memory erasure have passed independent testing. The process and instructions presented by the author also cannot be impersonated as users' own runtime results.
 

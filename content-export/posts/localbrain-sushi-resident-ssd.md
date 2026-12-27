@@ -28,11 +28,11 @@ legacy_paths: []
 
 最终安装版用临时的大上下文参数核对了真实拒绝路径：引擎报告需要67.17 GiB、当时可用51.76 GiB，主页显示具体原因且保持0个服务运行中。随后恢复32768上下文、SSD预算0，常驻模型重新加载就绪。这是错误处理验收，临时参数没有保留为日常设置。
 
-![评测实图｜启动内存不足的具体提示](/obsidian-assets/localbrain-sushi-resident-ssd/memory-error.png)
+![评测实图｜启动内存不足的具体提示](/obsidian-assets/localbrain-sushi-resident-ssd/memory-error.webp)
 
 这两项修复都没有改模型权重，没有跳过内存预检查，也没有修改系统代理和GPU内存限制。
 
-![评测实图｜下载完成后的发现页](/obsidian-assets/localbrain-sushi-resident-ssd/download-complete.png)
+![评测实图｜下载完成后的发现页](/obsidian-assets/localbrain-sushi-resident-ssd/download-complete.webp)
 
 ## 两种模式怎样选择
 
@@ -78,7 +78,7 @@ legacy_paths: []
 
 约79 GB的下载量也不能直接当作GPU常驻需求。包中还包含通过磁盘映射使用的词组表；磁盘文件大小、进程常驻集、引擎登记驻留和全机内存是不同统计对象。
 
-![评测实图｜完整常驻已启动](/obsidian-assets/localbrain-sushi-resident-ssd/resident-home.png)
+![评测实图｜完整常驻已启动](/obsidian-assets/localbrain-sushi-resident-ssd/resident-home.webp)
 
 ## 一个必须说清的功能差异：视觉塔
 
@@ -92,7 +92,7 @@ legacy_paths: []
 
 除了隔离计时，安装版已用32 GiB SSD模式完成中文短答和一次真实的本地时间工具调用。工具返回了实际时间与本机时区。随后在原生设置中把预算保存为0，从主页启动完整常驻，实际回读模型已加载、状态就绪、上下文32768，进程没有SSD预算参数。
 
-![评测实图｜SSD模式中文对话与时间工具](/obsidian-assets/localbrain-sushi-resident-ssd/ssd-chat.png)
+![评测实图｜SSD模式中文对话与时间工具](/obsidian-assets/localbrain-sushi-resident-ssd/ssd-chat.webp)
 
 这两组证据各有作用：隔离请求用来比较同题速度，原生操作用来确认软件确实能保存设置、启动模型并接通对话工具。之前带约7300输入词元且开启思考的应用任务，不拿来和这轮短题直接比快慢。
 

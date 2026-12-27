@@ -74,7 +74,7 @@ LocalBrain 原来的对话只认 7 组内置工具（文档、联网、配音、
 
 第二轮从检查点接着跑。视频里上下文满了要新开对话，LocalBrain 会保存完整的任务记录和计划，续跑时带着 20,896 个 token 的历史直接接上。19 分钟后它交付了：保存了 .blend，渲染了图，还检查了 PNG 文件头，确认尺寸是 1280×720。
 
-![模型续跑后自己渲染的交付图：整台售货机是一块黑色剪影](/obsidian-assets/local-model-blender-mcp-localbrain/image-blender-delivered-black-11161f5cf5.png)
+![模型续跑后自己渲染的交付图：整台售货机是一块黑色剪影](/obsidian-assets/local-model-blender-mcp-localbrain/image-blender-delivered-black-11161f5cf5.webp)
 
 它看不到这张图，只能在答复里写视觉效果没有做像素级检查。话说得诚实，可**普通用户读到「已完成」和两个文件路径，大概率会以为活干完了**。
 
@@ -86,7 +86,7 @@ LocalBrain 原来的对话只认 7 组内置工具（文档、联网、配音、
 
 我在 Blender 后台打开交付的文件逐项查：11 个描边外壳的法线全部朝内，我换了三种读法核对，结论一致，模型这一步做对了；**缺的只有外壳材质上「背面剔除」这一个勾选**。没开剔除，整个黑壳都会渲染出来，把机身包住，于是全黑。
 
-![测试方在 Blender 后台的诊断渲染：只打开背面剔除就正常；隐藏机身后能看到罐子一直在里面](/obsidian-assets/local-model-blender-mcp-localbrain/image-blender-diagnosis-3up-b012102afa.png)
+![测试方在 Blender 后台的诊断渲染：只打开背面剔除就正常；隐藏机身后能看到罐子一直在里面](/obsidian-assets/local-model-blender-mcp-localbrain/image-blender-diagnosis-3up-b012102afa.webp)
 
 罐子看不见是另一个问题。机身是一个没有任何修改器的实心盒子，根本没开窗洞；玻璃放在机身前表面往里 5 厘米的位置，货架和 6 罐饮料更靠里，全被封在盒子里面。模型在答复里写的「布尔切窗」和「背面剔除」，场景里一样都不存在。
 
@@ -100,7 +100,7 @@ LocalBrain 原来的对话只认 7 组内置工具（文档、联网、配音、
 
 它还自己写了个比较法线方向的脚本，翻转前后读出来的都是「150 个面同向」，比较方法本身就错了，因此绕了一段翻法线的弯路。好在第 38 分钟它打开了背面剔除，重新渲染后看图 13.6 秒，观察写的是带深色轮廓线的蓝绿色售货机，完整入镜，只是玻璃窗里看不见饮料罐。
 
-![第五轮模型自己渲染的前后两张检查图](/obsidian-assets/local-model-blender-mcp-localbrain/image-blender-round5-before-after-412136d2fa.png)
+![第五轮模型自己渲染的前后两张检查图](/obsidian-assets/local-model-blender-mcp-localbrain/image-blender-round5-before-after-412136d2fa.webp)
 
 最后几分钟，它去检查窗框区域里的面，得出的判断是机身正面墙把窗洞封住了，这正是第二个根因。预算刚好用完，没来得及修，也没交付最终文件。
 

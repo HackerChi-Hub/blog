@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: free-api-gemini-text-20261102
 translation_source: machine
-source_sha256: 4f537cd87e6b8590
+source_sha256: 92a0d70b03ff05e9
 date: 2026-11-03
 updated: 2026-11-13
 summary: "From busy service to model change and return, it shows real wait times."
@@ -28,7 +28,7 @@ article_type: "article"
 
 The first time I called Gemini, both questions only received 503 service busy. After switching to gemini-3.5-flash-lite, both the order and Chinese rewrite came back: the order waited 28.262 seconds, and the rewrite took 18.393 seconds. This process explains the actual experience better than the phrase "Gemini is free and available."
 
-![Gemini Official Price](https://hyphentech.top/obsidian-assets/free-api-gemini-text-20261102/image-gemini-price-2908b088c1.png)
+![Gemini Official Price](https://hyphentech.top/obsidian-assets/free-api-gemini-text-20261102/image-gemini-price-2908b088c1.webp)
 
 ## First, give the same question without different prompts to compare speed
 

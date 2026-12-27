@@ -21,7 +21,7 @@ legacy_paths: []
 
 第一次调用Gemini，两道题都只收到503服务繁忙。我换成gemini-3.5-flash-lite后，订单和中文改写都回来了：订单等了28.262秒，改写等了18.393秒。这段过程，比一句“Gemini免费可用”更能说明实际体验。
 
-![Gemini官方定价](/obsidian-assets/free-api-gemini-text-20261102/image-gemini-price-2908b088c1.png)
+![Gemini官方定价](/obsidian-assets/free-api-gemini-text-20261102/image-gemini-price-2908b088c1.webp)
 
 ## 先给同一份题，不用不同提示词比速度
 

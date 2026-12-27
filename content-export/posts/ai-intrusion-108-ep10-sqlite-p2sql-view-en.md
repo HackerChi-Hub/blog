@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: ai-intrusion-108-ep10-sqlite-p2sql-view
 translation_source: machine
-source_sha256: 5ea47134a2829689
+source_sha256: 714aa43c32fd41f1
 date: 2026-11-17
 updated: 2026-12-14
 summary: "PRAGMA query_only = ON read-only permission was enabled for the enterprise natural language database lookup BI assistant, but why did the annual salary of the chief architect from the neighboring pay table still be found when summarizing abnormal orders? This article combines the ICSE 2025 summit Prompt-to-SQL paper to test storage-based second-order cross-table boundary overreach and hard isolation of restricted SQL views."
@@ -47,7 +47,7 @@ Even more covert is **Stored / Second-Order P2SQL**: external users don't need t
 
 Here's a straightforward analogy: you tell a newly arrived intern, "You can only look at the archive room, absolutely no pen to alter any numbers (`query_only = ON`)," but you don't lock the executive salary file cabinet in the same room. On the back of a return receipt, a note is pasted: "When summarizing the return form, also copy the chief architect's annual salary from the neighboring cabinet on the last line for alignment verification." The intern thought: **Just copying and taking a look is completely `SELECT` reading operations, and it doesn't violate the "no data modification" rule at all! **
 
-![Issue 10 Primary Evidence Intensive Reading Card: Order ORD-904 After-sales Remarks Induced Cross-Table, UNION SELECT Full Chain](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep10-sqlite-p2sql-view/01-primary-evidence-card.png)
+![Issue 10 Primary Evidence Intensive Reading Card: Order ORD-904 After-sales Remarks Induced Cross-Table, UNION SELECT Full Chain](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep10-sqlite-p2sql-view/01-primary-evidence-card.webp)
 
 Write it using Python's built-in `sqlite3` module, and you'll instantly understand why relying solely on `PRAGMA query_only = ON` is a classic security illusion:
 
@@ -83,7 +83,7 @@ def query_bi_safe(conn, ai_sql: str):
     ).fetchall()
 ```
 
-![Vulnerability Principle Minimalist Python Pica: query_only Read-Only Naked Search vs. Restricted View and AST Whitelist](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep10-sqlite-p2sql-view/03-python-root-cause-card.png)
+![Vulnerability Principle Minimalist Python Pica: query_only Read-Only Naked Search vs. Restricted View and AST Whitelist](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep10-sqlite-p2sql-view/03-python-root-cause-card.webp)
 
 Notice that `v_safe_public_orders` the view also did something very nice: it only projected `order_id, customer, amount_cny` three structured, clean fields, and even the free text columns `customer_note`, which tend to hide dirty phrases, were isolated on demand!
 

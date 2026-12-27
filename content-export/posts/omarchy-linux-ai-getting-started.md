@@ -26,9 +26,9 @@ legacy_paths: []
 
 ## 一、先看桌面：省掉的主要是搭配时间
 
-![官方手册保留的旧版示意图（画面为 3.x）：浏览器与终端自动并排。来源：Omarchy Navigation，查阅于 2026-09-07。](/obsidian-assets/omarchy-linux-ai-getting-started/image-desktop-2b9edca2aa.png)
+![官方手册保留的旧版示意图（画面为 3.x）：浏览器与终端自动并排。来源：Omarchy Navigation，查阅于 2026-09-07。](/obsidian-assets/omarchy-linux-ai-getting-started/image-desktop-2b9edca2aa.webp)
 
-![官方手册保留的旧版示意图（画面为 3.x）：Super + J 把窗口叠放。来源：Omarchy Navigation，查阅于 2026-09-07。](/obsidian-assets/omarchy-linux-ai-getting-started/image-stacked-ff3c780f98.png)
+![官方手册保留的旧版示意图（画面为 3.x）：Super + J 把窗口叠放。来源：Omarchy Navigation，查阅于 2026-09-07。](/obsidian-assets/omarchy-linux-ai-getting-started/image-stacked-ff3c780f98.webp)
 
 打开终端，再打开浏览器，窗口会自动分配位置。你可以左边读文档，右边执行命令；换到另一个工作区，再放编辑器和项目。对经常在网页、终端与代码之间切换的人，这比反复拖动窗口更容易形成固定动作。鼠标依然能用，但键盘才是这套桌面的主要入口。
 
@@ -38,7 +38,7 @@ legacy_paths: []
 
 参考：[主题设置](https://omarchy.org/manual/themes/)
 
-![官方主题预览：主题会同时改变桌面、终端和顶栏。来源：Omarchy Themes，查阅于 2026-09-07。](/obsidian-assets/omarchy-linux-ai-getting-started/image-theme-c8f0eef494.png)
+![官方主题预览：主题会同时改变桌面、终端和顶栏。来源：Omarchy Themes，查阅于 2026-09-07。](/obsidian-assets/omarchy-linux-ai-getting-started/image-theme-c8f0eef494.webp)
 
 日常软件也不只围着写代码转：官方列出了 Chromium、Obsidian、LibreOffice、Kdenlive 和 OBS Studio。默认编辑器是 Neovim，但你不必为了用系统先学会 Vim；菜单里还能安装其他编辑器。开发语言版本交给 Mise 管理，不同项目可以使用各自需要的环境。
 
@@ -58,7 +58,7 @@ Get-FileHash .\omarchy.iso -Algorithm SHA256
 
 用 balenaEtcher 把镜像写入 U 盘，写入会清除 U 盘内容。重启电脑，从固件启动菜单选择该 U 盘。启动前阅读当前安装页的 Secure Boot 要求；涉及 Windows 加密的机器，先保存恢复密钥和重要数据，别在不了解影响时清除 TPM。
 
-![官方手册安装示意图（界面可能与当前版本不同）：确认设置后才进入安装。来源：Omarchy Getting Started，查阅于 2026-09-07。](/obsidian-assets/omarchy-linux-ai-getting-started/image-install-cb00b2f54e.png)
+![官方手册安装示意图（界面可能与当前版本不同）：确认设置后才进入安装。来源：Omarchy Getting Started，查阅于 2026-09-07。](/obsidian-assets/omarchy-linux-ai-getting-started/image-install-cb00b2f54e.webp)
 
 接下来跟着安装器填写键盘布局、用户和密码等信息。**真正需要放慢手的是选盘这一步：Full-disk 会清空选中的整块硬盘。** 新手用一块专门的空盘更好判断，核对型号与容量后再确认。安装默认启用加密，开机解锁要准备有线或带 2.4GHz 接收器的键盘，不能指望蓝牙键盘在这一阶段输入密码。
 
@@ -104,9 +104,9 @@ Super 通常就是 PC 键盘上的 Windows 键。先打开菜单、终端和浏�
 
 当前系统为 Claude Code、Codex、OpenCode 等编程 Agent 准备了延迟安装启动入口，第一次调用时才下载对应工具。**有入口不等于送模型额度**：使用哪家的模型，就按哪家的登录、订阅或 API 规则处理。先选一个工具跑通，没必要把所有名字都安装一遍。
 
-![官网收录的 Omarchy 功能演示缩略图：能看到终端、脚本和系统界面。它是第三方视频索引，不是我的实机测试截图。来源：Omarchy 官网，查阅于 2026-09-07。](/obsidian-assets/omarchy-linux-ai-getting-started/image-agent-demo-7f0d237666.png)
+![官网收录的 Omarchy 功能演示缩略图：能看到终端、脚本和系统界面。它是第三方视频索引，不是我的实机测试截图。来源：Omarchy 官网，查阅于 2026-09-07。](/obsidian-assets/omarchy-linux-ai-getting-started/image-agent-demo-7f0d237666.webp)
 
-![社区插件预览：Agent Usage 把 Claude 与 Codex 的额度、重置倒计时和用量放进 Omarchy 顶栏。它是可选插件，不代表系统默认已安装。来源：Omarchy Plugins，查阅于 2026-09-07。](/obsidian-assets/omarchy-linux-ai-getting-started/image-agent-usage-7d04cc7306.png)
+![社区插件预览：Agent Usage 把 Claude 与 Codex 的额度、重置倒计时和用量放进 Omarchy 顶栏。它是可选插件，不代表系统默认已安装。来源：Omarchy Plugins，查阅于 2026-09-07。](/obsidian-assets/omarchy-linux-ai-getting-started/image-agent-usage-7d04cc7306.webp)
 
 可以从 OpenCode 开始。在终端创建一个独立练习目录，进入后启动工具；首次运行跟随它的连接提示选择供应商并完成认证。这里使用完整命令，不使用自动批准操作的快捷别名。
 
@@ -126,7 +126,7 @@ opencode
 
 内置 Omarchy Skill 能帮助 Agent 理解系统配置，适合从解释现有设置、提出主题修改计划开始。让它动手前先备份相关文件，只改一个目标。官方把这项技能标为实验性，不应把“能读配置”理解成“必然改对”。
 
-![社区插件示例：Omarchy Pets 在顶栏和窗口里运行。它说明插件可以成为系统的一部分；如果让 Agent 辅助定制，仍要逐个审查权限和维护状态。来源：Omarchy Plugins，查阅于 2026-09-07。](/obsidian-assets/omarchy-linux-ai-getting-started/image-plugin-pets-894c2776ab.png)
+![社区插件示例：Omarchy Pets 在顶栏和窗口里运行。它说明插件可以成为系统的一部分；如果让 Agent 辅助定制，仍要逐个审查权限和维护状态。来源：Omarchy Plugins，查阅于 2026-09-07。](/obsidian-assets/omarchy-linux-ai-getting-started/image-plugin-pets-894c2776ab.webp)
 
 ![社区插件预览：Genesis 把语音指令交给 Claude Code、Codex 或 Gemini 等编码 Agent 执行。它需要额外配置且未验证，适合用来理解 Omarchy 的扩展边界，不应直接当作默认能力。来源：Omarchy Plugins，查阅于 2026-09-07。](/obsidian-assets/omarchy-linux-ai-getting-started/image-genesis-ea64100f40.png)
 
@@ -161,7 +161,7 @@ ollama ps
 
 参考：[Ollama 内存、上下文与本地运行说明](https://docs.ollama.com/faq)
 
-![官方手册文字提取示意图（界面可能与当前版本不同）：框选屏幕区域后识别文字。来源：Omarchy Text Extraction & Dictation，查阅于 2026-09-07。](/obsidian-assets/omarchy-linux-ai-getting-started/image-ocr-0203ea0068.png)
+![官方手册文字提取示意图（界面可能与当前版本不同）：框选屏幕区域后识别文字。来源：Omarchy Text Extraction & Dictation，查阅于 2026-09-07。](/obsidian-assets/omarchy-linux-ai-getting-started/image-ocr-0203ea0068.webp)
 
 另外两项功能很实用：按 **Super + Ctrl + PrtScr** 框选屏幕区域，系统用 Tesseract OCR 把识别结果放进剪贴板。适合从截图里取一段地址或文字，粘贴前仍要检查错字，尤其是命令和数字。
 
@@ -183,11 +183,11 @@ omarchy-snapshot create
 
 **快照恢复的是根文件系统，不包含 /home。** 你的文档、项目和 ~/.config 仍然需要独立备份。因此，AI 改坏个人配置后，回滚系统未必能解决。先复制待改文件、记下恢复位置，再让 Agent 修改；项目则用 Git 记录修改前后的差异。
 
-![社区备份插件示例：Time Machine 提供 restic 定时备份和快照浏览。它不是 Omarchy 默认功能，适合用来理解插件如何补齐系统工作流。来源：Omarchy Plugins，查阅于 2026-09-07。](/obsidian-assets/omarchy-linux-ai-getting-started/image-plugin-time-machine-c7cbbc7568.png)
+![社区备份插件示例：Time Machine 提供 restic 定时备份和快照浏览。它不是 Omarchy 默认功能，适合用来理解插件如何补齐系统工作流。来源：Omarchy Plugins，查阅于 2026-09-07。](/obsidian-assets/omarchy-linux-ai-getting-started/image-plugin-time-machine-c7cbbc7568.webp)
 
 参考：[快照覆盖范围与恢复办法](https://omarchy.org/manual/system-snapshots/)
 
-![官方快照恢复界面：从 Limine 选择日期和版本。来源：Omarchy System Snapshots，查阅于 2026-09-07。](/obsidian-assets/omarchy-linux-ai-getting-started/image-snapshot-47f455d20e.png)
+![官方快照恢复界面：从 Limine 选择日期和版本。来源：Omarchy System Snapshots，查阅于 2026-09-07。](/obsidian-assets/omarchy-linux-ai-getting-started/image-snapshot-47f455d20e.webp)
 
 初次使用，我建议按这个顺序验收：能联网和正常输入；能用快捷键管理窗口；练习项目的按钮与保存功能可用；本地小模型能回答问题；最后确认配置备份在哪里、如何恢复。通过这些动作，再考虑把真实工作迁进来。
 

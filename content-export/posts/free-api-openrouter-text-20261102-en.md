@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: free-api-openrouter-text-20261102
 translation_source: machine
-source_sha256: bb2bea5a24dcaa2c
+source_sha256: c8746bad19a0a769
 date: 2026-11-03
 updated: 2026-11-13
 summary: "Records of twelve requests for success, rate limiting, invalidation, and truncation."
@@ -28,7 +28,7 @@ article_type: "article"
 
 OpenRouter first round of two free models both returned 429. I kept trying other free local configurations before finally getting the full order answer. Among the 12 requests, there were correct results, as well as names translated, output was truncated, and the old model 404. You can't stop at the first two errors, nor just pick the later successes.
 
-![OpenRouter Official Website](https://hyphentech.top/obsidian-assets/free-api-openrouter-text-20261102/image-openrouter-home-ae37757593.png)
+![OpenRouter Official Website](https://hyphentech.top/obsidian-assets/free-api-openrouter-text-20261102/image-openrouter-home-ae37757593.webp)
 
 OpenRouter puts multiple model vendors in the same interface, like a mall with many stalls. Getting a mall pass doesn't mean every stall is stocked, equally free, or just as crowded. When connecting, check the exact model and the actual routing for this time.
 
@@ -53,7 +53,7 @@ This time, I used the correct total price of 3400 yuan for equipment orders, req
 
 > This machine forwards via HyphenBox; One request per line, not multi-turn averaging. Time consumption includes network and upstream waiting.
 
-![Order Request Actual Data](https://hyphentech.top/obsidian-assets/free-api-openrouter-text-20261102/image-openrouter-chart-46d9321d38.png)
+![Order Request Actual Data](https://hyphentech.top/obsidian-assets/free-api-openrouter-text-20261102/image-openrouter-chart-46d9321d38.webp)
 
 dots-studio/dots-3-note-preview: free gives a complete correct result after 3.517 seconds; nvidia/nemotron-3-ultra-550b-a55b: free gives a full correct result after 7.821 seconds. Below is one of the original answers.
 
@@ -88,7 +88,7 @@ This time, I didn't retest after raising the budget, so I kept "This configurati
 
 Apply for your own key from the OpenRouter key page [⟧](https://openrouter.ai/settings/keys), base address [https://openrouter.ai/api/v1](<https://openrouter.ai/api/v1>). Find the current free model in the model directory [and](https://openrouter.ai/models), verify the input and output prices, then copy the full name. Keep the 'free' at the end of the name; do not mistake the paid model with the same name as the free version.
 
-![OpenRouter Official Limit](https://hyphentech.top/obsidian-assets/free-api-openrouter-text-20261102/image-openrouter-limits-df244d9ee5.png)
+![OpenRouter Official Limit](https://hyphentech.top/obsidian-assets/free-api-openrouter-text-20261102/image-openrouter-limits-df244d9ee5.webp)
 
 The daily request quota depends on the current account. This round does not read your account equity and does not provide the same number for everyone. 429 waits for rate limit restoration; 404 first checks whether the model is still in the current directory; Negative balances may also prevent free calls. View benefits after recharge and accounts without recharge separately.
 

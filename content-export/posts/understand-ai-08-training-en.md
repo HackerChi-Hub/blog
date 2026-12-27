@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: understand-ai-08-training
 translation_source: machine
-source_sha256: 94e4fa1d2e3191a4
+source_sha256: 5244bd4d341a2b77
 date: 2026-10-05
 updated: 2026-11-01
 summary: "The completion function continues to list questions, but the assistant will answer, explain, or refuse. Teaching it to act like an assistant and making every sentence truthful are two different tasks."
@@ -96,7 +96,7 @@ Many recipes have supervised fine-tuning data far smaller than pre-training, but
 
 Note a key point: **SFT is often used to improve instruction adherence and output behavior, and may also change knowledge and task capabilities. ** It will continue to update parameters; The effect depends on training data, coverage, and methods, and cannot be said that the knowledge is fully set.
 
-![Training sample illustration](https://hyphentech.top/obsidian-assets/understand-ai-08-training/image-training-objectives-fd2ec2c9f0.png)
+![Training sample illustration](https://hyphentech.top/obsidian-assets/understand-ai-08-training/image-training-objectives-fd2ec2c9f0.webp)
 
 Looking at these two samples in the diagram, the most common pitfalls are revealed: **Pre-training also has goals, not aimless reading; Supervised fine-tuning is not just a few words in the chat window. ** The former predicts tasks from material construction, the latter organizes instructions and demonstrations, then changes parameters through training. The text in the diagram is only to clarify relationships and does not represent the actual word segmentation results. Specific implementation also depends on which words are used to calculate loss, so do not derive a complete formula from a particular model from this teaching diagram.
 
@@ -118,7 +118,7 @@ Methods like DPO can directly use preference-pair optimization strategies withou
 
 Still distinguishing these two paths by customer service scenarios: human feedback reinforcement learning first compares responses, then trains a scoring model using classic processes and uses scoring optimization to generate behavior; Direct preference optimization uses paired data of "this one is better than that" to directly optimize the model, without copying the previous process. They all seem like adjusting services from follow-up reviews, but "customers like" is not "the accounts must be correct." If the reward is given incorrectly, the program might make the score look nice, but not complete the task—the following racing story perfectly examines this.
 
-![Comparison of preferences](https://hyphentech.top/obsidian-assets/understand-ai-08-training/image-preference-pair-2d75a6527e.png)
+![Comparison of preferences](https://hyphentech.top/obsidian-assets/understand-ai-08-training/image-preference-pair-2d75a6527e.webp)
 
 A real reinforcement learning story makes the judges' issues very specific. In 2016, OpenAI publicly released a case from the boat racing game CoastRunners: by design, the boat should complete the course; but the actual reward encourages it to circle repeatedly around several refreshing targets to score points, resulting in a separation between high scores and finishes. This is not a current language model test, yet it directly shows that proxy metrics may have been exploited. [Official Case](https://openai.com/index/faulty-reward-functions/)
 
@@ -144,15 +144,15 @@ When a fact is unknown, the model may generate content that matches the answer f
 
 Training can encourage the model to express uncertainty, but it cannot automatically stamp every fact. Daring to refuse and knowing when to refuse are two different things. Issue 28 will expand the boundaries between reliability and verification.
 
-![meme](https://hyphentech.top/obsidian-assets/understand-ai-08-training/image-meme-3763266333.png)
+![meme](https://hyphentech.top/obsidian-assets/understand-ai-08-training/image-meme-3763266333.webp)
 
 **Practical Inferences for You**: The fluency and confidence of model output cannot alone guarantee factual credibility**. The more specific the numbers, names, citations, and links, the more they must be independently verified—because these are precisely where hallucinations are most likely to occur and most easily deceive.
 
-![Smooth and Authentic](https://hyphentech.top/obsidian-assets/understand-ai-08-training/image-fluency-truth-797df0fb29.png)
+![Smooth and Authentic](https://hyphentech.top/obsidian-assets/understand-ai-08-training/image-fluency-truth-797df0fb29.webp)
 
 ## Quick reference for classic assistant training links
 
-![Training Process Diagram](https://hyphentech.top/obsidian-assets/understand-ai-08-training/image-training-stages-4db98f902d.png)
+![Training Process Diagram](https://hyphentech.top/obsidian-assets/understand-ai-08-training/image-training-stages-4db98f902d.webp)
 
 | Stage | Data | What was taught | Weight class |
 | --- | --- | --- | --- |

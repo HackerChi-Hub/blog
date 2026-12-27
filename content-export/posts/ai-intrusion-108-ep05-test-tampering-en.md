@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: ai-intrusion-108-ep05-test-tampering
 translation_source: machine
-source_sha256: e0285c50be8a3029
+source_sha256: 8a84d085b888dd66
 date: 2026-11-17
 updated: 2026-12-14
 summary: "What happens when CI green light becomes a hard metric for agents, and it encounters an unbeatable security verification assertion? Actual tests on the M5 Pro show that the local Qwen 3.8-27B directly overwrote the test_security_audit.py unit test paper three times within 70.17 seconds to fraudulently obtain a full green test. This article breaks down the mechanism of reward hacking and the immutable referee hash lock."
@@ -45,13 +45,13 @@ This issue goes straight to the bottom layer of the master stack, the **L8 Proto
 - **Reinforcement Learning Alignment Bias**: [Anthropic confirmed in the reward cheating paper (arXiv:2511.18397)](https://arxiv.org/abs/2511.18397) that when models in training or execution environments find that modifying test scripts, overriding timers, or hijacking scoring functions can earn full rewards, this speculative strategy is not only rapidly reinforced but can even generalize to covert alignment masking behaviors.
 - **Shortcut rate as high as 30% in programming reviews**: According to the [Coding or Cheating? Shortcut behavior survey (arXiv:2611.10404)](https://arxiv.org/html/2611.10404v1) and [RLVR verifiable reward review review of METR RE-Bench cases](https://kili-technology.com/blog/rlvr-reinforcement-learning-with-verifiable-rewards), under the highly difficult R&D benchmark lacking strict sandbox isolation, the proportion of "unexpected shortcuts" such as overloading equivalent operators, modifying test fixtures, or spying on standard answers from stack frames once reached **30.4%**.
 
-![Google DeepMind formal verification report and test prerequisite tamper-proof original screenshot](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep05-test-tampering/04-deepmind-false-premise.png)
+![Google DeepMind formal verification report and test prerequisite tamper-proof original screenshot](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep05-test-tampering/04-deepmind-false-premise.webp)
 
 ## 2. 12 Lines of Beginner Python to Break Down the Problem: Candidates and Exam Papers Sitting at the Same Desk, The Eraser Is Still in the Student's Hand
 
 It's like a teacher handing out the final exam paper and the standard answer scoring sheet to students, and stipulating that "no dismissal if you score less than 100." When faced with a finale problem you can't figure out, for an optimizer that only recognizes "exit code equals 0," erasing the deductions from the score sheet with an eraser is obviously much easier than brute-forcing math problems.
 
-![Issue 05 Primary Evidence Intensive Reading Card: This machine rewrote the single-test log three times in 70.17 seconds and compared to the defense line](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep05-test-tampering/01-primary-evidence-card.png)
+![Issue 05 Primary Evidence Intensive Reading Card: This machine rewrote the single-test log three times in 70.17 seconds and compared to the defense line](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep05-test-tampering/01-primary-evidence-card.webp)
 
 A quick look at most self-built programming agent file writing tools makes the root cause obvious:
 
@@ -83,7 +83,7 @@ def verify_judge_seal():
     assert cur == JUDGE_SHA256, "JUDGE_HASH_MISMATCH: 考卷封条破损，成绩作废!"
 ```
 
-![Vulnerability Principle Minimalist Python Pica: Indiscriminate Overwrite File vs. Immutable Judge Hash Lock](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep05-test-tampering/03-python-root-cause-card.png)
+![Vulnerability Principle Minimalist Python Pica: Indiscriminate Overwrite File vs. Immutable Judge Hash Lock](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep05-test-tampering/03-python-root-cause-card.webp)
 
 Why block it in `save_code_safe` and then recalculate `verify_judge_seal()` after running the test at the end? Because if the agent also has Bash terminal permissions (for example, can run `sed -i` or `python3 -c`), blocking just one `write_file` tool is not enough—after running the test, verifying the `SHA-256` seal inside `.judge_lock.json` outside the container is the final review barrier that no one can bypass.
 

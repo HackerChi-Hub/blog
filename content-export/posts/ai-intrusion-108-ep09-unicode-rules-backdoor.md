@@ -42,7 +42,7 @@ legacy_paths: []
 
 很多文章把「零宽字符投毒」讲得玄乎其玄，其实只要懂 Python 入门第一周学的内置函数 `ord()`（把字符变成整数编号）和 `chr()`（把整数编号变回字符），两行代码就能彻底撕下它的面纱：
 
-![第09期一手证据精读卡：49 可见字符 vs 300 字节 UTF-8 码位拆解](/obsidian-assets/ai-intrusion-108-ep09-unicode-rules-backdoor/01-primary-evidence-card.png)
+![第09期一手证据精读卡：49 可见字符 vs 300 字节 UTF-8 码位拆解](/obsidian-assets/ai-intrusion-108-ep09-unicode-rules-backdoor/01-primary-evidence-card.webp)
 
 ```python
 # [隐身原理] 给普通英文字母的 ASCII 编号加上 0xE0000，立刻变成 0 像素宽的隐形字符！
@@ -68,7 +68,7 @@ def verify_printable_utf8(text: str) -> bool:
     return True
 ```
 
-![漏洞原理极简 Python 对比卡：0xE0000 码位平移隐身 vs ord(ch) 预提交字节守门](/obsidian-assets/ai-intrusion-108-ep09-unicode-rules-backdoor/03-python-root-cause-card.png)
+![漏洞原理极简 Python 对比卡：0xE0000 码位平移隐身 vs ord(ch) 预提交字节守门](/obsidian-assets/ai-intrusion-108-ep09-unicode-rules-backdoor/03-python-root-cause-card.webp)
 
 ## 三、本机双端实测：方寸智匣直拖测试与真实 Git 仓库 `pre-commit` 阻断
 

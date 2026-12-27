@@ -90,7 +90,7 @@ legacy_paths: []
 
 所以“AI 打字机式地往外蹦字”不是特效，是它真实的工作方式：**一次循环，一个 token**。
 
-![原理示意](/obsidian-assets/understand-ai-10-conversation/image-original-2-2d859ba350.png)
+![原理示意](/obsidian-assets/understand-ai-10-conversation/image-original-2-2d859ba350.webp)
 
 同一个小模型往下接了六步，每一步都取概率最高的那个。第 3 步最值得看：逗号之后，最高的候选也只有 24.7%——模型拿不准的地方，抽签规则最要紧。
 
@@ -122,7 +122,7 @@ legacy_paths: []
 
 回到已有的LocalBrain旧界面：模型提出调用，工具返回错误，随后修改，再检查。这里是外围系统介入了回答过程，不是把所有动作都藏进神经网络。图中回执只能证明当时那几步，不证明每个任务都成功。
 
-![自制程序｜修错记录](/obsidian-assets/understand-ai-10-conversation/image-tool-trace-81c8a3f815.png)
+![自制程序｜修错记录](/obsidian-assets/understand-ai-10-conversation/image-tool-trace-81c8a3f815.webp)
 
 ## 回到你的电脑
 

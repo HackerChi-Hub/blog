@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: gpt6-six-tasks-rain-mystery
 translation_source: machine
-source_sha256: 253d430d483038b8
+source_sha256: 3b278dfe60398ed6
 date: 2026-09-06
 updated: 2026-11-13
 summary: "Six questions are made and reviewed with public evaluation, with free rainy night reasoning mini-games, complete clues, and answers."
@@ -58,7 +58,7 @@ The first five questions took about 27 minutes and 27 seconds to complete, plus 
 
 Here, **103 script checks** mainly execute logic in the script runtime environment and trigger events using simulated page elements. It verifies that after pausing in the first question, the time, position, and speed remain unchanged; resetting the same parameters can be reproduced, and changing the angle and speed alters the trajectory; It also verifies collisions and out-of-bounds branches. However, the browser refused to open local files at the time, so the mouse feel, mobile layout, and frame rate of the complete webpage did not pass inspection. For the sixth question, off-screen rendering of a real 3D scene was also done, but it was not a full browser screenshot.
 
-![Off-screen rendering of actual geometry and camera and shader generated for question 6. Visible 3D islands and routes; No web button or text stacking, nor browser gameplay videos.](https://hyphentech.top/obsidian-assets/gpt6-six-tasks-rain-mystery/image-storm-f4c12e10e1.png)
+![Off-screen rendering of actual geometry and camera and shader generated for question 6. Visible 3D islands and routes; No web button or text stacking, nor browser gameplay videos.](https://hyphentech.top/obsidian-assets/gpt6-six-tasks-rain-mystery/image-storm-f4c12e10e1.webp)
 
 The fifth question is the most straightforward: A's overall success rate is 42%, B's is 68%; After unifying the answer to half simple and half difficult, A becomes 60%, B 50%. The data hasn't changed, but the comparison caliber has changed. These small questions let your calculation ability be directly visible.
 
@@ -604,7 +604,7 @@ Image source: [Original author's page](https://artificialanalysis.ai/articles/ar
 
 Image source: [Original author's page](https://arcprize.org/blog/astra); [View original image or chart](https://arcprize.org/media/images/blog/astra-arc-agi-3-leaderboard.png).
 
-![02|Original GIFs of Exploring Unknown Games with Symbolic Notes](https://hyphentech.top/obsidian-assets/gpt6-six-tasks-rain-mystery/image-web-arc-02-51519cbc49.gif)
+![02|Original GIFs of Exploring Unknown Games with Symbolic Notes](https://hyphentech.top/obsidian-assets/gpt6-six-tasks-rain-mystery/image-web-arc-02-51519cbc49.webp)
 
 Image source: [Original author's page](https://arcprize.org/blog/astra); [View original image or chart](https://arcprize.org/media/images/blog/astra-symbolic-model.gif).
 

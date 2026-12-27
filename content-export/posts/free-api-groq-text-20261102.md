@@ -21,7 +21,7 @@ legacy_paths: []
 
 同一份订单，Groq上的gpt-oss-20b在1.977秒后给出正确明细；换成allam-2-7b，小计都列对了，总价却写成4530元。免费接口值不值得接，先看这两个回答，比只看平台介绍更直接。
 
-![Groq官方介绍](/obsidian-assets/free-api-groq-text-20261102/image-groq-home-2d5bba25db.png)
+![Groq官方介绍](/obsidian-assets/free-api-groq-text-20261102/image-groq-home-2d5bba25db.webp)
 
 ## 订单很简单，答案也能手算
 
@@ -114,7 +114,7 @@ print(result.choices[0].message.content)
 
 按官方快速开始安装groq包再运行。示例默认读取环境变量，密钥别写进要分享的脚本或截图。实际实测使用的是已有免费账户；这段SDK代码用于说明直连接法，没有额外发出一次重复请求。
 
-![官方限流页面](/obsidian-assets/free-api-groq-text-20261102/image-groq-limits-f67aa6f5b1.png)
+![官方限流页面](/obsidian-assets/free-api-groq-text-20261102/image-groq-limits-f67aa6f5b1.webp)
 
 免费能用多少，要看当前账户和具体型号。官方限额页还列出Developer基础限额，不能把整张表当成每个免费用户的待遇。遇到429先等返回建议的时间，避免连续刷新把一个任务变成一串失败请求。
 

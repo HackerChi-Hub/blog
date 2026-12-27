@@ -21,7 +21,7 @@ legacy_paths: []
 
 想把生图接进自己的工具，最有用的东西就是一张真正由接口返回的图。我给Agnes Image 2.5 Flash发了一条“机器人给幼苗浇水”的任务，图片收全用了15.688秒。先看原图。
 
-![实测生成原图](/obsidian-assets/free-api-agnes-image-20261102/image-agnes-result-c3704bc78f.png)
+![实测生成原图](/obsidian-assets/free-api-agnes-image-20261102/image-agnes-result-c3704bc78f.webp)
 
 画面里有机器人、手持水壶、幼苗和水流，主要对象与动作都对上了。这次请求选的是agnes-image-2.5-flash，要求1K、16∶9、一次一张；收到的原文件是1312×736的PNG，没有放大成所谓4K样片。
 
@@ -39,7 +39,7 @@ legacy_paths: []
 
 ## 接口怎么接，参数怎样填
 
-![官方模型文档](/obsidian-assets/free-api-agnes-image-20261102/image-agnes-docs-055085b210.png)
+![官方模型文档](/obsidian-assets/free-api-agnes-image-20261102/image-agnes-docs-055085b210.webp)
 
 文生图使用POST /v1/images/generations。接口地址是https://apihub.agnes-ai.com/v1/images/generations。下面是本轮实际使用的请求体。直连时按官网配置自己的密钥；本轮经黑粉盒子转发，没有额外重复执行直连请求。
 

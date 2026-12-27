@@ -52,7 +52,7 @@ Bonsai 系列是 **PrismML 把 27B 级别 hybrid-attention 语言模型三值化
 
 最终得到的两个数字：FP16 基线 53.80 GB → Ternary Bonsai 2 27B 的 **5.93 GB（PTQ1_0）/ 7.25 GB（PQ2_0）**。
 
-![Ternary Bonsai 2 27B 系统规格表：参数 / 架构 / 上下文 / 权重格式 / Reasoning effort / 后端 / 许可证](/obsidian-assets/bonsai2-mac-deploy/bonsai2-system-spec.png)
+![Ternary Bonsai 2 27B 系统规格表：参数 / 架构 / 上下文 / 权重格式 / Reasoning effort / 后端 / 许可证](/obsidian-assets/bonsai2-mac-deploy/bonsai2-system-spec.webp)
 
 许可证是 **Apache License**，可以商用、可以微调、可以私有部署，对本地化工具党是个干净的选择。
 
@@ -60,7 +60,7 @@ Bonsai 系列是 **PrismML 把 27B 级别 hybrid-attention 语言模型三值化
 
 白皮书 Table 3/4 直接给出官方建议：
 
-![Storage footprint：PTQ1_0 5.93 GB（1.76 bpw）、PQ2_0 7.25 GB（2.16 bpw）、True Ternary 5.80 GB、FP16 53.80 GB；mmproj 0.63 / 0.93 GB](/obsidian-assets/bonsai2-mac-deploy/bonsai2-storage-footprint.png)
+![Storage footprint：PTQ1_0 5.93 GB（1.76 bpw）、PQ2_0 7.25 GB（2.16 bpw）、True Ternary 5.80 GB、FP16 53.80 GB；mmproj 0.63 / 0.93 GB](/obsidian-assets/bonsai2-mac-deploy/bonsai2-storage-footprint.webp)
 
 | 格式 | bpw | 体积（语言模型） | 何时用 |
 |------|-----|------|---------|
@@ -79,7 +79,7 @@ Bonsai 系列是 **PrismML 把 27B 级别 hybrid-attention 语言模型三值化
 
 官方在 llama.cpp 的 Metal backend（PQ2_0 包）上跑出的数字：
 
-![Apple Silicon 笔记本 PQ2_0 throughput：M5 Max 46.8 tok/s、M5 Pro 27.7 tok/s、M4 Pro 18.0 tok/s；prompt-processing 765 / 397 / 125 tok/s](/obsidian-assets/bonsai2-mac-deploy/bonsai2-apple-silicon-throughput.png)
+![Apple Silicon 笔记本 PQ2_0 throughput：M5 Max 46.8 tok/s、M5 Pro 27.7 tok/s、M4 Pro 18.0 tok/s；prompt-processing 765 / 397 / 125 tok/s](/obsidian-assets/bonsai2-mac-deploy/bonsai2-apple-silicon-throughput.webp)
 
 | 机型 | TG128 tok/s | PP512 tok/s | 内存门槛 |
 |------|------------|------------|---------|
@@ -94,7 +94,7 @@ Apple M5 Pro 的 27.7 tok/s 折算下来等于 **~201 GB/s 的权重吞吐**—�
 
 只看体积会被骗。Qwen3.8-27B 的 IQ2_XXS 也是 7.3 GB，但是 thinking-mode 平均只有 75.2 / 100。Ternary Bonsai 2 27B 是 **83.9 / 100**，只比 FP16 基线低 1.5 分。**Compression 9.1×，能力只丢 1.8%。**
 
-![Ternary Bonsai 2 27B 20-benchmark 对比：vs Qwen3.8 FP16 保留 98.2%、vs Qwen3.6 FP16 略胜 83.9 vs 83.6、vs IQ2_XXS 全面领先](/obsidian-assets/bonsai2-mac-deploy/bonsai2-thinking-benchmarks.png)
+![Ternary Bonsai 2 27B 20-benchmark 对比：vs Qwen3.8 FP16 保留 98.2%、vs Qwen3.6 FP16 略胜 83.9 vs 83.6、vs IQ2_XXS 全面领先](/obsidian-assets/bonsai2-mac-deploy/bonsai2-thinking-benchmarks.webp)
 
 更值得注意的是 **长上下文与编码**：
 
@@ -111,7 +111,7 @@ Apple M5 Pro 的 27.7 tok/s 折算下来等于 **~201 GB/s 的权重吞吐**—�
 
 进一步看，官方引入了一个叫 **intelligence density（1/GB）** 的指标——把 benchmark 平均分换算成「单位体积能换到的能力」，结果非常夸张：
 
-![Per-category benchmark + intelligence density：Ternary Bonsai 2 27B 0.444 1/GB，IQ2_XXS 0.276，FP16 0.051](/obsidian-assets/bonsai2-mac-deploy/bonsai2-category-density.png)
+![Per-category benchmark + intelligence density：Ternary Bonsai 2 27B 0.444 1/GB，IQ2_XXS 0.276，FP16 0.051](/obsidian-assets/bonsai2-mac-deploy/bonsai2-category-density.webp)
 
 | 模型 | 大小 | 平均分 | 智力密度 (1/GB) |
 |------|------|--------|------------------|
@@ -123,7 +123,7 @@ Apple M5 Pro 的 27.7 tok/s 折算下来等于 **~201 GB/s 的权重吞吐**—�
 
 再看上一代 Bonsai 系列与同尺寸 Qwen3 的尺寸—能力曲线：
 
-![Bonsai 系列与同尺寸 Qwen3 的 size vs average score frontier：Bonsai 1.7B / 4B / 8B 全部在自己尺寸的同 Pareto 上方](/obsidian-assets/bonsai2-mac-deploy/bonsai-frontier-size-vs-score.png)
+![Bonsai 系列与同尺寸 Qwen3 的 size vs average score frontier：Bonsai 1.7B / 4B / 8B 全部在自己尺寸的同 Pareto 上方](/obsidian-assets/bonsai2-mac-deploy/bonsai-frontier-size-vs-score.webp)
 
 这是去年 Bonsai 1.7B / 4B / 8B 的 frontier 图——同一档体积，Bonsai 始终在 Qwen3 的 Pareto 之上。到了 Bonsai 2 27B，同一条曲线继续延伸：体积压到 ~6 GB，能力追到 27B 满血 FP16 的 98.2%。
 

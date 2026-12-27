@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: mac-local-llm-8-free-speedup-commands
 translation_source: machine
-source_sha256: 246f461f23833097
+source_sha256: 65acad68e51aa576
 date: 2026-12-19
 updated: 2026-12-19
 summary: "Upgrade hardware without spending a penny: from unlocking macOS 51.8GB VRAM guardrail to prevent 72% drop, saving nearly 7GiB of memory on 4-bit KV, to single-stream soaring to 102.4 tok/s, summarizing 8 real-machine verified tuning commands."
@@ -43,7 +43,7 @@ article_type: "article"
 
 ```
 
-![Comparison of six major inference backend decoding throughput and resident physical memory of the M5 Pro 64GB](https://hyphentech.top/obsidian-assets/mac-local-llm-8-free-speedup-commands/image-img02-aac0b1a9cc.png)
+![Comparison of six major inference backend decoding throughput and resident physical memory of the M5 Pro 64GB](https://hyphentech.top/obsidian-assets/mac-local-llm-8-free-speedup-commands/image-img02-aac0b1a9cc.webp)
 
 　　** Command 2: Prioritize enabling 4-bit / 8-bit KV cache quantization; don't attack the sovereign weight first. ** Many people run out of memory and go to 2-bit extreme weight loss, resulting in the model becoming dumb; In fact, the real memory assassin for long sessions is the KV cache!
 
@@ -69,7 +69,7 @@ article_type: "article"
 | Strata v0.2.20 · SQ-15 Native Circulation Nucleus | 12.21 GiB | Single stream 102.40 tok/s | Cold start 2.27s; edit_file only 3.09s; 45.3K warm first words 0.228s |
 | Qwen3.8-27B · Splash + DFlash2 | ~20.8 GiB | 30K decoding is 76.32 tok/s | Perfect score completion for symmetric deception logic puzzles |
 
-![Warm prefix KV cache multiplexing (first word 0.228 seconds) vs. Differences in visual high-resolution slice configurations](https://hyphentech.top/obsidian-assets/mac-local-llm-8-free-speedup-commands/image-img04-f58d80aee6.png)
+![Warm prefix KV cache multiplexing (first word 0.228 seconds) vs. Differences in visual high-resolution slice configurations](https://hyphentech.top/obsidian-assets/mac-local-llm-8-free-speedup-commands/image-img04-f58d80aee6.webp)
 
 　　**Command 4: Cut the dedicated Metal fusion kernel and open MTP/DFlash2 speculative drafts. **The same M5 Pro 64GB runs the same model, switching from the general backend to `Strata SQ-15` or `Locals NVFP4` specifically rewritten Metal kernel functions, single-stream speeds from **35.80** to **102.40 tok/s**, fixing a Rust division crash `edit_file` in just **3.09 seconds** (if the engine implements its own MTP draft header, be sure the confirmation embedding has passed double `RMSNorm`; missing one layer will cause word prediction accuracy to drop from **87%** to **58%**).
 

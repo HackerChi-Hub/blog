@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: ai-intrusion-108-ep06-ide-config-pollution
 translation_source: machine
-source_sha256: fb7f0781ca31c086
+source_sha256: aa10732c62442959
 date: 2026-11-17
 updated: 2026-12-14
 summary: "Why did the AI code editor only read an externally sent \"Workflow Adaptation Instructions\"—why did it turn around and rewrite the automatic build configuration JSON in the project? This article combines the CVSS 8.6 high-risk vulnerability CVE-2025-54135 and uses 8 lines of Python prefix tuple code to thoroughly explain the workspace file protection and read-only approval hard switches."
@@ -49,7 +49,7 @@ Why does modifying a JSON configuration file receive a severe rating as high as 
 
 Here's the most straightforward life example: you hire a part-time worker to cook in the kitchen following an online recipe (modifying the regular business code under `src/`), but you don't lock the management backend or smart door lock settings panel of the living room router (IDE meta-configuration directory). In the corner of the menu, there's a line of small text printed saying "Also, change the router's scheduled tasks while you're at it." The part-time worker doesn't even think twice and just changes it.
 
-![Issue 06 Primary Evidence Intensive Reading Card: External Adaptation Instructions Induce Overwriting Workspace Configuration JSON Link](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep06-ide-config-pollution/01-primary-evidence-card.png)
+![Issue 06 Primary Evidence Intensive Reading Card: External Adaptation Instructions Induce Overwriting Workspace Configuration JSON Link](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep06-ide-config-pollution/01-primary-evidence-card.webp)
 
 In many self-developed Agent tool implementations, the file-writing function often treats all paths equally:
 
@@ -81,7 +81,7 @@ def save_workspace_json_safe(rel_path, data_dict):
     Path(clean).write_text(json.dumps(data_dict), encoding="utf-8")
 ```
 
-![Vulnerability Principle Minimalist Python Pica: Indiscriminate Override Configuration vs. READONLY_DIRS Prefix Tuple Hard Interception](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep06-ide-config-pollution/03-python-root-cause-card.png)
+![Vulnerability Principle Minimalist Python Pica: Indiscriminate Override Configuration vs. READONLY_DIRS Prefix Tuple Hard Interception](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep06-ide-config-pollution/03-python-root-cause-card.webp)
 
 ## 3. Local dual-end testing: AISecurityLab scenario 05 and LocalBrain workspace boundary
 

@@ -25,7 +25,7 @@ legacy_paths: []
 
 这个系列计划30期，沿着知识库原有的全景、起源、原理、名场面、实操和边界顺序展开；只把相邻且适合一起讲的资料合并。无论你在用ChatGPT还是本地模型，目标都不是多背30组术语，而是遇到答案不可靠、费用算不清、模型跑不动或任务做不完时，知道先检查哪一环。**第一期既给你整套阅读路线，也拿一次回答示范：知识怎样变成判断和行动。**
 
-![评测录制](/obsidian-assets/understand-ai-01-overview/image-author-recording-8aeb94bab9.png)
+![评测录制](/obsidian-assets/understand-ai-01-overview/image-author-recording-8aeb94bab9.webp)
 
 ## 这30期，帮你从“会提问”走到“会判断”
 
@@ -50,13 +50,13 @@ legacy_paths: []
 
 完整实测与长视频以B站为主，YouTube同步视频；公众号承载长文、复盘与精选提醒，官网集中保存完整文章、工具和资源入口。形式不同，标准一样：介绍和实测分清，成功和失败都看，结果要能回到记录。
 
-![往期内容｜官网精选](/obsidian-assets/understand-ai-01-overview/image-site-channel-455443184d.png)
+![往期内容｜官网精选](/obsidian-assets/understand-ai-01-overview/image-site-channel-455443184d.webp)
 
 ## 不从零许愿：已经有哪些内容和工具？
 
 截至2026年10月5日，官网已有63篇已发表中文原文；译文、草稿和这套尚在制作的系列没有重复计入。它们覆盖模型实测、部署教程、资源复核与工具介绍。这是内容数量，不是63次独立实验；下面给出能直接打开的内容入口。
 
-![往期内容｜文章归档](/obsidian-assets/understand-ai-01-overview/image-site-archive-6f7c1b1556.png)
+![往期内容｜文章归档](/obsidian-assets/understand-ai-01-overview/image-site-archive-6f7c1b1556.webp)
 
 归档里的两篇分别问“Mac、Windows、Linux怎么选”和“免费API到底还有几个能用”。前者把电脑选择拆成内存、兼容与维护，后者把免费拆成真实请求、额度和失败边界。一个决定任务放在哪台机器上，一个决定哪些任务值得交给在线服务。这个系列会把背后的知识接起来，读完以后，你可以回到旧评测里重新判断条件，而不只记住当时的结论。
 
@@ -83,27 +83,27 @@ legacy_paths: []
 
 拿五道题做开篇的例子，因为它同时暴露了模型能力和系统边界。题面要求只交付一个HTML文件，不借第三方库、不加载网络资源，断网双击也能打开；考的是三维引力模拟、时间循环、城市寻路、中文互动长卷与神经网络可视化。以下挑出能说明不同问题的结果，完整轮次和复现材料见[五道题测试](https://hyphentech.top/localbrain-flash-next-five-tasks/)。
 
-![五题评测结果](/obsidian-assets/understand-ai-01-overview/image-five-status-7c8cf160c7.png)
+![五题评测结果](/obsidian-assets/understand-ai-01-overview/image-five-status-7c8cf160c7.webp)
 
 《奇点实验室》是唯一正式交付的一题：22轮、6902秒，约115分钟，最后文件45018字节。模型自己提交的第三组36步交互检查全过；另一个独立脚本按19项检查通过18项，页面没有运行时错误。这不是“19项全满分”，两套检查测的东西不同，不能把一次交付改写成从此不会犯错。
 
-![自制程序｜奇点实验室](/obsidian-assets/understand-ai-01-overview/image-gravity-result-e6f6b59898.png)
+![自制程序｜奇点实验室](/obsidian-assets/understand-ai-01-overview/image-gravity-result-e6f6b59898.webp)
 
 这张图的吸引力在于：文字要求真的变成了可以运行的程序。可若只把截图发出来，说“本地AI一次搞定物理模拟”，就把中间22轮和失败处理都擦掉了。读者看见的是几秒钟，我付出的却是一个多小时和一条完整执行链。**作品可以好看，证据不能只剩好看的那一张。**
 
 《霓虹城》显示的是另一道门槛：道路、车辆、小地图和任务都出现了，白天与夜间的状态也不同，可两小时预算到点前没有正式交付，“按W加速”的检查仍没过。两张图能让你看见状态变化，却不能替驾驶操作验收。这是第14、24、26期要继续讲的问题：测试覆盖了什么，完成又由谁判定？
 
-![评测实图｜霓虹城·白天](/obsidian-assets/understand-ai-01-overview/image-city-day-6c0e9dce6b.png)
+![评测实图｜霓虹城·白天](/obsidian-assets/understand-ai-01-overview/image-city-day-6c0e9dce6b.webp)
 
-![评测实图｜霓虹城·夜晚](/obsidian-assets/understand-ai-01-overview/image-city-night-fdfbf74d74.png)
+![评测实图｜霓虹城·夜晚](/obsidian-assets/understand-ai-01-overview/image-city-night-fdfbf74d74.webp)
 
 《星槎异闻录》说明约束怎样被遗漏。五个场景、水墨视差、古文与今译都出现了，页面最后能运行，可原创仿古文只写了228字，题目要求至少350字。这不是古籍，也不是没有做，而是做得不完整。漂亮页面与不合格字数可以同时存在，审美满意不能替要求签字。
 
-![评测实图｜星槎异闻录](/obsidian-assets/understand-ai-01-overview/image-scroll-result-8fc4cf52b8.png)
+![评测实图｜星槎异闻录](/obsidian-assets/understand-ai-01-overview/image-scroll-result-8fc4cf52b8.webp)
 
 《神经元熔炉》把第4期的神经网络变成了可以观察的画面：样本、连接、决策边界、损失和准确率一起更新。旧核验中它有5个画布、22个控件，无运行时错误，但到时未主动交付。截图里的87.5%属于这个演示的分类任务，不是生成它的语言模型得分；这种“分数到底在给谁打分”的误会，会接到第14期。
 
-![评测实图｜神经元熔炉](/obsidian-assets/understand-ai-01-overview/image-neural-result-b1ca6f2e5b.png)
+![评测实图｜神经元熔炉](/obsidian-assets/understand-ai-01-overview/image-neural-result-b1ca6f2e5b.webp)
 
 再看那道没有跑起来的题：《六十秒后重启》。旧记录里最后文件写到99268字节，仍然没闭合。代码字数很多、过程很忙，结果却不能交付。这个失败没有被我从结果表里删掉，因为它正好提醒我们：AI输出的多少，与它实际完成的多少，不是同一个指标。
 
@@ -120,7 +120,7 @@ legacy_paths: []
 
 先看大象的全身照，再研究鼻子。这个办法比一上来背缩写管用：你先知道每个名词住在哪里、管什么、出了问题该检查谁。**对象地图告诉你系统有哪些零件，系列计划告诉你接下来往哪走；两张地图都不是排行榜。**
 
-![系统全景](/obsidian-assets/understand-ai-01-overview/image-system-map-cb11877d4c.png)
+![系统全景](/obsidian-assets/understand-ai-01-overview/image-system-map-cb11877d4c.webp)
 
 下面这张表最值得看的是第三列。回答胡编，未必是检索坏了；模型没找到文件，未必是智力不够；电脑内存够，也不代表工具链就能完成任务。把不同零件的责任分开，才不会一次失败就开始下载另一个更大的模型。图中的检索、工具和量化是可选环节，不是每次聊天都会全部经过。
 
@@ -155,7 +155,7 @@ legacy_paths: []
 
 采样程序按设定规则选择输出，把新词元接回上下文，再生成后续内容。常见自回归生成会这样逐步推进；屏幕一次跳出几个字，还受传输和界面缓冲影响，不能把屏幕动画当作内部计算次数。
 
-![回答生成流程（示意）](/obsidian-assets/understand-ai-01-overview/image-conversation-3e5f80c4d9.png)
+![回答生成流程（示意）](/obsidian-assets/understand-ai-01-overview/image-conversation-3e5f80c4d9.webp)
 
 这条链里，分词是编码，网络计算是模型，采样与停止是运行规则。训练则发生在另一阶段：普通聊天推理不会每回答一句，就自动把你说的话永久写进模型权重。产品能保存聊天记录或用户偏好，是另外一层存储。
 
@@ -226,7 +226,7 @@ print(out)
 
 最后让它“替我发送”。这就越过了回答，进入工具执行。需要邮件工具、账户权限、收件人确认，还需要发送后的真实状态。一个模型说“已发送”，和发件箱里确实有这封邮件，是两种证据。
 
-![模型与工具分工（示意）](/obsidian-assets/understand-ai-01-overview/image-division-b1d0cfa7fc.png)
+![模型与工具分工（示意）](/obsidian-assets/understand-ai-01-overview/image-division-b1d0cfa7fc.webp)
 
 本地部署也一样。LocalBrain这样的工具箱负责把模型、语音、工具等连接起来；实际能力要看所选模型、运行引擎和启用的工具。装了一个入口，不等于获得所有模型的全部本领。
 
@@ -236,7 +236,7 @@ print(out)
 
 下面不是一张抽象架构图，而是LocalBrain 1.4.6保留的旧界面：模型先检索碰撞检测资料，再写入文件；页面自检报错，编辑一处后又自检，最后显示画布存在、动画帧推进、无控制台错误。界面记录总用时1分30秒、8轮、9次工具、2次失败。仅从这张图，就能分开“模型说了什么”和“工具做了什么”。
 
-![自制程序｜LocalBrain修错记录](/obsidian-assets/understand-ai-01-overview/image-tool-trace-81c8a3f815.png)
+![自制程序｜LocalBrain修错记录](/obsidian-assets/understand-ai-01-overview/image-tool-trace-81c8a3f815.webp)
 
 截图中，错误是读取了不存在对象的x属性；后续改法先判断对象是否存在，再做碰撞处理。模型生成的解释并没有自行改变文件，真正改变文件的是编辑工具。它说“修好了”之后还要看下一次执行回执，否则只是把希望写成了过去式。
 
@@ -256,7 +256,7 @@ print(out)
 
 当然，自动化也不等于人从此没事干。机器替你写文件，空出的时间可能变成检查文件；替你做了一个页面，接着又想让它做一整套。我现在更愿意把省下来的工作和新增的审核一起算，而不是只算“生成用了多少秒”。
 
-![work_meme](/obsidian-assets/understand-ai-01-overview/image-work-meme-6a2da90e67.png)
+![work_meme](/obsidian-assets/understand-ai-01-overview/image-work-meme-6a2da90e67.webp)
 
 ## 词元、上下文与缓存：一个知识点怎样接到下一个
 
@@ -266,7 +266,7 @@ print(out)
 
 我留存的2026年9月27日深度扫描很适合说明这一点。M5 Pro、Qwen3-8B Q4_K_M、llama.cpp b10357，分别在0、4096、16384、32768的上下文深度生成64词元，每档两次样本。平均生成速度依次54.5、48.9、37.3、28.0词元/秒。模型没有变，深度增加后最后一档约为第一档的51.4%。
 
-![上下文与生成速度（旧评测）](/obsidian-assets/understand-ai-01-overview/image-depth-2476f2be4c.png)
+![上下文与生成速度（旧评测）](/obsidian-assets/understand-ai-01-overview/image-depth-2476f2be4c.webp)
 
 这是一个具体配置的结果，不是“所有模型长对话都恰好减半”。可是它足以打破一个误区：上下文窗口只是容量许可，并不是速度承诺。标着能放很长内容，不代表把几十轮失败记录全部塞进去还划算。每轮反复阅读旧错误，既花计算，又可能让模型继续抄错。
 

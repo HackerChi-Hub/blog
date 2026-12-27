@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: polystrata-qwen36-8gb-localbrain-test
 translation_source: machine
-source_sha256: 5b168c4e5d79ce2e
+source_sha256: b645e916cbc89f3a
 date: 2026-10-19
 updated: 2026-11-01
 summary: "The 35B model can run on an 8GB graphics card, but can it be delivered? Question 12 Look at each item item to keep both success and failure."
@@ -43,7 +43,7 @@ PolyStrata further divides the work among graphics cards, processors, and memory
 
 The actual runtime window for this time is 8192 tokens, and the model's visual input is not connected. Official long context, visual capabilities, and other users' speeds on other graphics cards cannot be casually applied to this machine. MTP and other acceleration mechanisms are not separately matched with switches, so this article does not attribute performance changes to any single switch.
 
-![Full machine sampling: Memory peak 7850MiB, system memory peak 26.39GiB. Includes system, other applications, and recovery intervals; cannot be used as a standalone model process nor is it an exclusive performance experiment.](https://hyphentech.top/obsidian-assets/polystrata-qwen36-8gb-localbrain-test/image-hardware-602481e8fe.png)
+![Full machine sampling: Memory peak 7850MiB, system memory peak 26.39GiB. Includes system, other applications, and recovery intervals; cannot be used as a standalone model process nor is it an exclusive performance experiment.](https://hyphentech.top/obsidian-assets/polystrata-qwen36-8gb-localbrain-test/image-hardware-602481e8fe.webp)
 
 ## First, fix the connection, then check if it actually completes the task
 
@@ -53,7 +53,7 @@ Then two boundaries were discovered: the request header for the real interface r
 
 Windows 1.9.8 fixed these connection and configuration issues, changing the main tool directory to first search and load the complete parameter table on demand. The final installation package passed the real interface greeting and countdown tool back-and-forth; Rust regression passed 355 items, ignored 27, and host returned 36. However, these prove connection links and overwritten behaviors, and cannot declare victory for the following 12 tasks. [Installation package and acceptance records](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v1.9.8).
 
-![Authentic enhanced chat interface of the final installation package: assistant replies and completion receipts have both appeared. This image proves the basic chat link is successful, but does not mean all 12 questions were passed.](https://hyphentech.top/obsidian-assets/polystrata-qwen36-8gb-localbrain-test/image-native-chat-85d8feb316.png)
+![Authentic enhanced chat interface of the final installation package: assistant replies and completion receipts have both appeared. This image proves the basic chat link is successful, but does not mean all 12 questions were passed.](https://hyphentech.top/obsidian-assets/polystrata-qwen36-8gb-localbrain-test/image-native-chat-85d8feb316.webp)
 
 The question bank is frozen before running: 4 programming questions, 4 cybersecurity questions, 2 data questions, 1 logic and 1 Chinese question each, covering basic, intermediate, and difficult levels. Each question has an independent session, temperature 0, configuration output limit 4096, up to 8 rounds, 180 seconds, and a maximum of one fix. Inspection is performed by the independent program, with actual page clicks and refreshes; Cybersecurity questions only use local synthetic data and memory practice libraries, without scanning external targets.
 

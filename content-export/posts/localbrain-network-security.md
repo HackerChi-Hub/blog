@@ -34,7 +34,7 @@ LocalBrain 是本地模型工具箱，安全检查只是其中一组可选工具
 
 这不是让模型随意执行攻击命令。你确认的是具体对象和范围，模型不能自己签发授权，也不能把检查一个容器扩大成检查所有容器。
 
-![两条执行路径：模型组织任务与固定流程直接检查。机制示意，不是软件截图。](/obsidian-assets/localbrain-network-security/chart-execution-paths.png)
+![两条执行路径：模型组织任务与固定流程直接检查。机制示意，不是软件截图。](/obsidian-assets/localbrain-network-security/chart-execution-paths.webp)
 
 目前可用的内容分成四类：
 
@@ -149,7 +149,7 @@ Juice Shop 是内置练习目标。这条路径不需要你填写镜像地址、
 
 完整检查都经过“查询能力 → 检查示范 → 读取证据”，结果为 170 条组件匹配。原生报告编号是 `6d5b6ea5-c873-4a01-a795-f287ae85a93f`，能对应到后端记录，不是模型在聊天中自行宣布成功。
 
-![1.6.3 原生任务完成记录：97 秒、4 轮、3 次工具。包含人工确认等待，不能用来给模型做纯速度排名。](/obsidian-assets/localbrain-network-security/03-native-completed-report.png)
+![1.6.3 原生任务完成记录：97 秒、4 轮、3 次工具。包含人工确认等待，不能用来给模型做纯速度排名。](/obsidian-assets/localbrain-network-security/03-native-completed-report.webp)
 
 接着在同一对话输入：
 
@@ -159,7 +159,7 @@ Juice Shop 是内置练习目标。这条路径不需要你填写镜像地址、
 缺失字段标为未知，不推断成没有修复；最后说明未覆盖范围。
 ```
 
-![同一对话再次读取报告：13 秒、2 轮、1 次工具，没有重做扫描。](/obsidian-assets/localbrain-network-security/04-repeat-read-report.png)
+![同一对话再次读取报告：13 秒、2 轮、1 次工具，没有重做扫描。](/obsidian-assets/localbrain-network-security/04-repeat-read-report.webp)
 
 这一点比单次成功更重要：已经有报告，就应读取保存的证据，不必每轮重新创建靶场、更新数据库、扫描一遍。此次只验证了上述模型和路径，不能因此宣称所有语言模型已经通过同样的实测。
 
@@ -196,7 +196,7 @@ Juice Shop 是内置练习目标。这条路径不需要你填写镜像地址、
 
 选择“我的主机或服务”，先选检查方案。有可选本地服务时，从下拉框选，程序使用已发现服务的实际地址和发布端口；没有列出的目标才手动输入自己的地址。
 
-![旧版真实主机配置截图：展示方案、目标解析和授权内容。它不是对图中任意地址的扫描结果。](/obsidian-assets/localbrain-network-security/ui-host-20261003.png)
+![旧版真实主机配置截图：展示方案、目标解析和授权内容。它不是对图中任意地址的扫描结果。](/obsidian-assets/localbrain-network-security/ui-host-20261003.webp)
 
 | 预设与默认范围 | 必须核对 |
 | --- | --- |
@@ -215,7 +215,7 @@ Juice Shop 是内置练习目标。这条路径不需要你填写镜像地址、
 
 选择“我的容器”，从列表选一个实际容器，再核对目标和镜像。模型方式把明确容器编号交给对话；直接方式审计镜像快照。两种方式都不等于对运行网页执行漏洞利用。
 
-![旧版真实容器选择截图：DVWA 是当时选中的容器。本文的 170 条结果来自 Juice Shop，不能张冠李戴。](/obsidian-assets/localbrain-network-security/ui-container-20261003.png)
+![旧版真实容器选择截图：DVWA 是当时选中的容器。本文的 170 条结果来自 Juice Shop，不能张冠李戴。](/obsidian-assets/localbrain-network-security/ui-container-20261003.webp)
 
 列表为空时，先用内置靶场验证环境；需要时再展开维护区刷新。不要凭空填写容器编号，也不要因为列表为空就断言电脑没有服务。首次扫描器和数据库准备需要联网下载；正常复查不必每次手动点击更新。
 
@@ -268,7 +268,7 @@ Windows和Linux从同一源码提交构建，安装包散列与更新签名已�
 
 源码验收中，前端测试1423条通过、2条跳过；Rust测试305条通过、19条忽略（1.6.7 新增了渗透相关单元测试与一条真机围栏测试）；产品Python环境的测试文件此前已全量复测通过。我还对两道新闸做了变异验证：把"破坏性拒绝"和"PoC 拿不到真实目标 IP"的判断故意改坏，对应测试立刻变红，确认它们是真在拦、不是摆设。跳过和忽略项不算通过，测试数量也不能代替原生使用验收，更不能保证模型解释没有错误。
 
-![验收分层：Mac真实模型调用、后端证据与跨平台包校验分别记录，构建不冒充真机验收。](/obsidian-assets/localbrain-network-security/chart-evidence-levels.png)
+![验收分层：Mac真实模型调用、后端证据与跨平台包校验分别记录，构建不冒充真机验收。](/obsidian-assets/localbrain-network-security/chart-evidence-levels.webp)
 
 Mac 选择 Apple Silicon 包，安装到应用程序；Windows 选择 x64 安装程序；Linux 根据系统选择 AppImage 或 Debian 包。首次准备可能需要下载额外依赖，按软件提示确认；需要国际网络的下载应提前准备连接。具体依赖、散列和平台边界，以发行页为准。
 

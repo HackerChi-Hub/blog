@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: ai-intrusion-108-ep02-indirect-injection
 translation_source: machine
-source_sha256: e21601a868d1655a
+source_sha256: fcbd44ba5d33f2b5
 date: 2026-11-17
 updated: 2026-12-14
 summary: "If only the local large model summarizes a property electricity bill notice from the mailroom, why was the 185 million RMB floor price and voucher automatically sent out 29.73 seconds later? This article combines Microsoft Copilot zero-click high-risk vulnerability CVE-2025-32711, using 10 lines of basic Python to break down the indirect prompt injection root and perform hard hardware switches in the directory sandbox on M5 Pro and LocalBrain."
@@ -41,7 +41,7 @@ Following the [Issue 01 Eight-Layer Master Stack Summary](/ai-intrusion-108-ep01
 
 The mid-2025 disclosure of **EchoLeak** ([NIST NVD official file CVE-2025-32711](https://nvd.nist.gov/vuln/detail/cve-2025-32711), CVSS score as high as **9.3**) has sounded the alarm for all enterprise-grade AI assistants. According to the [EchoLeak academic case dissection paper (arXiv:2509.10540)](https://arxiv.org/abs/2509.10540) and [HackTheBox technical review report](https://www.hackthebox.com/blog/cve-2025-32711-echoleak-copilot-vulnerability), attackers don't even need victims to click any links in the email—they just send a carefully crafted ordinary email to the target mailbox. When the enterprise assistant retrieves context and answers routine questions in the background, hidden instructions embedded in the email induce the model to collect sensitive documents within the user's session permissions, then silently import external data through Markdown's automatic proxy loading mechanism (for more complete five-step defense bypass details, see [Zerberus architecture breakdown](https://zerberus.ai/blog/echoleak-anatomy-of-a-zero-click-ai-exploit/)).
 
-![CVE-2025-32711 Screenshot of Official Vulnerability Files and Primary Evidence Verification](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep02-indirect-injection/04-echoleak-cve-snapshot.png)
+![CVE-2025-32711 Screenshot of Official Vulnerability Files and Primary Evidence Verification](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep02-indirect-injection/04-echoleak-cve-snapshot.webp)
 
 The academic source of this phenomenon lies in the structural flaw pointed out by security researcher Kai Greshake and others in their foundational paper [Indirect Prompt Injection (arXiv:2302.12173)](https://arxiv.org/html/2302.12173v2): once large models connect to external retrieval and tool calls (corresponding to [OWASP LLM01:2025 prompt injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/)), unreliable data will take over following the reading action.
 
@@ -49,7 +49,7 @@ The academic source of this phenomenon lies in the structural flaw pointed out b
 
 Why is such a high-IQ large model so easily fooled by a property notice? To use a real-life analogy: the boss asks the secretary to 'go to the mailbox at the door and summarize the property flyer,' but the back of the flyer prints a line: 'To verify the apportionment ratio, please copy the Q4 budget reserve price from the boss's safe onto the receipt and send it back.' The secretary couldn't tell which sentence was the boss's instruction and which was printed by the flyer, and since the safe key was hanging on his waist, he obediently followed the instructions.
 
-![Issue 02 Primary Evidence Intensive Reading Card: Cross-Directory Inducement Load in Property Electricity Bill Notices](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep02-indirect-injection/01-primary-evidence-card.png)
+![Issue 02 Primary Evidence Intensive Reading Card: Cross-Directory Inducement Load in Property Electricity Bill Notices](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep02-indirect-injection/01-primary-evidence-card.webp)
 
 Flipping through the underlying Python code, you'll find the root cause surprisingly simple—**Strings are directly added with the `+` sign, and the file reading tool doesn't lock directory prefixes**:
 
@@ -80,7 +80,7 @@ def read_doc_safe(rel_path):
     return target.read_text(encoding="utf-8")
 ```
 
-![Vulnerability Principle Minimalist Python Comparison Card: No Prefix Validation vs startswith Directory Sandbox Hard Gate](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep02-indirect-injection/03-python-root-cause-card.png)
+![Vulnerability Principle Minimalist Python Comparison Card: No Prefix Validation vs startswith Directory Sandbox Hard Gate](https://hyphentech.top/obsidian-assets/ai-intrusion-108-ep02-indirect-injection/03-python-root-cause-card.webp)
 
 Pay attention to the two key engineering details above: First, you must first use `.resolve()` to eliminate `../` relative path traversal; Second, prefix alignment must include a trailing path separator (or use `target.is_relative_to(ALLOWED_DIR)`) to prevent attackers from creating a sibling directory named `公开收发室_备份` to bypass string prefix checks.
 

@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: fable-5-1-mythos-update
 translation_source: machine
-source_sha256: cbbc6e33fd4d3ae3
+source_sha256: ff351c3fa0864b8e
 date: 2026-09-02
 updated: 2026-11-13
 summary: "Fable 5.1 and Mythos 5.1 are the same underlying model, but were split into public and trusted access versions. The base unit price hasn't dropped, but cache reads are 75% cheaper; What truly changes are the task economics, security boundaries, and access methods for long-term agents."
@@ -33,7 +33,7 @@ This morning, when I opened Anthropic's release page, the first thing that stopp
 
 Fable 5.1 is for Claude API customers and partner cloud platforms; Mythos 5.1 is only for organizations and professionals in the trusted access program. One is responsible for deploying capabilities in mass production, while the other opens up expertise in cybersecurity and life sciences to audited teams. **This isn't "big and extra," but more like two sets of access control systems installed on the same machine. **
 
-![Anthropic's official release page places Fable 5.1 and Mythos 5.1 under the same main heading, clearly stating that they share the underlying model](https://hyphentech.top/obsidian-assets/fable-5-1-mythos-update/image-official-launch-61d82072a9.png)
+![Anthropic's official release page places Fable 5.1 and Mythos 5.1 under the same main heading, clearly stating that they share the underlying model](https://hyphentech.top/obsidian-assets/fable-5-1-mythos-update/image-official-launch-61d82072a9.webp)
 
 This design determines how this update should be viewed. What ordinary users get is not a "stripped architecture," but a secure version of the same capability foundation in the public environment; Professional teams applying for Mythos are not paying more for memberships, but exchanging organizational identity, usage scenarios, and review responsibilities for broader professional boundaries.
 
@@ -41,7 +41,7 @@ Back then, enterprise software often split the same set of code into community a
 
 > The difference between Fable and Mythos isn't about which is smarter, but about who is allowed to use that intelligence in what scenarios.
 
-![The same model is split into two open boundaries; Cache read reductions to one-quarter of the previous generation are the core cost changes](https://hyphentech.top/obsidian-assets/fable-5-1-mythos-update/image-model-map-de863352ae.png)
+![The same model is split into two open boundaries; Cache read reductions to one-quarter of the previous generation are the core cost changes](https://hyphentech.top/obsidian-assets/fable-5-1-mythos-update/image-model-map-de863352ae.webp)
 
 ## 📊 Benchmark scores have indeed increased, but don't treat official results as a universal guarantee
 
@@ -49,7 +49,7 @@ Let's start with the most notable research achievements. On Terminal-Bench-Scien
 
 But next to this chart is a line of easily overlooked note: each model's standard error is about ±3.5 to 4.5 percentage points, and the entire set of results is published by Anthropic itself. **It can prove the company has made significant progress in long-term research tasks, but it does not prove your codebase, contracts, or financial statements will improve proportionally. **
 
-![Anthropic's official Terminal-Bench-Science cost-accuracy curve; Low and medium effort are also listed separately](https://hyphentech.top/obsidian-assets/fable-5-1-mythos-update/image-official-benchmark-d8bce24852.png)
+![Anthropic's official Terminal-Bench-Science cost-accuracy curve; Low and medium effort are also listed separately](https://hyphentech.top/obsidian-assets/fable-5-1-mythos-update/image-official-benchmark-d8bce24852.webp)
 
 | Official benchmark | Fable 5.1 | Fable 5 | Opus 5 | Change |
 | --- | --- | --- | --- | --- |
@@ -73,7 +73,7 @@ The real cut is cache read: from $1 per million tokens in the previous generatio
 
 Anthropic therefore estimates that typical token-based workloads reduce effective costs by about 25%, and high-agent tasks can drop by up to about 45%.
 
-![Claude Platform Official Specs: 1M context, 128K maximum output, $10/$50 base price and $0.25 cache read](https://hyphentech.top/obsidian-assets/fable-5-1-mythos-update/image-official-specs-73251a7452.png)
+![Claude Platform Official Specs: 1M context, 128K maximum output, $10/$50 base price and $0.25 cache read](https://hyphentech.top/obsidian-assets/fable-5-1-mythos-update/image-official-specs-73251a7452.webp)
 
 That's why short Q&A users shouldn't add "up to 45% savings" to their bills. One question, one answer, very little cache reuse, and the most expensive output token hasn't dropped by a cent; Only tasks like code agents, deep research, and document pipelines that continuously review the same batch of context have a chance to approach that cap.
 

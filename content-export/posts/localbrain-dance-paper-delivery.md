@@ -59,7 +59,7 @@ title_status: confirmed
 
 ## 二、它居然找到了联系，而且不全是硬拗
 
-![流程示意｜论文任务](/obsidian-assets/localbrain-dance-paper-delivery/paper-process.png)
+![流程示意｜论文任务](/obsidian-assets/localbrain-dance-paper-delivery/paper-process.webp)
 
 先看题目本身。
 
@@ -95,7 +95,7 @@ title_status: confirmed
 
 ### 第三条：从人怎么动，想到机器人怎么动
 
-![论文原稿｜关联论述](/obsidian-assets/localbrain-dance-paper-delivery/paper-page-4.png)
+![论文原稿｜关联论述](/obsidian-assets/localbrain-dance-paper-delivery/paper-page-4.webp)
 
 保留原页，是为了让你看到模型实际写了什么：其中“爆火本身即是……”的语气，明显强于我们目前能核实的证据。不要因为它排进了论文，就自动照单全收。
 
@@ -109,7 +109,7 @@ title_status: confirmed
 
 把这三条线连起来，怪题就不再只是怪题了：**动作怎样保存、内容怎样传播、身体怎样控制。** 这也是这次输出真正有价值的地方——模型帮助把一个娱乐化入口，整理成了可以继续查证的问题地图。
 
-![论文原稿](/obsidian-assets/localbrain-dance-paper-delivery/paper-page-1.png)
+![论文原稿](/obsidian-assets/localbrain-dance-paper-delivery/paper-page-1.webp)
 
 [播放评测录制｜打开论文](/obsidian-assets/localbrain-dance-paper-delivery/paper-review.mp4)
 
@@ -177,11 +177,11 @@ title_status: confirmed
 
 一篇 AI 论文最容易让人放下警惕的，不一定是漂亮措辞，而是文末那一排看起来很正规的参考资料。
 
-![ ](/obsidian-assets/localbrain-dance-paper-delivery/meme-paper.png)
+![ ](/obsidian-assets/localbrain-dance-paper-delivery/meme-paper.webp)
 
 问题是，参考文献排得像，不等于证据用得对。至少有三件事必须分开看。
 
-![论文原稿｜参考文献](/obsidian-assets/localbrain-dance-paper-delivery/paper-page-7.png)
+![论文原稿｜参考文献](/obsidian-assets/localbrain-dance-paper-delivery/paper-page-7.webp)
 
 **第一，网页能打开，与它是不是原始来源，不是一回事。**
 
@@ -205,7 +205,7 @@ title_status: confirmed
 
 ## 六、那本地27B这次到底有没有用？
 
-![核查示意｜证据对应](/obsidian-assets/localbrain-dance-paper-delivery/paper-evidence-chain.png)
+![核查示意｜证据对应](/obsidian-assets/localbrain-dance-paper-delivery/paper-evidence-chain.webp)
 
 有，而且用途挺明确。
 

@@ -61,13 +61,13 @@ resp = client.chat.completions.create(
 print(resp.choices[0].message.content)
 ```
 
-![Groq 官方速率限制文档 · 2026-11-27](/obsidian-assets/free-api-radar/groq-rate-limits-20261127.png)
+![Groq 官方速率限制文档 · 2026-11-27](/obsidian-assets/free-api-radar/groq-rate-limits-20261127.webp)
 
 ### 2. Google Gemini API（认准 Flash-Lite 与 Embedding 2 · 注意隐私条款）
 
 　　11 月 Google 推出 `Gemini 4` 系列后，旗舰 `Gemini 4 Carbon / Argon / Neon` 全部锁死在付费层，免费层保留给 `Gemini 4 Hydrogen` 限流档以及 **`gemini-3.5-flash-lite`**、**`gemini-embedding-2`** 等型号。本期实测 `gemini-3.5-flash-lite` 与 `gemini-embedding-2` 均 4 次全绿通过（621–1387ms），而 `gemini-3.6-flash` 和 `gemma-4-31b-it` 在晚高峰多次撞上 `HTTP 503 High Demand`。另外务必注意：**AI Studio 免费层默认会将输入输出用于改进 Google 产品**，写公司私有代码别往免费层塞。
 
-![Google Gemini API 官方定价与免费层隐私说明 · 2026-11-27](/obsidian-assets/free-api-radar/gemini-pricing-20261127.png)
+![Google Gemini API 官方定价与免费层隐私说明 · 2026-11-27](/obsidian-assets/free-api-radar/gemini-pricing-20261127.webp)
 
 ### 3. 智谱 BigModel & 魔搭 ModelScope（国内直连免代理双保险）
 
@@ -76,9 +76,9 @@ print(resp.choices[0].message.content)
 - **智谱开放平台（[查看智谱免费模型文档](https://docs.bigmodel.cn/cn/guide/models/free/glm-4.7-flash)）**：永久免费主力已经从下线的 `GLM-4.5-Flash` / `GLM-Z1-Flash` 升级到了 **`GLM-4.7-Flash`（30B 参数、200K 上下文、支持工具调用与深度思考）** 和多模态 **`GLM-4.6V-Flash`**，大陆直连延迟约 **137ms**，且协议明确**默认不拿用户 API 数据训练模型**。注意别把名字写成收费的 `GLM-5.3-Flash` 或 `GLM-5.4`。
 - **魔搭社区 API-Inference（[查看魔搭 API-Inference 文档](https://modelscope.cn/docs/model-service/API-Inference/intro)）**：绑定已实名的阿里云账号后，每天登录可领 **200+50 短期魔粒**（约合每天免费调用 **125–500 次**），能直接用 OpenAI 兼容格式调 `Kimi-K3.1-Pro`、`Qwen3.8-27B` 等大尺寸模型，大陆直连仅 **84ms**。
 
-![智谱 GLM-4.7-Flash 免费模型参数页 · 2026-11-27](/obsidian-assets/free-api-radar/zhipu-free-glm47-20261127.png)
+![智谱 GLM-4.7-Flash 免费模型参数页 · 2026-11-27](/obsidian-assets/free-api-radar/zhipu-free-glm47-20261127.webp)
 
-![魔搭 API-Inference 魔粒体系与阿里云实名绑定说明 · 2026-11-27](/obsidian-assets/free-api-radar/modelscope-magicube-20261127.png)
+![魔搭 API-Inference 魔粒体系与阿里云实名绑定说明 · 2026-11-27](/obsidian-assets/free-api-radar/modelscope-magicube-20261127.webp)
 
 ### 4. OpenRouter（全站仅剩 10 款零价文本模型 · 必须防单点限流与下架）
 
@@ -95,7 +95,7 @@ resp = client.chat.completions.create(
 print(resp.choices[0].message.content)
 ```
 
-![OpenRouter 零价模型列表实拍 · 2026-11-27](/obsidian-assets/free-api-radar/openrouter-free-models-20261127.png)
+![OpenRouter 零价模型列表实拍 · 2026-11-27](/obsidian-assets/free-api-radar/openrouter-free-models-20261127.webp)
 
 ---
 
@@ -106,7 +106,7 @@ print(resp.choices[0].message.content)
 - **OVHcloud AI Endpoints（[查看官方目录：OVHcloud AI Endpoints](https://endpoints.ai.cloud.ovh.net/)，接口基址为 `/v1`）**：真真正正连账号都不用建、中国大陆直连 **1366ms** 可通。本机免 Key 实测 `Qwen3.8-27B` 与 `bge-m3`（1024 维向量）首轮直接 `200 OK` 出结果，但匿名单 IP 连续突发第 2–3 次即返回 `HTTP 429 API rate limit exceeded`（冷却约 49 分钟），只适合临时单次测连通。
 - **Pollinations（[查看官方文档页：Pollinations](https://pollinations.ai/)）**：同样免注册免 Key 可直连，但 11 月底匿名层限速收紧至 **单 IP 每 45 秒最多 1 次回复**，连发第 3 次即返回 `HTTP 402 FREE_LIMIT`（前往 [申请免费密钥：Pollinations 控制台](https://enter.pollinations.ai/) 领免费 Key 可提额）。
 
-![OVHcloud AI Endpoints 免注册公共接口页 · 2026-11-27](/obsidian-assets/free-api-radar/ovh-ai-endpoints-20261127.png)
+![OVHcloud AI Endpoints 免注册公共接口页 · 2026-11-27](/obsidian-assets/free-api-radar/ovh-ai-endpoints-20261127.webp)
 
 ### 2. 三大旧神站免费 API 已成历史（别再白费功夫注册）
 
@@ -114,9 +114,9 @@ print(resp.choices[0].message.content)
 - **Hugging Face Inference Providers**：官方 [查看 Hugging Face 推理定价页](https://huggingface.co/docs/inference-providers/pricing) 列明 `Free Users` 月赠额度为 `None`。
 - **硅基流动旧号 402 提醒**：官方 [查看硅基流动限流文档](https://docs.siliconflow.cn/cn/userguide/faqs/rate-limit-and-upgradation) 仍保留实名免费 L0 模型，但若账户余额状态异常或误选 `Pro/` 前缀同名模型会返回 `HTTP 402 / 30001`。
 
-![Mistral 官方文档明确 Free mode 不含 API 权限 · 2026-11-27](/obsidian-assets/free-api-radar/mistral-no-free-api-20261127.png)
+![Mistral 官方文档明确 Free mode 不含 API 权限 · 2026-11-27](/obsidian-assets/free-api-radar/mistral-no-free-api-20261127.webp)
 
-![Hugging Face 官方定价页 Free Users 月度额度为 None · 2026-11-27](/obsidian-assets/free-api-radar/hf-inference-pricing-20261127.png)
+![Hugging Face 官方定价页 Free Users 月度额度为 None · 2026-11-27](/obsidian-assets/free-api-radar/hf-inference-pricing-20261127.webp)
 
 ---
 

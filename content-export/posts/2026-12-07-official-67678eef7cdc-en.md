@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: 2026-12-07-official-67678eef7cdc
 translation_source: machine
-source_sha256: 5525a1a86446e655
+source_sha256: 07607b85f30b66d1
 date: 2026-12-07
 updated: 2026-12-14
 summary: "Just make a direct judgment without writing a long answer: What is the purpose of Tencent WeMM-Decision-9B?"
@@ -34,7 +34,7 @@ model_url: "https://huggingface.co/tencent/WeMM-Decision-9B"
 
 　　The official position is that it is a multimodal decision model based on Qwen/Qwen 3.5-9B. It does not handle open chat, but makes choices with clear rules: how the tool should distribute traffic, whether the conditions in the image are met, and what score a result should receive according to the standard. The official applications also include document review, interface status checks, and content risk grading.
 
-![Official Model Positioning](https://hyphentech.top/obsidian-assets/2026-12-07-official-67678eef7cdc/source-evidence-1-327dbd4d.png)
+![Official Model Positioning](https://hyphentech.top/obsidian-assets/2026-12-07-official-67678eef7cdc/source-evidence-1-327dbd4d.webp)
 
 　　These two needs must be separated first. Let the model explain why a diagram has problems and need readable reasons; Let the program decide whether the diagram moves to the next step, requiring a processable judgment. This model focuses on the latter. If the business must retain detailed explanations, structured decisions cannot be used directly as substitutes for interpreting text.
 
@@ -44,7 +44,7 @@ model_url: "https://huggingface.co/tencent/WeMM-Decision-9B"
 - Judgment Condition: noul is used for true/false, true/false, compliance, or validation conditions, and outputs calibration probability within the range [0, 1].
 - Scoring by Criteria: Score supports an ordered evaluation scale from 2 to 10, returning the expected continuous score, probability at each level, and confidence level.
 
-![Official Decision Interface](https://hyphentech.top/obsidian-assets/2026-12-07-official-67678eef7cdc/source-evidence-2-529d1e1c.png)
+![Official Decision Interface](https://hyphentech.top/obsidian-assets/2026-12-07-official-67678eef7cdc/source-evidence-2-529d1e1c.webp)
 
 　　These outputs solve different problems. choice first gives the candidates, score clearly states the scoring tiers, and noul clarifies the conditions to be validated. The model receives not only the material but also the judgment rules; If candidates are missing or the thresholds are ambiguous, even if the format is complete, it may not support business actions.
 
@@ -54,7 +54,7 @@ model_url: "https://huggingface.co/tencent/WeMM-Decision-9B"
 
 　　Ordinary chat output generates text step by step, and downstream programs read the answers. According to the official introduction, this model outputs structured decisions directly through a forward computation, without autoregressive text generation, and marks the output words as **output_tokens = 0**. Words are segments used by the model when processing text; The key point here is that response fragments are no longer generated individually.
 
-![Official Reasoning Explanation](https://hyphentech.top/obsidian-assets/2026-12-07-official-67678eef7cdc/source-evidence-3-8a3d69c4.png)
+![Official Reasoning Explanation](https://hyphentech.top/obsidian-assets/2026-12-07-official-67678eef7cdc/source-evidence-3-8a3d69c4.webp)
 
 　　This route eliminates the parsing step of free-text answers, but does not mean the entire task is free of calculation. Input still needs to be processed by the model, and images and videos must also be understood. **Zero output words does not mean zero operating costs**, nor is it a promise of a free API. The official materials do not provide service prices that can be calculated based on this, nor do they provide specific latency or throughput results, so architecture features cannot be converted into speed increases for now.
 
@@ -64,7 +64,7 @@ model_url: "https://huggingface.co/tencent/WeMM-Decision-9B"
 
 　　[Official model page](https://huggingface.co/tencent/WeMM-Decision-9B) Can be viewed publicly, but file access is conditional: the page requires login, agreeing to relevant conditions, and sharing Hugging Face information before accessing model content. The official description states that the package contains weights, runtime modules, a standalone command line, and HTTP tools, supporting offline or online deployment; Actual file access must be completed first.
 
-![Model Access Conditions](https://hyphentech.top/obsidian-assets/2026-12-07-official-67678eef7cdc/source-evidence-4-d3e18ec8.png)
+![Model Access Conditions](https://hyphentech.top/obsidian-assets/2026-12-07-official-67678eef7cdc/source-evidence-4-d3e18ec8.webp)
 
 　　The official table labels this version as Dense 9B, with a weight of about **16.8 GB** and recommended video memory of **≥ 24 GB**. The environment requirements list Python 3.10+, NVIDIA GPU, and testing on Python 3.12 and CUDA 12.x. Weight File size and runtime video memory are different metrics; you can't judge a device just by how much files can be stored on the disk.
 

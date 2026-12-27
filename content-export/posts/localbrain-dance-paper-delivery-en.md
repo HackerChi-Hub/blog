@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: localbrain-dance-paper-delivery
 translation_source: machine
-source_sha256: 5162a0ca7c42ae71
+source_sha256: 725991d5e07055e5
 date: 2026-10-17
 updated: 2026-11-15
 summary: "From \"Bear Trembling Fur\" to Motion Capture and Robotics: Examining Local 27B Submitted Word, 7 Pages PDF, and Unfinished Acceptance."
@@ -64,7 +64,7 @@ I didn't rerun the model just to write this article. Here, I'm showing the origi
 
 ## 2. It actually found contact, and not just by force
 
-![Process Diagram | Thesis Tasks](https://hyphentech.top/obsidian-assets/localbrain-dance-paper-delivery/paper-process.png)
+![Process Diagram | Thesis Tasks](https://hyphentech.top/obsidian-assets/localbrain-dance-paper-delivery/paper-process.webp)
 
 Let's first look at the question itself.
 
@@ -100,7 +100,7 @@ Here, the paper has directions worth further investigation, and also a tone that
 
 ### Rule 3: Think about how humans move, and how robots move
 
-![Original Paper | Related Arguments](https://hyphentech.top/obsidian-assets/localbrain-dance-paper-delivery/paper-page-4.png)
+![Original Paper | Related Arguments](https://hyphentech.top/obsidian-assets/localbrain-dance-paper-delivery/paper-page-4.webp)
 
 Keeping the original page is to show you what the model actually wrote: the tone of "going viral itself is ......" is clearly stronger than the evidence we can currently verify. Don't accept everything just because it is included in the paper.
 
@@ -114,7 +114,7 @@ Therefore, this line in the paper is suitable as a basis for future research. It
 
 Connecting these three lines, the problem becomes more than just a puzzle: **How to preserve movement, how to spread content, how to control the body. ** This is also where the real value of this output is—the model helped organize an entertainment entry point into a problem map that can be further verified.
 
-![Original Paper Draft](https://hyphentech.top/obsidian-assets/localbrain-dance-paper-delivery/paper-page-1.png)
+![Original Paper Draft](https://hyphentech.top/obsidian-assets/localbrain-dance-paper-delivery/paper-page-1.webp)
 
 [Play Review Recording | Open Paper](https://hyphentech.top/obsidian-assets/localbrain-dance-paper-delivery/paper-review.mp4)
 
@@ -182,11 +182,11 @@ Now, let's take a step further into the content.
 
 The thing that makes an AI paper most likely to lower your guard isn't necessarily the beautiful wording, but the list of seemingly formal references at the end.
 
-![](https://hyphentech.top/obsidian-assets/localbrain-dance-paper-delivery/meme-paper.png)
+![](https://hyphentech.top/obsidian-assets/localbrain-dance-paper-delivery/meme-paper.webp)
 
 The problem is, just because the references are listed together doesn't mean the evidence is used correctly. At least three things must be looked at separately.
 
-![Original Paper Draft | References](https://hyphentech.top/obsidian-assets/localbrain-dance-paper-delivery/paper-page-7.png)
+![Original Paper Draft | References](https://hyphentech.top/obsidian-assets/localbrain-dance-paper-delivery/paper-page-7.webp)
 
 **First, whether the webpage can open is not the same as whether it is the original source. **
 
@@ -210,7 +210,7 @@ For those who actually need to use this material, I suggest following this order
 
 ## 6. So, is the local 27B actually useful this time?
 
-![Verification Schematic | Correspondence of Evidence](https://hyphentech.top/obsidian-assets/localbrain-dance-paper-delivery/paper-evidence-chain.png)
+![Verification Schematic | Correspondence of Evidence](https://hyphentech.top/obsidian-assets/localbrain-dance-paper-delivery/paper-evidence-chain.webp)
 
 Yes, and the purpose is quite clear.
 

@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: 2026-10-16-official-6b1fdcbd2e4f
 translation_source: machine
-source_sha256: d3be123f7aba46ae
+source_sha256: 26cda61887cb5d1e
 date: 2026-10-16
 updated: 2026-11-18
 summary: "Tencent Hunyuan opened the long-term memory writing model. Let's first look at what it solves, how it performs, and how it is accepted."
@@ -38,7 +38,7 @@ You can think of the external memory framework as a courier warehouse: dialogue 
 
 The 30B in the name corresponds to the parameter scale listed on the model page, and in practice, each input is about 3B activated. It's more like a warehouse with many shelves and only the relevant area is mobilized each time; This shows the model uses a sparse activation approach, but it cannot directly determine the speed, memory usage, or runtime of a particular computer.
 
-![Official Model Introduction](https://hyphentech.top/obsidian-assets/2026-10-16-official-6b1fdcbd2e4f/source-evidence-1-9ff975e4.png)
+![Official Model Introduction](https://hyphentech.top/obsidian-assets/2026-10-16-official-6b1fdcbd2e4f/source-evidence-1-9ff975e4.webp)
 
 ## What can the official results indicate?
 
@@ -54,7 +54,7 @@ This evaluation only replaced the memory writing model. Officially, the comparis
 
 These figures support a limited conclusion: in the official fixed conditions and sampling matrix, the combined score of Hy-Memory-30B-A3B is 55.49. They are not independent retests and cannot prove the same results after switching prompts, retrievers, response models, or real user data.
 
-![Official Review Criteria](https://hyphentech.top/obsidian-assets/2026-10-16-official-6b1fdcbd2e4f/source-evidence-2-f852ef54.png)
+![Official Review Criteria](https://hyphentech.top/obsidian-assets/2026-10-16-official-6b1fdcbd2e4f/source-evidence-2-f852ef54.webp)
 
 ## What's even more worth watching is how it learns to update its memory
 
@@ -75,7 +75,7 @@ The official model page lists model weights, configurations, and model cards, an
 > [!warning]
 > Downloadable weights only solve the problem of "whether the file can be obtained." Whether the license meets specific purposes, runtime compatibility, hardware capacity, and real-world task stability still need to be verified separately; Official data does not provide conclusions on memory, speed, or cost for ordinary consumer devices.
 
-![Managed Service Status](https://hyphentech.top/obsidian-assets/2026-10-16-official-6b1fdcbd2e4f/source-evidence-4-39e8a1fd.png)
+![Managed Service Status](https://hyphentech.top/obsidian-assets/2026-10-16-official-6b1fdcbd2e4f/source-evidence-4-39e8a1fd.webp)
 
 ## When actually ready for use, it is accepted as a complete link
 

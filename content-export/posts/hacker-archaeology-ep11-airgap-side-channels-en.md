@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: hacker-archaeology-ep11-airgap-side-channels
 translation_source: machine
-source_sha256: ba159dafbbeb9540
+source_sha256: 0a002cb97ee82bf9
 date: 2026-12-23
 updated: 2026-12-23
 summary: "Flipping through five sets of top security papers from 1985 to 2024: Zoom key recognition accuracy of 93%, hard drive light with 0.064-second key transfer, memory module wall transformer, AI reverse recovery of HDMI screens, and zero-cost physical defense rules for ordinary people."
@@ -39,13 +39,13 @@ article_type: "article"
 
 　　The researchers specifically selected a **2021 MacBook Pro scissor-footed keyboard**, known for its quietness, typed each of the 36 common keys 25 times, placed a regular iPhone 13 mini recording at **17 cm** nearby, converted it into a Mel spectrum chart, and fed it to the visual classification network `CoAtNet`.
 
-![kb_setup](https://hyphentech.top/obsidian-assets/hacker-archaeology-ep11-airgap-side-channels/image-kb-setup-74a42b34f3.png)
+![kb_setup](https://hyphentech.top/obsidian-assets/hacker-archaeology-ep11-airgap-side-channels/image-kb-setup-74a42b34f3.webp)
 
 　　Without relying on large language models to guess context, **relying purely on voice recognition with single-key accuracy—soars to `95%`! **Even more painful is the remote test at the end: without putting down the phone, directly recording the other person's microphone typing through **Zoom video conference**, with a single-key reproduction rate still as high as **`93%`** (even with Skype, **`91.7%`**).
 
 　　Many people wonder, "Every key sounds like a click, so how can AI distinguish A from K?" —The human ear hears loudness, but the spectrum chart sees the mechanical skeleton: **36 buttons are fixed at different coordinates on the aluminum alloy body, and the millisecond-level difference between the bottom plate resonance mode and the bottom-touch shockwave and the finger's release and rebound at the moment of press are as clear as fingerprints. **
 
-![kb_mel](https://hyphentech.top/obsidian-assets/hacker-archaeology-ep11-airgap-side-channels/image-kb-mel-19a5381c6a.png)
+![kb_mel](https://hyphentech.top/obsidian-assets/hacker-archaeology-ep11-airgap-side-channels/image-kb-mel-19a5381c6a.webp)
 
 　　What if the server room manager ruthlessly dismantled the speakers, sound cards, and microphones completely, turning them into a complete "acoustic isolation machine"?
 
@@ -53,31 +53,31 @@ article_type: "article"
 
 　　An ordinary phone 8 meters away can record fan hum and reliably decode, transmitting 900 bits per hour. Stealing a 256-bit private key takes just over ten minutes.
 
-![fan_setup](https://hyphentech.top/obsidian-assets/hacker-archaeology-ep11-airgap-side-channels/image-fan-setup-40e44c1103.png)
+![fan_setup](https://hyphentech.top/obsidian-assets/hacker-archaeology-ep11-airgap-side-channels/image-fan-setup-40e44c1103.webp)
 
 ## 2. Optical Frenzy: A grain-sized hard drive flashes 5,800 times per second, shooting the key out the window in 0.064 seconds
 
 　　Even if the data center grits teeth and switches to fanless passive cooling, the third move directly cuts to the optical track—codename **LED-it-GO** ([arXiv:1702.06715 original paper archive](https://arxiv.org/abs/1702.06715)). Almost every desktop, NAS, and server front panel has an inconspicuous hard drive read/write indicator light (HDD LED). Malicious programs only need to initiate disk read/write system calls at specific times to turn this small light into a free-space optical communication transmitter.
 
-![led_drone](https://hyphentech.top/obsidian-assets/hacker-archaeology-ep11-airgap-side-channels/image-led-drone-d3885b58ae.png)
+![led_drone](https://hyphentech.top/obsidian-assets/hacker-archaeology-ep11-airgap-side-channels/image-led-drone-d3885b58ae.webp)
 
 　　According to actual tests, the hard drive light on a typical motherboard can be driven to flash up to ** per second `5,800` Next ( `5800 Hz` ) **! The human eye's visual limit is only a few dozen Hz; beyond this frequency, staring intently at the case will only make the hard drive light faintly on, completely unaware of it broadcasting wildly. Twenty meters outside the window, a drone with a high-speed shutter hovers or a hundred-yuan optodiode sensor on the opposite floor can reach a maximum reception rate of ** per second `4,000` Bit**——** After passing a 256-bit AES encryption key, just `0.064` In the blink of an eye, the secret flew out the window. **
 
-![led_wave](https://hyphentech.top/obsidian-assets/hacker-archaeology-ep11-airgap-side-channels/image-led-wave-68b6e223c3.png)
+![led_wave](https://hyphentech.top/obsidian-assets/hacker-archaeology-ep11-airgap-side-channels/image-led-wave-68b6e223c3.webp)
 
 ## 3. Partition Electromagnetic and Cage Magnetic Field: Memory modules become radios, and Faraday cages cannot lock in low-frequency magnetic pulses
 
 　　Cutting the hard drive light cables and completely blocking the windows should be enough, right? The **RAMBO attack** (*Radiation of Air-gapped Memory Bus for Offense*, [arXiv:2409.02292 paper](https://arxiv.org/abs/2409.02292)) was released in September 2024 directly turning the memory sticks on the motherboard into wall-penetrating radios. Every time the CPU bypasses the cache and reads or writes data to the DDR memory stick, the memory bus voltage flips rapidly, naturally triggering electromagnetic radiation in the hundreds of megahertz bands.
 
-![rambo_lab](https://hyphentech.top/obsidian-assets/hacker-archaeology-ep11-airgap-side-channels/image-rambo-lab-f204c35b79.png)
+![rambo_lab](https://hyphentech.top/obsidian-assets/hacker-archaeology-ep11-airgap-side-channels/image-rambo-lab-f204c35b79.webp)
 
 　　Malicious code is used `clflush` Instructions combined with the Power On Control (OOK) and Manchester coding control memory read/write rhythms — dense flash memory is a representative `1` , Silent pause represents the main sign `0` . In the next room, **3 to 7 meters** away, the attacker uses an SDR receiver costing several dozen dollars with a standard antenna, with an interception rate reaching ** per second `1,000` Bit**: Transmitting 256-bit keys only requires ** `0.26` Transmitting a 4096-bit RSA private key takes just over 4 seconds**.
 
-![rambo_spec](https://hyphentech.top/obsidian-assets/hacker-archaeology-ep11-airgap-side-channels/image-rambo-spec-ecd5b65f72.png)
+![rambo_spec](https://hyphentech.top/obsidian-assets/hacker-archaeology-ep11-airgap-side-channels/image-rambo-spec-ecd5b65f72.webp)
 
 　　What if you lock the entire computer inside the military-grade "Faraday metal shielding cage"? The same research team broke through a often overlooked physical dead spot in the [ODINI attack (arXiv:1802.02700)](https://arxiv.org/abs/1802.02700): **The copper mesh Faraday cage perfectly reflects high-frequency radio waves but cannot block extremely low-frequency magnetic fields**—just like stuffing a compass into a sealed metal case, the pointer still obediently points north. Malicious code schedules multi-core CPUs to beat full load and idle current, radiating low-frequency magnetic pulses outward like electromagnets, penetrating the Faraday cage 1.5 meters away at 40 bits per second and securely being captured by the magnetic sensor.
 
-![odini_cage](https://hyphentech.top/obsidian-assets/hacker-archaeology-ep11-airgap-side-channels/image-odini-cage-c5ce022342.png)
+![odini_cage](https://hyphentech.top/obsidian-assets/hacker-archaeology-ep11-airgap-side-channels/image-odini-cage-c5ce022342.webp)
 
 ## 4. Viewing the screen through walls with no trojans: From modifying old TVs in 1985 to reverse-engineering HDMI images in 2024 with AI
 

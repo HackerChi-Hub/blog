@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: ox-alpha-stealth-model
 translation_source: machine
-source_sha256: 5e4ab87926f7fca3
+source_sha256: c96d6c8d27720f50
 date: 2026-08-24
 updated: 2026-11-13
 summary: "Late at night on August 20, OpenRouter added a line of stealth/ox-alpha. No company, no warehouse, no name, but in two days it shot to number one in call volume. Around 1.04 million yuan, you can watch videos, completely free—the price is written at the top of the page."
@@ -42,7 +42,7 @@ This August, two isomorphic incidents occurred on the Chinese internet internet.
 
 No launch event, no company blog, no HuggingFace repository, and no one even knew who developed it. Four days later, I checked its usage volume—**the two apps that ran the most on this platform together gave it 3.36 trillion tokens. **The two things took exactly the same shape: an unknown person suddenly going viral, and everyone wanted to see for themselves.
 
-![# Ox Alpha page on OpenRouter: Price Free, context 1M, release date Aug 20, 2026](https://hyphentech.top/obsidian-assets/ox-alpha-stealth-model/image-01-68b2ebdb24.png)
+![# Ox Alpha page on OpenRouter: Price Free, context 1M, release date Aug 20, 2026](https://hyphentech.top/obsidian-assets/ox-alpha-stealth-model/image-01-68b2ebdb24.webp)
 
 In recent days, it has also become popular in the Chinese-speaking community. On August 22, Zero Degree Commentary released a test with over 48,000 views: it was plugged into programming tools, and a prompt generated a game that could run in the browser. In just over ten minutes, a mini-game was created where you alternate legs with the A and D keys and sprint with space, and the same prompt was used to draw a Schwarzschild black hole for horizontal comparison with GPT-5.6 and Fable 5. **These are other people's test results. I have reposted them verbatim, not reproduced. **
 
@@ -95,7 +95,7 @@ The 1.04 million context and 130,000 output per output numbers in practice look 
 
 ### 🧾 ▍ Cost: It is written in the first paragraph
 
-![# Original field returned by the interface: pricing is set to two zeros, hugging\_face\_id and knowledge\_cutoff are both null, tokenizer only writes Other](https://hyphentech.top/obsidian-assets/ox-alpha-stealth-model/image-02-28667b3179.png)
+![# Original field returned by the interface: pricing is set to two zeros, hugging\_face\_id and knowledge\_cutoff are both null, tokenizer only writes Other](https://hyphentech.top/obsidian-assets/ox-alpha-stealth-model/image-02-28667b3179.webp)
 
 The banner at the top of the page originally reads: Requests and replies are retained by the provider and not used for training; other uses are subject to the 'stealth model clause.' To put it plainly—**The only thing you can confirm is 'retain'; not being used for training is its declaration. What else you use it for, you can only speculate. **
 
@@ -110,7 +110,7 @@ By the way, here's some experience from checking free entry points. **Back then*
 
 ### 📈 ▍ Climbing to first place in two days: Who is feeding it?
 
-![# Public Application Rankings: Hermes Agent ranks first on it, followed by Claude Code](https://hyphentech.top/obsidian-assets/ox-alpha-stealth-model/image-03-d490dd864d.png)
+![# Public Application Rankings: Hermes Agent ranks first on it, followed by Claude Code](https://hyphentech.top/obsidian-assets/ox-alpha-stealth-model/image-03-d490dd864d.webp)
 
 OpenRouter publishes the application rankings for each model. On Ox Alpha, the top is the **Hermes Agent**, and the second is the **Claude Code**—both are long-tasking programming agents, not chat frontends. This combination alone shows what it's used for: not Q&A, but to make it do dozens of minutes of continuous work.
 
@@ -143,7 +143,7 @@ There's another detail that supports the motivation: the free period is set for 
 
 I have a topic collection pipeline that runs every morning at 7 a.m., dedicated to keeping an eye on new things in the AI community. Ox Alpha launched on August 20, while my pipeline chose the open-source alternative to Codex historical records on August 20, the llama.cpp version number on August 21, and the OpenAI open-source Codex engine on August 22. **It didn't see this model for three whole days. **
 
-![#422 of the registered models have dual zero pricing for input and output—18 have the :free suffix, while the other 4 do not](https://hyphentech.top/obsidian-assets/ox-alpha-stealth-model/image-04-ab90471c6c.png)
+![#422 of the registered models have dual zero pricing for input and output—18 have the :free suffix, while the other 4 do not](https://hyphentech.top/obsidian-assets/ox-alpha-stealth-model/image-04-ab90471c6c.webp)
 
 After checking the root cause, I was a bit impressed because the leak was very reasonable. My model release sources totaled 12 entries: official blog RSS from six major companies, four dead GitHub repository releases, and two tech media outlets. **The common premise of these 12 sources is "something published by a known vendor"—while Ox Alpha has no vendor. **It's naturally invisible to my sources—not because they failed, but because they simply weren't in sight. **Back when ** this source table was built, model release was equivalent to a development press conference adding weight, and at that time, this assumption was valid; Now it doesn't hold, but the table hasn't been changed.
 

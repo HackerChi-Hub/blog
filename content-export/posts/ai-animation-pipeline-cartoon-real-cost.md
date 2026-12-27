@@ -39,7 +39,7 @@ legacy_paths: []
 
 原片实际演示了十个动作。把它们归并后，可以看成六个环节，但真开工时最好不要跳步：
 
-![AI 动画流水线总图](https://hyphentech.top/obsidian-assets/ai-animation-pipeline-cartoon-real-cost/image-02-8083166584.png)
+![AI 动画流水线总图](https://hyphentech.top/obsidian-assets/ai-animation-pipeline-cartoon-real-cost/image-02-8083166584.webp)
 
 1. 收集艺术参考，先定画风、配色和世界质感。
 
@@ -140,7 +140,7 @@ legacy_paths: []
 | 高质档：Veo 3.1 无声 | $120 | $12 | $1 | 约 ¥958 |
 | 有声高质档：Veo 3.1 有声 | $240 | $12 | $1 | 约 ¥1822 |
 
-![4 分钟 AI 卡通现金成本模型](https://hyphentech.top/obsidian-assets/ai-animation-pipeline-cartoon-real-cost/image-07-0bb563bd8f.png)
+![4 分钟 AI 卡通现金成本模型](https://hyphentech.top/obsidian-assets/ai-animation-pipeline-cartoon-real-cost/image-07-0bb563bd8f.webp)
 
 声音不是大头。[ElevenLabs 官方 API 价目表](https://elevenlabs.io/pricing/api)给出的 Eleven v3 参考价是每 1000 字符 0.10 美元，音乐约每分钟 0.15 美元，音效约每分钟 0.12 美元。哪怕留出重做空间，和视频相比仍是小数。
 

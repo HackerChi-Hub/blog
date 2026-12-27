@@ -22,7 +22,7 @@ legacy_paths: []
 
 过去一周，GitHub 上最离谱的曲线属于一个叫 REA 的项目。8 月到 9 月它的星标几乎是一条平线，进入 10 月突然垂直拉升：一周卷走约 10 万星，到我写稿时已经 27.5 万星、6.9 万 fork。
 
-![REA 星标曲线：10 月前几乎平线，10 月初垂直拉升](/obsidian-assets/rea-reverse-engineering/image-starhistory-5bba173333.png)
+![REA 星标曲线：10 月前几乎平线，10 月初垂直拉升](/obsidian-assets/rea-reverse-engineering/image-starhistory-5bba173333.webp)
 
 把它推上热榜的不是安全圈，而是 AI 博主。因为 REA 干的事听起来像科幻：给你的 AI Agent 装上一行命令，它就能拆开微信、支付宝、Adobe 全家桶这样的闭源软件，告诉你某个功能是怎么实现的，还能照着给你重建一个。
 
@@ -34,13 +34,13 @@ legacy_paths: []
 
 REA 的全名是 Reverse Engineer Anything，它真正的身份是一层 MCP 桥：让 Claude Code、Codex、Cursor、Gemini CLI 这些 AI Agent 通过统一的接口去调用那些老牌分析工具。安装就是一行 `npx rea-agents setup`，选择你要接入的 Agent，它展示要做的变更、备份原配置，确认后完成注册。
 
-![REA 官方实拍：分析桥在 Hopper 里启动，正在检查一个原生二进制](/obsidian-assets/rea-reverse-engineering/image-hopper-144e207c9c.png)
+![REA 官方实拍：分析桥在 Hopper 里启动，正在检查一个原生二进制](/obsidian-assets/rea-reverse-engineering/image-hopper-144e207c9c.webp)
 
 以前想让 AI 帮你逆向，你得自己先是个会逆向的人：装好 IDA、配好插件、知道该问什么。现在门槛变成了一行命令和一个点头确认。REA 的技术不新，新的是用它的人。
 
 它的工作模型是三步：反编译（从目标里恢复字符串、函数名、调用关系、伪代码这些线索）→ 理解（顺着证据追下去，解释一个功能真实的运行方式）→ 重建（Agent 根据理解，用正常的编辑和测试工具给你的项目写出实现）。关键设计是每一步都带证据：REA 返回的不只是结论，还有结论背后的函数、字符串和交叉引用，以及这条结论的局限。
 
-![REA 官方原理图：提问 → 检查追踪 → 证据 → 解释实现测试](/obsidian-assets/rea-reverse-engineering/image-flow-084d7b7842.png)
+![REA 官方原理图：提问 → 检查追踪 → 证据 → 解释实现测试](/obsidian-assets/rea-reverse-engineering/image-flow-084d7b7842.webp)
 
 覆盖范围广得有点夸张：原生二进制、JavaScript/Electron 应用、.NET 程序集、Android APK、网站、固件、SQLite 数据库、pcap 抓包，甚至 Go 和 Rust 二进制里内嵌的依赖信息。官方给出的案例里，有把 90 年代 DOS 游戏 TH04 的 16 位弹幕角度计算恢复成 C++ 的，也有追踪 Notion 的 Electron 剪贴板桥的，还有把 DX-Ball 的声像计算重建到通过 3205 个原始 x86 用例的。
 
@@ -58,7 +58,7 @@ REA 的全名是 Reverse Engineer Anything，它真正的身份是一层 MCP 桥
 
 版权保护的是代码怎么写，不保护功能本身——别人有个好用的搜索功能，你自己写一个效果相似的，单从版权看不违法。
 
-![《著作权法》第五十条原文截图](/obsidian-assets/rea-reverse-engineering/image-law50-cccfa32a82.png)
+![《著作权法》第五十条原文截图](/obsidian-assets/rea-reverse-engineering/image-law50-cccfa32a82.webp)
 
 麻烦出在「你是怎么写出来的」。软件行业为此发明了一套老办法，叫净室开发：一组人拆对方的产品，只写功能说明书；另一组从没看过对方代码的人，照着说明书从头写。两组人中间隔着一堵墙。这堵墙就是日后打官司时的证据——证明新代码是独立写出来的。
 
@@ -72,7 +72,7 @@ REA 把这堵墙拆了。
 
 净室追求的是「我没照着你写」，字节级匹配追求的恰恰是「写得和你一模一样」。10 月 6 日一个能在浏览器里玩 GTA 5 的网站上线几小时就被下架，Rockstar、Activision、Bethesda 的法务据报已经光速出动。
 
-![0xProbabilitiy 推文：浏览器多人联机 GTA 5](/obsidian-assets/rea-reverse-engineering/image-gta5-1de077335b.png)
+![0xProbabilitiy 推文：浏览器多人联机 GTA 5](/obsidian-assets/rea-reverse-engineering/image-gta5-1de077335b.webp)
 
 这里要分清两件事：「拆开来分析」和「照着重建」，在法律上是两个动作。REA 的免责声明写着它服务于合法的研究、教育和分析，这些都有法条依据；但它同时把「重建」也写进了用途，而「重建」这个词在任何法条里都找不到对应的豁免。项目把责任交给了你。
 
@@ -98,7 +98,7 @@ REA 的文档写明分析在本机运行，这句话本身没错——Ghidra、J
 
 > 护城河如果建在「别人看不懂我的二进制」上，现在等于没有。
 
-![职业逆向工程师 Elias Bachaalany 评论截图](/obsidian-assets/rea-reverse-engineering/image-elias-f6404fd11f.png)
+![职业逆向工程师 Elias Bachaalany 评论截图](/obsidian-assets/rea-reverse-engineering/image-elias-f6404fd11f.webp)
 
 ## 🧩 收尾
 

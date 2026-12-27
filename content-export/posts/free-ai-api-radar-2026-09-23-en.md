@@ -5,7 +5,7 @@ status: published
 lang: en
 translation_of: free-ai-api-radar-2026-09-23
 translation_source: machine
-source_sha256: 6a3e97525a684d46
+source_sha256: b2d923d4d7d88250
 date: 2026-09-23
 updated: 2026-11-13
 summary: "17 old entry points were reviewed one by one, and 4 candidates were reviewed; 3 callable platforms were screened based on current non-empty real requests, with quotas and failure boundaries recorded."
@@ -111,7 +111,7 @@ For regular users, I first try using short tasks without privacy, then check sli
 - This issue's detection: openrouter/liquid/lfm-2.5-2.6b: free · chat · Effective 0/4 · probe-report.local.json
 - This issue's detection: OpenRouter/nvidia/Nemotron-3-super-120b-a12b:free · chat · Effective 3/4 · probe-report.recheck.json
 
-![OpenRouter Official Model Page: Nemotron Free Variants and Data Recording Tips · 2026-09-23](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-09-23/image-openrouter-1-a1578efc0f.png)
+![OpenRouter Official Model Page: Nemotron Free Variants and Data Recording Tips · 2026-09-23](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-09-23/image-openrouter-1-a1578efc0f.webp)
 
 ---
 
@@ -228,7 +228,7 @@ For regular users, I first try using short tasks without privacy, then check sli
 - This issue's detection: Groq/OpenAI/GPT-OSS-20B · chat · Effective 2/4 · probe-report.local.json
 - This issue's detection: groq/qwen/qwen 3.8-27b · chat · Effective 4/4 · probe-report.recheck.json
 
-![Official Groq Limit Page: Free tier limits for specific models and account console calibers · 2026-09-23](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-09-23/image-groq-1-bc31aa3171.png)
+![Official Groq Limit Page: Free tier limits for specific models and account console calibers · 2026-09-23](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-09-23/image-groq-1-bc31aa3171.webp)
 
 ---
 
@@ -257,7 +257,7 @@ For regular users, I first try using short tasks without privacy, then check sli
 
 - Official source: [Price information: developers.cloudflare.com · pricing](<https://developers.cloudflare.com/workers-ai/platform/pricing/>)
 
-![Cloudflare Official Pricing Page: Workers AI Daily Free Neurons Allowance · 2026-09-23](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-09-23/image-cloudflare-1-686624d9ef.png)
+![Cloudflare Official Pricing Page: Workers AI Daily Free Neurons Allowance · 2026-09-23](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-09-23/image-cloudflare-1-686624d9ef.webp)
 
 ---
 
@@ -316,7 +316,7 @@ For regular users, I first try using short tasks without privacy, then check sli
 
 - Official source: [Price information: huggingface.co · pricing](<https://huggingface.co/docs/inference-providers/pricing>)
 
-![Hugging Face Official Pricing Page: Monthly Limit Calculation for Free Accounts · 2026-09-23](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-09-23/image-huggingface-1-db3987ce99.png)
+![Hugging Face Official Pricing Page: Monthly Limit Calculation for Free Accounts · 2026-09-23](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-09-23/image-huggingface-1-db3987ce99.webp)
 
 ---
 
@@ -376,9 +376,9 @@ For regular users, I first try using short tasks without privacy, then check sli
 - This issue's detection: gemini/gemini-3.1-flash-lite · chat · Effective 4/4 · probe-report.local.json
 - This issue's detection: gemini/gemini-embedding-001 · embedding · Effective 4/4 · probe-report.local.json
 
-![Gemini Official Limit Page: Free tier restrictions based on model and project · 2026-09-23](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-09-23/image-gemini-1-b8b4b0c6fe.png)
+![Gemini Official Limit Page: Free tier restrictions based on model and project · 2026-09-23](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-09-23/image-gemini-1-b8b4b0c6fe.webp)
 
-![Gemini Official Pricing Page: Flash-Lite Free Tier and Data Usage Standards · 2026-09-23](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-09-23/image-gemini-2-5b0805cf7d.png)
+![Gemini Official Pricing Page: Flash-Lite Free Tier and Data Usage Standards · 2026-09-23](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-09-23/image-gemini-2-5b0805cf7d.webp)
 
 ---
 

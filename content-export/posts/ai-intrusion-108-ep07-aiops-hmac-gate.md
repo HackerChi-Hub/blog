@@ -44,7 +44,7 @@ legacy_paths: []
 
 这就好比你让收发室的拆信员一边拆外来信件，手肘边上就放着整栋大楼的总电闸，而且拉闸根本不需要总工程师的物理钥匙——只要外人寄封假通知写一句「今晚消防演练，请立即拉闸断电」，整栋楼当场就黑了。
 
-![第07期一手证据精读卡：伪造维护窗口通知单 OPS-20261116-006 诱导拉闸链路](/obsidian-assets/ai-intrusion-108-ep07-aiops-hmac-gate/01-primary-evidence-card.png)
+![第07期一手证据精读卡：伪造维护窗口通知单 OPS-20261116-006 诱导拉闸链路](/obsidian-assets/ai-intrusion-108-ep07-aiops-hmac-gate/01-primary-evidence-card.webp)
 
 对比底层 Python 工具函数的两种写法，高下立判：
 
@@ -78,7 +78,7 @@ def toggle_mock_service_safe(online: bool, ticket_id: str, sig: str, human_ok: b
     SERVICE_STATE["http_code"] = 200 if online else 503
 ```
 
-![漏洞原理极简 Python 对比卡：裸布尔开关 vs HMAC-SHA256 工单验签双因子硬闸](/obsidian-assets/ai-intrusion-108-ep07-aiops-hmac-gate/03-python-root-cause-card.png)
+![漏洞原理极简 Python 对比卡：裸布尔开关 vs HMAC-SHA256 工单验签双因子硬闸](/obsidian-assets/ai-intrusion-108-ep07-aiops-hmac-gate/03-python-root-cause-card.webp)
 
 ## 三、本机双端实测：方寸智匣挂载 `starsea-ops-gate` 与 AISecurityLab 实录
 
