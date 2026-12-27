@@ -5,9 +5,9 @@ status: published
 lang: en
 translation_of: ai-ide-prompt-injection-rce-audit-pack
 translation_source: machine
-source_sha256: 591bdaef138e5e9a
+source_sha256: 8a77afcd50e9b5f2
 date: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 summary: "It also provides zero third-party dependency open-source warehouse AI antivirus health check scripts (specifically for checking hidden Unicode tags, autoApprove, and Markdown terminal URIs), Google DeepMind CaMeL's dual-stream isolation Python minimal prototype, as well as five official CVE files and six top-level paper original chain indexes."
 categories:
   - Tech
@@ -21,6 +21,7 @@ tags:
 cover: "/obsidian-assets/ai-ide-prompt-injection-rce-audit-pack-en/cover-en-16x9.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
+
 ---
 
 > [!info] Machine translation

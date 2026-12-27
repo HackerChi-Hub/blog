@@ -5,9 +5,9 @@ status: published
 lang: en
 translation_of: apple-flito-mac-local-3d-benchmark
 translation_source: machine
-source_sha256: b7d24a0c35557fd1
+source_sha256: d29b2e774d860b4f
 date: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 summary: "On the MacBook Pro M5 Pro 64GB, I ran Apple FLiTo (fixed two major errors in macOS 27.3 matplotlib and socksio), ran five rounds of 360° wireframe autopsies with Blender 5.3.1, and then tested Meta ActionMeshV2 ZeroGPU, which generated a 4D dynamic skeleton model in 11.1 seconds, including one-click reproduction scripts and complete data package downloads."
 categories:
   - 本地部署
@@ -22,6 +22,7 @@ tags:
 cover: "/obsidian-assets/apple-flito-mac-local-3d-benchmark-en/cover-en-16x9.jpg"
 brand_slogan: 
 legacy_paths: []
+
 ---
 
 > [!info] Machine translation

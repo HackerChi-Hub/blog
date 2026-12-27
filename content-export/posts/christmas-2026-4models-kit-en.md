@@ -5,9 +5,9 @@ status: published
 lang: en
 translation_of: christmas-2026-4models-kit
 translation_source: machine
-source_sha256: ec38c1f1dcc6b660
+source_sha256: 152b2da4147658ea
 date: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 summary: "It also provides real API fee and local memory estimation scripts for the four new kings with zero third-party dependencies (GPT-Ada/6.2 Cyber, Hunyuan Hy4.1 Flash, Zhipu GLM-5.4, Kimi K3.2 Flash), as well as two original OpenAI system card page numbers, GGUF precise shard byte counts, and open-source protocol original chain indexes."
 categories:
   - Tech
@@ -20,6 +20,7 @@ tags:
 cover: "/obsidian-assets/christmas-2026-4models-kit-en/cover-en-16x9.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
+
 ---
 
 > [!info] Machine translation

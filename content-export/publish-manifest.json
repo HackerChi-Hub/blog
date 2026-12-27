@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "private-obsidian-vault",
-  "content_sha256": "f5549326655ca93fa30e07567a00fac7a72bd8e6f10c6a5cb254925bc1fc4b0b",
-  "published_post_count": 440,
+  "content_sha256": "5f1b31138d0aa9026608755cdde11583f9e5cd6a096cd0ba3ecf7bf991d073ce",
+  "published_post_count": 451,
   "posts": [
     {
       "file": "posts/2026-10-07-official-b31ed069464a-en.md",
@@ -805,6 +805,15 @@
       "sha256": "9234629cec6959ffb674fad7b713eae47e0ab9f9cbe899c9b9abb149b2d1e7fa"
     },
     {
+      "file": "posts/2026-12-26-official-94a9895fc94f-en.md",
+      "slug": "2026-12-26-official-94a9895fc94f-en",
+      "article_type": "model",
+      "legacy_paths": [],
+      "translation_of": "2026-12-26-official-94a9895fc94f",
+      "lang": "en",
+      "sha256": "195282a52450239f6860e91a86a680578ab171988a2cc5e19f483906b30034e6"
+    },
+    {
       "file": "posts/2026-12-26-official-94a9895fc94f.md",
       "slug": "2026-12-26-official-94a9895fc94f",
       "article_type": "model",
@@ -1058,7 +1067,7 @@
       "legacy_paths": [],
       "translation_of": "ai-ide-prompt-injection-rce-audit-pack",
       "lang": "en",
-      "sha256": "0a88a543ce200195cdf76d34d6b33828ee666c2bdc5ce07614df48ee63d87ca1"
+      "sha256": "7221f19022fb1197391ba0dc8409871b078e07cd98be2e7fb17c9efee9f264be"
     },
     {
       "file": "posts/ai-ide-prompt-injection-rce-audit-pack.md",
@@ -1346,7 +1355,7 @@
       "legacy_paths": [],
       "translation_of": "apple-flito-mac-local-3d-benchmark",
       "lang": "en",
-      "sha256": "b8d27ebcd623b447031eebc9e29d1168e561a4038f82cedfdbcfc405b0baf54b"
+      "sha256": "b29a555b31e7583b03c31697c88c7bf92beac2553b1f58500b5e0ba61ae77f91"
     },
     {
       "file": "posts/apple-flito-mac-local-3d-benchmark.md",
@@ -1394,7 +1403,7 @@
       "legacy_paths": [],
       "translation_of": "christmas-2026-4models-kit",
       "lang": "en",
-      "sha256": "c3a80d43e100121cbf168504282b7504358ee2f246e4478dd9752ab29000abd1"
+      "sha256": "208e981a56f7835984ab5d3303f8ab8f6079f0e97392041ae95693e719b6eea6"
     },
     {
       "file": "posts/christmas-2026-4models-kit.md",
@@ -2219,6 +2228,22 @@
       "article_type": "article",
       "legacy_paths": [],
       "sha256": "57ab2a1455ece62ba8156293173171886e14e92a5d89f0d0bd1207d6234fc3eb"
+    },
+    {
+      "file": "posts/how-the-internet-works-undersea-cables-bgp-en.md",
+      "slug": "how-the-internet-works-undersea-cables-bgp-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "how-the-internet-works-undersea-cables-bgp",
+      "lang": "en",
+      "sha256": "de17dcc4f95dfcaabf283adc6ed70e24f833c180a507ec2ad4ef73ffb2fa3433"
+    },
+    {
+      "file": "posts/how-the-internet-works-undersea-cables-bgp.md",
+      "slug": "how-the-internet-works-undersea-cables-bgp",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "9956f9582b0ed2c477208593d88ee3170b614262d08cb18e0cabea2faf834879"
     },
     {
       "file": "posts/how-to-spot-ai-text-image-video-en.md",
@@ -3303,6 +3328,54 @@
       "sha256": "0cd29ebeb5a6adcec18c722171bf42becbde394e32e71466886200fd1a90b06b"
     },
     {
+      "file": "posts/stripe-5079-indie-ai-audit-pack-en.md",
+      "slug": "stripe-5079-indie-ai-audit-pack-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "stripe-5079-indie-ai-audit-pack",
+      "lang": "en",
+      "sha256": "d7a82d392216e19d28a9d5200ae4f16cb120b5edb4a671e04607f4044a80ef54"
+    },
+    {
+      "file": "posts/stripe-5079-indie-ai-audit-pack.md",
+      "slug": "stripe-5079-indie-ai-audit-pack",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "7e6b46f0d11eb2da42dd51e158c3a04367e3d1715cf460b2e78b765aec999b0b"
+    },
+    {
+      "file": "posts/train-your-own-llm-from-scratch-en.md",
+      "slug": "train-your-own-llm-from-scratch-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "train-your-own-llm-from-scratch",
+      "lang": "en",
+      "sha256": "51d784e9d71ce93a43592f1ca5c02eb02e282291f30e451f1a6f53d733b0d669"
+    },
+    {
+      "file": "posts/train-your-own-llm-from-scratch.md",
+      "slug": "train-your-own-llm-from-scratch",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "485b95cc70698ac5d23b5316cf9054ee1a48f7665ea02e2f2d4d9a770f3fc09d"
+    },
+    {
+      "file": "posts/uefi-firmware-ghost-audit-pack-en.md",
+      "slug": "uefi-firmware-ghost-audit-pack-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "uefi-firmware-ghost-audit-pack",
+      "lang": "en",
+      "sha256": "187f1e2dc715fe09e3ef0a2e122ca86c82c70c941579d679f586da6e0575057c"
+    },
+    {
+      "file": "posts/uefi-firmware-ghost-audit-pack.md",
+      "slug": "uefi-firmware-ghost-audit-pack",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "862605a6f1ab9a12687cdc9ac569fe8af0eaf41ffc5f4551bd6bb081488df4c5"
+    },
+    {
       "file": "posts/understand-ai-01-overview-en.md",
       "slug": "understand-ai-01-overview-en",
       "article_type": "article",
@@ -3477,6 +3550,22 @@
       "article_type": "article",
       "legacy_paths": [],
       "sha256": "0e13db4287a3a03bdc3f8cbf2f57fee6c86efa58f5bb20fef9b787f77f25856a"
+    },
+    {
+      "file": "posts/vram-crisis-budget-local-ai-hardware-2026-en.md",
+      "slug": "vram-crisis-budget-local-ai-hardware-2026-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "vram-crisis-budget-local-ai-hardware-2026",
+      "lang": "en",
+      "sha256": "3bce50c2f98d4dff97f43e91a1a7d0a8448f5c882f75131eabf5c8ff876cc679"
+    },
+    {
+      "file": "posts/vram-crisis-budget-local-ai-hardware-2026.md",
+      "slug": "vram-crisis-budget-local-ai-hardware-2026",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "4abd2eebc389cc6a8519768917ba7f0613290506aed6c67947d558ace9d4b6e5"
     },
     {
       "file": "posts/why-flagship-llms-get-dumber-en.md",
