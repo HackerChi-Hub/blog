@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-27T10:11:54.940Z",
-  "contentHash": "ace793525c72b399632b8b3a59a36e2ebca0115432921d6d324c56af308d4647",
+  "checkedAt": "2026-12-27T15:27:05.303Z",
+  "contentHash": "c828936fd3d79325594a5162f775d32a63511c6e31b9366a95e6a715d6d16443",
   "products": [
     {
       "slug": "hyphenbox-free-api-radar",
@@ -97,7 +97,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-27T10:11:54.940Z",
+      "checkedAt": "2026-12-27T15:27:05.303Z",
       "prerelease": false,
       "releaseNotesHash": "17bca84156c11e6eedd2be9e9c19295b6265d2a4464e27951e5891133a40bb97",
       "revision": "533611dd49f30fdaa4e1ff47de0fc34beab9c37aa737d939f8bfede8e46dc8cf"
@@ -116,74 +116,74 @@
       "fallbackDescription": "本地 AI 工作台与多模态 MCP 工具箱：本地大模型、语音转写、配音、生图、视频与桌面操控一站接入。",
       "action": "查看产品与下载",
       "description": "本地 AI 工作台与多模态 MCP 工具箱：本地大模型、语音转写、配音、生图、视频与桌面操控一站接入。",
-      "updateSummary": "离线神经核（ANE）极速流式语音与双擎硬隔离（提速 15～30 倍，零显存争抢）：macOS 默认调用系统 Speech.framework 纯本机离线流式听写（0 MB 显存、0.5s 断句、35～85 ms 定稿），开启即自动关停空闲 whisper:main 归还 1.6 GB 统一内存；本地 Whisper 同步升级零 ffm…",
-      "updated": "2026-12-25",
-      "activityAt": "2026-12-25T13:09:23Z",
-      "version": "2.7.3",
-      "releaseUrl": "https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.7.3",
+      "updateSummary": "彻底根治跨类别模型与通用分片权重「已安装」误报：修复 model-00001.safetensors（无 -of-N 后缀）、diffusionpytorchmodel--of-.safetensors、spatialupscaler、taskmodules.safetensors、codec.safetensors 等通用分片/辅助…",
+      "updated": "2026-12-27",
+      "activityAt": "2026-12-27T11:37:13Z",
+      "version": "2.7.4",
+      "releaseUrl": "https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.7.4",
       "source": "release",
       "platforms": [
         {
           "platform": "macOS",
-          "version": "2.7.3",
+          "version": "2.7.4",
           "prerelease": false,
-          "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.7.3",
+          "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.7.4",
           "assets": [
             {
-              "name": "LocalBrain_2.7.3_aarch64.dmg",
-              "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.3/LocalBrain_2.7.3_aarch64.dmg",
-              "id": 940603640,
-              "size": 83236053,
-              "updatedAt": "2026-12-25T12:50:11Z",
-              "digest": "sha256:f5ab2d5b70b5823986d088b340a6ef62b2a942389808f7739978cf4f172051cf"
+              "name": "LocalBrain_2.7.4_aarch64.dmg",
+              "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.4/LocalBrain_2.7.4_aarch64.dmg",
+              "id": 951909400,
+              "size": 83244173,
+              "updatedAt": "2026-12-27T11:35:23Z",
+              "digest": "sha256:05b20ef33ffd1f9a7165dbde9921f6d10a60b075d7cc1721d876da0203e00e54"
             }
           ]
         },
         {
           "platform": "Windows",
-          "version": "2.7.3",
+          "version": "2.7.4",
           "prerelease": false,
-          "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.7.3",
+          "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.7.4",
           "assets": [
             {
-              "name": "LocalBrain_2.7.3_x64-setup.exe",
-              "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.3/LocalBrain_2.7.3_x64-setup.exe",
-              "id": 940603740,
-              "size": 44863406,
-              "updatedAt": "2026-12-25T12:49:35Z",
-              "digest": "sha256:86c56711b2db3f2801606bf208029d0e59f9506c0730be02b3fe99e66ae22e8c"
+              "name": "LocalBrain_2.7.4_x64-setup.exe",
+              "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.4/LocalBrain_2.7.4_x64-setup.exe",
+              "id": 951909492,
+              "size": 44863743,
+              "updatedAt": "2026-12-27T11:34:52Z",
+              "digest": "sha256:0bf4ab949f37fa91cf0975d4f0386cf25a234224ae5bb249e5dcdac975e645c7"
             }
           ]
         },
         {
           "platform": "Linux",
-          "version": "2.7.3",
+          "version": "2.7.4",
           "prerelease": false,
-          "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.7.3",
+          "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.7.4",
           "assets": [
             {
-              "name": "LocalBrain_2.7.3_amd64.AppImage",
-              "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.3/LocalBrain_2.7.3_amd64.AppImage",
-              "id": 940610017,
+              "name": "LocalBrain_2.7.4_amd64.AppImage",
+              "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.4/LocalBrain_2.7.4_amd64.AppImage",
+              "id": 951916752,
               "size": 162032120,
-              "updatedAt": "2026-12-25T12:52:37Z",
-              "digest": "sha256:f1649a2640e0a86a0a0147944c934fccdd2b670753228b5c05c62728fb3ec496"
+              "updatedAt": "2026-12-27T11:37:13Z",
+              "digest": "sha256:7bcc4feda2e058f878f6353073b5cc4e6144e67c0fa03fa17b59926bb0c5f947"
             },
             {
-              "name": "LocalBrain_2.7.3_amd64.deb",
-              "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.3/LocalBrain_2.7.3_amd64.deb",
-              "id": 940610014,
-              "size": 84611718,
-              "updatedAt": "2026-12-25T12:52:15Z",
-              "digest": "sha256:723e68a31d9e10ce8ab5d70e70a9e72478f5d96bce70ad36454c4d9b5f148656"
+              "name": "LocalBrain_2.7.4_amd64.deb",
+              "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.4/LocalBrain_2.7.4_amd64.deb",
+              "id": 951916790,
+              "size": 84613678,
+              "updatedAt": "2026-12-27T11:36:54Z",
+              "digest": "sha256:d9dcb0b749394b5510b83de338dfbd25b14466f67aa788e8c95996a74d538c3d"
             }
           ]
         }
       ],
-      "checkedAt": "2026-12-27T10:11:54.940Z",
+      "checkedAt": "2026-12-27T15:27:05.303Z",
       "prerelease": false,
-      "releaseNotesHash": "31cffcab79e610d387fb7c64ee448162a2c2d56b492a9d52c512c5f987ba4d09",
-      "revision": "02c88954c4a5c2b997c790cea1aa3627c48604f5c4e28800717f8da612bd307e"
+      "releaseNotesHash": "b28b8bfc77d8e8ef2f08f0ba2a7ecbeaa677d6003577b6082c098df97f0b94d0",
+      "revision": "33808a7b134f06a66539ddcc7a9f7fe3a24f9a9c385226732394ba38b1ddc233"
     }
   ]
 }
