@@ -18,7 +18,7 @@ export default function BlogNavigation({ lang = 'zh-CN', alternates }) {
   return (
     <nav className="home-nav blog-nav" aria-label={t('主导航')}>
       <Link className="home-brand" href={home}>
-        <img src="/png/logo-icon-traced.png?v=2" alt="" width="34" height="34" />
+        <img src="/png/logo-icon-traced.png?v=3" alt="" width="34" height="34" />
         <span>{t('黑粉科技')}</span>
       </Link>
       <div className="home-nav__links">

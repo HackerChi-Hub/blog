@@ -211,7 +211,7 @@ const SiteNavigation = () => {
   return (
     <nav className="home-nav" aria-label={t('主导航')}>
       <a className="home-brand" href="#top">
-        <img src="/png/logo-icon-traced.png?v=2" alt="" />
+        <img src="/png/logo-icon-traced.png?v=3" alt="" />
         <span>{t('黑粉科技')}</span>
       </a>
       <div className="home-nav__links">

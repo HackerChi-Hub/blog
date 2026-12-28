@@ -8,7 +8,7 @@ export default function RadarNavigation({ current }) {
   return (
     <nav className="radar-network-nav" aria-label="雷达频道导航">
       <a className="radar-network-brand" href="/">
-        <img src="/png/logo-icon-traced.png?v=2" alt="" />
+        <img src="/png/logo-icon-traced.png?v=3" alt="" />
         <span>黑粉科技</span>
       </a>
       <div className="radar-network-links">
