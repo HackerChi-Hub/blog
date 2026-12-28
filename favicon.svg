@@ -1,87 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
   <defs>
-    <linearGradient id="abyssBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#07162E"/>
-      <stop offset="55%" stop-color="#040C1C"/>
-      <stop offset="100%" stop-color="#02060F"/>
+    <linearGradient id="htGrad" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#4CFAFF"/>
+      <stop offset="36%" stop-color="#00DCFF"/>
+      <stop offset="75%" stop-color="#1498FF"/>
+      <stop offset="100%" stop-color="#1B65EE"/>
     </linearGradient>
-    <linearGradient id="cobaltFace" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#58B3F0"/>
-      <stop offset="48%" stop-color="#2873BC"/>
-      <stop offset="100%" stop-color="#123C6F"/>
+    <linearGradient id="iGrad" x1="0.8" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#56CAFF"/>
+      <stop offset="48%" stop-color="#2678F7"/>
+      <stop offset="100%" stop-color="#1745C7"/>
     </linearGradient>
-    <linearGradient id="cobaltInner" x1="0" y1="0" x2="0.9" y2="1">
-      <stop offset="0%" stop-color="#52ACEA"/>
-      <stop offset="45%" stop-color="#266FB7"/>
-      <stop offset="100%" stop-color="#0F3360"/>
-    </linearGradient>
-    <radialGradient id="coreBounce" cx="264.1" cy="171.2" r="92" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.40"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    <radialGradient id="coreHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5CEEFF" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#00D8FF" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="cyanHalo" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.48"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="cyanCore" cx="35%" cy="34%" r="65%">
+    <radialGradient id="coreBall" cx="36%" cy="35%" r="65%">
       <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="26%" stop-color="#E0F7FF"/>
-      <stop offset="58%" stop-color="#38BDF8"/>
+      <stop offset="34%" stop-color="#E0FDFF"/>
+      <stop offset="72%" stop-color="#00E5FF"/>
       <stop offset="100%" stop-color="#0284C7"/>
     </radialGradient>
   </defs>
-  
-  <g transform="translate(39.84, 63.36) scale(1.1200)">
-    <polygon points="56.40,68.00 104.90,59.10 84.13,173.10 131.13,164.48 139.51,118.48 188.01,109.58 150.20,317.08 101.70,325.98 121.29,218.48 74.29,227.10 54.70,334.60 6.20,343.50" fill="#040D1E"/>
-    <polygon points="98.70,51.30 77.93,165.30 84.13,173.10 104.90,59.10" fill="#0B2447"/>
-    <polygon points="181.81,101.78 144.00,309.28 150.20,317.08 188.01,109.58" fill="#0B2447"/>
-    <polygon points="144.00,309.28 95.50,318.18 101.70,325.98 150.20,317.08" fill="#051329"/>
-    <polygon points="115.09,210.68 68.09,219.30 74.29,227.10 121.29,218.48" fill="#051329"/>
-    <polygon points="68.09,219.30 48.50,326.80 54.70,334.60 74.29,227.10" fill="#0B2447"/>
-    <polygon points="48.50,326.80 0.00,335.70 6.20,343.50 54.70,334.60" fill="#051329"/>
-    <polygon points="50.20,60.20 98.70,51.30 77.93,165.30 124.93,156.68 133.31,110.68 181.81,101.78 144.00,309.28 95.50,318.18 115.09,210.68 68.09,219.30 48.50,326.80 0.00,335.70" fill="url(#cobaltFace)"/>
-    <polygon points="54.50,64.49 92.48,57.52 71.71,171.52 129.23,160.97 137.61,114.97 175.59,108.00 139.70,304.98 101.72,311.95 121.31,204.45 63.79,215.01 44.20,322.51 6.22,329.48" fill="url(#cobaltInner)"/>
-    <polygon points="50.20,60.20 98.70,51.30 92.48,57.52 54.50,64.49" fill="#67D8FC"/>
-    <polygon points="98.70,51.30 77.93,165.30 71.71,171.52 92.48,57.52" fill="#081B36"/>
-    <polygon points="77.93,165.30 124.93,156.68 129.23,160.97 71.71,171.52" fill="#67D8FC"/>
-    <polygon points="124.93,156.68 133.31,110.68 137.61,114.97 129.23,160.97" fill="#67D8FC"/>
-    <polygon points="133.31,110.68 181.81,101.78 175.59,108.00 137.61,114.97" fill="#67D8FC"/>
-    <polygon points="181.81,101.78 144.00,309.28 139.70,304.98 175.59,108.00" fill="#081B36"/>
-    <polygon points="144.00,309.28 95.50,318.18 101.72,311.95 139.70,304.98" fill="#081B36"/>
-    <polygon points="95.50,318.18 115.09,210.68 121.31,204.45 101.72,311.95" fill="#67D8FC"/>
-    <polygon points="115.09,210.68 68.09,219.30 63.79,215.01 121.31,204.45" fill="#081B36"/>
-    <polygon points="68.09,219.30 48.50,326.80 44.20,322.51 63.79,215.01" fill="#081B36"/>
-    <polygon points="48.50,326.80 0.00,335.70 6.22,329.48 44.20,322.51" fill="#081B36"/>
-    <polygon points="0.00,335.70 50.20,60.20 54.50,64.49 6.22,329.48" fill="#67D8FC"/>
-    <polygon points="151.90,50.48 320.40,19.56 310.65,73.06 251.15,83.97 210.70,305.97 166.70,314.05 207.15,92.05 142.15,103.98" fill="#040D1E"/>
-    <polygon points="314.20,11.76 304.45,65.26 310.65,73.06 320.40,19.56" fill="#0B2447"/>
-    <polygon points="304.45,65.26 244.95,76.17 251.15,83.97 310.65,73.06" fill="#051329"/>
-    <polygon points="244.95,76.17 204.50,298.17 210.70,305.97 251.15,83.97" fill="#0B2447"/>
-    <polygon points="204.50,298.17 160.50,306.25 166.70,314.05 210.70,305.97" fill="#051329"/>
-    <polygon points="200.95,84.25 135.95,96.18 142.15,103.98 207.15,92.05" fill="#051329"/>
-    <polygon points="145.70,42.68 314.20,11.76 304.45,65.26 244.95,76.17 204.50,298.17 160.50,306.25 200.95,84.25 135.95,96.18" fill="url(#cobaltFace)"/>
-    <polygon points="150.00,46.97 307.98,17.98 300.15,60.96 240.65,71.88 200.20,293.88 166.72,300.02 207.17,78.02 142.17,89.95" fill="url(#cobaltInner)"/>
-    <polygon points="150.00,46.97 307.98,17.98 300.15,60.96 240.65,71.88 200.20,293.88 166.72,300.02 207.17,78.02 142.17,89.95" fill="url(#coreBounce)"/>
-    <polygon points="145.70,42.68 314.20,11.76 307.98,17.98 150.00,46.97" fill="#67D8FC"/>
-    <polygon points="314.20,11.76 304.45,65.26 300.15,60.96 307.98,17.98" fill="#081B36"/>
-    <polygon points="304.45,65.26 244.95,76.17 240.65,71.88 300.15,60.96" fill="#081B36"/>
-    <polygon points="244.95,76.17 204.50,298.17 200.20,293.88 240.65,71.88" fill="#081B36"/>
-    <polygon points="204.50,298.17 160.50,306.25 166.72,300.02 200.20,293.88" fill="#081B36"/>
-    <polygon points="160.50,306.25 200.95,84.25 207.17,78.02 166.72,300.02" fill="#67D8FC"/>
-    <polygon points="200.95,84.25 135.95,96.18 142.17,89.95 207.17,78.02" fill="#081B36"/>
-    <polygon points="135.95,96.18 145.70,42.68 150.00,46.97 142.17,89.95" fill="#67D8FC"/>
-    <polygon points="336.40,16.62 384.90,7.72 334.70,283.22 286.20,292.12" fill="#040D1E"/>
-    <polygon points="378.70,-0.08 328.50,275.42 334.70,283.22 384.90,7.72" fill="#0B2447"/>
-    <polygon points="328.50,275.42 280.00,284.32 286.20,292.12 334.70,283.22" fill="#051329"/>
-    <polygon points="330.20,8.82 378.70,-0.08 328.50,275.42 280.00,284.32" fill="url(#cobaltFace)"/>
-    <polygon points="334.50,13.11 372.48,6.14 324.20,271.13 286.22,278.10" fill="url(#cobaltInner)"/>
-    <polygon points="334.50,13.11 372.48,6.14 324.20,271.13 286.22,278.10" fill="url(#coreBounce)"/>
-    <polygon points="330.20,8.82 378.70,-0.08 372.48,6.14 334.50,13.11" fill="#67D8FC"/>
-    <polygon points="378.70,-0.08 328.50,275.42 324.20,271.13 372.48,6.14" fill="#081B36"/>
-    <polygon points="328.50,275.42 280.00,284.32 286.22,278.10 324.20,271.13" fill="#081B36"/>
-    <polygon points="280.00,284.32 330.20,8.82 334.50,13.11 286.22,278.10" fill="#67D8FC"/>
-    <circle cx="267.62" cy="175.65" r="22.80" fill="#040E1F"/>
-    <circle cx="264.12" cy="171.25" r="40.33" fill="url(#cyanHalo)"/>
-    <circle cx="264.12" cy="171.25" r="21.80" fill="url(#cyanCore)"/>
+  <g transform="translate(37.69, 62.20) scale(1.1400)">
+    <polygon points="54.20,65.20 102.70,56.30 81.93,170.30 128.93,161.68 137.31,115.68 185.81,106.78 148.00,314.28 99.50,323.18 119.09,215.68 72.09,224.30 52.50,331.80 4.00,340.70" fill="#04142E"/>
+    <polygon points="149.70,47.68 318.20,16.76 308.45,70.26 248.95,81.17 208.50,303.17 164.50,311.25 204.95,89.25 139.95,101.18" fill="#04142E"/>
+    <polygon points="334.20,13.82 382.70,4.92 332.50,280.42 284.00,289.32" fill="#04142E"/>
+    <polygon points="50.20,60.20 98.70,51.30 77.93,165.30 124.93,156.68 133.31,110.68 181.81,101.78 144.00,309.28 95.50,318.18 115.09,210.68 68.09,219.30 48.50,326.80 0.00,335.70" fill="url(#htGrad)" stroke="#DAF9FF" stroke-opacity="0.85" stroke-width="1.8" stroke-linejoin="round"/>
+    <polygon points="145.70,42.68 314.20,11.76 304.45,65.26 244.95,76.17 204.50,298.17 160.50,306.25 200.95,84.25 135.95,96.18" fill="url(#htGrad)" stroke="#DAF9FF" stroke-opacity="0.85" stroke-width="1.8" stroke-linejoin="round"/>
+    <polygon points="330.20,8.82 378.70,-0.08 328.50,275.42 280.00,284.32" fill="url(#iGrad)" stroke="#B0EAFF" stroke-opacity="0.80" stroke-width="1.8" stroke-linejoin="round"/>
+    <circle cx="264.12" cy="171.25" r="46.20" fill="url(#coreHalo)"/>
+    <circle cx="266.32" cy="174.05" r="22.50" fill="#051A3B"/>
+    <circle cx="264.12" cy="171.25" r="22.00" fill="url(#coreBall)" stroke="#F0FDFF" stroke-width="1.3"/>
   </g>
 </svg>
