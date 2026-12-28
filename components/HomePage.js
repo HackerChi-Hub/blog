@@ -115,7 +115,7 @@ const PostCard = ({ post: original }) => {
               <svg width="28" height="12" viewBox="0 0 28 12" fill="none">
                 <path
                   d="M0 6h26m0 0-4-4m4 4-4 4"
-                  stroke="#69f0ae"
+                  stroke="#38bdf8"
                   strokeWidth="1.4"
                   strokeLinecap="round"
                   strokeLinejoin="round"
@@ -211,7 +211,7 @@ const SiteNavigation = () => {
   return (
     <nav className="home-nav" aria-label={t('主导航')}>
       <a className="home-brand" href="#top">
-        <img src="/png/logo-icon-traced.png?v=3" alt="" />
+        <img src="/png/logo-icon-traced.png?v=4" alt="" />
         <span>{t('黑粉科技')}</span>
       </a>
       <div className="home-nav__links">

@@ -5,7 +5,7 @@
   --radar-surface: rgba(8, 16, 29, 0.86);
   --radar-surface-strong: rgba(10, 20, 36, 0.96);
   --radar-border: rgba(145, 190, 230, 0.13);
-  --radar-border-strong: rgba(105, 240, 174, 0.24);
+  --radar-border-strong: rgba(56, 189, 248, 0.24);
   --radar-copy: rgba(224, 234, 250, 0.76);
   --radar-muted: rgba(196, 208, 233, 0.58);
   min-height: 100vh;
@@ -14,7 +14,7 @@
   color: var(--text-primary);
   background:
     radial-gradient(circle at 8% -4%, rgba(0, 229, 255, 0.1), transparent 29rem),
-    radial-gradient(circle at 94% 7%, rgba(105, 240, 174, 0.08), transparent 33rem),
+    radial-gradient(circle at 94% 7%, rgba(56, 189, 248, 0.08), transparent 33rem),
     linear-gradient(180deg, #03060d 0%, #050a14 48%, #03060d 100%);
 }
 
@@ -51,11 +51,11 @@
   font-weight: 850;
   line-height: 1.08;
   letter-spacing: 0.035em;
-  background: linear-gradient(120deg, #a7ffd4 0%, #69f0ae 42%, #44e7ff 100%);
+  background: linear-gradient(120deg, #e0f2fe 0%, #38bdf8 42%, #44e7ff 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
-  filter: drop-shadow(0 0 18px rgba(105, 240, 174, 0.12));
+  filter: drop-shadow(0 0 18px rgba(56, 189, 248, 0.12));
 }
 
 .radar-subtitle {
@@ -82,8 +82,8 @@
   display: inline-block;
   flex: 0 0 auto;
   border-radius: 50%;
-  background: #69f0ae;
-  box-shadow: 0 0 0 4px rgba(105, 240, 174, 0.09), 0 0 14px rgba(105, 240, 174, 0.55);
+  background: #38bdf8;
+  box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.09), 0 0 14px rgba(56, 189, 248, 0.55);
   animation: radar-pulse 2s ease-in-out infinite;
 }
 
@@ -108,9 +108,9 @@
 
 .radar-search:focus {
   width: 275px;
-  border-color: rgba(105, 240, 174, 0.44);
+  border-color: rgba(56, 189, 248, 0.44);
   background: rgba(9, 18, 32, 0.92);
-  box-shadow: 0 0 0 3px rgba(105, 240, 174, 0.08);
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.08);
 }
 
 .radar-search::placeholder {
@@ -131,8 +131,8 @@
 }
 
 .radar-site-btn:hover {
-  background: rgba(105, 240, 174, 0.1);
-  border-color: rgba(105, 240, 174, 0.3);
+  background: rgba(56, 189, 248, 0.1);
+  border-color: rgba(56, 189, 248, 0.3);
   color: #8ff7c3;
 }
 
@@ -149,7 +149,7 @@
 }
 
 .radar-back:hover {
-  color: #69f0ae;
+  color: #38bdf8;
 }
 
 /* Filters */
@@ -232,7 +232,7 @@
 }
 
 .radar-pill-active {
-  border-color: rgba(105, 240, 174, 0.34);
+  border-color: rgba(56, 189, 248, 0.34);
 }
 
 .radar-pill-count {
@@ -269,7 +269,7 @@
   gap: 16px;
   padding: 14px 16px;
   border-bottom: 1px solid rgba(145, 190, 230, 0.1);
-  background: linear-gradient(110deg, rgba(105, 240, 174, 0.085), rgba(0, 229, 255, 0.025) 52%, rgba(108, 184, 255, 0.055));
+  background: linear-gradient(110deg, rgba(56, 189, 248, 0.085), rgba(0, 229, 255, 0.025) 52%, rgba(108, 184, 255, 0.055));
 }
 
 .radar-digest-label {
@@ -284,7 +284,7 @@
 }
 
 .radar-section-kicker {
-  color: #69f0ae;
+  color: #38bdf8;
   font-size: 0.65rem;
   font-weight: 800;
   letter-spacing: 0.13em;
@@ -369,8 +369,8 @@
 }
 
 .radar-digest-rank {
-  background: rgba(105, 240, 174, 0.1);
-  color: #69f0ae;
+  background: rgba(56, 189, 248, 0.1);
+  color: #38bdf8;
   font-size: 0.68rem;
   font-weight: 750;
 }
@@ -471,7 +471,7 @@
   width: 42px;
   height: 1px;
   content: '';
-  background: linear-gradient(90deg, #69f0ae, rgba(0, 229, 255, 0));
+  background: linear-gradient(90deg, #38bdf8, rgba(0, 229, 255, 0));
   opacity: 0.55;
 }
 
@@ -479,7 +479,7 @@
   transform: translateY(-3px);
   border-color: var(--radar-border-strong);
   background: linear-gradient(145deg, rgba(15, 29, 49, 0.98), rgba(8, 18, 32, 0.96));
-  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.28), 0 0 24px rgba(105, 240, 174, 0.035);
+  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.28), 0 0 24px rgba(56, 189, 248, 0.035);
 }
 
 .radar-card-top {
@@ -604,7 +604,7 @@
 .radar-card:focus-visible,
 .radar-digest-item a:focus-visible,
 .radar-back:focus-visible {
-  outline: 2px solid #69f0ae;
+  outline: 2px solid #38bdf8;
   outline-offset: 3px;
 }
 

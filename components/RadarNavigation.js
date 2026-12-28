@@ -8,7 +8,7 @@ export default function RadarNavigation({ current }) {
   return (
     <nav className="radar-network-nav" aria-label="雷达频道导航">
       <a className="radar-network-brand" href="/">
-        <img src="/png/logo-icon-traced.png?v=3" alt="" />
+        <img src="/png/logo-icon-traced.png?v=4" alt="" />
         <span>黑粉科技</span>
       </a>
       <div className="radar-network-links">
@@ -23,10 +23,10 @@ export default function RadarNavigation({ current }) {
         .radar-network-brand img { width:34px; height:34px; object-fit:contain; }
         .radar-network-links { display:flex; gap:8px; }
         .radar-network-links a { padding:9px 12px; border:1px solid transparent; border-radius:12px; color:#cad7e9; font-size:.9rem; white-space:nowrap; }
-        .radar-network-links a[aria-current=page] { color:#87f5c1; border-color:rgba(105,240,174,.3); background:rgba(105,240,174,.1); }
+        .radar-network-links a[aria-current=page] { color:#7dd3fc; border-color:rgba(56, 189, 248,.3); background:rgba(56, 189, 248,.1); }
         .radar-network-links a:hover { color:#fff; background:rgba(255,255,255,.07); }
         .radar-network-lab { color:#ffd34d; font-size:.85rem; white-space:nowrap; }
-        .radar-network-nav a:focus-visible { outline:2px solid #69f0ae; outline-offset:3px; }
+        .radar-network-nav a:focus-visible { outline:2px solid #38bdf8; outline-offset:3px; }
         @media(max-width:720px) { .radar-network-nav { position:relative; top:0; display:grid; grid-template-columns:1fr auto; gap:10px; margin-top:9px; padding:12px; } .radar-network-links { grid-column:1/-1; grid-row:2; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:5px; } .radar-network-links a { text-align:center; font-size:.78rem; padding:9px 3px; } .radar-network-lab { grid-column:2; grid-row:1; } }
       `}</style>
     </nav>

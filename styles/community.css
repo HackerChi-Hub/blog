@@ -57,7 +57,7 @@
 .tea-context { padding: 10px 14px; background: var(--hp-paper-2); border-radius: 7px; font-size: .8rem; color: var(--hp-muted); }
 .tea-filters { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 24px; padding-top: 20px; border-top: 1px dashed var(--hp-line); }
 .tea-filters button { min-height: 44px; border: 1px solid var(--hp-line-strong); background: transparent; color: var(--hp-muted); padding: 8px 12px; border-radius: 7px; cursor: pointer; }
-.tea-filters button[aria-pressed="true"] { color: var(--hp-green); background: rgba(105,240,174,.08); border-color: rgba(105,240,174,.4); }
+.tea-filters button[aria-pressed="true"] { color: var(--hp-green); background: rgba(56, 189, 248,.08); border-color: rgba(56, 189, 248,.4); }
 .guide-hero { padding: 36px 0; border-bottom: 1px dashed var(--hp-line-strong); }
 .guide-hero p { color: var(--hp-muted); }
 .guide-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px; margin: 28px 0; }

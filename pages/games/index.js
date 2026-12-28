@@ -73,7 +73,7 @@ const styles = `
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    color: #69f0ae;
+    color: #38bdf8;
     text-decoration: none;
     font-size: 0.9rem;
     font-weight: 600;

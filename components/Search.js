@@ -167,9 +167,9 @@ export default function Search({ posts = [], lang = 'zh-CN' }) {
             boxShadow: '0 2px 8px rgba(0, 0, 0, 0.1)',
           }}
           onFocus={(e) => {
-            e.currentTarget.style.borderColor = 'rgba(105, 240, 174, 0.5)';
+            e.currentTarget.style.borderColor = 'rgba(56, 189, 248, 0.5)';
             e.currentTarget.style.background = 'rgba(255, 255, 255, 0.08)';
-            e.currentTarget.style.boxShadow = '0 4px 16px rgba(105, 240, 174, 0.15)';
+            e.currentTarget.style.boxShadow = '0 4px 16px rgba(56, 189, 248, 0.15)';
           }}
           onBlur={(e) => {
             e.currentTarget.style.borderColor = 'rgba(255, 255, 255, 0.15)';

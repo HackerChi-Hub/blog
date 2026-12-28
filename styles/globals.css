@@ -10,7 +10,7 @@
   --text-primary: #f9fbff;
   --text-secondary: rgba(230, 239, 255, 0.9);
   --text-muted: rgba(196, 208, 233, 0.75);
-  --accent-green: #69f0ae;
+  --accent-green: #38bdf8;
   --accent-cyan: #00e5ff;
   --accent-blue: #6cb8ff;
   --accent-violet: #b388ff;
@@ -29,12 +29,12 @@
   --code-panel: rgba(7, 14, 26, 0.96);
   --code-border: rgba(0, 229, 255, 0.32);
   --code-inline: rgba(0, 229, 255, 0.16);
-  --code-highlight: rgba(105, 240, 174, 0.2);
+  --code-highlight: rgba(56, 189, 248, 0.2);
   --code-text: #f4faff;
 
   /* token 色板 */
   --token-comment: #708c9e;
-  --token-keyword: #69f0ae;
+  --token-keyword: #38bdf8;
   --token-boolean: #ffb347;
   --token-number: #ffc777;
   --token-string: #6cb8ff;
@@ -182,7 +182,7 @@ pre::-webkit-scrollbar-thumb {
 }
 
 pre::-webkit-scrollbar-thumb:hover {
-  background: rgba(105, 240, 174, 0.6);
+  background: rgba(56, 189, 248, 0.6);
 }
 
 pre mark {
@@ -230,7 +230,7 @@ pre[class*='language-bash'],
 pre[class*='language-shell'],
 pre[class*='language-sh'] {
   background:
-    radial-gradient(circle at 90% 70%, rgba(105, 240, 174, 0.18), transparent 52%),
+    radial-gradient(circle at 90% 70%, rgba(56, 189, 248, 0.18), transparent 52%),
     var(--code-panel);
 }
 
@@ -252,7 +252,7 @@ pre[class*='language-json'] {
 pre[data-lang*='diff'],
 pre[class*='language-diff'] {
   background:
-    radial-gradient(circle at 15% 15%, rgba(105, 240, 174, 0.16), transparent 45%),
+    radial-gradient(circle at 15% 15%, rgba(56, 189, 248, 0.16), transparent 45%),
     radial-gradient(circle at 85% 85%, rgba(255, 83, 112, 0.16), transparent 45%),
     var(--code-panel);
 }
@@ -270,7 +270,7 @@ pre[data-lang*='markdown'],
 pre[class*='language-markdown'] {
   background:
     radial-gradient(circle at 10% 30%, rgba(179, 136, 255, 0.18), transparent 55%),
-    radial-gradient(circle at 80% 70%, rgba(105, 240, 174, 0.14), transparent 55%),
+    radial-gradient(circle at 80% 70%, rgba(56, 189, 248, 0.14), transparent 55%),
     var(--code-panel);
 }
 
@@ -279,7 +279,7 @@ pre[data-lang*='go'],
 pre[class*='language-go'] {
   background:
     radial-gradient(circle at 20% 30%, rgba(0, 200, 255, 0.22), transparent 55%),
-    radial-gradient(circle at 80% 70%, rgba(105, 240, 174, 0.16), transparent 60%),
+    radial-gradient(circle at 80% 70%, rgba(56, 189, 248, 0.16), transparent 60%),
     var(--code-panel);
 }
 
@@ -304,7 +304,7 @@ pre[data-lang*='csharp'],
 pre[class*='language-csharp'] {
   background:
     radial-gradient(circle at 20% 70%, rgba(179, 136, 255, 0.23), transparent 55%),
-    radial-gradient(circle at 80% 25%, rgba(105, 240, 174, 0.18), transparent 60%),
+    radial-gradient(circle at 80% 25%, rgba(56, 189, 248, 0.18), transparent 60%),
     var(--code-panel);
 }
 
@@ -379,7 +379,7 @@ pre[class*='language-sql'] {
 .token.keyword {
   color: var(--token-keyword) !important;
   font-weight: 600;
-  text-shadow: 0 0 14px rgba(105, 240, 174, 0.35);
+  text-shadow: 0 0 14px rgba(56, 189, 248, 0.35);
 }
 
 .token.function,
@@ -521,7 +521,7 @@ img:hover {
   inset: 0;
   background: linear-gradient(
     135deg,
-    rgba(105, 240, 174, 0.14),
+    rgba(56, 189, 248, 0.14),
     rgba(0, 229, 255, 0.12)
   );
   opacity: 0;
@@ -570,7 +570,7 @@ img:hover {
   justify-content: flex-end;
   padding: 1.2rem;
   background:
-    linear-gradient(135deg, rgba(105, 240, 174, 0.12), transparent 48%),
+    linear-gradient(135deg, rgba(56, 189, 248, 0.12), transparent 48%),
     repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.028) 0 1px, transparent 1px 28px),
     #161d28;
 }
@@ -643,8 +643,8 @@ img:hover {
 }
 
 .post-tag[data-tag='Product'] {
-  background: rgba(105, 240, 174, 0.2);
-  border-color: rgba(105, 240, 174, 0.4);
+  background: rgba(56, 189, 248, 0.2);
+  border-color: rgba(56, 189, 248, 0.4);
 }
 
 /* 摘要 */

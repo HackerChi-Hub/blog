@@ -53,7 +53,7 @@ const DOMAINS = [
 ];
 
 const DOMAIN_STYLE = {
-  'AI': { color: '#69f0ae', bg: 'rgba(105,240,174,0.10)', border: 'rgba(105,240,174,0.3)' },
+  'AI': { color: '#38bdf8', bg: 'rgba(56, 189, 248,0.10)', border: 'rgba(56, 189, 248,0.3)' },
   '安全': { color: '#ff5370', bg: 'rgba(255,83,112,0.10)', border: 'rgba(255,83,112,0.3)' },
   '经济': { color: '#ffb347', bg: 'rgba(255,179,71,0.10)', border: 'rgba(255,179,71,0.3)' },
   '科技': { color: '#6cb8ff', bg: 'rgba(108,184,255,0.10)', border: 'rgba(108,184,255,0.3)' },
@@ -70,7 +70,7 @@ const DOMAIN_CATEGORIES = {
 
 const CAT_STYLE = {
   // AI
-  LLM: { color: '#69f0ae', bg: 'rgba(105,240,174,0.12)' },
+  LLM: { color: '#38bdf8', bg: 'rgba(56, 189, 248,0.12)' },
   CV: { color: '#6cb8ff', bg: 'rgba(108,184,255,0.12)' },
   '机器人': { color: '#ffb347', bg: 'rgba(255,179,71,0.12)' },
   'AI产品': { color: '#b388ff', bg: 'rgba(179,136,255,0.12)' },
@@ -80,7 +80,7 @@ const CAT_STYLE = {
   '漏洞': { color: '#ff5370', bg: 'rgba(255,83,112,0.12)' },
   '攻防': { color: '#ff7043', bg: 'rgba(255,112,67,0.12)' },
   '隐私': { color: '#ffab40', bg: 'rgba(255,171,64,0.12)' },
-  '安全工具': { color: '#69f0ae', bg: 'rgba(105,240,174,0.12)' },
+  '安全工具': { color: '#38bdf8', bg: 'rgba(56, 189, 248,0.12)' },
   // 经济
   '宏观': { color: '#ffb347', bg: 'rgba(255,179,71,0.12)' },
   '市场': { color: '#00e5ff', bg: 'rgba(0,229,255,0.12)' },
@@ -90,7 +90,7 @@ const CAT_STYLE = {
   '软件': { color: '#6cb8ff', bg: 'rgba(108,184,255,0.12)' },
   '硬件': { color: '#ffb347', bg: 'rgba(255,179,71,0.12)' },
   '互联网': { color: '#00e5ff', bg: 'rgba(0,229,255,0.12)' },
-  '开发': { color: '#69f0ae', bg: 'rgba(105,240,174,0.12)' },
+  '开发': { color: '#38bdf8', bg: 'rgba(56, 189, 248,0.12)' },
   // fallback
   '未分类': { color: '#93a3b8', bg: 'rgba(147,163,184,0.10)' },
 };
@@ -360,7 +360,7 @@ export default function RadarPage({ initialData }) {
           <div className="radar-categories">
             <button
               className={`radar-pill ${category === '全部' ? 'radar-pill-active' : ''}`}
-              style={category === '全部' ? { background: 'rgba(105,240,174,0.12)', color: '#69f0ae', borderColor: 'rgba(105,240,174,0.3)' } : {}}
+              style={category === '全部' ? { background: 'rgba(56, 189, 248,0.12)', color: '#38bdf8', borderColor: 'rgba(56, 189, 248,0.3)' } : {}}
               onClick={() => setCategory('全部')}
             >
               全部 <span className="radar-pill-count">{domainArticles.length}</span>
@@ -435,9 +435,9 @@ export default function RadarPage({ initialData }) {
             style={{
               marginTop: 16,
               padding: '10px 24px',
-              background: 'rgba(105,240,174,0.1)',
-              color: '#69f0ae',
-              border: '1px solid rgba(105,240,174,0.25)',
+              background: 'rgba(56, 189, 248,0.1)',
+              color: '#38bdf8',
+              border: '1px solid rgba(56, 189, 248,0.25)',
               borderRadius: 12,
               cursor: 'pointer',
               fontSize: '0.85rem',

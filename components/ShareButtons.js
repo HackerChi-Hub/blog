@@ -350,7 +350,7 @@ export default function ShareButtons({ title, url, description, lang }) {
         onClick={copyLink}
         style={buttonStyle}
         onMouseEnter={(e) => {
-          Object.assign(e.currentTarget.style, { ...hoverStyle, background: copied ? 'rgba(105, 240, 174, 0.1)' : hoverStyle.background, borderColor: copied ? 'rgba(105, 240, 174, 0.3)' : hoverStyle.borderColor });
+          Object.assign(e.currentTarget.style, { ...hoverStyle, background: copied ? 'rgba(56, 189, 248, 0.1)' : hoverStyle.background, borderColor: copied ? 'rgba(56, 189, 248, 0.3)' : hoverStyle.borderColor });
         }}
         onMouseLeave={(e) => {
           Object.assign(e.currentTarget.style, buttonStyle);

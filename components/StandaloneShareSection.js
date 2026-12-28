@@ -213,7 +213,7 @@ export default function StandaloneShareSection({ title, url, description }) {
       }}
     >
       <div style={{ marginBottom: '16px' }}>
-        <div style={{ color: '#69f0ae', fontSize: '0.78rem', fontWeight: 700, letterSpacing: '0.12em' }}>
+        <div style={{ color: '#38bdf8', fontSize: '0.78rem', fontWeight: 700, letterSpacing: '0.12em' }}>
           分享这个页面
         </div>
         <p style={{ margin: '8px 0 0', color: 'var(--text-secondary, #aab7c8)', fontSize: '0.92rem', lineHeight: 1.6 }}>
