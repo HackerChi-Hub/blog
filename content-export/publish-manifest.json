@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "private-obsidian-vault",
-  "content_sha256": "1792a18f7f916ac70c7e821afc8b431d35bc64c1850843a7040d177fc50c7116",
-  "published_post_count": 451,
+  "content_sha256": "75c4fbca0c3fcbc0e560ac8afef5142f813ef232ff2a5b719b94a1b7b7cef38f",
+  "published_post_count": 453,
   "posts": [
     {
       "file": "posts/2026-10-07-official-b31ed069464a-en.md",
@@ -1475,6 +1475,22 @@
       "article_type": "article",
       "legacy_paths": [],
       "sha256": "20b314cad81c0104d344aea30c818c5611447d06417ed3d3d35c2f260ebcf144"
+    },
+    {
+      "file": "posts/deepseek-11-years-architecture-rise-en.md",
+      "slug": "deepseek-11-years-architecture-rise-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "deepseek-11-years-architecture-rise",
+      "lang": "en",
+      "sha256": "15f5ebe40dac661889c5be3b3828c7e88ca64d8f6d16f93a6bb35093df6ad182"
+    },
+    {
+      "file": "posts/deepseek-11-years-architecture-rise.md",
+      "slug": "deepseek-11-years-architecture-rise",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "888fc9b35033b85bd4ad8e38624fab7f5fbae90a006c4539c03d57f9b93233e9"
     },
     {
       "file": "posts/deepseek-v4-vision-mac64-en.md",
