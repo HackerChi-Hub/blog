@@ -1,12 +1,12 @@
 :root {
   color-scheme: dark;
-  --bg-primary: #0e1422;
+  --bg-primary: #0e1525;
   --bg-secondary: #0a101d;
-  --panel-primary: rgba(21, 30, 48, 0.94);
-  --panel-soft: rgba(24, 34, 54, 0.88);
-  --panel-highlight: rgba(32, 46, 74, 0.72);
-  --border-color: rgba(186, 224, 255, 0.14);
-  --border-strong: rgba(255, 112, 166, 0.42);
+  --panel-primary: rgba(20, 30, 49, 0.94);
+  --panel-soft: rgba(23, 34, 54, 0.88);
+  --panel-highlight: rgba(30, 45, 72, 0.72);
+  --border-color: rgba(148, 197, 255, 0.14);
+  --border-strong: rgba(56, 189, 248, 0.36);
   --text-primary: #f9fbff;
   --text-secondary: rgba(230, 239, 255, 0.9);
   --text-muted: rgba(196, 208, 233, 0.75);
@@ -15,7 +15,7 @@
   --accent-blue: #6cb8ff;
   --accent-violet: #b388ff;
   --accent-orange: #ffb347;
-  --accent-pink: #ff5e99;
+  --accent-pink: #ff4d8d;
   --radius-xl: 40px;
   --radius-lg: 30px;
   --radius-md: 18px;
