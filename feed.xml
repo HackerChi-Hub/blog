@@ -5,8 +5,8 @@
     <link>https://hyphentech.top</link>
     <description>让AI成为你的超能力。真机实测本地 AI 与免费资源，拆解 AI 安全攻防与底层工程原理，亲手打造免费桌面工具。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 01:43:49 GMT</lastBuildDate>
-    <pubDate>Mon, 28 Dec 2026 01:43:49 GMT</pubDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:20:10 GMT</lastBuildDate>
+    <pubDate>Mon, 28 Dec 2026 09:20:10 GMT</pubDate>
     <ttl>60</ttl>
     <atom:link href="https://hyphentech.top/feed.xml" rel="self" type="application/rss+xml" />
     <generator>Next.js RSS Generator</generator>
@@ -104,6 +104,16 @@
     <category>技术分享</category>
     <category>AI</category>
     <category>新锐模型</category>
+    </item>
+    <item>
+      <title>把大模型训练成本干掉9成：从幻方萤火到V4拆透DeepSeek十一年</title>
+      <link>https://hyphentech.top/deepseek-11-years-architecture-rise/</link>
+      <guid isPermaLink="true">https://hyphentech.top/deepseek-11-years-architecture-rise/</guid>
+      <description>从 2015 量化机房攒出万卡萤火超算、MLA 砍掉 93.3% 缓存、手写 PTX 汇编、开源周晒 545% 利润率，拆到 2026 百万上下文 V4 与昇腾 950DT 异构联训的十一年工程暗线。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>学习思考</category>
+    <category>AI</category>
+    <category>热点速递</category>
     </item>
     <item>
       <title>笔记本4分钟手搓大模型：真机训1223万参数与1亿美元门槛</title>
@@ -215,16 +225,6 @@
     <category>技术分享</category>
     <category>AI</category>
     <category>新锐模型</category>
-    </item>
-    <item>
-      <title>1分钟狂点346下：从按键精灵到AI控屏30年进化</title>
-      <link>https://hyphentech.top/gui-agents-30-years-evolution/</link>
-      <guid isPermaLink="true">https://hyphentech.top/gui-agents-30-years-evolution/</guid>
-      <description>从 2001 年网吧按键精灵、1997 年盲人读屏接口催生百亿美元 RPA，到 MIT Sikuli 与 0.17 秒视频流 KV Cache 神经反射弧：拆透 AI 控屏三十年与 MCP 终局分工。</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>学习思考</category>
-    <category>AI</category>
-    <category>热点速递</category>
     </item>
   </channel>
 </rss>
