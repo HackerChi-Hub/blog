@@ -322,6 +322,34 @@ function copyAsset(sourcePath, slug, key, assetRoot, previewRoot) {
   };
 }
 
+function copyAttachment(sourcePath, slug, filename, assetRoot, previewRoot) {
+  const source = path.resolve(sourcePath);
+  if (!fs.existsSync(source) || !fs.statSync(source).isFile()) {
+    throw new Error(`配套附件不存在：${source}`);
+  }
+  const safeName = path.basename(String(filename || path.basename(source)).trim());
+  if (!safeName || safeName === '.' || safeName === '..') {
+    throw new Error(`配套附件文件名无效：${filename}`);
+  }
+  const articleAssetRoot = path.join(assetRoot, slug);
+  const target = path.join(articleAssetRoot, safeName);
+  ensureInside(assetRoot, target, '文章附件目标');
+  fs.mkdirSync(articleAssetRoot, { recursive: true });
+  if (!fs.existsSync(target) || hashFile(target) !== hashFile(source)) fs.copyFileSync(source, target);
+
+  const articlePreviewRoot = path.join(previewRoot, slug);
+  const previewTarget = path.join(articlePreviewRoot, safeName);
+  ensureInside(previewRoot, previewTarget, 'Obsidian 预览附件目标');
+  fs.mkdirSync(articlePreviewRoot, { recursive: true });
+  if (!fs.existsSync(previewTarget) || hashFile(previewTarget) !== hashFile(source)) {
+    fs.copyFileSync(source, previewTarget);
+  }
+  return {
+    fileName: safeName,
+    previewUrl: `../preview-assets/${encodeURIComponent(slug)}/${encodeURIComponent(safeName)}`,
+  };
+}
+
 function escapeTableCell(value) {
   return String(value ?? '')
     .replace(/\|/g, '\\|')
@@ -357,7 +385,8 @@ function resolveImage(block, specs, assetUrls) {
   return '';
 }
 
-function renderContent(content, specs, assetUrls) {
+function renderContent(content, specs, assetUrls, options = {}) {
+  const isVideoDeep = String(options.contentProfile || '') === 'video-deep';
   const output = [];
   for (const block of content || []) {
     const type = String(block.type || '');
@@ -367,7 +396,12 @@ function renderContent(content, specs, assetUrls) {
     } else if (type === 'img') {
       const url = resolveImage(block, specs, assetUrls);
       if (!url) throw new Error(`图片块缺少可发布素材：${block.key || '未命名'}`);
-      output.push(`![${String(block.caption || block.title || block.key || '文章配图').replace(/^#\s*/, '')}](${url})`);
+      const spec = specs[String(block.key || '')] || {};
+      const caption = String(block.caption || spec.caption || block.title || spec.title || block.key || '文章配图').replace(/^#\s*/, '').trim();
+      if (isVideoDeep && (/^[a-z0-9_-]+$/i.test(caption) || caption.length < 4)) {
+        throw new Error(`video-deep 图片块图注不合格（禁止裸变量名或过短）：${block.key} -> ${caption}`);
+      }
+      output.push(`![${caption}](${url})`);
     } else if (type === 'h2') output.push(`## ${block.text || ''}`);
     else if (type === 'h3') output.push(`### ${block.text || ''}`);
     else if (type === 'p') output.push(String(block.text || ''));
@@ -461,19 +495,31 @@ function main() {
 
   const specs = article.specs || {};
   const assetUrls = {};
+  const copiedNames = new Set();
   for (const [key, spec] of Object.entries(specs)) {
     const source = String(spec?.src || spec?.path || '').trim();
     if (source && !/^https?:\/\//i.test(source)) {
-      assetUrls[key] = copyAsset(source, slug, `image-${key}`, assetRoot, previewRoot).previewUrl;
+      const copied = copyAsset(source, slug, `image-${key}`, assetRoot, previewRoot);
+      assetUrls[key] = copied.previewUrl;
+      copiedNames.add(path.basename(decodeURIComponent(copied.previewUrl)));
     }
   }
-  const cover = copyAsset(
+  const coverCopied = copyAsset(
     coverContract.coverPath,
     slug,
     'cover',
     assetRoot,
     previewRoot,
-  ).previewUrl;
+  );
+  const cover = coverCopied.previewUrl;
+  copiedNames.add(path.basename(decodeURIComponent(cover)));
+
+  for (const att of article.attachments || []) {
+    if (!att || !att.src) continue;
+    const attSource = resolveFrom(path.dirname(input), att.src);
+    const copiedAtt = copyAttachment(attSource, slug, att.filename || path.basename(attSource), assetRoot, previewRoot);
+    copiedNames.add(copiedAtt.fileName);
+  }
 
   const today = shanghaiDate();
   const date = toISODate(article.date, toISODate(existing.date, today));
@@ -515,15 +561,32 @@ function main() {
     const source = resolveFrom(path.dirname(input), video.src);
     if (!/\.(mp4|webm)$/i.test(source)) throw new Error('文章视频必须为 MP4 或 WebM');
     const asset = copyAsset(source, slug, `video-${index + 1}`, assetRoot, previewRoot);
+    copiedNames.add(path.basename(decodeURIComponent(asset.previewUrl)));
     const caption = String(video.caption || '完整视频').replace(/[\[\]\r\n]/g, '');
     return `![${caption}](${asset.previewUrl})\n\n[打开或下载完整视频](${asset.previewUrl})`;
   });
-  const body = appendBrandSignature([videoBlocks.length ? '## 完整动态样片' : '', ...videoBlocks, renderContent(contentWithFooter, specs, assetUrls)].filter(Boolean).join('\n\n'), brand);
+  const body = appendBrandSignature([videoBlocks.length ? '## 完整动态样片' : '', ...videoBlocks, renderContent(contentWithFooter, specs, assetUrls, { contentProfile: article.content_profile })].filter(Boolean).join('\n\n'), brand);
   const raw = `---\n${YAML.stringify(frontmatter, { lineWidth: 0 })}---\n\n${body}`;
   fs.mkdirSync(path.dirname(postPath), { recursive: true });
   const temporary = `${postPath}.tmp-${process.pid}`;
   fs.writeFileSync(temporary, raw, 'utf8');
   fs.renameSync(temporary, postPath);
+  if (args.force) {
+    const referencedNames = new Set(copiedNames);
+    const refRe = new RegExp(`\\.\\./preview-assets/${slug.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}/([^\\s\\)"'>]+)`, 'g');
+    let m;
+    while ((m = refRe.exec(raw)) !== null) {
+      referencedNames.add(decodeURIComponent(m[1]));
+    }
+    for (const dir of [path.join(assetRoot, slug), path.join(previewRoot, slug)]) {
+      if (!fs.existsSync(dir)) continue;
+      for (const name of fs.readdirSync(dir)) {
+        if (!referencedNames.has(name) && /\.(?:png|jpe?g|webp|gif)$/i.test(name)) {
+          fs.unlinkSync(path.join(dir, name));
+        }
+      }
+    }
+  }
   if (coverContract.enCoverPath) {
     const enSlug = `${slug}-en`;
     const enCover = copyAsset(coverContract.enCoverPath, enSlug, 'cover-en', assetRoot, previewRoot).previewUrl;
