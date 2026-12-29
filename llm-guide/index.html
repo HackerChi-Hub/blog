@@ -753,7 +753,7 @@ base_url = http://localhost:11434/v1</div>
         </div>
         <div class="tip warn">
           <span class="tip-icon">⚠️</span>
-          <div><strong>Ollama 官方 2026-03-30 宣布 Mac 端改用 MLX 驱动</strong>，预填充 1154→1810 t/s、解码 58→112 t/s。但官方自己的对比两边量化不同（NVFP4 vs Q4_K_M），而且要求至少 32GB 统一内存。<strong>拿这组数字和我后面那页的 Q4_K_M 实测对比是不公平的。</strong>细节见 <a href="/mac-local-inference-engines/">都说比 Ollama 快，可没人真跟 Ollama 比过</a>。</div>
+          <div><strong>Ollama 官方 2026-03-30 宣布 Mac 端改用 MLX 驱动</strong>，预填充 1154→1810 t/s、解码 58→112 t/s。但官方自己的对比两边量化不同（NVFP4 vs Q4_K_M），而且要求至少 32GB 统一内存。<strong>拿这组数字和我后面那页的 Q4_K_M 实测对比是不公平的。</strong>同口径本地引擎实测对比见 <a href="/splash-mac-local-inference/">号称快一倍的 Mac 本地引擎，我测出中文只快 44%</a>。</div>
         </div>
       </div>
     </div>
@@ -992,8 +992,8 @@ api_key  = <span class="st">"local"</span></div>
       <div class="app-body">4 类模型 + 11 个实测，从 1.5GB 到 80GB 全跑一遍。内存、带宽、算力三堵墙，以及「权重体积不超过可用内存一半」这条我在自己机器上反复撞出来的线。</div>
     </div>
     <div class="app-card">
-      <div class="app-head"><div class="app-icon">⚡</div><div><div class="app-title"><a href="/mac-local-inference-engines/">都说比 Ollama 快，可没人真跟 Ollama 比过</a></div><div class="app-sub">2026-09-05</div></div></div>
-      <div class="app-body">Ollama 改用 MLX 驱动、Rapid-MLX 的跑分表里没有 Ollama 行、vMLX 的对手其实不是 Ollama——三篇营销文的条件差异逐条对齐。</div>
+      <div class="app-head"><div class="app-icon">⚡</div><div><div class="app-title"><a href="/splash-mac-local-inference/">号称快一倍的 Mac 本地引擎，我测出中文只快 44%</a></div><div class="app-sub">2026-09-20</div></div></div>
+      <div class="app-body">把官方英文跑分换成真实中文长输入与同口径量化后，逐项拆穿营销口径的水分与 Mac 统一内存带宽边界。</div>
     </div>
     <div class="app-card">
       <div class="app-head"><div class="app-icon">🎲</div><div><div class="app-title"><a href="/llama-cpp-0-4-64gb-localbrain/">llama.cpp 0.4：64GB 硬墙松了吗？</a></div><div class="app-sub">2026-09-10</div></div></div>
