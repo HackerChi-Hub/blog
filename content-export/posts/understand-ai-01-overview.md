@@ -66,14 +66,14 @@ legacy_paths: []
 
 | 你想解决什么 | 已有内容入口 | 拿来怎么用 |
 | --- | --- | --- |
-| 不知道怎样把需求说清楚 | [12个日常场景模板](https://hyphentech.top/ai-prompt-templates-12-scenes/) | 挑场景替换自己的任务条件，别照抄夸张效率承诺 |
-| 找可用的免费模型接口 | [免费AI API复测记录](https://hyphentech.top/free-ai-api-radar-2026-09-23/) | 先看测试日期、额度和限制，再做自己的最小请求 |
+| 不知道怎样把需求说清楚 | [12个日常场景模板](https://hyphentech.top/localbrain-local-ai-box/) | 挑场景替换自己的任务条件，别照抄夸张效率承诺 |
+| 找可用的免费模型接口 | [免费AI API复测记录](https://hyphentech.top/free-ai-api-radar-2026-12-19/) | 先看测试日期、额度和限制，再做自己的最小请求 |
 | 想用普通电脑跑模型 | [11个低内存模型的旧实测](https://hyphentech.top/localbrain-small-models-lowmem/) | 对照设备和8K上下文条件，不把结论外推到任意长对话 |
-| 想比较本地AI能力 | [6个本地AI的测试记录](https://hyphentech.top/mlx-local-ai-test-m5pro/) | 查看不同任务和失败点，不只看一张速度表 |
+| 想比较本地AI能力 | [6个本地AI的测试记录](https://hyphentech.top/muse-glimmer-15-vs-qwen4-35b-benchmark/) | 查看不同任务和失败点，不只看一张速度表 |
 | 想让模型做完一件事 | [5道网页游戏任务与复现材料](https://hyphentech.top/localbrain-flash-next-five-tasks/) | 按同一验收条件看交付、能跑和放弃的区别 |
-| 想比较写报告的能力 | [5个模型做同一份电影报告](https://hyphentech.top/movie-model-benchmark/) | 比较事实、分析和交付，而不是只比回答长短 |
+| 想比较写报告的能力 | [5个模型做同一份电影报告](https://hyphentech.top/localbrain-paper-delivery-179/) | 比较事实、分析和交付，而不是只比回答长短 |
 | 想做一集AI动画 | [动画流程与成本分析](https://hyphentech.top/ai-animation-pipeline-cartoon-real-cost/) | 顺着角色、镜头、声音、剪辑的环节核算投入 |
-| 想找设计与开发资源 | [免费资源站目录](https://hyphentech.top/free-design-resources/) | 按用途找入口，许可证与当前免费政策仍需复核 |
+| 想找设计与开发资源 | [免费资源站目录](https://hyphentech.top/useful-websites-35-work-life/) | 按用途找入口，许可证与当前免费政策仍需复核 |
 
 你可以先选一条最贴近自己的路径：正在挑电脑，先看部署与内存；每天写邮件、报告，先看任务模板和事实核实；想让模型直接动手，先看五道题与交付检查。模板库覆盖12个日常场景；接口清单、速度与资源额度则有日期，过期了要重查，不把旧记录包装成今天的新政策。
 

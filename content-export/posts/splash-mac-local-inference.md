@@ -24,7 +24,7 @@ legacy_paths: []
 
 ![注意力计算中的分块与存储层级｜本期动画示意](/obsidian-assets/splash-mac-local-inference/attention-memory-20261031-1f486bfc2e.jpg)
 
-图中用FlashAttention说明注意力运算怎样安排分块和读写；Splash的专用Metal内核与草稿验证，仍分别按[项目文档](https://github.com/incoai/splash)介绍的模型路径理解。选择引擎时，我会一起看接受率、验证开销、上下文命中和完整任务时间。六类技术与平台关系见[机制综述](https://hyphentech.top/mac-local-inference-engines/)。
+图中用FlashAttention说明注意力运算怎样安排分块和读写；Splash的专用Metal内核与草稿验证，仍分别按[项目文档](https://github.com/incoai/splash)介绍的模型路径理解。选择引擎时，我会一起看接受率、验证开销、上下文命中和完整任务时间。六类技术与平台关系见[机制综述](https://hyphentech.top/inkling-2-mini-versions-m5-pro-compare/)。
 
 下面继续保留原有的中文、代码任务实测记录与对应条件。
 

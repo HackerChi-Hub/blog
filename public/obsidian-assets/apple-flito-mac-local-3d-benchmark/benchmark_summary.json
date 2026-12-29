@@ -1,0 +1,143 @@
+{
+  "hardware": "MacBook Pro M5 Pro 64GB Unified Memory (macOS 27.3)",
+  "flito_m5pro_uncontended_3dgs_sec": {
+    "1step": "8.45-8.68",
+    "4step_dmdinit": "20.86-21.96",
+    "peak_rss_gb": 11.0
+  },
+  "flito_m5pro_sdf_glb_cpu_extra_sec": {
+    "range": "15.06-37.78 (62-84s under heavy bg load)"
+  },
+  "blender_autopsy": [
+    {
+      "name": "01b_boxy_1step",
+      "glb_path": "/Volumes/BigDisk/通用素材/视频输出/03_制作中草稿/苹果FLiTo本地3秒图生3D实测-20261226/01_真实素材/本机实测录屏/flito_outputs/01b_方寸智匣透明原图_flito_1step_sdf.glb",
+      "glb_bytes": 22264240,
+      "mesh_objects": 1,
+      "vertices": 347959,
+      "faces": 695390,
+      "triangles": 695390,
+      "non_manifold_edges": 434,
+      "bbox": [
+        1.0614,
+        1.9551,
+        1.9014
+      ]
+    },
+    {
+      "name": "02_camera_1step",
+      "glb_path": "/Volumes/BigDisk/通用素材/视频输出/03_制作中草稿/苹果FLiTo本地3秒图生3D实测-20261226/01_真实素材/本机实测录屏/flito_outputs/02_复古金属相机_flito_1step_sdf.glb",
+      "glb_bytes": 23799272,
+      "mesh_objects": 1,
+      "vertices": 371891,
+      "faces": 743536,
+      "triangles": 743536,
+      "non_manifold_edges": 272,
+      "bbox": [
+        1.4028,
+        1.3269,
+        1.9251
+      ]
+    },
+    {
+      "name": "03_glass_1step",
+      "glb_path": "/Volumes/BigDisk/通用素材/视频输出/03_制作中草稿/苹果FLiTo本地3秒图生3D实测-20261226/01_真实素材/本机实测录屏/flito_outputs/03_透明冰美式玻璃杯_flito_1step_sdf.glb",
+      "glb_bytes": 17971908,
+      "mesh_objects": 1,
+      "vertices": 280807,
+      "faces": 561536,
+      "triangles": 561536,
+      "non_manifold_edges": 16,
+      "bbox": [
+        1.3839,
+        1.827,
+        1.1108
+      ]
+    },
+    {
+      "name": "04_mech_1step",
+      "glb_path": "/Volumes/BigDisk/通用素材/视频输出/03_制作中草稿/苹果FLiTo本地3秒图生3D实测-20261226/01_真实素材/本机实测录屏/flito_outputs/04_镂空四足机甲_flito_1step_sdf.glb",
+      "glb_bytes": 17057060,
+      "mesh_objects": 1,
+      "vertices": 266517,
+      "faces": 532932,
+      "triangles": 532932,
+      "non_manifold_edges": 102,
+      "bbox": [
+        1.6355,
+        1.5603,
+        1.8407
+      ]
+    },
+    {
+      "name": "05_gpu3090_1step",
+      "glb_path": "/Volumes/BigDisk/通用素材/视频输出/03_制作中草稿/苹果FLiTo本地3秒图生3D实测-20261226/01_真实素材/本机实测录屏/flito_outputs/05_双卡RTX3090真机_flito_1step_sdf.glb",
+      "glb_bytes": 21005680,
+      "mesh_objects": 1,
+      "vertices": 328249,
+      "faces": 656210,
+      "triangles": 656210,
+      "non_manifold_edges": 282,
+      "bbox": [
+        1.687,
+        1.4581,
+        1.9044
+      ]
+    },
+    {
+      "name": "02_camera_4step",
+      "glb_path": "/Volumes/BigDisk/通用素材/视频输出/03_制作中草稿/苹果FLiTo本地3秒图生3D实测-20261226/01_真实素材/本机实测录屏/flito_outputs/02_复古金属相机_flito_4step_dmdinit_sdf.glb",
+      "glb_bytes": 33623152,
+      "mesh_objects": 1,
+      "vertices": 525391,
+      "faces": 1050526,
+      "triangles": 1050526,
+      "non_manifold_edges": 372,
+      "bbox": [
+        1.9948,
+        1.4045,
+        1.9386
+      ]
+    },
+    {
+      "name": "04_mech_4step",
+      "glb_path": "/Volumes/BigDisk/通用素材/视频输出/03_制作中草稿/苹果FLiTo本地3秒图生3D实测-20261226/01_真实素材/本机实测录屏/flito_outputs/04_镂空四足机甲_flito_4step_dmdinit_sdf.glb",
+      "glb_bytes": 19706472,
+      "mesh_objects": 1,
+      "vertices": 307914,
+      "faces": 615726,
+      "triangles": 615726,
+      "non_manifold_edges": 124,
+      "bbox": [
+        1.6098,
+        1.5499,
+        1.8598
+      ]
+    }
+  ],
+  "actionmeshv2_zerogpu_relay": {
+    "space_url": "https://huggingface.co/spaces/facebook/ActionMeshV2",
+    "iframe_origin": "https://facebook-actionmeshv2.hf.space",
+    "mode": "Video + 3D -> 4D",
+    "input_mesh": "04_mech_flito_lite.glb (FLiTo 1-step M5 Pro local output decimated to 16,015 verts)",
+    "input_video": "deer_drive.mp4 (24 frames, stride 1)",
+    "total_sec": 11.1,
+    "output_frames": 24,
+    "output_vertices": 16015,
+    "welded_vertices": 15966,
+    "output_glb_bytes": 2406636,
+    "output_glb_mb": 2.3,
+    "stage_timings_sec": {
+      "video_bg_removal": 1.1,
+      "factorization_nodes_identity": 0.8,
+      "video_features": 0.2,
+      "node_sequence_generation": 7.3,
+      "animated_asset": 1.6,
+      "animated_glb_export": 0.0
+    },
+    "armature_action": "deformation (0.0 .. 34.5 frames @ 24fps)",
+    "visual_observation": "Mech smoothly adopted quadruped running gait with zero identity melting; several tiny uncleaned voxel fragments detached near lower legs due to raw un-retopologized FLiTo FlexiCubes mesh.",
+    "local_mac_constraint": "ActionMeshV2 requires NVIDIA CUDA extensions (diso, gsplat); Mac users run via free ZeroGPU cloud relay.",
+    "license": "FAIR Noncommercial Research License (non-commercial only)"
+  }
+}

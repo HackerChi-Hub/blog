@@ -473,7 +473,7 @@ legacy_paths: []
 > 看到还在教用 GitHub Token 白嫖 GPT-4 API 的过时文章可直接划走。
 
 - 官方来源：[文档：docs.github.com · github-models](<https://docs.github.com/en/github-models>)
-- 官方来源：[查看页面：hyphentech.top · free-ai-api-radar-2026-09-23](<https://hyphentech.top/free-ai-api-radar-2026-09-23/>)
+- 官方来源：[查看页面：hyphentech.top · free-ai-api-radar-2026-09-23](<https://hyphentech.top/free-ai-api-radar-2026-12-19/>)
 
 ![黑粉科技官网 9 月 23 日上期雷达存档对照](/obsidian-assets/free-ai-api-radar-2026-12-19/image-github-models-1-a6a04a3f54.webp)
 

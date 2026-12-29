@@ -5,9 +5,9 @@ status: published
 lang: en
 translation_of: ai-intrusion-108-ep12-pickle-safetensors
 translation_source: machine
-source_sha256: 4e2c2c47b714a34c
+source_sha256: f96c2f93e6750cd9
 date: 2026-11-17
-updated: 2026-12-14
+updated: 2026-12-29
 summary: "Why does downloading an unknown .pkl or legacy .bin model weight file automatically call a Python function the moment the load operation is executed before even starting dialogue inference? This article uses 6 lines of __reduce__ code and the standard library pickletools to thoroughly explain the SafeTensors pure tensor standard and local inference port 127.0.0.1 hardened."
 categories:
   - Tech
@@ -98,7 +98,7 @@ This is also why, whether in the local MLX model cache or the local model librar
 
 1. **Only pure tensor formats**: When downloading open-source weights or LoRA, make sure to use `.safetensors` (or validated `.gguf`), and try to avoid bulk unsigned `.pkl` / legacy `.bin`.
 2. **Load Force `weights_only=True`**: When writing a PyTorch script to load historical checkpoints, explicitly pass `torch.load(path, weights_only=True)`, or first perform static bytecode scanning with [trailofbits/fickling](https://github.com/trailofbits/fickling).
-3. **Inference port lock-up loop**: Run a line `lsof -nP -iTCP -sTCP:LISTEN` on the terminal to check the local inference service and ensure listening is on `127.0.0.1` rather than `*:11434` / `*:8000`; When cross-device calls must be made, use an encrypted tunnel and strengthen the Bearer Token (see [my previous test article on localhost port exposure](/localhost-local-ai-security/)).
+3. **Inference port lock-up loop**: Run a line `lsof -nP -iTCP -sTCP:LISTEN` on the terminal to check the local inference service and ensure listening is on `127.0.0.1` rather than `*:11434` / `*:8000`; When cross-device calls must be made, use an encrypted tunnel and strengthen the Bearer Token (see [my previous test article on localhost port exposure](/local-gguf-mcp-anti-poisoning-guide/)).
 
 ## Limits and applicable boundaries
 

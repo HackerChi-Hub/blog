@@ -91,7 +91,7 @@ def audit_model_before_load(pkl_bytes: bytes, digest: str) -> bool:
 
 1. **只下纯张量格式**：下载开源权重或 LoRA 时，认准 `.safetensors`（或经过校验的 `.gguf`），尽量避开散装未签名的 `.pkl` / 旧式 `.bin`。
 2. **加载强制 `weights_only=True`**：编写 PyTorch 脚本加载历史检查点时，显式传入 `torch.load(path, weights_only=True)`，或先用 [trailofbits/fickling](https://github.com/trailofbits/fickling) 做静态字节码扫描。
-3. **推理端口锁死回环**：在终端跑一行 `lsof -nP -iTCP -sTCP:LISTEN` 检查本机推理服务，确保监听在 `127.0.0.1` 而非 `*:11434` / `*:8000`；确需跨设备调用时走加密隧道并配强 Bearer Token（参见[我之前专门实测过的 localhost 端口暴露文章](/localhost-local-ai-security/)）。
+3. **推理端口锁死回环**：在终端跑一行 `lsof -nP -iTCP -sTCP:LISTEN` 检查本机推理服务，确保监听在 `127.0.0.1` 而非 `*:11434` / `*:8000`；确需跨设备调用时走加密隧道并配强 Bearer Token（参见[我之前专门实测过的 localhost 端口暴露文章](/local-gguf-mcp-anti-poisoning-guide/)）。
 
 ## 限制与适用边界
 

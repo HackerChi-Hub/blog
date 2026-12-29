@@ -5,9 +5,9 @@ status: published
 lang: en
 translation_of: free-ai-api-radar-2026-12-19
 translation_source: machine
-source_sha256: cc573f8894497ceb
+source_sha256: b982e3551113ffab
 date: 2026-12-19
-updated: 2026-12-19
+updated: 2026-12-29
 summary: "Based on HyphenBox's continuous inspection over three days (12.15–19) of 125 candidate entry points and the OpenRouter endpoint availability panel, we screened out the true card-free red list and identified <75% of the uninterrupted hidden risks."
 categories:
   - Resources
@@ -480,7 +480,7 @@ article_type: "article"
 > If you see outdated articles still teaching GitHub Token to get the GPT-4 API for free, you can just swipe away.
 
 - Official source: [Document: docs.github.com · github-models](<https://docs.github.com/en/github-models>)
-- Official source: [View page: hyphentech.top · free-ai-api-radar-2026-09-23](<https://hyphentech.top/free-ai-api-radar-2026-09-23/>)
+- Official source: [View page: hyphentech.top · free-ai-api-radar-2026-09-23](<https://hyphentech.top/free-ai-api-radar-2026-12-19/>)
 
 ![HyphenTech official website Radar archive from September 23](https://hyphentech.top/obsidian-assets/free-ai-api-radar-2026-12-19/image-github-models-1-a6a04a3f54.webp)
 
