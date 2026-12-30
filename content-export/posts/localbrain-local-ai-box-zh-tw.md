@@ -6,7 +6,7 @@ lang: zh-TW
 translation_of: localbrain-local-ai-box
 date: 2026-09-28
 updated: 2026-12-30
-summary: "LocalBrain 2.7.5（Apple Silicon Mac 現行 2.7.5；Windows / Linux 現行 2.7.4）全面煥新視覺與引擎基準：① 新增「極簡純白」（預設生效）、「極簡純黑」與「暗黑黑客」三套四字主推主題（保留 4 套經典主題，共 7 套全量 WCAG 對比度校驗）並升級 Apple / 微軟正黑・雅黑 / 開源中文跨平台現代字體棧；② DocFactory 同步內建寒曜暗黑科技風（cyber_hacker）簡報主題、深空暗黑 HTML 報告（列印自動切白底省墨）與寒曜鈷藍試算表/文件預設；③ 底層受管執行環境全線升至 llama.cpp b13813、Splash 1.9.3、Sushi 1.11.2、PrismML prism-b12397、sd.cpp master-1352 與 mlx-vlm 0.8.6 / mlx-audio 0.6.13；④ 上新面壁 MiniCPM-o 5.5 全模態（自動掛載 vision/ 視覺塔）、Meta Muse-Glimmer 1.5 Ora（10.76 GB 含 DFlash-2）、Agent-Venus 35B、Qwen4 Heretic v3、Mistral 5 Nano MLX oQ4e-MTP 與 GLM-5.4 GSQ-RCO 等 7 款 2026-12 前沿模型，並固化 2.7.4 跨類別權重與 dflash 草稿頭防誤判隔離。"
+summary: "LocalBrain 2.7.6（Apple Silicon Mac 現行 2.7.6；Windows / Linux 現行 2.7.4）全面重構介面框架並收斂主題體系：① 升級為 ChatGPT / Claude 風格的扁平無凸出梯度框架（微差底色側欄、無框平鋪三級梯度導覽、全站一體式嵌入式分段分頁槽與零重黑投影卡片），徹底解決選中項凸出與脫節問題；② 將外觀主題精選收斂為「極簡純白（預設）/ 極簡純黑 / 暗黑駭客 / 復古極客（老式 CRT 磷光綠）」四套四字主題（2×2 排列，全量通過 WCAG 對比度與按鈕可讀性校驗），搭配 Apple / 微軟正黑・雅黑 / 開源中文跨平台現代字體棧；③ 延續 2.7.5 全線底層升級（llama.cpp b13813、Splash 1.9.3、Sushi 1.11.2、PrismML prism-b12397、sd.cpp master-1352、mlx-vlm 0.8.6 / mlx-audio 0.6.13）、DocFactory 寒曜預設排版與面壁 MiniCPM-o 5.5 全模態、Meta Muse-Glimmer 1.5 Ora 等 7 款 2026-12 前沿模型。"
 categories:
   - 資源分享
 tags:
@@ -16,27 +16,27 @@ cover: https://hyphentech.top/obsidian-assets/localbrain-local-ai-box/cover-7a52
 legacy_paths: []
 ---
 
-## 2.7.5（Apple Silicon Mac 2.7.5 · Windows / Linux 現行 2.7.4）· 七套外觀主題（極簡純白預設 / 極簡純黑 / 暗黑黑客）與跨平台現代字體、DocFactory 暗黑科技預設產出、底層引擎全線升級及 7 款 2026-12 前沿新模型
+## 2.7.6（Apple Silicon Mac 2.7.6 · Windows / Linux 現行 2.7.4）· ChatGPT / Claude 風格扁平梯度框架重構、精選四套四字主題（含老式復古極客綠）、底層全線升級與 7 款 2026-12 前沿模型
 
-- **七套外觀主題與跨平台現代字體棧（預設「極簡純白」）**：
-  - 新增三套主推四字主題：**「極簡純白」**（預設生效，貼近 ChatGPT / Gemini 風格的通透清爽淺色工作台）、**「極簡純黑」**（中性炭黑通用暗色護眼配色）與 **「暗黑黑客」**（深空曜黑 `#030711` + 寒曜鈷藍 + 電光冰青 `#38BDF8` 暗黑科技視覺），同時完整保留「鎢絲 / 曜石 / 紙墨 / 磷光」四套經典主題一鍵切換；全部 7 套主題通過自動化 WCAG AA/AAA 對比度與 OKLab 色差門禁校驗。
-  - 全面升級跨平台無襯線與等寬字體棧，依系統自動配對 Apple `SF Pro Text / PingFang SC`、Windows `Segoe UI Variable / Microsoft YaHei UI / 微軟雅黑` 與 Linux 開源 `Inter / HarmonyOS Sans SC / Noto Sans CJK SC / Source Han Sans SC`，顯著提升長文與密集控制面板的清晰度。
-- **DocFactory 產生文件預設寒曜科技美學升級**：
-  - 內建文件引擎 DocFactory 新增 **`cyber_hacker`（寒曜暗黑科技風）** 簡報預設主題，涵蓋封面、章節、雙欄、指標卡、資料表與程式碼頁全版式；HTML 報告預設升級深空寒曜暗黑排版（列印 `@media print` 自動切換白底深鈷藍省墨版式）；Excel 表頭與圖表色系、DOCX/PDF `article / report / cyber` 預設以及內建對話產生網頁/儀表板指引同步統一至寒曜鈷藍體系。
-- **底層受管執行環境全線升級（保留上一版離線回滾點）**：
-  - 跨平台執行環境升級至 **`llama.cpp b13813`**（新增 MiniCPM-o 5.5 視覺塔支援、Muse-Glimmer 1.5 `response_format`、DFlash-2 快取修復與 Metal FA-Vec）、**`Splash 1.9.3`**、**`Sushi 1.11.2`**、**`PrismML prism-b12397-30256a2`**、**`stable-diffusion.cpp master-1352-400a530`**（Mac / Windows），以及 **`mlx-vlm 0.8.6` / `mlx-audio 0.6.13` / `playwright 1.66.1` / `filelock 4.7.0`**。
-- **上新 7 款 2026-12 前沿模型並加固模型安裝防誤報（含 `2.7.4` 跨類別隔離修復）**：
-  - 精選目錄新增 **面壁 `MiniCPM-o 5.5` 官方全模態 GGUF**（後端新增 `vision/*-vision-*.gguf` 視覺投影自動掛載）、**`Meta Muse-Glimmer 1.5 30B · Ora` 極省顯存版**（`10.76 / 12.62 GB` 含 DFlash-2 草稿頭）、**`Agent-Venus 35B A3B` 智慧體與桌面操控特化版**、**`Qwen4 35B A3B Heretic v3` 去審查雙系**、**`Muse-Glimmer 1.5 30B MLX oQ4e`**、**`Mistral 5 Nano (95B A7B) MLX oQ4e-MTP`** 與 **`GLM-5.4` 去審查 GSQ-RCO 工作站旗艦**。
-  - 延續 `2.7.4` 跨類別強隔離硬閘（徹底根治 TTS / 影像 / 影片通用分片 `model-00001.safetensors` 觸發文字模型「已安裝」誤報），並新增 `vision/*` 視覺塔與 `dflash-*` 草稿頭共享檔名防誤判隔離。
+- **ChatGPT / Claude 風格扁平無凸出梯度框架（告別懸浮重影與分頁脫節）**：
+  - **雙層平鋪畫布與零重黑投影**：左側主導覽列採用獨立微差軌道底色，與主工作區形成自然一層明度差；徹底移除卡片 `0 8px 24px` 重黑懸浮投影與主按鈕外發光，所有卡片統一回歸純平鋪表面 + `1px` 克制細邊。
+  - **無邊框三級梯度側欄與二級分類欄**：左側主導覽、設定二級分類欄與聊天對話側欄全部取消孤立亮色外框，統一為「靜息透明 → 懸停微灰 → 選中柔和平鋪實底 + 主字加粗 + 僅小圖示點綴主題色」，與相鄰未選中項自然融合不凸出。
+  - **全站統一一體式嵌入式分段軌道分頁**：探索頁（「全部模型 / 已安裝 / 下載任務 / 快取管理」）、執行環境元件分類、網路安全工作台、個人裝置檢查、技能卡篩選/詳情分頁及聊天參數與工具工作台全部統一收入嵌入式淺底槽內，形成「畫布底 → 軌道槽 → 當前項平鋪面」的連貫梯度。
+- **精選收斂為四套四字主題（`2×2` 規整矩陣，預設「極簡純白」）與跨平台現代字體棧**：
+  - 剔除雜亂舊色，精選四套辨識度清晰的四字主題：**「極簡純白」**（預設亮白）、**「極簡純黑」**（中性暗黑護眼）、**「暗黑駭客」**（寒曜深藍 × 電光冰青 `#38BDF8`）與 **「復古極客」**（老式 CRT 墨綠終端 × 復古磷光綠 `#4ADE80`），全量通過 WCAG 對比度、主按鈕字色與 OKLab 色差門禁，升級自動無損遷移舊主題設定；字體棧自動配對 Apple `SF Pro Text / PingFang SC`、Windows `Segoe UI Variable / 微軟雅黑` 與開源 `Inter / Noto Sans CJK SC`。
+- **DocFactory 寒曜預設產出 + 底層受管執行環境全線升級 + 7 款 2026-12 前沿模型（含 `2.7.4 / 2.7.5` 基準）**：
+  - 內建 DocFactory 預設提供 `cyber_hacker` 簡報主題、暗黑高反差 HTML 報告（`@media print` 自動切白底深鈷藍省墨排版）及寒曜鈷藍試算表/文件預設。
+  - 跨平台受管執行環境全線升至 **`llama.cpp b13813`**、**`Splash 1.9.3`**、**`Sushi 1.11.2`**、**`PrismML prism-b12397-30256a2`**、**`stable-diffusion.cpp master-1352-400a530`** 及 **`mlx-vlm 0.8.6` / `mlx-audio 0.6.13` / `playwright 1.66.1` / `filelock 4.7.0`**（保留上一版離線回滾點）。
+  - 精選目錄新增 **面壁 `MiniCPM-o 5.5` 官方全模態 GGUF**（自動掛載 `vision/*-vision-*.gguf` 視覺塔）、**`Meta Muse-Glimmer 1.5 30B · Ora`（`10.76 / 12.62 GB` 含 DFlash-2）**、**`Agent-Venus 35B A3B`**、**`Qwen4 35B A3B Heretic v3`**、**`Muse-Glimmer 1.5 30B MLX oQ4e`**、**`Mistral 5 Nano (95B A7B) MLX oQ4e-MTP`** 與 **`GLM-5.4` 去審查 GSQ-RCO**，並固化跨類別分片與 `dflash-*` 草稿頭防誤判隔離。
 
-目前有效正式安裝包與校驗值（Mac 現行 **`2.7.5`**，Windows 與 Linux 保留經 CI 靜默安裝與 `/health` 冒煙驗簽的 **`2.7.4`** 穩定包，三平台分平台自動更新清單相互獨立、均正常生效）：
+目前有效正式安裝包與校驗值（Mac 現行 **`2.7.6`**，Windows 與 Linux 保留經 CI 靜默安裝與 `/health` 冒煙驗簽的 **`2.7.4`** 穩定包，三平台分平台自動更新清單相互獨立、均正常生效）：
 
-- **Apple Silicon Mac（`LocalBrain_2.7.5_aarch64.dmg`）**：`83,272,120` 位元組（本機簽章，未經 Apple 公證），SHA-256：`22f092df95f560381c6828954fd11fe2eccd80fad3a5c1a979d4a7452f7e937f`
+- **Apple Silicon Mac（`LocalBrain_2.7.6_aarch64.dmg`）**：`83,272,285` 位元組（本機簽章，未經 Apple 公證），SHA-256：`e0d25f2788b85168dae954880e72bb822660d954311dc0323e9985cc2d7497eb`
 - **Windows x64（`LocalBrain_2.7.4_x64-setup.exe`）**：`44,863,743` 位元組，SHA-256：`0bf4ab949f37fa91cf0975d4f0386cf25a234224ae5bb249e5dcdac975e645c7`
 - **Linux Debian amd64（`LocalBrain_2.7.4_amd64.deb`）**：`84,613,678` 位元組，SHA-256：`d9dcb0b749394b5510b83de338dfbd25b14466f67aa788e8c95996a74d538c3d`
 - **Linux AppImage amd64（`LocalBrain_2.7.4_amd64.AppImage`）**：`162,032,120` 位元組，SHA-256：`7bcc4feda2e058f878f6353073b5cc4e6144e67c0fa03fa17b59926bb0c5f947`
 
-[下載安裝包：方寸智匣 LocalBrain Mac 2.7.5（Apple Silicon DMG）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.5/LocalBrain_2.7.5_aarch64.dmg) · [下載安裝包：方寸智匣 LocalBrain Windows x64 2.7.4（NSIS 安裝程式）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.4/LocalBrain_2.7.4_x64-setup.exe) · [下載安裝包：方寸智匣 LocalBrain Linux Debian amd64 2.7.4（.deb）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.4/LocalBrain_2.7.4_amd64.deb) · [下載安裝包：方寸智匣 LocalBrain Linux AppImage amd64 2.7.4](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.4/LocalBrain_2.7.4_amd64.AppImage) · [查看 Windows / Linux 2.7.4 SHA-256 校驗檔案](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.4/SHA256SUMS-2.7.4.txt) · [下載與更新：方寸智匣 LocalBrain 發行頁](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest)
+[下載安裝包：方寸智匣 LocalBrain Mac 2.7.6（Apple Silicon DMG）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_aarch64.dmg) · [下載安裝包：方寸智匣 LocalBrain Windows x64 2.7.4（NSIS 安裝程式）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.4/LocalBrain_2.7.4_x64-setup.exe) · [下載安裝包：方寸智匣 LocalBrain Linux Debian amd64 2.7.4（.deb）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.4/LocalBrain_2.7.4_amd64.deb) · [下載安裝包：方寸智匣 LocalBrain Linux AppImage amd64 2.7.4](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.4/LocalBrain_2.7.4_amd64.AppImage) · [查看 Windows / Linux 2.7.4 SHA-256 校驗檔案](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.4/SHA256SUMS-2.7.4.txt) · [下載與更新：方寸智匣 LocalBrain 發行頁](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest)
 
 ## 2.7.3（Mac / Windows / Linux 三平台同步）· 離線神經核（ANE）極速串流語音與雙擎硬隔離、大段文字與表格整塊原子秒貼、宿主視窗安全最小化
 
@@ -257,16 +257,16 @@ Codex 和 Claude Code 更穩的用法，是保留它們的雲端推理模型，�
 
 - **個人裝置唯讀檢查（Mac 1.9.4）**：手機、電腦、嵌入式與韌體分開登記，先批次加入名單，再到對話補充要求並手動傳送。Android僅擷取已授權的系統／修補資訊，電腦查詢本機安全狀態，網路裝置限制少量授權連接埠；韌體只做指紋、單執行緒識別或離線元件比對。模型不能自選任意路徑或借其他工具擴大範圍。缺少依賴與漏洞庫會明確提示，不將失敗當成零漏洞；本機與離線樣例已驗證，真實手機及嵌入式硬體仍待實測。
 
-#### LocalBrain 2.7.5
+#### LocalBrain 2.7.6
 
 方寸智匣：把 Mac、Windows、Linux 上的本機模型、多媒體、文件、即時語音和 `HyphenControl` 桌面操控收進同一個工作台。
 
 > [!note]
-> 平台 macOS 13.0+（Apple Silicon 現行 2.7.5）· Windows 10/11 x64 / Linux amd64（現行 2.7.4） · Mac 安裝包 `LocalBrain_2.7.5_aarch64.dmg`
+> 平台 macOS 13.0+（Apple Silicon 現行 2.7.6）· Windows 10/11 x64 / Linux amd64（現行 2.7.4） · Mac 安裝包 `LocalBrain_2.7.6_aarch64.dmg`
 
 [下載與更新：方寸智匣 LocalBrain 發行頁](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest)
 
-目前 Mac 安裝包的 SHA-256 是 **`22f092df95f560381c6828954fd11fe2eccd80fad3a5c1a979d4a7452f7e937f`**。它使用開發簽章，尚未完成 Apple 公證；第一次打開被 Gatekeeper 攔下時，先確認下載來源和雜湊，再用下面的命令移除隔離屬性。
+目前 Mac 安裝包的 SHA-256 是 **`e0d25f2788b85168dae954880e72bb822660d954311dc0323e9985cc2d7497eb`**。它使用開發簽章，尚未完成 Apple 公證；第一次打開被 Gatekeeper 攔下時，先確認下載來源和雜湊，再用下面的命令移除隔離屬性。
 
 ```shell
 xattr -dr com.apple.quarantine /Applications/LocalBrain.app
