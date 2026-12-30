@@ -5,11 +5,31 @@
     <link>https://hyphentech.top</link>
     <description>让AI成为你的超能力。真机实测本地 AI 与免费资源，拆解 AI 安全攻防与底层工程原理，亲手打造免费桌面工具。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 07:07:58 GMT</lastBuildDate>
-    <pubDate>Tue, 29 Dec 2026 07:07:58 GMT</pubDate>
+    <lastBuildDate>Wed, 30 Dec 2026 02:31:33 GMT</lastBuildDate>
+    <pubDate>Wed, 30 Dec 2026 02:31:33 GMT</pubDate>
     <ttl>60</ttl>
     <atom:link href="https://hyphentech.top/feed.xml" rel="self" type="application/rss+xml" />
     <generator>Next.js RSS Generator</generator>
+    <item>
+      <title>Claude突发封号真凶？拆开255KB密文：153项扫描与7890误封</title>
+      <link>https://hyphentech.top/claude-umber-finch-audit-pack/</link>
+      <guid isPermaLink="true">https://hyphentech.top/claude-umber-finch-audit-pack/</guid>
+      <description>复盘 Claude Desktop 隐藏模块 Umber Finch：255KB 密文 30 秒云端解锁、M5 Pro 实解 WASM、^7890$ 误标 clash、CLI 102 条事件与三层防断电方案。</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>技术分享</category>
+    <category>AI</category>
+    <category>热点速递</category>
+    </item>
+    <item>
+      <title>Cursor等AI编辑器84%攻破率拆解：五大CVE与CaMeL架构防御</title>
+      <link>https://hyphentech.top/ai-ide-prompt-injection-rce-audit-pack/</link>
+      <guid isPermaLink="true">https://hyphentech.top/ai-ide-prompt-injection-rce-audit-pack/</guid>
+      <description>不运行代码，用 Cursor 或 Copilot 打开陌生仓库就可能被远程接管（实测攻破率 84%）。深拆多起官方 CVE、幽灵暗码与 DeepMind CaMeL 架构，附零依赖仓库体检工具。</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>技术分享</category>
+    <category>AI</category>
+    <category>热点速递</category>
+    </item>
     <item>
       <title>苹果开源FLiTo实测：M5 Pro五关线框验尸与4D骨骼接力</title>
       <link>https://hyphentech.top/apple-flito-mac-local-3d-benchmark/</link>
@@ -187,26 +207,6 @@
       <description>不花一分钱升级硬件：从解锁 macOS 51.8GB 显存护栏防暴跌 72%、4-bit KV 省近 7GiB 内存，到单流飙上 102.4 tok/s，汇总真机验证的 8 条实操调优命令。</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     <category>学习思考</category>
-    <category>AI</category>
-    <category>热点速递</category>
-    </item>
-    <item>
-      <title>本地GGUF与MCP防投毒：装前30秒自检手册</title>
-      <link>https://hyphentech.top/local-gguf-mcp-anti-poisoning-guide/</link>
-      <guid isPermaLink="true">https://hyphentech.top/local-gguf-mcp-anti-poisoning-guide/</guid>
-      <description>Snyk 扫描 3,984 个社区技能揪出 36.82% 安全缺陷与 76 个恶意毒包，叠加网盘改名 GGUF 与恶意 Jinja 模板暗雷。收好这份 30 秒装前验真命令清单。</description>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>学习思考</category>
-    <category>AI</category>
-    <category>热点速递</category>
-    </item>
-    <item>
-      <title>老头环真在偷读手柄？7大游戏品类AI底层代码全拆解</title>
-      <link>https://hyphentech.top/game-ai-7-genres-deep-dive/</link>
-      <guid isPermaLink="true">https://hyphentech.top/game-ai-7-genres-deep-dive/</guid>
-      <description>从吃豆人四条算术公式、DOOM与半条命开源C源码、OpenAI Five团队精神参数，到老头环读指令真相与端侧小模型混合大脑，一次扒透七大游戏品类AI。</description>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>技术分享</category>
     <category>AI</category>
     <category>热点速递</category>
     </item>
