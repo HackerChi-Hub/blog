@@ -4,7 +4,6 @@ slug: claude-umber-finch-audit-pack-en
 status: published
 lang: en
 translation_of: claude-umber-finch-audit-pack
-article_type: "article"
 translation_source: machine
 source_sha256: da520e1bb9197b4a
 date: 2026-12-30
@@ -18,6 +17,7 @@ tags:
 cover: "/obsidian-assets/claude-umber-finch-audit-pack-en/cover-en-20798dfa67.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
+article_type: "article"
 ---
 
 > [!info] Machine translation

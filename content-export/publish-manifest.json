@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "private-obsidian-vault",
-  "content_sha256": "42799e2f2dfd358acade8c2b4c39425df619ba65179ee1e8da6dd2932858b5eb",
-  "published_post_count": 261,
+  "content_sha256": "d658083f2cc85499d7d121c8745a492ce1c0ea15e4763160e9f1abeeaafbeccc",
+  "published_post_count": 265,
   "posts": [
     {
       "file": "posts/2026-10-07-skill-80ac89e6ef58-en.md",
@@ -101,6 +101,22 @@
       "sha256": "4dc4e1902e1830f1595d67241b73f23d3844877db6d55dc92b4a48d9addc2e58"
     },
     {
+      "file": "posts/2026-12-30-official-223db4bd94a0-en.md",
+      "slug": "2026-12-30-official-223db4bd94a0-en",
+      "article_type": "model",
+      "legacy_paths": [],
+      "translation_of": "2026-12-30-official-223db4bd94a0",
+      "lang": "en",
+      "sha256": "54fbb2e456dd6a0b7bd558c9a2bf85897951c4c72e4f0899fb6a96ecfb2b594e"
+    },
+    {
+      "file": "posts/2026-12-30-official-223db4bd94a0.md",
+      "slug": "2026-12-30-official-223db4bd94a0",
+      "article_type": "model",
+      "legacy_paths": [],
+      "sha256": "7e11dfd07f8e246561ce6ce2d86375065ab9af9b4a765bd58a49b878a84374e5"
+    },
+    {
       "file": "posts/ai-animation-pipeline-cartoon-real-cost-en.md",
       "slug": "ai-animation-pipeline-cartoon-real-cost-en",
       "article_type": "article",
@@ -123,7 +139,7 @@
       "legacy_paths": [],
       "translation_of": "ai-ide-prompt-injection-rce-audit-pack",
       "lang": "en",
-      "sha256": "607abf267fbfb777cb40240989ebd20689d06a0a58dd5f4182e80cd7de229720"
+      "sha256": "2fec2229454d34b2896c77a11ec7e630aa7f91692350f72f65dd9f3419e8fcb5"
     },
     {
       "file": "posts/ai-ide-prompt-injection-rce-audit-pack.md",
@@ -443,7 +459,7 @@
       "legacy_paths": [],
       "translation_of": "claude-umber-finch-audit-pack",
       "lang": "en",
-      "sha256": "271f2c3a859d1a2184af3c950ac6b930733727d20f334b6dccc41cd972b40d97"
+      "sha256": "bf35460bd07afdb33b77cc81b97949381e223c09c4a3e92dfbfd8b3e862a15e6"
     },
     {
       "file": "posts/claude-umber-finch-audit-pack.md",
@@ -1630,6 +1646,22 @@
       "article_type": "article",
       "legacy_paths": [],
       "sha256": "a28ec250ab735c4e9eef97973560f374fc17652a2270e61d359c971cd4a9df38"
+    },
+    {
+      "file": "posts/p2p-nat-birthday-paradox-pack-en.md",
+      "slug": "p2p-nat-birthday-paradox-pack-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "p2p-nat-birthday-paradox-pack",
+      "lang": "en",
+      "sha256": "67c345ab6d4eb8c9d9f1189318ed74b85d55d75b8a1e4def8a9175df7911558e"
+    },
+    {
+      "file": "posts/p2p-nat-birthday-paradox-pack.md",
+      "slug": "p2p-nat-birthday-paradox-pack",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "152aed950b219c7804f5e47e970672dfb1257ab82a0c9cd71cc5cd85be61a1e0"
     },
     {
       "file": "posts/pika-h3-flex-localbrain-mac-en.md",

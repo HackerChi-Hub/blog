@@ -4,7 +4,6 @@ slug: ai-ide-prompt-injection-rce-audit-pack-en
 status: published
 lang: en
 translation_of: ai-ide-prompt-injection-rce-audit-pack
-article_type: "article"
 translation_source: machine
 source_sha256: 797a1508747ffe73
 date: 2026-12-29
@@ -18,6 +17,7 @@ tags:
 cover: "/obsidian-assets/ai-ide-prompt-injection-rce-audit-pack-en/cover-en-f87ea2e0c5.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
+article_type: "article"
 ---
 
 > [!info] Machine translation
