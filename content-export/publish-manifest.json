@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "private-obsidian-vault",
-  "content_sha256": "d23ea5cdb28f4c801bca31c175490540cdb608986a72c638d2262c2d9ff27792",
-  "published_post_count": 257,
+  "content_sha256": "42799e2f2dfd358acade8c2b4c39425df619ba65179ee1e8da6dd2932858b5eb",
+  "published_post_count": 261,
   "posts": [
     {
       "file": "posts/2026-10-07-skill-80ac89e6ef58-en.md",
@@ -115,6 +115,22 @@
       "article_type": "article",
       "legacy_paths": [],
       "sha256": "ec61f3de9a5d2c3ee3a25ecfb265786d88b844fa80bfb277a1698ca165326d1a"
+    },
+    {
+      "file": "posts/ai-ide-prompt-injection-rce-audit-pack-en.md",
+      "slug": "ai-ide-prompt-injection-rce-audit-pack-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "ai-ide-prompt-injection-rce-audit-pack",
+      "lang": "en",
+      "sha256": "607abf267fbfb777cb40240989ebd20689d06a0a58dd5f4182e80cd7de229720"
+    },
+    {
+      "file": "posts/ai-ide-prompt-injection-rce-audit-pack.md",
+      "slug": "ai-ide-prompt-injection-rce-audit-pack",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "b7c605dc96f03c4083a34c587cf140afbadf6693464c61000dfd9e53d76cef9d"
     },
     {
       "file": "posts/ai-intrusion-108-ep01-overview-en.md",
@@ -419,6 +435,22 @@
       "article_type": "article",
       "legacy_paths": [],
       "sha256": "cf703cd136e8cf666bfe2ddd6215b76b066c10f291007e7cf89b7441c67e4228"
+    },
+    {
+      "file": "posts/claude-umber-finch-audit-pack-en.md",
+      "slug": "claude-umber-finch-audit-pack-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "claude-umber-finch-audit-pack",
+      "lang": "en",
+      "sha256": "271f2c3a859d1a2184af3c950ac6b930733727d20f334b6dccc41cd972b40d97"
+    },
+    {
+      "file": "posts/claude-umber-finch-audit-pack.md",
+      "slug": "claude-umber-finch-audit-pack",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "ee090813412fc828a84a3b8a1a7498b352f9b378dcb45519292777d703a9c9ee"
     },
     {
       "file": "posts/cli-minimalist-aesthetics-and-ai-en.md",
