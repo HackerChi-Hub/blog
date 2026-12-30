@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-30T11:00:21.574Z",
-  "contentHash": "c828936fd3d79325594a5162f775d32a63511c6e31b9366a95e6a715d6d16443",
+  "checkedAt": "2026-12-30T11:21:18.443Z",
+  "contentHash": "05343c4ae482eb50e98df3640cdfb6a4472348481317f193b9ab11f85b3e7e5e",
   "products": [
     {
       "slug": "hyphenbox-free-api-radar",
@@ -97,7 +97,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-30T11:00:21.574Z",
+      "checkedAt": "2026-12-30T11:21:18.443Z",
       "prerelease": false,
       "releaseNotesHash": "17bca84156c11e6eedd2be9e9c19295b6265d2a4464e27951e5891133a40bb97",
       "revision": "533611dd49f30fdaa4e1ff47de0fc34beab9c37aa737d939f8bfede8e46dc8cf"
@@ -116,26 +116,26 @@
       "fallbackDescription": "本地 AI 工作台与多模态 MCP 工具箱：本地大模型、语音转写、配音、生图、视频与桌面操控一站接入。",
       "action": "查看产品与下载",
       "description": "本地 AI 工作台与多模态 MCP 工具箱：本地大模型、语音转写、配音、生图、视频与桌面操控一站接入。",
-      "updateSummary": "彻底根治跨类别模型与通用分片权重「已安装」误报：修复 model-00001.safetensors（无 -of-N 后缀）、diffusionpytorchmodel--of-.safetensors、spatialupscaler、taskmodules.safetensors、codec.safetensors 等通用分片/辅助…",
-      "updated": "2026-12-27",
-      "activityAt": "2026-12-27T11:37:13Z",
-      "version": "2.7.4",
-      "releaseUrl": "https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.7.4",
+      "updateSummary": "全新七套外观主题与跨平台现代字体栈（默认「极简纯白」）：；- 新增三套主推四字主题：「极简纯白」（默认生效，ChatGPT / Gemini 风格的通透浅色界面）、「极简纯黑」（中性炭黑护眼通用暗色）与 「暗黑黑客」（深空曜黑 #030711 + 寒曜钴蓝 + 电光冰青 #38BDF8 科技视觉），并完整保留「钨丝 / 曜石 / 纸墨…",
+      "updated": "2026-12-30",
+      "activityAt": "2026-12-30T11:16:45Z",
+      "version": "2.7.5",
+      "releaseUrl": "https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.7.5",
       "source": "release",
       "platforms": [
         {
           "platform": "macOS",
-          "version": "2.7.4",
+          "version": "2.7.5",
           "prerelease": false,
-          "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.7.4",
+          "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.7.5",
           "assets": [
             {
-              "name": "LocalBrain_2.7.4_aarch64.dmg",
-              "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.4/LocalBrain_2.7.4_aarch64.dmg",
-              "id": 951909400,
-              "size": 83244173,
-              "updatedAt": "2026-12-27T11:35:23Z",
-              "digest": "sha256:05b20ef33ffd1f9a7165dbde9921f6d10a60b075d7cc1721d876da0203e00e54"
+              "name": "LocalBrain_2.7.5_aarch64.dmg",
+              "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.5/LocalBrain_2.7.5_aarch64.dmg",
+              "id": 971214665,
+              "size": 83272120,
+              "updatedAt": "2026-12-30T11:16:43Z",
+              "digest": "sha256:22f092df95f560381c6828954fd11fe2eccd80fad3a5c1a979d4a7452f7e937f"
             }
           ]
         },
@@ -180,10 +180,10 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-30T11:00:21.574Z",
+      "checkedAt": "2026-12-30T11:21:18.443Z",
       "prerelease": false,
-      "releaseNotesHash": "b28b8bfc77d8e8ef2f08f0ba2a7ecbeaa677d6003577b6082c098df97f0b94d0",
-      "revision": "33808a7b134f06a66539ddcc7a9f7fe3a24f9a9c385226732394ba38b1ddc233"
+      "releaseNotesHash": "f6afbe644e909b8052a72e51a52e8b1ddf7ee1b0985fd0923df6e68b5ecb5ef5",
+      "revision": "2b4b93518328d24377974cf6aed93ffec0d99e240f43dc17b06dc1754af8c118"
     }
   ]
 }
