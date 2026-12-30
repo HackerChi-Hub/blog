@@ -4,7 +4,6 @@ slug: p2p-nat-birthday-paradox-pack-en
 status: published
 lang: en
 translation_of: p2p-nat-birthday-paradox-pack
-article_type: "article"
 translation_source: machine
 source_sha256: c9f9855fcffd375f
 date: 2026-12-26
@@ -18,6 +17,7 @@ tags:
 cover: "/obsidian-assets/p2p-nat-birthday-paradox-pack-en/cover-en-9e755e2773.jpg"
 brand_slogan: 让AI成为你的超能力
 legacy_paths: []
+article_type: "article"
 ---
 
 > [!info] Machine translation

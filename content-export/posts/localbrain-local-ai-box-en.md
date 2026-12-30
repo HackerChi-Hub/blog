@@ -5,8 +5,8 @@ status: published
 lang: en
 translation_of: localbrain-local-ai-box
 date: 2026-09-28
-updated: 2026-12-25
-summary: "LocalBrain 2.7.3 (unified Mac / Windows / Linux release) delivers three major upgrades: (1) native Apple Neural Engine (Speech.framework strictly on-device) streaming dictation with 0 MB VRAM overhead, 0.5s VAD endpointing, and 35–85 ms finalization (15–30x faster), physically isolated from Whisper so 1.6 GB unified memory returns to the main LLM—paired with zero-ffmpeg in-memory PCM warmup for local Whisper; (2) atomic clipboard block injection (paste_table_block for 2D spreadsheet data & =SUM formulas, plus automatic ~80 ms block pasting for texts >= 24 chars with 65 ms clipboard restoration); and (3) safe host window minimization to the macOS Dock while keeping hands-free voice and desktop automation 100% active."
+updated: 2026-12-30
+summary: "LocalBrain 2.7.5 (Apple Silicon Mac 2.7.5; Windows / Linux live at 2.7.4) refreshes the workbench UI, document aesthetics, runtimes, and frontier model lineup: (1) 7 WCAG-verified themes featuring three new everyday/tech presets — Minimal White (default), Minimal Black, and Dark Hacker — alongside 4 classic themes and a modern Apple / Microsoft YaHei / open-source CJK cross-platform font stack; (2) DocFactory cyber_hacker default PPTX theme, dark-hacker HTML reports with ink-saving light @media print, and cobalt XLSX/DOCX defaults; (3) runtime baselines upgraded to llama.cpp b13813, Splash 1.9.3, Sushi 1.11.2, PrismML prism-b12397, sd.cpp master-1352, and mlx-vlm 0.8.6 / mlx-audio 0.6.13; and (4) 7 new Dec-2026 frontier models (MiniCPM-o 5.5 with vision/ auto-mount, Muse-Glimmer 1.5 Ora, Agent-Venus 35B, Qwen4 Heretic v3, Muse-Glimmer MLX oQ4e, Mistral 5 Nano MLX oQ4e-MTP, GLM-5.4 GSQ-RCO) plus 2.7.4 cross-category & dflash anti-false-positive isolation."
 categories:
   - Resources
 tags:
@@ -15,6 +15,28 @@ tags:
 cover: "/obsidian-assets/localbrain-local-ai-box-en/cover-en-ed022e67cb.jpg"
 legacy_paths: []
 ---
+
+## 2.7.5 (Apple Silicon Mac 2.7.5 · Windows / Linux Live at 2.7.4) · 7 Appearance Themes (Minimal White Default / Minimal Black / Dark Hacker) & Cross-Platform Fonts, DocFactory Cyber Defaults, Full Runtime Upgrades & 7 Dec-2026 Frontier Models
+
+- **7 Appearance Themes & Cross-Platform Modern Typography (`Minimal White` Default)**:
+  - Adds three featured themes — **`Minimal White`** (new default, crisp ChatGPT/Gemini-style everyday light mode), **`Minimal Black`** (clean neutral charcoal dark mode), and **`Dark Hacker`** (obsidian `#030711` + cobalt blue + electric ice-cyan `#38BDF8` tech theme) — while preserving all 4 classic themes (`Ember / Obsidian / Paper / Phosphor`) with automated WCAG AA/AAA contrast and OKLab delta-E verification across all 7 themes.
+  - Upgrades cross-platform sans and monospace font stacks to prioritize Apple `SF Pro Text / PingFang SC`, Windows `Segoe UI Variable / Microsoft YaHei UI`, and Linux open-source `Inter / HarmonyOS Sans SC / Noto Sans CJK SC / Source Han Sans SC`.
+- **DocFactory Default Dark-Tech Output Upgrade**:
+  - Built-in DocFactory ships with the new **`cyber_hacker`** default PPTX theme across title, section, comparison, metric, table, and code slides; HTML reports render in crisp dark-hacker contrast on screen while automatically switching to ink-saving light paper with deep cobalt accents under `@media print`; Excel headers/charts, DOCX/PDF `article / report / cyber` presets, and in-chat web/dashboard generation guidance align to the same cobalt-tech visual language.
+- **Full Managed Runtime Baseline Upgrades (With Offline Rollback Preserved)**:
+  - Upgrades managed runtimes to **`llama.cpp b13813`** (adding MiniCPM-o 5.5 vision tower support, Muse-Glimmer 1.5 `response_format`, DFlash-2 cache fixes, and Metal FA-Vec), **`Splash 1.9.3`**, **`Sushi 1.11.2`**, **`PrismML prism-b12397-30256a2`**, **`stable-diffusion.cpp master-1352-400a530`** (Mac / Windows), and **`mlx-vlm 0.8.6` / `mlx-audio 0.6.13` / `playwright 1.66.1` / `filelock 4.7.0`**.
+- **7 New Dec-2026 Frontier Models & Stricter Installation Detection (Including `2.7.4` Fixes)**:
+  - Adds **OpenBMB `MiniCPM-o 5.5` Official Omni GGUF** (with automatic `vision/*-vision-*.gguf` multimodal projector mounting), **`Meta Muse-Glimmer 1.5 30B · Ora`** (`10.76 / 12.62 GB` with DFlash-2 draft head), **`Agent-Venus 35B A3B`** (agentic & desktop-control specialist), **`Qwen4 35B A3B Heretic v3`** (uncensored GGUF & MLX), **`Muse-Glimmer 1.5 30B MLX oQ4e`**, **`Mistral 5 Nano (95B A7B) MLX oQ4e-MTP`**, and **`GLM-5.4` Uncensored GSQ-RCO**.
+  - Carries forward the `2.7.4` strict cross-category isolation guard (preventing generic sharded media weights such as `model-00001.safetensors` from falsely marking text models as installed) and adds `vision/*` projector and `dflash-*` shared draft-head exclusions.
+
+Current active signed installers and SHA-256 checksums (Mac is live at **`2.7.5`**; Windows and Linux remain live on CI-verified **`2.7.4`** with independent per-platform auto-updater manifests intact):
+
+- **Apple Silicon Mac (`LocalBrain_2.7.5_aarch64.dmg`)**: `83,272,120` bytes (ad-hoc signed, not Apple-notarized), SHA-256: `22f092df95f560381c6828954fd11fe2eccd80fad3a5c1a979d4a7452f7e937f`
+- **Windows x64 (`LocalBrain_2.7.4_x64-setup.exe`)**: `44,863,743` bytes, SHA-256: `0bf4ab949f37fa91cf0975d4f0386cf25a234224ae5bb249e5dcdac975e645c7`
+- **Linux Debian amd64 (`LocalBrain_2.7.4_amd64.deb`)**: `84,613,678` bytes, SHA-256: `d9dcb0b749394b5510b83de338dfbd25b14466f67aa788e8c95996a74d538c3d`
+- **Linux AppImage amd64 (`LocalBrain_2.7.4_amd64.AppImage`)**: `162,032,120` bytes, SHA-256: `7bcc4feda2e058f878f6353073b5cc4e6144e67c0fa03fa17b59926bb0c5f947`
+
+[Download Installer: LocalBrain Mac 2.7.5 (Apple Silicon DMG)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.5/LocalBrain_2.7.5_aarch64.dmg) · [Download Installer: LocalBrain Windows x64 2.7.4 (NSIS Setup)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.4/LocalBrain_2.7.4_x64-setup.exe) · [Download Installer: LocalBrain Linux Debian amd64 2.7.4 (.deb)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.4/LocalBrain_2.7.4_amd64.deb) · [Download Installer: LocalBrain Linux AppImage amd64 2.7.4](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.4/LocalBrain_2.7.4_amd64.AppImage) · [View Windows / Linux 2.7.4 SHA-256 Checksums](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.4/SHA256SUMS-2.7.4.txt) · [Downloads & Updates: LocalBrain Releases](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest)
 
 ## 2.7.3 (Mac / Windows / Linux Unified Release) · On-Device Apple Neural Engine Streaming Voice & Strict Dual-Engine Isolation, Atomic Block Paste for Long Text & Spreadsheets, and Safe Host Window Minimization
 
@@ -35,7 +57,7 @@ Unified `2.7.3` installers and SHA-256 checksums (Windows and Linux installers p
 - **Linux Debian amd64 (`LocalBrain_2.7.3_amd64.deb`)**: `84,611,718` bytes, SHA-256: `723e68a31d9e10ce8ab5d70e70a9e72478f5d96bce70ad36454c4d9b5f148656`
 - **Linux AppImage amd64 (`LocalBrain_2.7.3_amd64.AppImage`)**: `162,032,120` bytes, SHA-256: `f1649a2640e0a86a0a0147944c934fccdd2b670753228b5c05c62728fb3ec496`
 
-[Download Installer: LocalBrain Mac 2.7.3 (Apple Silicon DMG)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.3/LocalBrain_2.7.3_aarch64.dmg) · [Download Installer: LocalBrain Windows x64 2.7.3 (NSIS Setup)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.3/LocalBrain_2.7.3_x64-setup.exe) · [Download Installer: LocalBrain Linux Debian amd64 2.7.3 (.deb)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.3/LocalBrain_2.7.3_amd64.deb) · [Download Installer: LocalBrain Linux AppImage amd64 2.7.3](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.3/LocalBrain_2.7.3_amd64.AppImage) · [View SHA-256 Checksums](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.3/SHA256SUMS-2.7.3.txt) · [Downloads & Updates: LocalBrain Releases](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest)
+*Superseded installer links have been replaced by the latest release above — visit [Downloads & Updates: LocalBrain Releases](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest) for the latest signed packages.*
 
 ## 2.7.2 (Mac / Windows / Linux Unified Release) · Desktop Control Upgraded & Rebranded to HyphenControl (Batch Macros + Smooth Drag/Draw + Focusless Background Parallelism + 11ms Reflex), 16 New Models Including Tencent UI-Mate 27B/9B & llama.cpp b13708 / oMLX 0.8.9
 
@@ -235,16 +257,16 @@ The walkthrough and screenshots stop at 1.4.8; every later version has its own a
 
 - **Read-only personal-device checks (Mac 1.9.4)**: register phones, computers, embedded devices and firmware separately, batch-add targets, then add requirements and send manually in chat. Android collects authorized OS/patch information, computers query local security status, and network scopes use a few authorized ports. Firmware checks fingerprint files, identify signatures on one thread or match components offline. Models cannot choose arbitrary paths or bypass scope through other tools. Missing dependencies/databases fail explicitly instead of reporting zero vulnerabilities. Local-computer and offline-fixture adapters were verified; real phones and embedded hardware remain untested.
 
-#### LocalBrain 2.7.3
+#### LocalBrain 2.7.5
 
 LocalBrain gathers local models, media, documents, hands-free voice, and `HyphenControl` desktop automation across Mac, Windows, and Linux into one workbench.
 
 > [!note]
-> Platform macOS 13.0+ (Apple Silicon) · Windows 10/11 x64 · Linux amd64 (unified 2.7.3) · Mac installer `LocalBrain_2.7.3_aarch64.dmg`
+> Platform macOS 13.0+ (Apple Silicon live at 2.7.5) · Windows 10/11 x64 / Linux amd64 (live at 2.7.4) · Mac installer `LocalBrain_2.7.5_aarch64.dmg`
 
 [Downloads & Updates: LocalBrain Releases](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest)
 
-The SHA-256 of the current Mac installer is **`f5ab2d5b70b5823986d088b340a6ef62b2a942389808f7739978cf4f172051cf`**. It carries a development signature and is not yet notarized by Apple; if Gatekeeper blocks the first launch, confirm the download source and the hash, then remove the quarantine attribute with the command below.
+The SHA-256 of the current Mac installer is **`22f092df95f560381c6828954fd11fe2eccd80fad3a5c1a979d4a7452f7e937f`**. It carries a development signature and is not yet notarized by Apple; if Gatekeeper blocks the first launch, confirm the download source and the hash, then remove the quarantine attribute with the command below.
 
 ```shell
 xattr -dr com.apple.quarantine /Applications/LocalBrain.app

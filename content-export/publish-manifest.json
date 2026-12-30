@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "private-obsidian-vault",
-  "content_sha256": "d658083f2cc85499d7d121c8745a492ce1c0ea15e4763160e9f1abeeaafbeccc",
+  "content_sha256": "a7ce95e62f797472301074b8c2830a4709d8daac23b6c8c93318c76741582603",
   "published_post_count": 265,
   "posts": [
     {
@@ -107,7 +107,7 @@
       "legacy_paths": [],
       "translation_of": "2026-12-30-official-223db4bd94a0",
       "lang": "en",
-      "sha256": "54fbb2e456dd6a0b7bd558c9a2bf85897951c4c72e4f0899fb6a96ecfb2b594e"
+      "sha256": "25b91826dc85659e52f7170a8fd253b7b00a82c897b2bd95a3f2dfb100d595bd"
     },
     {
       "file": "posts/2026-12-30-official-223db4bd94a0.md",
@@ -1309,7 +1309,7 @@
       "legacy_paths": [],
       "translation_of": "localbrain-local-ai-box",
       "lang": "en",
-      "sha256": "d06b989f5b485b830d15c3de48d9e86143335a77f99a563593e2adbfc220f390"
+      "sha256": "18afbbf19acd505dcb1a7fef77cac449da80204e12695207f947665b4a7cab5f"
     },
     {
       "file": "posts/localbrain-local-ai-box-zh-tw.md",
@@ -1318,14 +1318,14 @@
       "legacy_paths": [],
       "translation_of": "localbrain-local-ai-box",
       "lang": "zh-TW",
-      "sha256": "58784dfeaefbc7f6223bafce613c5b274a6bbcba317db8936f79f12be9cd9c0d"
+      "sha256": "d7264c22e957fd8ea4f0bc6674f39dd8dc81cacecd90de1c9fc05a40915a0aaa"
     },
     {
       "file": "posts/localbrain-local-ai-box.md",
       "slug": "localbrain-local-ai-box",
       "article_type": "article",
       "legacy_paths": [],
-      "sha256": "92b45ef0a61f46c628acb48fa5a4cdaf3f3b696eee8620a9799eef57c0c16a2b"
+      "sha256": "7fb805f4b7a0e4dea2e52e317f44964db952936333233ab65183c1beef849ac7"
     },
     {
       "file": "posts/localbrain-longtask-splash-en.md",
@@ -1654,7 +1654,7 @@
       "legacy_paths": [],
       "translation_of": "p2p-nat-birthday-paradox-pack",
       "lang": "en",
-      "sha256": "67c345ab6d4eb8c9d9f1189318ed74b85d55d75b8a1e4def8a9175df7911558e"
+      "sha256": "24a921840c0760a9a998deb766031d189ecb5bae82db8cdaf1f2b87458a2f24e"
     },
     {
       "file": "posts/p2p-nat-birthday-paradox-pack.md",
