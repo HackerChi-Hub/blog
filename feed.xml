@@ -5,11 +5,21 @@
     <link>https://hyphentech.top</link>
     <description>让AI成为你的超能力。真机实测本地 AI 与免费资源，拆解 AI 安全攻防与底层工程原理，亲手打造免费桌面工具。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 02:31:33 GMT</lastBuildDate>
-    <pubDate>Wed, 30 Dec 2026 02:31:33 GMT</pubDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:03:06 GMT</lastBuildDate>
+    <pubDate>Wed, 30 Dec 2026 11:03:06 GMT</pubDate>
     <ttl>60</ttl>
     <atom:link href="https://hyphentech.top/feed.xml" rel="self" type="application/rss+xml" />
     <generator>Next.js RSS Generator</generator>
+    <item>
+      <title>单卡实时数字人开源！腾讯Joi-C1-Avatar显存门槛与商用限制一次看清</title>
+      <link>https://hyphentech.top/2026-12-30-official-223db4bd94a0/</link>
+      <guid isPermaLink="true">https://hyphentech.top/2026-12-30-official-223db4bd94a0/</guid>
+      <description>腾讯上架Joi-C1-Avatar权重，拆清显存门槛、五路依赖与商用地域限制。</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>技术分享</category>
+    <category>AI</category>
+    <category>新锐模型</category>
+    </item>
     <item>
       <title>Claude突发封号真凶？拆开255KB密文：153项扫描与7890误封</title>
       <link>https://hyphentech.top/claude-umber-finch-audit-pack/</link>
@@ -89,6 +99,16 @@
     <category>技术分享</category>
     <category>AI</category>
     <category>新锐模型</category>
+    </item>
+    <item>
+      <title>对称NAT打洞实测：生日悖论256端口盲射与Tailscale源码</title>
+      <link>https://hyphentech.top/p2p-nat-birthday-paradox-pack/</link>
+      <guid isPermaLink="true">https://hyphentech.top/p2p-nat-birthday-paradox-pack/</guid>
+      <description>拆解 32 年 NAT 门禁与 30 秒状态表、go-libp2p 半程 RTT 同步、生日悖论 256 套接字 M5 Pro 真机实测，并扒出 Tailscale 主线 0 行碰撞代码的工程真相。</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>技术分享</category>
+    <category>AI</category>
+    <category>热点速递</category>
     </item>
     <item>
       <title>RTX 5090涨破5万别当冤大头！0元到512G本地AI硬件避坑清单</title>
@@ -187,26 +207,6 @@
       <description>M5 Pro 64GB 独占实测：17.91 GiB 整包连闯 Blender 建模、Three.js 沙盘、潜行游戏、1:1 界面逆向、双图 C 排雷与靶场审计六关，拆透 7.39 tok/s 裸跑与草稿提速真相。</description>
       <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
     <category>技术分享</category>
-    <category>AI</category>
-    <category>热点速递</category>
-    </item>
-    <item>
-      <title>12月免费大模型API红黑榜：3日可用率实测</title>
-      <link>https://hyphentech.top/free-ai-api-radar-2026-12-19/</link>
-      <guid isPermaLink="true">https://hyphentech.top/free-ai-api-radar-2026-12-19/</guid>
-      <description>基于黑粉盒子连续 3 日（12.15–12.19）巡检 125 个候选入口与 OpenRouter 端点可用率面板，筛出真免卡红榜并揪出 <75% 熔断暗雷。</description>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>资源分享</category>
-    <category>AI</category>
-    <category>免费白嫖</category>
-    </item>
-    <item>
-      <title>16GB与64GB Mac跑大模型：8条零元提速命令</title>
-      <link>https://hyphentech.top/mac-local-llm-8-free-speedup-commands/</link>
-      <guid isPermaLink="true">https://hyphentech.top/mac-local-llm-8-free-speedup-commands/</guid>
-      <description>不花一分钱升级硬件：从解锁 macOS 51.8GB 显存护栏防暴跌 72%、4-bit KV 省近 7GiB 内存，到单流飙上 102.4 tok/s，汇总真机验证的 8 条实操调优命令。</description>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <category>学习思考</category>
     <category>AI</category>
     <category>热点速递</category>
     </item>
