@@ -210,7 +210,7 @@ function checkGitIsolation(blogRepo, contentDir, allowedRelPaths) {
 function runValidate(contentDir) {
   const res = spawnSync(
     process.execPath,
-    [path.join(BLOG_REPO, 'scripts', 'validate-content.js'), '--content-dir', contentDir],
+    [path.join(BLOG_REPO, 'scripts', 'validate-content.js'), '--content-dir', contentDir, '--strict-scheduled-assets'],
     { cwd: BLOG_REPO, encoding: 'utf8' }
   );
   return { ok: res.status === 0, output: `${res.stdout || ''}${res.stderr || ''}`.trim() };

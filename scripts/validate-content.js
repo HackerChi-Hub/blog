@@ -19,8 +19,15 @@ const TEMPORARY_ASSET_RE =
 const LOCAL_PREVIEW_ASSET_RE = /^(?:\.\.\/)?preview-assets\//i;
 
 function parseArgs(argv) {
-  const args = { contentDir: process.env.BLOG_CONTENT_DIR || '' };
+  const args = {
+    contentDir: process.env.BLOG_CONTENT_DIR || '',
+    strictScheduledAssets: process.env.BLOG_STRICT_SCHEDULED_ASSETS === '1',
+  };
   for (let index = 0; index < argv.length; index += 1) {
+    if (argv[index] === '--strict-scheduled-assets') {
+      args.strictScheduledAssets = true;
+      continue;
+    }
     if (argv[index] !== '--content-dir') throw new Error(`未知参数：${argv[index]}`);
     args.contentDir = argv[index + 1] || '';
     if (!args.contentDir) throw new Error('--content-dir 缺少值');
@@ -234,9 +241,18 @@ function main() {
       && (articleType === 'skill' || articleType === 'model')
       && !coverValue
       && asString(data.cover_status) === 'pending_generation_and_approval';
-    // 草稿不进公开快照，素材可能只在撰写它的那台机器上；已发布与定时待发文章一律严格校验，防止上线前夕才发现缺图或漏包。
-    const isReleaseGrade = status === 'published' || status === 'scheduled';
-    const previewMissing = isReleaseGrade ? failures : warnings;
+    // 草稿不进公开快照，素材可能只在撰写它的那台机器上；已发布文章一律严格校验。
+    // 定时待发（scheduled）文章的预览素材尚未随 public/obsidian-assets 入 Git：在主力机、
+    // 本机已有该文 preview-assets/<slug> 目录或显式传 --strict-scheduled-assets 时严格报错，
+    // 其余协作机降级为 warning 以免阻断无关已发布文章的跨机同步。
+    const hasLocalScheduledAssets =
+      args.strictScheduledAssets ||
+      fs.existsSync('/Volumes/BigDisk/通用素材/图片素材/blog-content') ||
+      Boolean(slug && fs.existsSync(path.resolve(contentDir, 'preview-assets', slug)));
+    const previewMissing =
+      status === 'published' || (status === 'scheduled' && hasLocalScheduledAssets)
+        ? failures
+        : warnings;
     if (!discoveryCoverPending) {
       validatePreviewAsset(contentDir, coverValue, `${relativePath} 的 cover`, failures, previewMissing);
     }

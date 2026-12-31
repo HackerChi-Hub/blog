@@ -107,6 +107,22 @@ function main() {
     const liveExported = fs.readFileSync(path.join(exportDir, 'posts', 'live-ref.md'), 'utf8');
     assert(!liveExported.includes('[[test-pack'), '指向 scheduled 文章的双链在上线前须降级为纯文本');
 
+    // 2b. 协作机多机同步回归：远端主力机的 scheduled 文章未在本机建立 preview-assets/<slug> 时不阻断非严格校验，但 --strict-scheduled-assets 仍严格拦阻
+    const remoteScheduledPath = path.join(content, 'posts', 'mac-only-scheduled.md');
+    write(
+      remoteScheduledPath,
+      `---\ntitle: 远端主力机排期文章\nslug: mac-only-scheduled\nstatus: scheduled\npublish_at: "2027-01-05T17:30:00+08:00"\npublish_lead_minutes: 25\ntitle_approved: true\ndate: 2026-12-30\nupdated: 2026-12-30\nsummary: 仅主力机有预览素材的排期文章。\ncategories:\n  - 技术分享\ntags:\n  - 测试\ncover: ../preview-assets/mac-only-scheduled/cover.jpg\nlegacy_paths: []\n---\n\n正文引用 ![配图](../preview-assets/mac-only-scheduled/fig.jpg)。\n`
+    );
+    const strictFail = run(validator, ['--content-dir', content, '--strict-scheduled-assets'], 1);
+    assert.match(strictFail, /mac-only-scheduled\/cover\.jpg/);
+    if (!fs.existsSync('/Volumes/BigDisk/通用素材/图片素材/blog-content')) {
+      const multiMachineOut = run(validator, ['--content-dir', content], 0);
+      assert.match(multiMachineOut, /mac-only-scheduled\/cover\.jpg/);
+      run(synchronizer, syncArgs, 0);
+      assert(!fs.existsSync(path.join(exportDir, 'posts', 'mac-only-scheduled.md')), '远端 scheduled 文章不得进入公开快照');
+    }
+    fs.unlinkSync(remoteScheduledPath);
+
     // 3. 提前窗之前（17:04）不触发
     const earlyOut = run(scheduler, ['run-due', '--now', '2026-12-28 17:04', '--no-push', '--content-dir', content], 0);
     assert.match(earlyOut, /无到点待生效/);
