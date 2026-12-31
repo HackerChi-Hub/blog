@@ -5,8 +5,8 @@
     <link>https://hyphentech.top</link>
     <description>让AI成为你的超能力。真机实测本地 AI 与免费资源，拆解 AI 安全攻防与底层工程原理，亲手打造免费桌面工具。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 13:51:55 GMT</lastBuildDate>
-    <pubDate>Thu, 31 Dec 2026 13:51:55 GMT</pubDate>
+    <lastBuildDate>Thu, 31 Dec 2026 22:34:12 GMT</lastBuildDate>
+    <pubDate>Thu, 31 Dec 2026 22:34:12 GMT</pubDate>
     <ttl>60</ttl>
     <atom:link href="https://hyphentech.top/feed.xml" rel="self" type="application/rss+xml" />
     <generator>Next.js RSS Generator</generator>
@@ -56,6 +56,16 @@
       <guid isPermaLink="true">https://hyphentech.top/deepseek-11-years-architecture-rise/</guid>
       <description>翻开12篇一手论文与开源周生产代码，拆透DeepSeek从幻方萤火超算、MLA砍掉93.3%缓存、PTX榨干H800到2026百万上下文与异构算力协同。</description>
       <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>技术分享</category>
+    <category>AI</category>
+    <category>热点速递</category>
+    </item>
+    <item>
+      <title>每天45万新病毒：EXE代码洞穴寄生解剖与82%无文件反转</title>
+      <link>https://hyphentech.top/virus-anatomy-whitehat-audit-pack/</link>
+      <guid isPermaLink="true">https://hyphentech.top/virus-anatomy-whitehat-audit-pack/</guid>
+      <description>拆解文件型病毒五个零件与 Windows PE 512/4096 字节 0x00 代码洞穴机理，剖析 DEP/ASLR/YARA 三道防墙如何逼出 82% 无文件入侵与 AI 动态变形，附 M5 Pro 只读体检工具与规则包。</description>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
     <category>技术分享</category>
     <category>AI</category>
     <category>热点速递</category>
@@ -197,16 +207,6 @@
       <description>对照 DARPA X-62A 实飞公报、Palantir Maven 7.95 亿美元合同、西点军校电子战报告与 DoDD 3000.09 原件，拆透全球军用 AI 三套软件大脑、硅谷防务转向与三道工程死穴。</description>
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
     <category>学习思考</category>
-    <category>AI</category>
-    <category>热点速递</category>
-    </item>
-    <item>
-      <title>17.9GB硬刚Qwen4：Meta 30B真机6关拆弹</title>
-      <link>https://hyphentech.top/muse-glimmer-15-vs-qwen4-35b-benchmark/</link>
-      <guid isPermaLink="true">https://hyphentech.top/muse-glimmer-15-vs-qwen4-35b-benchmark/</guid>
-      <description>M5 Pro 64GB 独占实测：17.91 GiB 整包连闯 Blender 建模、Three.js 沙盘、潜行游戏、1:1 界面逆向、双图 C 排雷与靶场审计六关，拆透 7.39 tok/s 裸跑与草稿提速真相。</description>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-    <category>技术分享</category>
     <category>AI</category>
     <category>热点速递</category>
     </item>
