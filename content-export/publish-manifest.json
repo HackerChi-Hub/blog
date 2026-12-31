@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "private-obsidian-vault",
-  "content_sha256": "7f6e18eb7b1448d89326f65df38892e4faf9e23685757a7af1bc4e998e629909",
+  "content_sha256": "1db2ccad37e04f90f8088c17a45b9bb5a52bb0cf2d387bfed2f10b4415339b52",
   "published_post_count": 267,
   "posts": [
     {
@@ -1309,7 +1309,7 @@
       "legacy_paths": [],
       "translation_of": "localbrain-local-ai-box",
       "lang": "en",
-      "sha256": "9ee73a457881d33892c4f24f90ed5b57c8666ea72431e7ba068f0e3c228a664a"
+      "sha256": "ad437660e7b2d8649bc62ebd20aff9cae2dae12eabece13ed2535bff247beab8"
     },
     {
       "file": "posts/localbrain-local-ai-box-zh-tw.md",
@@ -1318,14 +1318,14 @@
       "legacy_paths": [],
       "translation_of": "localbrain-local-ai-box",
       "lang": "zh-TW",
-      "sha256": "43502124833900ff74316a94f8983a9c55515580d63ee905eeb05853519e3c70"
+      "sha256": "33b1b4026782d2ca83cb2db762c7cb3a9330210a4f7fd30f2c473240f754a705"
     },
     {
       "file": "posts/localbrain-local-ai-box.md",
       "slug": "localbrain-local-ai-box",
       "article_type": "article",
       "legacy_paths": [],
-      "sha256": "2b61e34808dd0de4207d6a3862f19601e2fe649d1c7eb08802e0806b77191205"
+      "sha256": "6388c188830da7f5054517a447e236dc7bf1279f6ef76ac7a1740a754850d5b6"
     },
     {
       "file": "posts/localbrain-longtask-splash-en.md",
@@ -2070,7 +2070,7 @@
       "legacy_paths": [],
       "translation_of": "virus-anatomy-whitehat-audit-pack",
       "lang": "en",
-      "sha256": "fd11f4ef898e8458aa79704f3e064957fb62c58d3814138f057da23b1119114d"
+      "sha256": "8897624be079501b5b564cae1f168a36fbf97db5c3aab47d602f397b3d54421f"
     },
     {
       "file": "posts/virus-anatomy-whitehat-audit-pack.md",

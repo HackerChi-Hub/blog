@@ -3,8 +3,8 @@ title: "LocalBrain：Mac、Windows、Linux 的本地 AI 工作台"
 slug: localbrain-local-ai-box
 status: published
 date: 2026-08-30
-updated: 2026-12-31
-summary: "LocalBrain 2.7.6（Mac / Windows / Linux 三平台同步发版）全面重构界面框架并收敛主题体系：① 升级为 ChatGPT / Claude 风格的扁平无凸出梯度框架（微差底色侧栏、无框平铺三级梯度导航、全站一体式嵌入式分段选项卡槽与零重黑投影卡片），彻底解决选中项凸出与脱节问题；② 将外观主题精选收敛为「极简纯白（默认）/ 极简纯黑 / 暗黑黑客 / 复古极客（老式 CRT 磷光绿）」四套四字主题（2×2 排列，全量通过 WCAG 对比度与按钮可读性校验），搭配 Apple / 微软雅黑 / 开源中文跨平台现代字体栈；③ 延续 2.7.5 全线底层升级（llama.cpp b13813、Splash 1.9.3、Sushi 1.11.2、PrismML prism-b12397、sd.cpp master-1352、mlx-vlm 0.8.6 / mlx-audio 0.6.13）、DocFactory 寒曜默认排版与面壁 MiniCPM-o 5.5 全模态、Meta Muse-Glimmer 1.5 Ora 等 7 款 2026-12 前沿模型。"
+updated: 2027-01-01
+summary: "LocalBrain Mac 2.7.7（Windows / Linux 同步保持 2.7.6）正式在 Apple Silicon（M1–M5 · macOS 15+）接入受管自包含 OXIL 0.3.13 + libmlx 0.33.0 Direct Metal 4 极速推理引擎：① 支持 TQ4 1M 超长上下文、HYPIC NVMe 增量前缀拼接与 HYPREX 只读 MoE 专家分层，设置页提供 OXIL 运行参数配置；② 主页支持对已装 Qwen4 / Mistral 5 / Muse-Glimmer / Gemma 4 / Inkling 2 零拷贝一键「OXIL 极速启动」（M5 Pro 64 GB 实测复用 Qwen4-35B-A3B-oQ4e-mtp 冷启动 15.70 s、常驻 21.76 GiB、中文生成 70.6–73.65 tok/s、次轮前缀首字 172.4 ms）；③ 精选目录新增 Swift-Qwen4 MLX 4bit、Qwen4 oQ2.5e-mtp、NemoChonk 95B OXIL FITQ-MTP 与 Mistral 5 OXIL Lite 四款榜单旗舰包，并延续 2.7.6 扁平梯度框架与四套四字主题。"
 categories:
   - 资源分享
 tags:
@@ -13,6 +13,27 @@ tags:
 cover: https://hyphentech.top/obsidian-assets/localbrain-local-ai-box/cover-7a52f6d721.jpg
 legacy_paths: []
 ---
+
+## 2.7.7（Apple Silicon Mac 专属更新；Windows / Linux 保持 2.7.6）· 接入自包含 OXIL 0.3.13 Direct Metal 4 极速推理引擎、零拷贝一键加速与 4 款 OXIL 榜单旗舰模型
+
+- **Apple Silicon（M1–M5 · macOS 15+）受管自包含 `OXIL 0.3.13 + libmlx 0.33.0` 极速引擎**：
+  - **独立配套零冲突部署**：内置自动下载校验 `oxil-v0.3.13-macos-arm64.tar.gz` 与独立配套 `mlx_metal 0.33.0` 动态库（通过私有 `DYLD_LIBRARY_PATH` 隔离，不干扰系统 Homebrew 或现有 MLX 虚拟环境），自动开启 Direct Metal 4 与 M5 NAX 硬件矩阵加速，并同步支持 `TQ4` 1M 上下文 KV 量化、`HYPIC` NVMe 增量前缀缓存拼接与 `HYPREX` 只读 MoE 专家分层（可在 **设置 → OXIL 运行参数** 按需调节）。
+  - **零拷贝一键「OXIL 极速启动」**：无需重新下载或搬运权重，主页自动识别已安装的 `Qwen4 / Mistral 5 / Muse-Glimmer / Gemma 4 / Inkling 2` 等兼容 MLX/GGUF 模型并展示 **「OXIL 极速启动」** 按钮，直接挂载同一份本地目录高速推理。
+  - **M5 Pro 64 GB 实机实测（直接复用已装 `mlx-community/Qwen4-35B-A3B-oQ4e-mtp`）**：冷加载含 Metal 着色器预热 **`15.70 s`**，物理内存常驻 **`21.76 GiB`**（`PLE mmap` 卸载 + `TQ4` 1M 上下文 + 按需视觉加载），原生 `MTP k=1` 中文解码 **`70.6–73.65 tok/s`**（`77.8%` 接受率），多轮对话命中 `HYPIC` 前缀缓存首字延迟 **`172.4 ms`**。
+- **精选模型目录新增 4 款 OXIL 榜单旗舰包**：
+  - **低思考开销快响版**：[查看模型权重与用法：ukisai/Swift-Qwen4-35B-A3B-MLX-4bit](https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-MLX-4bit)（`33.88 GB` 下载、`~21.3 GiB` 常驻，自动跳过冗余 GGUF 视觉附件）。
+  - **24 GB 内存甜点档**：[查看模型权重与用法：mlx-community/Qwen4-35B-A3B-oQ2.5e-mtp](https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ2.5e-mtp)（`27.85 GB` 下载、`~14.5 GiB` 常驻，兼顾 35B 旗舰能力与轻内存占用）。
+  - **95B 超大 MoE 专属 FITQ-MTP 包**：[查看模型权重与用法：oxil-engine/NemoChonk-Nano-95B-A7B-OXIL-Q2.5-FITQ-MTP](https://huggingface.co/oxil-engine/NemoChonk-Nano-95B-A7B-OXIL-Q2.5-FITQ-MTP)（`37.57 GB` 含 `Q3-MTP` `47.43 GB` 档位，面向 48–64 GB Mac 跑 95B 参数模型）。
+  - **轻量原生 OXIL 包**：[查看模型权重与用法：oxil-engine/Mistral-5-OXIL-Lite](https://huggingface.co/oxil-engine/Mistral-5-OXIL-Lite)（`27.95 GB`，原生适配 OXIL 推理管线）。
+
+当前最新三平台正式安装包与校验值（Apple Silicon Mac 已升至 `2.7.7` 并通过 `codesign --strict` 与 `/health` 本机覆盖安装验收；Windows x64 与 Linux amd64 因 OXIL 属 Apple Silicon 专属能力继续沿用 `2.7.6` 正式包，应用内更新清单 `latest-darwin-aarch64.json` 指向 `2.7.7`、`latest-windows-x86_64.json` 与 `latest-linux-x86_64.json` 保持 `2.7.6`）：
+
+- **Apple Silicon Mac（`LocalBrain_2.7.7_aarch64.dmg`）**：`82,024,253` 字节（本地签名，未 Apple 公证），SHA-256：`666db7059ba0ef9b8a3da2cfee2fa930d0199290b987e08e28996d8195247318`
+- **Windows x64（`LocalBrain_2.7.6_x64-setup.exe`）**：`45,321,453` 字节（未做 Authenticode 签名），SHA-256：`a0a873c6b435538203976c5f4fac37c3d6db01240ca06d733a8210f425804173`
+- **Linux Debian amd64（`LocalBrain_2.7.6_amd64.deb`）**：`125,241,562` 字节，SHA-256：`58c8a5f7d00584809e9ed354463e21db6751a5f7224e9b990a69a6de96206ae2`
+- **Linux AppImage amd64（`LocalBrain_2.7.6_amd64.AppImage`）**：`198,060,536` 字节，SHA-256：`589952b4bcd773e8ed6104e7c0c348d68727ba70adbbc7bdf1cadef591d10c7b`
+
+[下载安装包：方寸智匣 LocalBrain Mac 2.7.7（Apple Silicon DMG）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.7/LocalBrain_2.7.7_aarch64.dmg) · [下载安装包：方寸智匣 LocalBrain Windows x64 2.7.6（NSIS 安装程序）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_x64-setup.exe) · [下载安装包：方寸智匣 LocalBrain Linux Debian amd64 2.7.6（.deb）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_amd64.deb) · [下载安装包：方寸智匣 LocalBrain Linux AppImage amd64 2.7.6](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_amd64.AppImage) · [查看 2.7.6 三平台 SHA-256 校验文件](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/SHA256SUMS-2.7.6.txt) · [下载与更新：方寸智匣 LocalBrain 发行页](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest)
 
 ## 2.7.6（Mac / Windows / Linux 三平台同步）· ChatGPT / Claude 风格扁平梯度框架重构、精选四套四字主题（含老式复古极客绿）、底层全线升级与 7 款 2026-12 前沿模型
 
@@ -34,7 +55,7 @@ legacy_paths: []
 - **Linux Debian amd64（`LocalBrain_2.7.6_amd64.deb`）**：`125,241,562` 字节，SHA-256：`58c8a5f7d00584809e9ed354463e21db6751a5f7224e9b990a69a6de96206ae2`
 - **Linux AppImage amd64（`LocalBrain_2.7.6_amd64.AppImage`）**：`198,060,536` 字节，SHA-256：`589952b4bcd773e8ed6104e7c0c348d68727ba70adbbc7bdf1cadef591d10c7b`
 
-[下载安装包：方寸智匣 LocalBrain Mac 2.7.6（Apple Silicon DMG）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_aarch64.dmg) · [下载安装包：方寸智匣 LocalBrain Windows x64 2.7.6（NSIS 安装程序）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_x64-setup.exe) · [下载安装包：方寸智匣 LocalBrain Linux Debian amd64 2.7.6（.deb）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_amd64.deb) · [下载安装包：方寸智匣 LocalBrain Linux AppImage amd64 2.7.6](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_amd64.AppImage) · [查看 2.7.6 三平台 SHA-256 校验文件](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/SHA256SUMS-2.7.6.txt) · [下载与更新：方寸智匣 LocalBrain 发行页](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest)
+*Mac 历史版本安装包已由上方 `2.7.7` 统一替代，Windows / Linux 沿用 `2.7.6`，请通过上方最新入口或 [下载与更新：方寸智匣 LocalBrain 发行页](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest) 获取最新签名安装包。*
 
 ## 2.7.3（Mac / Windows / Linux 三平台同步）· 离线神经核（ANE）极速流式语音与双擎硬隔离、大段文字与表格整块原子秒贴、宿主窗口安全最小化
 

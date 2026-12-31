@@ -5,8 +5,8 @@ status: published
 lang: en
 translation_of: localbrain-local-ai-box
 date: 2026-09-28
-updated: 2026-12-31
-summary: "LocalBrain 2.7.6 (Mac / Windows / Linux Unified Release) rebuilds the workbench around a flat, ChatGPT / Claude-style stepped-hierarchy framework and 4 curated themes: (1) distinct subtle sidebar rail, borderless flat navigation states, unified embedded segmented tab tracks across every page, and zero heavy dark card shadows; (2) consolidated 2×2 theme selector featuring Pure Light (default), Pure Dark, Dark Hacker, and Retro Geek (classic CRT phosphor green), paired with Apple / Microsoft YaHei / open-source CJK cross-platform typography; and (3) carries forward the 2.7.5 DocFactory cyber_hacker defaults, full runtime upgrades (llama.cpp b13813, Splash 1.9.3, Sushi 1.11.2, PrismML prism-b12397, sd.cpp master-1352, mlx-vlm 0.8.6 / mlx-audio 0.6.13), and 7 Dec-2026 frontier models led by MiniCPM-o 5.5 and Muse-Glimmer 1.5 Ora."
+updated: 2027-01-01
+summary: "LocalBrain Mac 2.7.7 (Windows / Linux on 2.7.6) integrates the self-contained managed OXIL 0.3.13 + libmlx 0.33.0 Direct Metal 4 inference engine for Apple Silicon (M1–M5, macOS 15+): (1) adds TQ4 1M-token context, HYPIC NVMe incremental prefix stitching, HYPREX read-only MoE tiering, and Settings OXIL Runtime controls; (2) unlocks one-click zero-copy 'Start with OXIL' acceleration on installed Qwen4 / Mistral 5 / Muse-Glimmer / Gemma 4 / Inkling 2 weights (live-verified on M5 Pro 64 GB with Qwen4-35B-A3B-oQ4e-mtp: 15.70 s cold load, 21.76 GiB resident RAM, 70.6–73.65 tok/s Chinese decode, 172.4 ms Turn-2 cached TTFT); and (3) adds 4 OXIL leaderboard flagship packs (Swift-Qwen4 MLX 4bit, Qwen4 oQ2.5e-mtp, NemoChonk 95B OXIL FITQ-MTP, and Mistral 5 OXIL Lite) alongside the 2.7.6 flat stepped UI and 4 curated themes."
 categories:
   - Resources
 tags:
@@ -15,6 +15,27 @@ tags:
 cover: "/obsidian-assets/localbrain-local-ai-box-en/cover-en-ed022e67cb.jpg"
 legacy_paths: []
 ---
+
+## 2.7.7 (Apple Silicon Mac Release; Windows / Linux on 2.7.6) · Self-Contained OXIL 0.3.13 Direct Metal 4 Inference Engine, One-Click Zero-Copy Acceleration & 4 Leaderboard Flagship Models
+
+- **Self-Contained Managed `OXIL 0.3.13 + libmlx 0.33.0` Direct Metal 4 Engine (Apple Silicon M1–M5, macOS 15+)**:
+  - **Zero-Conflict Self-Contained Pairing**: Automatically downloads and SHA-256 verifies `oxil-v0.3.13-macos-arm64.tar.gz` paired with its isolated `mlx_metal 0.33.0` runtime library (`DYLD_LIBRARY_PATH`-scoped so system Homebrew or MLX venvs are untouched), unlocking Direct Metal 4 & M5 NAX matrix acceleration, `TQ4` 1M-token KV quantization, `HYPIC` NVMe incremental prefix caching, and `HYPREX` read-only MoE tiering (tunable under **Settings → OXIL Runtime Parameters**).
+  - **One-Click Zero-Copy `Start with OXIL`**: Automatically detects existing compatible local `Qwen4 / Mistral 5 / Muse-Glimmer / Gemma 4 / Inkling 2` MLX/GGUF directories on Home and exposes a **`Start with OXIL`** action without re-downloading or copying weights.
+  - **Live M5 Pro 64 GB Benchmark (Reusing Local `mlx-community/Qwen4-35B-A3B-oQ4e-mtp`)**: **`15.70 s`** cold load + Metal shader warmup, **`21.76 GiB`** resident physical RAM (`PLE mmap` offload + `TQ4` 1M context + lazy vision), **`70.6–73.65 tok/s`** Chinese decode with native `MTP k=1` (`77.8%` acceptance), and **`172.4 ms`** Turn-2 cached TTFT via `HYPIC`.
+- **4 New Verified OXIL Leaderboard Flagship Packs**:
+  - **Fast-Thinking Swift MLX 4-bit**: [Model weights & usage: ukisai/Swift-Qwen4-35B-A3B-MLX-4bit](https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-MLX-4bit) (`33.88 GB` download, `~21.3 GiB` resident, omitting the redundant GGUF projector).
+  - **24 GB Unified-Memory Sweet Spot**: [Model weights & usage: mlx-community/Qwen4-35B-A3B-oQ2.5e-mtp](https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ2.5e-mtp) (`27.85 GB` download, `~14.5 GiB` resident).
+  - **95B MoE Exclusive FITQ-MTP Pack**: [Model weights & usage: oxil-engine/NemoChonk-Nano-95B-A7B-OXIL-Q2.5-FITQ-MTP](https://huggingface.co/oxil-engine/NemoChonk-Nano-95B-A7B-OXIL-Q2.5-FITQ-MTP) (`37.57 GB`, plus `Q3-MTP` `47.43 GB` tier for 48–64 GB Macs).
+  - **Lightweight Native OXIL Pack**: [Model weights & usage: oxil-engine/Mistral-5-OXIL-Lite](https://huggingface.co/oxil-engine/Mistral-5-OXIL-Lite) (`27.95 GB`, native OXIL pipeline).
+
+Current signed installers and SHA-256 checksums across all three platforms (Apple Silicon Mac is live at `2.7.7`, locally installed and verified via `codesign --strict` and `/health`; Windows x64 and Linux amd64 continue on `2.7.6` because OXIL is Apple Silicon exclusive, with `latest-darwin-aarch64.json` serving `2.7.7` while `latest-windows-x86_64.json` and `latest-linux-x86_64.json` stay on `2.7.6`):
+
+- **Apple Silicon Mac (`LocalBrain_2.7.7_aarch64.dmg`)**: `82,024,253` bytes (ad-hoc signed, not Apple-notarized), SHA-256: `666db7059ba0ef9b8a3da2cfee2fa930d0199290b987e08e28996d8195247318`
+- **Windows x64 (`LocalBrain_2.7.6_x64-setup.exe`)**: `45,321,453` bytes (no Authenticode signature), SHA-256: `a0a873c6b435538203976c5f4fac37c3d6db01240ca06d733a8210f425804173`
+- **Linux Debian amd64 (`LocalBrain_2.7.6_amd64.deb`)**: `125,241,562` bytes, SHA-256: `58c8a5f7d00584809e9ed354463e21db6751a5f7224e9b990a69a6de96206ae2`
+- **Linux AppImage amd64 (`LocalBrain_2.7.6_amd64.AppImage`)**: `198,060,536` bytes, SHA-256: `589952b4bcd773e8ed6104e7c0c348d68727ba70adbbc7bdf1cadef591d10c7b`
+
+[Download Installer: LocalBrain Mac 2.7.7 (Apple Silicon DMG)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.7/LocalBrain_2.7.7_aarch64.dmg) · [Download Installer: LocalBrain Windows x64 2.7.6 (NSIS Setup)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_x64-setup.exe) · [Download Installer: LocalBrain Linux Debian amd64 2.7.6 (.deb)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_amd64.deb) · [Download Installer: LocalBrain Linux AppImage amd64 2.7.6](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_amd64.AppImage) · [View 2.7.6 Unified SHA-256 Checksums](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/SHA256SUMS-2.7.6.txt) · [Downloads & Updates: LocalBrain Releases](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest)
 
 ## 2.7.6 (Mac / Windows / Linux Unified Release) · ChatGPT / Claude-Style Flat Stepped-Hierarchy UI Framework, 4 Curated Themes (Including Retro Geek Green), Full Runtime Upgrades & 7 Dec-2026 Frontier Models
 
@@ -36,7 +57,7 @@ Unified `2.7.6` signed installers and SHA-256 checksums (Apple Silicon Mac 2.7.6
 - **Linux Debian amd64 (`LocalBrain_2.7.6_amd64.deb`)**: `125,241,562` bytes, SHA-256: `58c8a5f7d00584809e9ed354463e21db6751a5f7224e9b990a69a6de96206ae2`
 - **Linux AppImage amd64 (`LocalBrain_2.7.6_amd64.AppImage`)**: `198,060,536` bytes, SHA-256: `589952b4bcd773e8ed6104e7c0c348d68727ba70adbbc7bdf1cadef591d10c7b`
 
-[Download Installer: LocalBrain Mac 2.7.6 (Apple Silicon DMG)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_aarch64.dmg) · [Download Installer: LocalBrain Windows x64 2.7.6 (NSIS Setup)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_x64-setup.exe) · [Download Installer: LocalBrain Linux Debian amd64 2.7.6 (.deb)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_amd64.deb) · [Download Installer: LocalBrain Linux AppImage amd64 2.7.6](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_amd64.AppImage) · [View 2.7.6 Unified SHA-256 Checksums](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/SHA256SUMS-2.7.6.txt) · [Downloads & Updates: LocalBrain Releases](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest)
+*The superseded Mac `2.7.6` link has been replaced by `2.7.7` above while Windows / Linux remain on `2.7.6` — use the top links or visit [Downloads & Updates: LocalBrain Releases](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest).*
 
 ## 2.7.3 (Mac / Windows / Linux Unified Release) · On-Device Apple Neural Engine Streaming Voice & Strict Dual-Engine Isolation, Atomic Block Paste for Long Text & Spreadsheets, and Safe Host Window Minimization
 
