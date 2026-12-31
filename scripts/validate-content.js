@@ -247,7 +247,7 @@ function main() {
     // 其余协作机降级为 warning 以免阻断无关已发布文章的跨机同步。
     const hasLocalScheduledAssets =
       args.strictScheduledAssets ||
-      fs.existsSync('/Volumes/BigDisk/通用素材/图片素材/blog-content') ||
+      (process.platform === 'darwin' && fs.existsSync('/Volumes/BigDisk/通用素材/图片素材/blog-content')) ||
       Boolean(slug && fs.existsSync(path.resolve(contentDir, 'preview-assets', slug)));
     const previewMissing =
       status === 'published' || (status === 'scheduled' && hasLocalScheduledAssets)

@@ -115,7 +115,7 @@ function main() {
     );
     const strictFail = run(validator, ['--content-dir', content, '--strict-scheduled-assets'], 1);
     assert.match(strictFail, /mac-only-scheduled\/cover\.jpg/);
-    if (!fs.existsSync('/Volumes/BigDisk/通用素材/图片素材/blog-content')) {
+    if (!(process.platform === 'darwin' && fs.existsSync('/Volumes/BigDisk/通用素材/图片素材/blog-content'))) {
       const multiMachineOut = run(validator, ['--content-dir', content], 0);
       assert.match(multiMachineOut, /mac-only-scheduled\/cover\.jpg/);
       run(synchronizer, syncArgs, 0);
