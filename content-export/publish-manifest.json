@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "private-obsidian-vault",
-  "content_sha256": "179fdc4dd3e0b7ff44fc76509094a72ecb133b6777395b4a8d67fa7509e707e9",
-  "published_post_count": 265,
+  "content_sha256": "7f6e18eb7b1448d89326f65df38892e4faf9e23685757a7af1bc4e998e629909",
+  "published_post_count": 267,
   "posts": [
     {
       "file": "posts/2026-10-07-skill-80ac89e6ef58-en.md",
@@ -1309,7 +1309,7 @@
       "legacy_paths": [],
       "translation_of": "localbrain-local-ai-box",
       "lang": "en",
-      "sha256": "65af3f0e3e352192f77cef4729f2df42aba87c9bf95639f972aa91a199306fcf"
+      "sha256": "9ee73a457881d33892c4f24f90ed5b57c8666ea72431e7ba068f0e3c228a664a"
     },
     {
       "file": "posts/localbrain-local-ai-box-zh-tw.md",
@@ -1318,14 +1318,14 @@
       "legacy_paths": [],
       "translation_of": "localbrain-local-ai-box",
       "lang": "zh-TW",
-      "sha256": "891b0241d3d2e192bf524a0b69089e058975156957a0a4c9948fad0da4e1486d"
+      "sha256": "43502124833900ff74316a94f8983a9c55515580d63ee905eeb05853519e3c70"
     },
     {
       "file": "posts/localbrain-local-ai-box.md",
       "slug": "localbrain-local-ai-box",
       "article_type": "article",
       "legacy_paths": [],
-      "sha256": "3dad8d26e5c2c64add295e4c5ec79bd2a3351a5403e01dbc40b38eb22ce67435"
+      "sha256": "2b61e34808dd0de4207d6a3862f19601e2fe649d1c7eb08802e0806b77191205"
     },
     {
       "file": "posts/localbrain-longtask-splash-en.md",
@@ -2062,6 +2062,22 @@
       "article_type": "article",
       "legacy_paths": [],
       "sha256": "eea1da2e8462424464eeffea3e91573c0af3f97d4b770701a304f62dea32075a"
+    },
+    {
+      "file": "posts/virus-anatomy-whitehat-audit-pack-en.md",
+      "slug": "virus-anatomy-whitehat-audit-pack-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "virus-anatomy-whitehat-audit-pack",
+      "lang": "en",
+      "sha256": "fd11f4ef898e8458aa79704f3e064957fb62c58d3814138f057da23b1119114d"
+    },
+    {
+      "file": "posts/virus-anatomy-whitehat-audit-pack.md",
+      "slug": "virus-anatomy-whitehat-audit-pack",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "5ac948da8ea627d2803fc3d62f5595fa02ab370204654c17846deef5b6219232"
     },
     {
       "file": "posts/vram-crisis-budget-local-ai-hardware-2026-en.md",
