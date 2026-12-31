@@ -3,8 +3,8 @@ title: "LocalBrain：Mac、Windows、Linux 的本地 AI 工作台"
 slug: localbrain-local-ai-box
 status: published
 date: 2026-08-30
-updated: 2026-12-30
-summary: "LocalBrain 2.7.6（Apple Silicon Mac 现行 2.7.6；Windows / Linux 现行 2.7.4）全面重构界面框架并收敛主题体系：① 升级为 ChatGPT / Claude 风格的扁平无凸出梯度框架（微差底色侧栏、无框平铺三级梯度导航、全站一体式嵌入式分段选项卡槽与零重黑投影卡片），彻底解决选中项凸出与脱节问题；② 将外观主题精选收敛为「极简纯白（默认）/ 极简纯黑 / 暗黑黑客 / 复古极客（老式 CRT 磷光绿）」四套四字主题（2×2 排列，全量通过 WCAG 对比度与按钮可读性校验），搭配 Apple / 微软雅黑 / 开源中文跨平台现代字体栈；③ 延续 2.7.5 全线底层升级（llama.cpp b13813、Splash 1.9.3、Sushi 1.11.2、PrismML prism-b12397、sd.cpp master-1352、mlx-vlm 0.8.6 / mlx-audio 0.6.13）、DocFactory 寒曜默认排版与面壁 MiniCPM-o 5.5 全模态、Meta Muse-Glimmer 1.5 Ora 等 7 款 2026-12 前沿模型。"
+updated: 2026-12-31
+summary: "LocalBrain 2.7.6（Mac / Windows / Linux 三平台同步发版）全面重构界面框架并收敛主题体系：① 升级为 ChatGPT / Claude 风格的扁平无凸出梯度框架（微差底色侧栏、无框平铺三级梯度导航、全站一体式嵌入式分段选项卡槽与零重黑投影卡片），彻底解决选中项凸出与脱节问题；② 将外观主题精选收敛为「极简纯白（默认）/ 极简纯黑 / 暗黑黑客 / 复古极客（老式 CRT 磷光绿）」四套四字主题（2×2 排列，全量通过 WCAG 对比度与按钮可读性校验），搭配 Apple / 微软雅黑 / 开源中文跨平台现代字体栈；③ 延续 2.7.5 全线底层升级（llama.cpp b13813、Splash 1.9.3、Sushi 1.11.2、PrismML prism-b12397、sd.cpp master-1352、mlx-vlm 0.8.6 / mlx-audio 0.6.13）、DocFactory 寒曜默认排版与面壁 MiniCPM-o 5.5 全模态、Meta Muse-Glimmer 1.5 Ora 等 7 款 2026-12 前沿模型。"
 categories:
   - 资源分享
 tags:
@@ -14,7 +14,7 @@ cover: https://hyphentech.top/obsidian-assets/localbrain-local-ai-box/cover-7a52
 legacy_paths: []
 ---
 
-## 2.7.6（Apple Silicon Mac 2.7.6 · Windows / Linux 现行 2.7.4）· ChatGPT / Claude 风格扁平梯度框架重构、精选四套四字主题（含老式复古极客绿）、底层全线升级与 7 款 2026-12 前沿模型
+## 2.7.6（Mac / Windows / Linux 三平台同步）· ChatGPT / Claude 风格扁平梯度框架重构、精选四套四字主题（含老式复古极客绿）、底层全线升级与 7 款 2026-12 前沿模型
 
 - **ChatGPT / Claude 风格扁平无凸出梯度框架（告别悬浮重影与选项卡脱节）**：
   - **双层平铺画布与零重黑投影**：左侧主导航栏采用独立微差轨道底色，与主工作区形成自然一层明度差；彻底移除卡片 `0 8px 24px` 重黑悬浮投影与主按钮外发光，所有卡片统一回归纯平铺表面 + `1px` 克制细边。
@@ -27,14 +27,14 @@ legacy_paths: []
   - 跨平台受管运行环境全线升至 **`llama.cpp b13813`**、**`Splash 1.9.3`**、**`Sushi 1.11.2`**、**`PrismML prism-b12397-30256a2`**、**`stable-diffusion.cpp master-1352-400a530`** 及 **`mlx-vlm 0.8.6` / `mlx-audio 0.6.13` / `playwright 1.66.1` / `filelock 4.7.0`**（保留上一版离线回滚点）。
   - 精选目录新增 **面壁 `MiniCPM-o 5.5` 官方全模态 GGUF**（自动挂载 `vision/*-vision-*.gguf` 视觉塔）、**`Meta Muse-Glimmer 1.5 30B · Ora`（`10.76 / 12.62 GB` 含 DFlash-2）**、**`Agent-Venus 35B A3B`**、**`Qwen4 35B A3B Heretic v3`**、**`Muse-Glimmer 1.5 30B MLX oQ4e`**、**`Mistral 5 Nano (95B A7B) MLX oQ4e-MTP`** 与 **`GLM-5.4` 去审查 GSQ-RCO**，并固化跨类别分片与 `dflash-*` 草稿头防误判隔离。
 
-当前有效正式安装包与校验值（Mac 现行 **`2.7.6`**，Windows 与 Linux 保留经 CI 静默安装与 `/health` 冒烟验签的 **`2.7.4`** 稳定包，三平台分平台自动更新清单相互独立、均正常生效）：
+三平台 `2.7.6` 正式安装包与校验值（Apple Silicon Mac 2.7.6 原包保留；Windows x64 2.7.6 已完成本机覆盖安装、14,893 项文件核对、Node 24.24.0 DSH 宿主、扁平四主题界面、`Unsloth b12651` CUDA 12.8 运行时校验与原生 `Inkling-2-Mini-GGUF` `Q2_K_XL` 工具往返；Linux amd64 2.7.6 已在 WSL2 Ubuntu 22.04 完成 `.deb` 安装、`.deb`/`.AppImage` Xvfb 启动与 ext4 DSH 宿主校验，裸机 GPU 与 Linux 模型推理尚未实测；三平台合并与分平台自动更新清单均已统一对齐至 `2.7.6` 并通过 Tauri 更新器验签）：
 
 - **Apple Silicon Mac（`LocalBrain_2.7.6_aarch64.dmg`）**：`83,272,285` 字节（本地签名，未 Apple 公证），SHA-256：`e0d25f2788b85168dae954880e72bb822660d954311dc0323e9985cc2d7497eb`
-- **Windows x64（`LocalBrain_2.7.4_x64-setup.exe`）**：`44,863,743` 字节，SHA-256：`0bf4ab949f37fa91cf0975d4f0386cf25a234224ae5bb249e5dcdac975e645c7`
-- **Linux Debian amd64（`LocalBrain_2.7.4_amd64.deb`）**：`84,613,678` 字节，SHA-256：`d9dcb0b749394b5510b83de338dfbd25b14466f67aa788e8c95996a74d538c3d`
-- **Linux AppImage amd64（`LocalBrain_2.7.4_amd64.AppImage`）**：`162,032,120` 字节，SHA-256：`7bcc4feda2e058f878f6353073b5cc4e6144e67c0fa03fa17b59926bb0c5f947`
+- **Windows x64（`LocalBrain_2.7.6_x64-setup.exe`）**：`45,321,453` 字节（未做 Authenticode 签名），SHA-256：`a0a873c6b435538203976c5f4fac37c3d6db01240ca06d733a8210f425804173`
+- **Linux Debian amd64（`LocalBrain_2.7.6_amd64.deb`）**：`125,241,562` 字节，SHA-256：`58c8a5f7d00584809e9ed354463e21db6751a5f7224e9b990a69a6de96206ae2`
+- **Linux AppImage amd64（`LocalBrain_2.7.6_amd64.AppImage`）**：`198,060,536` 字节，SHA-256：`589952b4bcd773e8ed6104e7c0c348d68727ba70adbbc7bdf1cadef591d10c7b`
 
-[下载安装包：方寸智匣 LocalBrain Mac 2.7.6（Apple Silicon DMG）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_aarch64.dmg) · [下载安装包：方寸智匣 LocalBrain Windows x64 2.7.4（NSIS 安装程序）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.4/LocalBrain_2.7.4_x64-setup.exe) · [下载安装包：方寸智匣 LocalBrain Linux Debian amd64 2.7.4（.deb）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.4/LocalBrain_2.7.4_amd64.deb) · [下载安装包：方寸智匣 LocalBrain Linux AppImage amd64 2.7.4](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.4/LocalBrain_2.7.4_amd64.AppImage) · [查看 Windows / Linux 2.7.4 SHA-256 校验文件](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.4/SHA256SUMS-2.7.4.txt) · [下载与更新：方寸智匣 LocalBrain 发行页](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest)
+[下载安装包：方寸智匣 LocalBrain Mac 2.7.6（Apple Silicon DMG）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_aarch64.dmg) · [下载安装包：方寸智匣 LocalBrain Windows x64 2.7.6（NSIS 安装程序）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_x64-setup.exe) · [下载安装包：方寸智匣 LocalBrain Linux Debian amd64 2.7.6（.deb）](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_amd64.deb) · [下载安装包：方寸智匣 LocalBrain Linux AppImage amd64 2.7.6](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_amd64.AppImage) · [查看 2.7.6 三平台 SHA-256 校验文件](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/SHA256SUMS-2.7.6.txt) · [下载与更新：方寸智匣 LocalBrain 发行页](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest)
 
 ## 2.7.3（Mac / Windows / Linux 三平台同步）· 离线神经核（ANE）极速流式语音与双擎硬隔离、大段文字与表格整块原子秒贴、宿主窗口安全最小化
 
@@ -288,25 +288,46 @@ xattr -dr com.apple.quarantine /Applications/LocalBrain.app
 
 ## 🧰 我做的工具
 
-这些工具都由我持续维护，macOS / Windows / Linux 免费下载；版本更新与已知边界以官方发行页为准。
+这些工具都由我持续维护。预览版会明确标注，下载、更新和已知边界以发行页为准。
+
+> [!info] 黑粉助手 HyphenAssistant
+> **状态：** 正式迭代
+>
+> 手机浏览器接续电脑上的 DeepSeek Harness 会话；需本人配对、电脑与原服务在线，模型费用沿用原配置
+>
+> [下载与更新：黑粉助手 HyphenAssistant](https://github.com/HackerChi-Hub/hyphen-assistant-releases/releases)
 
 > [!info] 黑粉盒子 HyphenBox
 > **状态：** 正式迭代
 >
-> 免费大模型 API 雷达与本地统一路由：持续复测可用性，统一本地接口，密钥只存本机。
+> 免费大模型 API 雷达：持续复测可用性，本地统一接口，Key 只存本机
 >
 > [下载与更新：黑粉盒子 HyphenBox](https://github.com/HackerChi-Hub/hyphenbox-release/releases)
 
 > [!info] 方寸智匣 LocalBrain
 > **状态：** 正式迭代
 >
-> 本地 AI 工作台与多模态 MCP 工具箱：本地大模型、语音转写、配音、生图、视频与桌面操控一站接入。
+> 本地模型的多模态 MCP 工具箱：TTS / Whisper / 视频生成一站接入
 >
 > [下载与更新：方寸智匣 LocalBrain](https://github.com/HackerChi-Hub/localbrain-releases/releases)
+
+> [!info] ScreenLex 光影词库
+> **状态：** 正式迭代
+>
+> 看美剧顺手把生词背了，Mac/Windows 双平台，免费
+>
+> [下载与更新：ScreenLex 光影词库](https://github.com/HackerChi-Hub/screenlex-download/releases)
+
+> [!info] 黑粉录屏 HyphenScreen
+> **状态：** 正式迭代
+>
+> 录屏 + 智能剪辑一体：达芬奇式时间线、自动打码、导出前成片体检，免费
+>
+> [下载与更新：黑粉录屏 HyphenScreen](https://github.com/HackerChi-Hub/HyphenScreen-Releases/releases)
 
 ---
 
 > [!quote] 黑粉科技
 > **让AI成为你的超能力**
-> 本地部署 · 免费白嫖 · 安全与底层原理 · 自制软件
+> 本地部署 · 免费白嫖 · 自制软件
 > [黑粉科技](https://hyphentech.top)

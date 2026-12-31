@@ -5,8 +5,8 @@ status: published
 lang: en
 translation_of: localbrain-local-ai-box
 date: 2026-09-28
-updated: 2026-12-30
-summary: "LocalBrain 2.7.6 (Apple Silicon Mac 2.7.6; Windows / Linux live at 2.7.4) rebuilds the workbench around a flat, ChatGPT / Claude-style stepped-hierarchy framework and 4 curated themes: (1) distinct subtle sidebar rail, borderless flat navigation states, unified embedded segmented tab tracks across every page, and zero heavy dark card shadows; (2) consolidated 2×2 theme selector featuring Pure Light (default), Pure Dark, Dark Hacker, and Retro Geek (classic CRT phosphor green), paired with Apple / Microsoft YaHei / open-source CJK cross-platform typography; and (3) carries forward the 2.7.5 DocFactory cyber_hacker defaults, full runtime upgrades (llama.cpp b13813, Splash 1.9.3, Sushi 1.11.2, PrismML prism-b12397, sd.cpp master-1352, mlx-vlm 0.8.6 / mlx-audio 0.6.13), and 7 Dec-2026 frontier models led by MiniCPM-o 5.5 and Muse-Glimmer 1.5 Ora."
+updated: 2026-12-31
+summary: "LocalBrain 2.7.6 (Mac / Windows / Linux Unified Release) rebuilds the workbench around a flat, ChatGPT / Claude-style stepped-hierarchy framework and 4 curated themes: (1) distinct subtle sidebar rail, borderless flat navigation states, unified embedded segmented tab tracks across every page, and zero heavy dark card shadows; (2) consolidated 2×2 theme selector featuring Pure Light (default), Pure Dark, Dark Hacker, and Retro Geek (classic CRT phosphor green), paired with Apple / Microsoft YaHei / open-source CJK cross-platform typography; and (3) carries forward the 2.7.5 DocFactory cyber_hacker defaults, full runtime upgrades (llama.cpp b13813, Splash 1.9.3, Sushi 1.11.2, PrismML prism-b12397, sd.cpp master-1352, mlx-vlm 0.8.6 / mlx-audio 0.6.13), and 7 Dec-2026 frontier models led by MiniCPM-o 5.5 and Muse-Glimmer 1.5 Ora."
 categories:
   - Resources
 tags:
@@ -16,7 +16,7 @@ cover: "/obsidian-assets/localbrain-local-ai-box-en/cover-en-ed022e67cb.jpg"
 legacy_paths: []
 ---
 
-## 2.7.6 (Apple Silicon Mac 2.7.6 · Windows / Linux Live at 2.7.4) · ChatGPT / Claude-Style Flat Stepped-Hierarchy UI Framework, 4 Curated Themes (Including Retro Geek Green), Full Runtime Upgrades & 7 Dec-2026 Frontier Models
+## 2.7.6 (Mac / Windows / Linux Unified Release) · ChatGPT / Claude-Style Flat Stepped-Hierarchy UI Framework, 4 Curated Themes (Including Retro Geek Green), Full Runtime Upgrades & 7 Dec-2026 Frontier Models
 
 - **ChatGPT / Claude-Style Flat, Non-Protruding Stepped-Hierarchy UI Framework**:
   - **Two-Tone Flat Canvas & Zero Heavy Dark Shadows**: Gives the left sidebar a subtle dedicated rail surface (`bg-bg-sidebar`) cleanly separated from the main canvas; removes all heavy `0 8px 24px` black floating card shadows and button glows in favor of crisp flat surfaces with `1px` borders.
@@ -29,14 +29,14 @@ legacy_paths: []
   - Managed runtimes run at **`llama.cpp b13813`**, **`Splash 1.9.3`**, **`Sushi 1.11.2`**, **`PrismML prism-b12397-30256a2`**, **`stable-diffusion.cpp master-1352-400a530`**, and **`mlx-vlm 0.8.6` / `mlx-audio 0.6.13` / `playwright 1.66.1` / `filelock 4.7.0`** with offline rollback archives preserved.
   - Adds **OpenBMB `MiniCPM-o 5.5` Official Omni GGUF** (automatic `vision/*-vision-*.gguf` multimodal projector mounting), **`Meta Muse-Glimmer 1.5 30B · Ora`** (`10.76 / 12.62 GB` w/ DFlash-2), **`Agent-Venus 35B A3B`**, **`Qwen4 35B A3B Heretic v3`**, **`Muse-Glimmer 1.5 30B MLX oQ4e`**, **`Mistral 5 Nano (95B A7B) MLX oQ4e-MTP`**, and **`GLM-5.4` Uncensored GSQ-RCO**, plus strict cross-category and `dflash-*` installation isolation.
 
-Current active signed installers and SHA-256 checksums (Mac is live at **`2.7.6`**; Windows and Linux remain live on CI-verified **`2.7.4`** with independent per-platform auto-updater manifests intact):
+Unified `2.7.6` signed installers and SHA-256 checksums (Apple Silicon Mac 2.7.6 DMG preserved; Windows x64 2.7.6 passed local installation, `14,893` file checks, Node `24.24.0` DSH host initialization, 4-theme flat UI verification, `Unsloth b12651` CUDA 12.8 runtime checks, and a native `Inkling-2-Mini-GGUF` `Q2_K_XL` tool round trip; Linux amd64 2.7.6 passed Debian install, `.deb`/`.AppImage` Xvfb startup checks, and ext4 DSH host checks on WSL2 Ubuntu 22.04 while bare-metal GPU and Linux model inference remain untested; merged and per-platform updater manifests are unified at `2.7.6` and Tauri-signed):
 
 - **Apple Silicon Mac (`LocalBrain_2.7.6_aarch64.dmg`)**: `83,272,285` bytes (ad-hoc signed, not Apple-notarized), SHA-256: `e0d25f2788b85168dae954880e72bb822660d954311dc0323e9985cc2d7497eb`
-- **Windows x64 (`LocalBrain_2.7.4_x64-setup.exe`)**: `44,863,743` bytes, SHA-256: `0bf4ab949f37fa91cf0975d4f0386cf25a234224ae5bb249e5dcdac975e645c7`
-- **Linux Debian amd64 (`LocalBrain_2.7.4_amd64.deb`)**: `84,613,678` bytes, SHA-256: `d9dcb0b749394b5510b83de338dfbd25b14466f67aa788e8c95996a74d538c3d`
-- **Linux AppImage amd64 (`LocalBrain_2.7.4_amd64.AppImage`)**: `162,032,120` bytes, SHA-256: `7bcc4feda2e058f878f6353073b5cc4e6144e67c0fa03fa17b59926bb0c5f947`
+- **Windows x64 (`LocalBrain_2.7.6_x64-setup.exe`)**: `45,321,453` bytes (no Authenticode signature), SHA-256: `a0a873c6b435538203976c5f4fac37c3d6db01240ca06d733a8210f425804173`
+- **Linux Debian amd64 (`LocalBrain_2.7.6_amd64.deb`)**: `125,241,562` bytes, SHA-256: `58c8a5f7d00584809e9ed354463e21db6751a5f7224e9b990a69a6de96206ae2`
+- **Linux AppImage amd64 (`LocalBrain_2.7.6_amd64.AppImage`)**: `198,060,536` bytes, SHA-256: `589952b4bcd773e8ed6104e7c0c348d68727ba70adbbc7bdf1cadef591d10c7b`
 
-[Download Installer: LocalBrain Mac 2.7.6 (Apple Silicon DMG)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_aarch64.dmg) · [Download Installer: LocalBrain Windows x64 2.7.4 (NSIS Setup)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.4/LocalBrain_2.7.4_x64-setup.exe) · [Download Installer: LocalBrain Linux Debian amd64 2.7.4 (.deb)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.4/LocalBrain_2.7.4_amd64.deb) · [Download Installer: LocalBrain Linux AppImage amd64 2.7.4](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.4/LocalBrain_2.7.4_amd64.AppImage) · [View Windows / Linux 2.7.4 SHA-256 Checksums](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.4/SHA256SUMS-2.7.4.txt) · [Downloads & Updates: LocalBrain Releases](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest)
+[Download Installer: LocalBrain Mac 2.7.6 (Apple Silicon DMG)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_aarch64.dmg) · [Download Installer: LocalBrain Windows x64 2.7.6 (NSIS Setup)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_x64-setup.exe) · [Download Installer: LocalBrain Linux Debian amd64 2.7.6 (.deb)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_amd64.deb) · [Download Installer: LocalBrain Linux AppImage amd64 2.7.6](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_amd64.AppImage) · [View 2.7.6 Unified SHA-256 Checksums](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/SHA256SUMS-2.7.6.txt) · [Downloads & Updates: LocalBrain Releases](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest)
 
 ## 2.7.3 (Mac / Windows / Linux Unified Release) · On-Device Apple Neural Engine Streaming Voice & Strict Dual-Engine Isolation, Atomic Block Paste for Long Text & Spreadsheets, and Safe Host Window Minimization
 
@@ -290,25 +290,46 @@ If it has helped you, the “Sponsor” button under “Follow HyphenTech” in 
 
 ## 🧰 Tools I build
 
-I build and maintain these free desktop tools for macOS, Windows, and Linux. Check the official release pages for downloads, updates, and known limits.
+I maintain all of these tools myself. Preview builds are clearly labeled; the release pages are the source of truth for downloads, updates and known limits.
+
+> [!info] HyphenAssistant
+> **Status:** Official releases
+>
+> Continue your computer's DeepSeek Harness session from a phone browser. Personal pairing and an online computer and service are required; model costs follow your existing setup
+>
+> [Downloads & updates：HyphenAssistant](https://github.com/HackerChi-Hub/hyphen-assistant-releases/releases)
 
 > [!info] HyphenBox
 > **Status:** Official releases
 >
-> Free LLM API radar and unified local router: continuously re-tested availability, one local endpoint, and API keys kept strictly on your device.
+> A radar for free LLM APIs: availability is re-tested continuously, one local interface for all of them, and keys stay on your machine
 >
 > [Downloads & updates：HyphenBox](https://github.com/HackerChi-Hub/hyphenbox-release/releases)
 
 > [!info] LocalBrain
 > **Status:** Official releases
 >
-> Local AI workbench and multimodal MCP toolbox: local LLMs, transcription, speech, image and video generation, and desktop control in one app.
+> A multimodal MCP toolbox for local models: TTS, Whisper and video generation in one place
 >
 > [Downloads & updates：LocalBrain](https://github.com/HackerChi-Hub/localbrain-releases/releases)
+
+> [!info] ScreenLex
+> **Status:** Official releases
+>
+> Learn new words while you watch shows. Free, for Mac and Windows
+>
+> [Downloads & updates：ScreenLex](https://github.com/HackerChi-Hub/screenlex-download/releases)
+
+> [!info] HyphenScreen
+> **Status:** Official releases
+>
+> Screen recording and smart editing in one: a DaVinci-style timeline, automatic redaction and a check of the finished video before export. Free
+>
+> [Downloads & updates：HyphenScreen](https://github.com/HackerChi-Hub/HyphenScreen-Releases/releases)
 
 ---
 
 > [!quote] HyphenTech
 > **Make AI your superpower**
-> Local AI · Free AI Radar · Security & Systems · Self-Made Tools
+> Local deployment · Free resources · Self-made software
 > [HyphenTech](https://hyphentech.top)
