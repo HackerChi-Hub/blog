@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-31T22:30:47.304Z",
-  "contentHash": "8a451a2352a321c7542884a463b309715669a376c38f60939a91a24d24631381",
+  "checkedAt": "2026-12-31T22:56:48.578Z",
+  "contentHash": "38e1249389c6f95d0eeaf3a8c33cd745b8fdf3d8452c1f54549407886e5b09be",
   "products": [
     {
       "slug": "hyphenbox-free-api-radar",
@@ -97,7 +97,7 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-31T22:30:47.304Z",
+      "checkedAt": "2026-12-31T22:56:48.578Z",
       "prerelease": false,
       "releaseNotesHash": "17bca84156c11e6eedd2be9e9c19295b6265d2a4464e27951e5891133a40bb97",
       "revision": "533611dd49f30fdaa4e1ff47de0fc34beab9c37aa737d939f8bfede8e46dc8cf"
@@ -116,26 +116,26 @@
       "fallbackDescription": "本地 AI 工作台与多模态 MCP 工具箱：本地大模型、语音转写、配音、生图、视频与桌面操控一站接入。",
       "action": "查看产品与下载",
       "description": "本地 AI 工作台与多模态 MCP 工具箱：本地大模型、语音转写、配音、生图、视频与桌面操控一站接入。",
-      "updateSummary": "ChatGPT / Claude 风格扁平梯度界面框架重构（彻底去除强凸出与脱节感）：；- 双层平铺画布与零重黑投影：左侧主导航栏采用独立微差轨道底色（bg-bg-sidebar），与主工作区画布形成自然一层明度差；全面移除所有卡片的 0 8px 24px rgba(0,0,0,0.4) 重黑悬浮投影及按钮外发光晕，改为纯净平铺表面…",
+      "updateSummary": "全新受管 OXIL v0.3.13 Direct Metal 4 极速推理引擎（Apple Silicon M1–M5 · macOS 15+）：；- 自包含 OXIL 0.3.13 + libmlx 0.33.0 绑定基线（零 Homebrew 依赖）：内置受管下载、SHA-256 校验与 DYLDLIBRARYPATH 隔离加载（…",
       "updated": "2026-12-31",
-      "activityAt": "2026-12-31T13:31:06Z",
-      "version": "2.7.6",
-      "releaseUrl": "https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.7.6",
+      "activityAt": "2026-12-31T22:50:06Z",
+      "version": "2.7.7",
+      "releaseUrl": "https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.7.7",
       "source": "release",
       "platforms": [
         {
           "platform": "macOS",
-          "version": "2.7.6",
+          "version": "2.7.7",
           "prerelease": false,
-          "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.7.6",
+          "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.7.7",
           "assets": [
             {
-              "name": "LocalBrain_2.7.6_aarch64.dmg",
-              "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_aarch64.dmg",
-              "id": 971612723,
-              "size": 83272285,
-              "updatedAt": "2026-12-30T12:38:39Z",
-              "digest": "sha256:e0d25f2788b85168dae954880e72bb822660d954311dc0323e9985cc2d7497eb"
+              "name": "LocalBrain_2.7.7_aarch64.dmg",
+              "url": "https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.7/LocalBrain_2.7.7_aarch64.dmg",
+              "id": 980602113,
+              "size": 82024253,
+              "updatedAt": "2026-12-31T22:49:51Z",
+              "digest": "sha256:666db7059ba0ef9b8a3da2cfee2fa930d0199290b987e08e28996d8195247318"
             }
           ]
         },
@@ -180,10 +180,10 @@
           ]
         }
       ],
-      "checkedAt": "2026-12-31T22:30:47.304Z",
+      "checkedAt": "2026-12-31T22:56:48.578Z",
       "prerelease": false,
-      "releaseNotesHash": "8529fed76e41f7d8a2435ebd7a5f7b42759519f10a5b8c7c53ed72de25d646f1",
-      "revision": "e9c95a5f1f8d5906149c524ed3a40be7b2ef7fb35acbb69b65b7829548a398db"
+      "releaseNotesHash": "beb0f459eab872ddf93959367d5a49462e16843664ba6ca3967105ebe6c8417b",
+      "revision": "b0ecb7cfc9cf39204d55a573c95bdd104c06f1f8fceb20ff46c8d689a4feaaa6"
     }
   ]
 }
