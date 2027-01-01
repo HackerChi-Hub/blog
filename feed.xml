@@ -5,8 +5,8 @@
     <link>https://hyphentech.top</link>
     <description>让AI成为你的超能力。真机实测本地 AI 与免费资源，拆解 AI 安全攻防与底层工程原理，亲手打造免费桌面工具。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 23:00:19 GMT</lastBuildDate>
-    <pubDate>Thu, 31 Dec 2026 23:00:19 GMT</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:59:14 GMT</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 13:59:14 GMT</pubDate>
     <ttl>60</ttl>
     <atom:link href="https://hyphentech.top/feed.xml" rel="self" type="application/rss+xml" />
     <generator>Next.js RSS Generator</generator>
@@ -25,6 +25,16 @@
       <link>https://hyphentech.top/claude-umber-finch-audit-pack/</link>
       <guid isPermaLink="true">https://hyphentech.top/claude-umber-finch-audit-pack/</guid>
       <description>复盘 Claude Desktop 隐藏模块 Umber Finch：255KB 密文 30 秒云端解锁、M5 Pro 实解 WASM、^7890$ 误标 clash、CLI 102 条事件与三层防断电方案。</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <category>技术分享</category>
+    <category>AI</category>
+    <category>热点速递</category>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra二十大奇观拆解：53分钟代码造大片与摇骰祛魅</title>
+      <link>https://hyphentech.top/gpt63-astra-20-visual-wonders-pack/</link>
+      <guid isPermaLink="true">https://hyphentech.top/gpt63-astra-20-visual-wonders-pack/</guid>
+      <description>拆解 GPT-6.3 Astra 二十个视觉奇观：53 分钟零视频 API 动画《差一点》、Codex 持久模式 ∞ 与 4.40 美元均价、1,800 次摇骰盲测 12%–16% 祛魅，附提示词与熔断脚本。</description>
       <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
     <category>技术分享</category>
     <category>AI</category>
@@ -195,16 +205,6 @@
       <link>https://hyphentech.top/hacker-archaeology-ep11-airgap-side-channels/</link>
       <guid isPermaLink="true">https://hyphentech.top/hacker-archaeology-ep11-airgap-side-channels/</guid>
       <description>翻开 1985 至 2024 年五组顶级安全论文：Zoom 听音辨键准确率 93%、硬盘灯 0.064 秒传密钥、内存条隔墙变电台、AI 逆向还原 HDMI 屏幕，以及普通人零成本物理防身铁律。</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <category>学习思考</category>
-    <category>AI</category>
-    <category>热点速递</category>
-    </item>
-    <item>
-      <title>AI战机5比0零封王牌：50美元芯片与军用AI三道死穴</title>
-      <link>https://hyphentech.top/global-military-ai-three-brains-breakdown/</link>
-      <guid isPermaLink="true">https://hyphentech.top/global-military-ai-three-brains-breakdown/</guid>
-      <description>对照 DARPA X-62A 实飞公报、Palantir Maven 7.95 亿美元合同、西点军校电子战报告与 DoDD 3000.09 原件，拆透全球军用 AI 三套软件大脑、硅谷防务转向与三道工程死穴。</description>
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
     <category>学习思考</category>
     <category>AI</category>
