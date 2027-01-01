@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "private-obsidian-vault",
-  "content_sha256": "1db2ccad37e04f90f8088c17a45b9bb5a52bb0cf2d387bfed2f10b4415339b52",
-  "published_post_count": 267,
+  "content_sha256": "a6e5d8ec304b8d1eb3dd47d8ba8eaaea34cc4bfa4b4d64b54425177380507eb4",
+  "published_post_count": 269,
   "posts": [
     {
       "file": "posts/2026-10-07-skill-80ac89e6ef58-en.md",
@@ -772,6 +772,22 @@
       "article_type": "article",
       "legacy_paths": [],
       "sha256": "03e5fd3191bdda2aa2eed6f97f2aa9615b8006f79c70b9484f22b9b26ed5857c"
+    },
+    {
+      "file": "posts/gpt63-astra-20-visual-wonders-pack-en.md",
+      "slug": "gpt63-astra-20-visual-wonders-pack-en",
+      "article_type": "article",
+      "legacy_paths": [],
+      "translation_of": "gpt63-astra-20-visual-wonders-pack",
+      "lang": "en",
+      "sha256": "3b21843a15786629074434705190b9536c71bcba17cde44b4d3c30844784525c"
+    },
+    {
+      "file": "posts/gpt63-astra-20-visual-wonders-pack.md",
+      "slug": "gpt63-astra-20-visual-wonders-pack",
+      "article_type": "article",
+      "legacy_paths": [],
+      "sha256": "a778ae5d8650743ebe63545f1cf9c996f931aea4144669933dd6bafd8bce9837"
     },
     {
       "file": "posts/gui-agents-30-years-evolution-en.md",
