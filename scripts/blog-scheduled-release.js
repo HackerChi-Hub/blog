@@ -15,6 +15,7 @@ const crypto = require('crypto');
 const fs = require('fs');
 const http = require('http');
 const https = require('https');
+const os = require('os');
 const path = require('path');
 const { spawnSync } = require('child_process');
 const matter = require('gray-matter');
@@ -24,6 +25,8 @@ const DEFAULT_CONTENT_DIR = process.env.BLOG_CONTENT_DIR || path.resolve(BLOG_RE
 const DEFAULT_ASSET_ROOT = process.env.BLOG_ASSET_ROOT || '/Volumes/BigDisk/通用素材/图片素材/blog-content';
 const DEFAULT_LEAD_MINUTES = 25;
 const DEFAULT_SITE_BASE = 'https://hyphentech.top';
+const DEFAULT_NOTIFY_STATE_FILE = path.join(os.homedir(), '.local', 'state', 'mac-scheduler', 'blog-scheduled-notify.json');
+const DEFAULT_NOTIFY_COOLDOWN_MS = 2 * 3600 * 1000;
 
 function formatCstIso(date = new Date()) {
   const ms = date.getTime() + 8 * 3600 * 1000;
@@ -167,6 +170,59 @@ function promoteScheduledMarkdown(raw, releasedAtIso) {
   );
 }
 
+function isSafeFutureScheduledPost(contentDir, relFile) {
+  if (!/^posts\/[^/]+\.md(?:own)?$/i.test(relFile)) return false;
+  const fullPath = path.join(contentDir, relFile);
+  if (!fs.existsSync(fullPath)) return false;
+  let diskData;
+  try {
+    diskData = (matter(fs.readFileSync(fullPath, 'utf8')).data) || {};
+  } catch {
+    return false;
+  }
+  if (String(diskData.status || '').trim().toLowerCase() !== 'scheduled') return false;
+  if (diskData.title_approved !== true) return false;
+
+  const headRes = spawnSync('git', ['-C', contentDir, 'show', `HEAD:${relFile}`], { encoding: 'utf8' });
+  if (headRes.status !== 0) {
+    // HEAD 中尚无此文件（新增待排期文件），不会影响线上公开内容
+    return true;
+  }
+  let headData;
+  try {
+    headData = (matter(headRes.stdout || '').data) || {};
+  } catch {
+    return false;
+  }
+  const headStatus = String(headData.status || '').trim().toLowerCase();
+  // 只有原本在 HEAD 中就未公开（draft / scheduled）的排期文件才可安全放行，严禁放行已上线文章被回退
+  return headStatus === 'draft' || headStatus === 'scheduled';
+}
+
+function tryCommitScheduleChange(contentDir, relPath, commitMsg, noCommit = false) {
+  if (noCommit) return { committed: false, reason: 'no-commit' };
+  const inside = spawnSync('git', ['-C', contentDir, 'rev-parse', '--is-inside-work-tree'], { encoding: 'utf8' });
+  if (inside.status !== 0 || String(inside.stdout || '').trim() !== 'true') {
+    return { committed: false, reason: 'not-git' };
+  }
+  const branch = spawnSync('git', ['-C', contentDir, 'branch', '--show-current'], { encoding: 'utf8' });
+  if (branch.status !== 0 || String(branch.stdout || '').trim() !== 'main') {
+    return { committed: false, reason: 'not-main' };
+  }
+  const cachedClean = spawnSync('git', ['-C', contentDir, 'diff', '--cached', '--quiet'], { encoding: 'utf8' });
+  if (cachedClean.status !== 0) {
+    return { committed: false, reason: 'index-dirty' };
+  }
+  const addRes = spawnSync('git', ['-C', contentDir, 'add', '--', relPath], { encoding: 'utf8' });
+  if (addRes.status !== 0) return { committed: false, reason: 'add-failed' };
+  const hasChange = spawnSync('git', ['-C', contentDir, 'diff', '--cached', '--quiet'], { encoding: 'utf8' });
+  if (hasChange.status === 0) return { committed: false, reason: 'unchanged' };
+  const commitRes = spawnSync('git', ['-C', contentDir, 'commit', '-m', commitMsg, '--', relPath], { encoding: 'utf8' });
+  if (commitRes.status !== 0) return { committed: false, reason: 'commit-failed' };
+  console.log(`💾 已自动提交排期状态至私有内容库：${relPath}`);
+  return { committed: true, reason: 'ok' };
+}
+
 function checkGitIsolation(blogRepo, contentDir, allowedRelPaths) {
   const allowed = new Set(allowedRelPaths);
   const errors = [];
@@ -198,7 +254,9 @@ function checkGitIsolation(blogRepo, contentDir, allowedRelPaths) {
       .filter(Boolean)
       .filter((line) => {
         const file = line.slice(3).trim().replace(/^"(.*)"$/, '$1');
-        return !allowed.has(file) && file !== '.scheduled-release-log.jsonl';
+        if (allowed.has(file) || file === '.scheduled-release-log.jsonl') return false;
+        if (isSafeFutureScheduledPost(contentDir, file)) return false;
+        return true;
       });
     if (dirtyContent.length) {
       errors.push(`Obsidian 私有内容库存在其他未提交改动，拒绝混合自动发布：\n  ${dirtyContent.join('\n  ')}`);
@@ -216,14 +274,59 @@ function runValidate(contentDir) {
   return { ok: res.status === 0, output: `${res.stdout || ''}${res.stderr || ''}`.trim() };
 }
 
-function notifyMac(title, message) {
-  if (process.platform !== 'darwin' || process.env.BLOG_SCHEDULE_NO_NOTIFY === '1') return;
+function resolveNotifyStateFile(stateFile) {
+  return stateFile || process.env.BLOG_SCHEDULE_NOTIFY_STATE_FILE || DEFAULT_NOTIFY_STATE_FILE;
+}
+
+function shouldSendThrottledNotification(
+  dedupeKey,
+  nowMs = Date.now(),
+  stateFile = resolveNotifyStateFile(),
+  cooldownMs = Number(process.env.BLOG_SCHEDULE_NOTIFY_COOLDOWN_MS || DEFAULT_NOTIFY_COOLDOWN_MS)
+) {
+  if (!dedupeKey) return true;
+  try {
+    if (fs.existsSync(stateFile)) {
+      const prev = JSON.parse(fs.readFileSync(stateFile, 'utf8'));
+      if (prev && prev.key === dedupeKey && nowMs - Number(prev.ts || 0) < cooldownMs) {
+        return false;
+      }
+    }
+  } catch {
+    // 状态文件损坏时重新写入并正常告警
+  }
+  try {
+    fs.mkdirSync(path.dirname(stateFile), { recursive: true });
+    fs.writeFileSync(stateFile, JSON.stringify({ key: dedupeKey, ts: nowMs }, null, 2) + '\n', 'utf8');
+  } catch {
+    // 写入失败不阻断告警
+  }
+  return true;
+}
+
+function clearNotificationState(stateFile = resolveNotifyStateFile()) {
+  try {
+    if (fs.existsSync(stateFile)) fs.unlinkSync(stateFile);
+  } catch {
+    // 忽略清理异常
+  }
+}
+
+function notifyMac(title, message, options = {}) {
+  const dedupeKey = options && options.dedupeKey ? String(options.dedupeKey) : '';
+  if (dedupeKey) {
+    if (!shouldSendThrottledNotification(dedupeKey)) return false;
+  } else {
+    clearNotificationState();
+  }
+  if (process.platform !== 'darwin' || process.env.BLOG_SCHEDULE_NO_NOTIFY === '1') return true;
   const esc = (s) => String(s || '').replace(/\\/g, '\\\\').replace(/"/g, '\\"').replace(/\n/g, ' ');
   spawnSync(
     'osascript',
     ['-e', `display notification "${esc(message)}" with title "${esc(title)}"`],
     { stdio: 'ignore' }
   );
+  return true;
 }
 
 function fetchUrl(url, timeoutMs = 20000) {
@@ -368,6 +471,12 @@ function cmdSet(slug, opts) {
     return 1;
   }
   const triggerIso = formatCstIso(new Date(parsedAt.date.getTime() - lead * 60 * 1000));
+  tryCommitScheduleChange(
+    opts.contentDir,
+    `posts/${slug}.md`,
+    `schedule: 排期 ${slug} 至 ${parsedAt.iso}`,
+    opts.noCommit
+  );
   console.log(`✅ 已排入官网定时生效队列：${slug}`);
   console.log(`   目标上线时间：${parsedAt.iso}`);
   console.log(`   提前自动触发：${triggerIso}（提前 ${lead} 分钟补偿云端构建部署耗时）`);
@@ -382,6 +491,12 @@ function cmdCancel(slug, opts) {
   const before = fs.readFileSync(filePath, 'utf8');
   const after = updateFrontmatter(before, { status: 'draft' }, ['publish_at', 'publish_lead_minutes', 'title_approved']);
   fs.writeFileSync(filePath, after, 'utf8');
+  tryCommitScheduleChange(
+    opts.contentDir,
+    `posts/${slug}.md`,
+    `schedule: 取消排期退回草稿 ${slug}`,
+    opts.noCommit
+  );
   console.log(`✅ 已取消定时生效，退回草稿：${slug}`);
   return 0;
 }
@@ -391,6 +506,7 @@ async function cmdRunDue(opts) {
   const scheduled = parseScheduledPosts(opts.contentDir);
   const due = findDuePosts(scheduled, now);
   if (!due.length) {
+    clearNotificationState();
     if (!opts.quiet) console.log(`[${formatCstIso(now)}] 当前无到点待生效的官网文章（共 ${scheduled.length} 篇排期中）。`);
     return 0;
   }
@@ -401,7 +517,11 @@ async function cmdRunDue(opts) {
   if (unapproved.length) {
     const names = unapproved.map((it) => `${it.slug} (${it.title})`).join('、');
     console.error(`⛔ 拦阻未批准标题的定时文章：${names}`);
-    notifyMac('黑粉科技官网定时发布已拦阻', `以下到期文章未确认标题：${unapproved.map((x) => x.slug).join(', ')}`);
+    notifyMac(
+      '黑粉科技官网定时发布已拦阻',
+      `以下到期文章未确认标题：${unapproved.map((x) => x.slug).join(', ')}`,
+      { dedupeKey: `unapproved:${unapproved.map((x) => x.slug).sort().join(',')}` }
+    );
   }
   if (!approved.length) return 2;
 
@@ -428,7 +548,11 @@ async function cmdRunDue(opts) {
     );
     if (isolationErrors.length) {
       isolationErrors.forEach((e) => console.error(`❌ ${e}`));
-      notifyMac('黑粉科技官网定时发布暂停', '检测到仓库存在其他未提交改动，已安全暂停防夹带');
+      notifyMac(
+        '黑粉科技官网定时发布暂停',
+        '检测到仓库存在其他未提交改动，已安全暂停防夹带',
+        { dedupeKey: `isolation:${isolationErrors.join('|')}` }
+      );
       return 3;
     }
   }
@@ -479,7 +603,9 @@ async function cmdRunDue(opts) {
       for (const [fp, oldRaw] of backups.entries()) fs.writeFileSync(fp, oldRaw, 'utf8');
     }
     console.error(`❌ 定时发布失败：${err.message}`);
-    notifyMac('黑粉科技官网定时发布失败', err.message.slice(0, 120));
+    notifyMac('黑粉科技官网定时发布失败', err.message.slice(0, 120), {
+      dedupeKey: `error:${String(err.message || '').slice(0, 160)}`,
+    });
     return 1;
   }
   return unapproved.length ? 2 : 0;
@@ -493,6 +619,7 @@ function parseCli(argv) {
     siteBase: DEFAULT_SITE_BASE,
     dryRun: false,
     noPush: false,
+    noCommit: false,
     approved: false,
     quiet: false,
   };
@@ -509,6 +636,7 @@ function parseCli(argv) {
     else if (a === '--approved') opts.approved = true;
     else if (a === '--dry-run') opts.dryRun = true;
     else if (a === '--no-push') opts.noPush = true;
+    else if (a === '--no-commit') opts.noCommit = true;
     else if (a === '--quiet') opts.quiet = true;
     else if (a.startsWith('-')) throw new Error(`未知参数：${a}`);
     else positional.push(a);
@@ -558,4 +686,7 @@ module.exports = {
   promoteScheduledMarkdown,
   extractPackAttachments,
   checkGitIsolation,
+  shouldSendThrottledNotification,
+  clearNotificationState,
+  tryCommitScheduleChange,
 };

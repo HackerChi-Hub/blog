@@ -154,7 +154,72 @@ function main() {
     assert(fs.existsSync(path.join(exportDir, 'posts', 'test-pack.md')), '发布后文章必须进入公开快照');
     assert(fs.existsSync(path.join(publicAssets, 'test-pack', 'demo-pack.zip')), '发布后 ZIP 必须进入公开镜像');
 
-    console.log('✅ 官网定时生效（scheduled -> published）全套 6 项回归测试全部通过');
+    // 7. 2 小时相同告警冷却去重（防每 5 分钟弹窗轰炸）
+    const schedMod = require('./blog-scheduled-release.js');
+    const notifyStateFile = path.join(holder, 'notify-state.json');
+    const t0 = 1_700_000_000_000;
+    assert.strictEqual(schedMod.shouldSendThrottledNotification('isolation:a', t0, notifyStateFile, 7200_000), true, '首次告警应弹出');
+    assert.strictEqual(schedMod.shouldSendThrottledNotification('isolation:a', t0 + 300_000, notifyStateFile, 7200_000), false, '5 分钟后相同告警须被抑制');
+    assert.strictEqual(schedMod.shouldSendThrottledNotification('isolation:b', t0 + 300_000, notifyStateFile, 7200_000), true, '不同告警签名应立即弹出');
+    assert.strictEqual(schedMod.shouldSendThrottledNotification('isolation:b', t0 + 7500_001, notifyStateFile, 7200_000), true, '超过 2 小时冷却后应再次弹出');
+    schedMod.clearNotificationState(notifyStateFile);
+    assert.strictEqual(schedMod.shouldSendThrottledNotification('isolation:b', t0 + 7500_002, notifyStateFile, 7200_000), true, '清空状态后应立即复位弹出');
+
+    // 8. Git 私有库下 set 自动提交排期，且未来未提交的已批准排期文件不会误拦前序到期文章
+    const gitBlog = path.join(holder, 'git-blog');
+    const gitContent = path.join(holder, 'git-content');
+    fs.mkdirSync(gitBlog, { recursive: true });
+    fs.mkdirSync(gitContent, { recursive: true });
+    const gitExec = (cwd, args) => {
+      const r = spawnSync('git', ['-C', cwd, ...args], { encoding: 'utf8' });
+      assert.strictEqual(r.status, 0, `git ${args.join(' ')} failed: ${r.stderr}`);
+      return r.stdout;
+    };
+    for (const repo of [gitBlog, gitContent]) {
+      gitExec(repo, ['init', '-b', 'main']);
+      gitExec(repo, ['config', 'user.email', 'test@hyphentech.top']);
+      gitExec(repo, ['config', 'user.name', 'Test']);
+    }
+    write(path.join(gitBlog, 'README.md'), 'blog');
+    gitExec(gitBlog, ['add', '.']);
+    gitExec(gitBlog, ['commit', '-m', 'init']);
+
+    write(path.join(gitContent, 'config', 'notices.yml'), 'enabled: false\nitems: []\n');
+    write(path.join(gitContent, 'config', 'submenus.yml'), 'enabled: false\nitems: []\n');
+    write(path.join(gitContent, 'posts', 'due-post.md'), makePackPost('draft').replace(/slug: test-pack/g, 'slug: due-post').replace(/test-pack/g, 'due-post'));
+    write(path.join(gitContent, 'posts', 'future-post.md'), makePackPost('draft').replace(/slug: test-pack/g, 'slug: future-post').replace(/test-pack/g, 'future-post'));
+    for (const sl of ['due-post', 'future-post']) {
+      write(path.join(gitContent, 'preview-assets', sl, 'cover.jpg'), 'c');
+      write(path.join(gitContent, 'preview-assets', sl, 'demo-pack.zip'), 'PK\x03\x04z');
+    }
+    write(path.join(gitContent, '.gitignore'), 'preview-assets/\n');
+    gitExec(gitContent, ['add', '.']);
+    gitExec(gitContent, ['commit', '-m', 'init']);
+
+    // set 应自动提交 due-post.md 保持工作区干净
+    run(
+      scheduler,
+      ['set', 'due-post', '--at', '2026-12-28 17:30', '--lead', '25', '--approved', '--content-dir', gitContent],
+      0
+    );
+    assert.strictEqual(gitExec(gitContent, ['status', '--porcelain']).trim(), '', 'set 排期后私有库应自动提交保持干净');
+
+    // 再用 --no-commit 模拟 future-post 处于未提交的已批准排期态 -> checkGitIsolation 仍放行 due-post
+    run(
+      scheduler,
+      ['set', 'future-post', '--at', '2026-12-30 17:30', '--lead', '25', '--approved', '--no-commit', '--content-dir', gitContent],
+      0
+    );
+    assert.match(gitExec(gitContent, ['status', '--porcelain']), /posts\/future-post\.md/);
+    const isoOk = schedMod.checkGitIsolation(gitBlog, gitContent, ['posts/due-post.md']);
+    assert.strictEqual(isoOk.length, 0, `未来已批准排期文件不应误拦前序到期文章：${isoOk.join('; ')}`);
+
+    // 但若有未提交的普通草稿改动或已发布文章被修改，checkGitIsolation 仍必须拦截
+    write(path.join(gitContent, 'posts', 'unrelated.md'), '---\ntitle: 脏草稿\nslug: unrelated\nstatus: draft\n---\n未完');
+    const isoBlocked = schedMod.checkGitIsolation(gitBlog, gitContent, ['posts/due-post.md']);
+    assert.strictEqual(isoBlocked.length, 1, '无关未提交草稿仍应被安全隔离拦截');
+
+    console.log('✅ 官网定时生效（scheduled -> published）全套 8 项回归测试全部通过');
   } finally {
     fs.rmSync(holder, { recursive: true, force: true });
   }
